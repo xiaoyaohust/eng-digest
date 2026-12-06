@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="460" viewBox="0 0 1000 460" lang="zh">
+  <title>1913 年粗钢产量</title>
+  <desc>月均产量，万公吨. 德国 141.2. 意大利 7.8.</desc>
+  <rect x="1" y="1" width="998" height="458" rx="24" fill="#f8f5ee" stroke="#ddd5c8" stroke-width="2"/>
+  <g font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" fill="#202929">
+    <text x="64" y="75" font-size="44" font-weight="700">1913 年粗钢产量</text>
+    <text x="65" y="121" font-size="28" fill="#485956">月均产量，万公吨</text>
+    <path d="M92 155v198 M366 155v198 M640 155v198 M914 155v198" stroke="#dbd6ca" stroke-width="2"/>
+    <path d="M92 155v198h822" fill="none" stroke="#526360" stroke-width="2"/>
+    <rect x="92" y="190" width="774" height="46" fill="#1b6663"/>
+    <rect x="92" y="290" width="43" height="46" fill="#a15836"/>
+    <g font-size="32" font-weight="650">
+      <text x="104" y="180">德国</text>
+      <text x="852" y="223" fill="#ffffff" text-anchor="end">141.2</text>
+      <text x="104" y="280">意大利</text>
+      <text x="149" y="324">7.8</text>
+    </g>
+    <g text-anchor="middle" fill="#485956" font-size="26">
+    <text x="92" y="391">0</text>
+    <text x="366" y="391">50</text>
+    <text x="640" y="391">100</text>
+    <text x="914" y="391">150</text>
+    </g>
+  </g>
+</svg>
