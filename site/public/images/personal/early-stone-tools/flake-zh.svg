@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="540" viewBox="0 0 1120 540">
+  <title>石核和石片的对应痕迹</title>
+  <desc>原理示意，形状与大小不代表某件出土标本。</desc>
+  <rect width="1120" height="540" rx="20" fill="#f1ede2"/>
+  <g font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <text x="44" y="64" fill="#172d32" font-size="38" font-weight="720" text-anchor="start">石核和石片的对应痕迹</text>
+    <text x="45" y="106" fill="#4b605e" font-size="22" font-weight="500" text-anchor="start">原理示意，形状与大小不代表某件出土标本。</text>
+    <rect x="44" y="135" width="493" height="366" rx="14" fill="#fffcf5" stroke="#d5cbb8" stroke-width="2"/>
+<rect x="559" y="135" width="517" height="366" rx="14" fill="#fffcf5" stroke="#d5cbb8" stroke-width="2"/>
+<path d="M177 231l66 -15 109 18 41 69 -43 106 -125 6 -58 -78Z" stroke="#574536" fill="#ddc4a1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M177 231l66 -15 109 18 -38 35 -105 -3Z" stroke="#574536" fill="#bd9969" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M209 266l105 3 26 63 -54 65 -63 -21 -27 -63Z" stroke="#574536" fill="#edddba" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M198 313l50 16 39 66 M273 270l-25 59 91 3" stroke="#a18159" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M240 201v29 M391 334l-67 13" stroke="#186c67" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M672 230l67 -7 37 51 26 78 -47 57 -60 -12 -30 -65 -16 -53Z" stroke="#574536" fill="#edddba" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M672 230l67 -7 15 21 -67 12Z" stroke="#574536" fill="#bd9969" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M686 256q-13 31 31 44q38 -3 38 -37 M683 315q55 41 97 5 M689 352q44 37 101 -4" stroke="#a18159" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M878 282l-118 -4 M878 383l-101 -4" stroke="#186c67" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="266" y="455" fill="#172d32" font-size="21" font-weight="650" text-anchor="middle">石核</text>
+<text x="715" y="455" fill="#172d32" font-size="21" font-weight="650" text-anchor="middle">剥落的石片</text>
+<text x="202" y="193" fill="#172d32" font-size="21" font-weight="650" text-anchor="start">台面</text>
+<text x="396" y="343" fill="#172d32" font-size="21" font-weight="650" text-anchor="start">剥片疤</text>
+<text x="884" y="293" fill="#172d32" font-size="21" font-weight="650" text-anchor="start">打击泡</text>
+<text x="884" y="393" fill="#172d32" font-size="21" font-weight="650" text-anchor="start">锋利边缘</text>
+  </g>
+</svg>

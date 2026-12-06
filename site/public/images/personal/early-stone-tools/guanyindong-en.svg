@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="540" viewBox="0 0 1120 540">
+  <title>Two lines of evidence at Guanyindong</title>
+  <desc>An age for a technique depends on both identifications.</desc>
+  <rect width="1120" height="540" rx="20" fill="#f1ede2"/>
+  <g font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <text x="44" y="64" fill="#172d32" font-size="38" font-weight="720" text-anchor="start">Two lines of evidence at Guanyindong</text>
+    <text x="45" y="106" fill="#4b605e" font-size="22" font-weight="500" text-anchor="start">An age for a technique depends on both identifications.</text>
+    <rect x="44" y="138" width="505" height="352" rx="14" fill="#fffcf5" stroke="#d5cbb8" stroke-width="2"/>
+<text x="71" y="191" fill="#172d32" font-size="29" font-weight="700" text-anchor="start">How was the stone worked?</text>
+<path d="M72 215h449" stroke="#d5cbb8" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="84" cy="252" r="5" fill="#186c67" stroke="none" stroke-width="1"/>
+<text x="101" y="259" fill="#4b605e" font-size="22" font-weight="500" text-anchor="start">Examine surfaces and scars</text>
+<circle cx="84" cy="327" r="5" fill="#186c67" stroke="none" stroke-width="1"/>
+<text x="101" y="334" fill="#4b605e" font-size="22" font-weight="500" text-anchor="start">Recover surface and flaking relationships</text>
+<circle cx="84" cy="402" r="5" fill="#186c67" stroke="none" stroke-width="1"/>
+<text x="101" y="409" fill="#4b605e" font-size="22" font-weight="500" text-anchor="start">Test whether the core meets the definition</text>
+<rect x="571" y="138" width="505" height="352" rx="14" fill="#fffcf5" stroke="#d5cbb8" stroke-width="2"/>
+<text x="598" y="191" fill="#172d32" font-size="29" font-weight="700" text-anchor="start">Which dated deposit held it?</text>
+<path d="M599 215h449" stroke="#d5cbb8" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="611" cy="252" r="5" fill="#186c67" stroke="none" stroke-width="1"/>
+<text x="628" y="259" fill="#4b605e" font-size="22" font-weight="500" text-anchor="start">Read excavation and collection records</text>
+<circle cx="611" cy="327" r="5" fill="#186c67" stroke="none" stroke-width="1"/>
+<text x="628" y="334" fill="#4b605e" font-size="22" font-weight="500" text-anchor="start">Compare sampled sections and disturbance</text>
+<circle cx="611" cy="402" r="5" fill="#186c67" stroke="none" stroke-width="1"/>
+<text x="628" y="409" fill="#4b605e" font-size="22" font-weight="500" text-anchor="start">Test the link between artifact and date</text>
+  </g>
+</svg>

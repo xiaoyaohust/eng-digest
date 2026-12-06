@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="540" viewBox="0 0 1120 540">
+  <title>从剥片痕迹复原制作顺序</title>
+  <desc>按岑家湾研究所述原理绘制。原石、疤痕和位移为示意。</desc>
+  <rect width="1120" height="540" rx="20" fill="#f1ede2"/>
+  <g font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <text x="44" y="64" fill="#172d32" font-size="38" font-weight="720" text-anchor="start">从剥片痕迹复原制作顺序</text>
+    <text x="45" y="106" fill="#4b605e" font-size="22" font-weight="500" text-anchor="start">按岑家湾研究所述原理绘制。原石、疤痕和位移为示意。</text>
+    <rect x="44" y="136" width="334" height="364" rx="14" fill="#fffcf5" stroke="#d5cbb8" stroke-width="2"/>
+<text x="65" y="176" fill="#172d32" font-size="23" font-weight="690" text-anchor="start">原石</text>
+<text x="65" y="466" fill="#4b605e" font-size="18" font-weight="500" text-anchor="start">可用的天然面</text>
+<g transform="translate(44,0)">
+<path d="M55 282l48 -59 83 -9 73 53 12 83 -53 58 -94 7 -67 -45Z" stroke="#574536" fill="#ddc4a1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M59 280l72 -4 56 -61 M132 278l34 44 -42 93 M165 322l104 28" stroke="#9a7a55" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="393" y="136" width="334" height="364" rx="14" fill="#fffcf5" stroke="#d5cbb8" stroke-width="2"/>
+<text x="414" y="176" fill="#172d32" font-size="23" font-weight="690" text-anchor="start">准备台面与剥片面</text>
+<text x="414" y="466" fill="#4b605e" font-size="18" font-weight="500" text-anchor="start">小疤留下新的边缘</text>
+<g transform="translate(393,0)">
+<path d="M55 282l48 -59 83 -9 73 53 12 83 -53 58 -94 7 -67 -45Z" stroke="#574536" fill="#ddc4a1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M55 282l48 -59 83 -9 57 41 -74 -7 -44 37Z" stroke="#574536" fill="#b9976d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M125 285l44 -37 74 7 16 12 -15 77 -32 52 -57 -3 -31 -37Z" stroke="#574536" fill="#eee0bf" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M127 284l35 29 -38 43 M162 313l49 -13 34 44 M211 300l32 -45 M162 313l-7 80" stroke="#9a7a55" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="742" y="136" width="334" height="364" rx="14" fill="#fffcf5" stroke="#d5cbb8" stroke-width="2"/>
+<text x="763" y="176" fill="#172d32" font-size="23" font-weight="690" text-anchor="start">石片脱落后可以拼合</text>
+<text x="763" y="466" fill="#4b605e" font-size="18" font-weight="500" text-anchor="start">疤痕保留部分顺序</text>
+<g transform="translate(742,0)">
+<path d="M55 282l48 -59 83 -9 73 53 12 83 -53 58 -94 7 -67 -45Z" stroke="#574536" fill="#ddc4a1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M55 282l48 -59 83 -9 57 41 -74 -7 -44 37Z" stroke="#574536" fill="#b9976d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M125 285l44 -37 74 7 16 12 -15 77 -32 52 -57 -3 -31 -37Z" stroke="#574536" fill="#eee0bf" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M127 284l35 29 -38 43 M162 313l49 -13 34 44 M211 300l32 -45 M162 313l-7 80" stroke="#9a7a55" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M178 256l39 17 -2 65 -45 41 -23 -55Z" stroke="#186c67" fill="#baccc0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<path d="M239 245l40 17 -3 65 -45 40 -22 -55Z" stroke="#186c67" fill="#dce9df" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M226 312l-38 4" stroke="#186c67" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+</g>
+  </g>
+</svg>

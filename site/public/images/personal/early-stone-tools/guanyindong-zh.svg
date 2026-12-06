@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="540" viewBox="0 0 1120 540">
+  <title>观音洞争论的两条证据链</title>
+  <desc>认定一种技术曾在特定时期出现，需要同时解决两边的问题。</desc>
+  <rect width="1120" height="540" rx="20" fill="#f1ede2"/>
+  <g font-family="system-ui, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <text x="44" y="64" fill="#172d32" font-size="38" font-weight="720" text-anchor="start">观音洞争论的两条证据链</text>
+    <text x="45" y="106" fill="#4b605e" font-size="22" font-weight="500" text-anchor="start">认定一种技术曾在特定时期出现，需要同时解决两边的问题。</text>
+    <rect x="44" y="138" width="505" height="352" rx="14" fill="#fffcf5" stroke="#d5cbb8" stroke-width="2"/>
+<text x="71" y="191" fill="#172d32" font-size="29" font-weight="700" text-anchor="start">石器的技术归类</text>
+<path d="M72 215h449" stroke="#d5cbb8" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="84" cy="252" r="5" fill="#186c67" stroke="none" stroke-width="1"/>
+<text x="101" y="259" fill="#4b605e" font-size="22" font-weight="500" text-anchor="start">观察石核表面与疤痕</text>
+<circle cx="84" cy="327" r="5" fill="#186c67" stroke="none" stroke-width="1"/>
+<text x="101" y="334" fill="#4b605e" font-size="22" font-weight="500" text-anchor="start">复原两面关系和剥片方向</text>
+<circle cx="84" cy="402" r="5" fill="#186c67" stroke="none" stroke-width="1"/>
+<text x="101" y="409" fill="#4b605e" font-size="22" font-weight="500" text-anchor="start">检验是否符合勒瓦娄哇的定义</text>
+<rect x="571" y="138" width="505" height="352" rx="14" fill="#fffcf5" stroke="#d5cbb8" stroke-width="2"/>
+<text x="598" y="191" fill="#172d32" font-size="29" font-weight="700" text-anchor="start">石器与地层的年代对应</text>
+<path d="M599 215h449" stroke="#d5cbb8" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="611" cy="252" r="5" fill="#186c67" stroke="none" stroke-width="1"/>
+<text x="628" y="259" fill="#4b605e" font-size="22" font-weight="500" text-anchor="start">查旧发掘记录与器物标签</text>
+<circle cx="611" cy="327" r="5" fill="#186c67" stroke="none" stroke-width="1"/>
+<text x="628" y="334" fill="#4b605e" font-size="22" font-weight="500" text-anchor="start">对照取样剖面和沉积变化</text>
+<circle cx="611" cy="402" r="5" fill="#186c67" stroke="none" stroke-width="1"/>
+<text x="628" y="409" fill="#4b605e" font-size="22" font-weight="500" text-anchor="start">检验该石器能否对应到测年层</text>
+  </g>
+</svg>
