@@ -34,6 +34,12 @@ blogs:
     url: https://dropbox.tech/feed
     type: rss
     enabled: true
+  # Java Architect
+  - name: Java Architect
+    url: https://java-architect.blogspot.com/feeds/posts/default
+    type: atom
+    enabled: true
+
 
   # Stripe Engineering Blog
   - name: Stripe Engineering
