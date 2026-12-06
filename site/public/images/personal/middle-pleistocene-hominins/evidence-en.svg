@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title" xml:lang="en">
+<title id="title">What the evidence supports at each site</title>
+<g font-family="system-ui, -apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">
+<rect x="0" y="0" width="1200" height="760" rx="0" fill="#fbf6ed" stroke="none"/>
+<rect x="0" y="0" width="14" height="760" rx="0" fill="#276d65" stroke="none"/>
+<text x="58" y="63" font-size="22" fill="#276d65" font-weight="700" text-anchor="start">05 · LINEAGE EVIDENCE</text>
+<text x="58" y="117" font-size="45" fill="#233739" font-weight="700" text-anchor="start">What the evidence supports at each site</text>
+<path d="M58 143L1142 143" stroke="#d9cebd" stroke-width="2" fill="none" stroke-linecap="round"/>
+<rect x="57" y="172" width="1086" height="155" rx="14" fill="#f1e1d6" stroke="none"/>
+<text x="82" y="216" font-size="28" fill="#9e4836" font-weight="700" text-anchor="start">Homo erectus</text>
+<text x="82" y="261" font-size="22" fill="#3a4c4a" font-weight="400" text-anchor="start">Baxian and Naxian in Guangxi</text><text x="82" y="293" font-size="22" fill="#3a4c4a" font-weight="400" text-anchor="start">Tooth shape and enamel proteins</text>
+<path d="M615 206L615 293" stroke="#9e4836" stroke-width="1" fill="none" stroke-linecap="round"/>
+<text x="646" y="243" font-size="22" fill="#3a4c4a" font-weight="400" text-anchor="start">Evidence of late survival</text><text x="646" y="277" font-size="22" fill="#3a4c4a" font-weight="400" text-anchor="start">One tested tooth remains unresolved</text>
+<rect x="57" y="348" width="1086" height="155" rx="14" fill="#dcebe3" stroke="none"/>
+<text x="82" y="392" font-size="28" fill="#276d65" font-weight="700" text-anchor="start">Denisovans</text>
+<text x="82" y="437" font-size="22" fill="#3a4c4a" font-weight="400" text-anchor="start">Harbin, Xujiayao, and Bianfu Cave</text><text x="82" y="469" font-size="22" fill="#3a4c4a" font-weight="400" text-anchor="start">Molecules from sampled fossils</text>
+<path d="M615 382L615 469" stroke="#276d65" stroke-width="1" fill="none" stroke-linecap="round"/>
+<text x="646" y="419" font-size="22" fill="#3a4c4a" font-weight="400" text-anchor="start">Individual specimens are supported</text><text x="646" y="453" font-size="22" fill="#3a4c4a" font-weight="400" text-anchor="start">Sampling varies across sites</text>
+<rect x="57" y="524" width="1086" height="155" rx="14" fill="#f1e6cb" stroke="none"/>
+<text x="82" y="568" font-size="28" fill="#7c5a24" font-weight="700" text-anchor="start">Disputed or unresolved</text>
+<text x="82" y="613" font-size="22" fill="#3a4c4a" font-weight="400" text-anchor="start">Hualongdong and Chuanshandong</text><text x="82" y="645" font-size="22" fill="#3a4c4a" font-weight="400" text-anchor="start">Different questions at each site</text>
+<path d="M615 558L615 645" stroke="#7c5a24" stroke-width="1" fill="none" stroke-linecap="round"/>
+<text x="646" y="595" font-size="22" fill="#3a4c4a" font-weight="400" text-anchor="start">Hualongdong morphology is debated</text><text x="646" y="629" font-size="22" fill="#3a4c4a" font-weight="400" text-anchor="start">Chuanshandong fossils remain unassigned</text>
+<text x="58" y="729" font-size="22" fill="#51625d" font-weight="400" text-anchor="start">Age ranges can overlap. The finds do not establish direct encounters.</text>
+</g></svg>

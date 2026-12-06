@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title" xml:lang="zh">
+<title id="title">化石年代怎样比较</title>
+<g font-family="system-ui, -apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">
+<rect x="0" y="0" width="1200" height="760" rx="0" fill="#fbf6ed" stroke="none"/>
+<rect x="0" y="0" width="14" height="760" rx="0" fill="#276d65" stroke="none"/>
+<text x="58" y="63" font-size="22" fill="#276d65" font-weight="700" text-anchor="start">图一 · 年代证据</text>
+<text x="58" y="117" font-size="45" fill="#233739" font-weight="700" text-anchor="start">化石年代怎样比较</text>
+<path d="M58 143L1142 143" stroke="#d9cebd" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="400" y="184" font-size="23" fill="#51625d" font-weight="400" text-anchor="start">距今万年，越往左越早</text>
+<rect x="945.7" y="202" width="24.299999999999955" height="454" rx="0" fill="#eee6d7" stroke="none"/>
+<path d="M945.7 201L945.7 658" stroke="#9e4836" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="7 7"/>
+<path d="M400.0 222L400.0 654" stroke="#d9cebd" stroke-width="1" fill="none" stroke-linecap="round"/>
+<text x="400.0" y="217" font-size="20" fill="#51625d" font-weight="400" text-anchor="middle">45</text>
+<path d="M485.0 222L485.0 654" stroke="#d9cebd" stroke-width="1" fill="none" stroke-linecap="round"/>
+<text x="485.0" y="217" font-size="20" fill="#51625d" font-weight="400" text-anchor="middle">40</text>
+<path d="M570.0 222L570.0 654" stroke="#d9cebd" stroke-width="1" fill="none" stroke-linecap="round"/>
+<text x="570.0" y="217" font-size="20" fill="#51625d" font-weight="400" text-anchor="middle">35</text>
+<path d="M655.0 222L655.0 654" stroke="#d9cebd" stroke-width="1" fill="none" stroke-linecap="round"/>
+<text x="655.0" y="217" font-size="20" fill="#51625d" font-weight="400" text-anchor="middle">30</text>
+<path d="M740.0 222L740.0 654" stroke="#d9cebd" stroke-width="1" fill="none" stroke-linecap="round"/>
+<text x="740.0" y="217" font-size="20" fill="#51625d" font-weight="400" text-anchor="middle">25</text>
+<path d="M825.0 222L825.0 654" stroke="#d9cebd" stroke-width="1" fill="none" stroke-linecap="round"/>
+<text x="825.0" y="217" font-size="20" fill="#51625d" font-weight="400" text-anchor="middle">20</text>
+<path d="M910.0 222L910.0 654" stroke="#d9cebd" stroke-width="1" fill="none" stroke-linecap="round"/>
+<text x="910.0" y="217" font-size="20" fill="#51625d" font-weight="400" text-anchor="middle">15</text>
+<text x="59" y="255" font-size="24" fill="#233739" font-weight="700" text-anchor="start">直立人参照样本</text>
+<text x="59" y="277" font-size="17" fill="#51625d" font-weight="400" text-anchor="start">周口店、和县、孙家洞</text>
+<path d="M396 268L970 268" stroke="#d9cebd" stroke-width="1" fill="none" stroke-linecap="round"/>
+<circle cx="485.0" cy="255" r="7" fill="#fbf6ed" stroke="#9e4836" stroke-width="4"/>
+<text x="1145" y="260" font-size="20" fill="#9e4836" font-weight="650" text-anchor="end">约 40 万年</text>
+<text x="59" y="305" font-size="24" fill="#233739" font-weight="700" text-anchor="start">广西崇左</text>
+<text x="59" y="327" font-size="17" fill="#51625d" font-weight="400" text-anchor="start">岜仙洞和那线洞</text>
+<path d="M396 318L970 318" stroke="#d9cebd" stroke-width="1" fill="none" stroke-linecap="round"/>
+<path d="M614.2 305L852.2 305" stroke="#9e4836" stroke-width="10" fill="none" stroke-linecap="round"/>
+<text x="1145" y="310" font-size="20" fill="#9e4836" font-weight="650" text-anchor="end">32.4 至 18.4 万年</text>
+<text x="59" y="355" font-size="24" fill="#233739" font-weight="700" text-anchor="start">华龙洞</text>
+<text x="59" y="377" font-size="17" fill="#51625d" font-weight="400" text-anchor="start">化石约略年代</text>
+<path d="M396 368L970 368" stroke="#d9cebd" stroke-width="1" fill="none" stroke-linecap="round"/>
+<circle cx="655.0" cy="355" r="7" fill="#fbf6ed" stroke="#7c5a24" stroke-width="4"/>
+<text x="1145" y="360" font-size="20" fill="#7c5a24" font-weight="650" text-anchor="end">约 30 万年</text>
+<text x="59" y="405" font-size="24" fill="#233739" font-weight="700" text-anchor="start">大荔</text>
+<text x="59" y="427" font-size="17" fill="#51625d" font-weight="400" text-anchor="start">遗址沉积物释光估计</text>
+<path d="M396 418L970 418" stroke="#d9cebd" stroke-width="1" fill="none" stroke-linecap="round"/>
+<circle cx="723.0" cy="405" r="7" fill="#fbf6ed" stroke="#7c5a24" stroke-width="4"/>
+<text x="1145" y="410" font-size="20" fill="#7c5a24" font-weight="650" text-anchor="end">约 26 万年</text>
+<text x="59" y="455" font-size="24" fill="#233739" font-weight="700" text-anchor="start">金牛山</text>
+<text x="59" y="477" font-size="17" fill="#51625d" font-weight="400" text-anchor="start">不同测年研究结果</text>
+<path d="M396 468L970 468" stroke="#d9cebd" stroke-width="1" fill="none" stroke-linecap="round"/>
+<path d="M723.0 455L825.0 455" stroke="#7c5a24" stroke-width="10" fill="none" stroke-linecap="round"/>
+<text x="1145" y="460" font-size="20" fill="#7c5a24" font-weight="650" text-anchor="end">26 至 20 万年</text>
+<text x="59" y="505" font-size="24" fill="#233739" font-weight="700" text-anchor="start">许家窑</text>
+<text x="59" y="527" font-size="17" fill="#51625d" font-weight="400" text-anchor="start">出人骨的上部文化层</text>
+<path d="M396 518L970 518" stroke="#d9cebd" stroke-width="1" fill="none" stroke-linecap="round"/>
+<path d="M826.7 505L930.4 505" stroke="#276d65" stroke-width="10" fill="none" stroke-linecap="round"/>
+<text x="1145" y="510" font-size="20" fill="#276d65" font-weight="650" text-anchor="end">19.9 至 13.8 万年</text>
+<text x="59" y="555" font-size="24" fill="#233739" font-weight="700" text-anchor="start">云南蝙蝠洞</text>
+<text x="59" y="577" font-size="17" fill="#51625d" font-weight="400" text-anchor="start">人类标本所在层位</text>
+<path d="M396 568L970 568" stroke="#d9cebd" stroke-width="1" fill="none" stroke-linecap="round"/>
+<path d="M881.1 555L937.2 555" stroke="#276d65" stroke-width="10" fill="none" stroke-linecap="round"/>
+<text x="1145" y="560" font-size="20" fill="#276d65" font-weight="650" text-anchor="end">16.7 至 13.4 万年</text>
+<text x="59" y="605" font-size="24" fill="#233739" font-weight="700" text-anchor="start">哈尔滨</text>
+<text x="59" y="627" font-size="17" fill="#51625d" font-weight="400" text-anchor="start">直接铀系测年下限</text>
+<path d="M396 618L970 618" stroke="#d9cebd" stroke-width="1" fill="none" stroke-linecap="round"/>
+<circle cx="916.8" cy="605" r="6" fill="#fbf6ed" stroke="#276d65" stroke-width="3"/>
+<path d="M908.8 605L841.8 605" stroke="#276d65" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M851.8 598L841.8 605L851.8 612" stroke="#276d65" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1145" y="610" font-size="20" fill="#276d65" font-weight="650" text-anchor="end">至少 14.6 万年</text>
+<text x="58" y="697" font-size="21" fill="#51625d" font-weight="400" text-anchor="start">区间含义不同。短箭头表示至少如此之老，未标出另一端。</text>
+<text x="58" y="725" font-size="21" fill="#51625d" font-weight="400" text-anchor="start">浅色区域从距今约 12.9 万年起，表示晚更新世。</text>
+</g></svg>

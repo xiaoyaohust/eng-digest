@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title" xml:lang="en">
+<title id="title">Three lines of evidence at Harbin</title>
+<g font-family="system-ui, -apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">
+<rect x="0" y="0" width="1200" height="760" rx="0" fill="#fbf6ed" stroke="none"/>
+<rect x="0" y="0" width="14" height="760" rx="0" fill="#276d65" stroke="none"/>
+<text x="58" y="63" font-size="22" fill="#276d65" font-weight="700" text-anchor="start">03 · ONE SPECIMEN</text>
+<text x="58" y="117" font-size="45" fill="#233739" font-weight="700" text-anchor="start">Three lines of evidence at Harbin</text>
+<path d="M58 143L1142 143" stroke="#d9cebd" stroke-width="2" fill="none" stroke-linecap="round"/>
+<rect x="58" y="178" width="565" height="143" rx="14" fill="#fbf6ed" stroke="#d9cebd"/>
+<rect x="696" y="178" width="446" height="143" rx="14" fill="#f1e6cb" stroke="none"/>
+<text x="82" y="218" font-size="26" fill="#7c5a24" font-weight="700" text-anchor="start">Provenance and age</text>
+<text x="82" y="257" font-size="21" fill="#3a4c4a" font-weight="400" text-anchor="start">Comparison with Songhua River material</text><text x="82" y="287" font-size="21" fill="#3a4c4a" font-weight="400" text-anchor="start">Uranium series dating gives a lower limit</text>
+<path d="M644 249L676 249" stroke="#7c5a24" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M666 242L676 249L666 256" stroke="#7c5a24" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="729" y="240" font-size="27" fill="#7c5a24" font-weight="700" text-anchor="start">At least 146,000 years</text>
+<text x="729" y="279" font-size="21" fill="#233739" font-weight="400" text-anchor="start">Original layer still unknown</text>
+<rect x="58" y="345" width="565" height="143" rx="14" fill="#fbf6ed" stroke="#d9cebd"/>
+<rect x="696" y="345" width="446" height="143" rx="14" fill="#f1e1d6" stroke="none"/>
+<text x="82" y="385" font-size="26" fill="#9e4836" font-weight="700" text-anchor="start">Cranial morphology</text>
+<text x="82" y="424" font-size="21" fill="#3a4c4a" font-weight="400" text-anchor="start">Vault, face, and teeth can be compared</text><text x="82" y="454" font-size="21" fill="#3a4c4a" font-weight="400" text-anchor="start">A 2021 study named Homo longi</text>
+<path d="M644 416L676 416" stroke="#9e4836" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M666 409L676 416L666 423" stroke="#9e4836" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="729" y="407" font-size="27" fill="#9e4836" font-weight="700" text-anchor="start">Anatomical reference</text>
+<text x="729" y="446" font-size="21" fill="#233739" font-weight="400" text-anchor="start">Use of the name remains debated</text>
+<rect x="58" y="512" width="565" height="143" rx="14" fill="#fbf6ed" stroke="#d9cebd"/>
+<rect x="696" y="512" width="446" height="143" rx="14" fill="#dcebe3" stroke="none"/>
+<text x="82" y="552" font-size="26" fill="#276d65" font-weight="700" text-anchor="start">Molecular evidence</text>
+<text x="82" y="591" font-size="21" fill="#3a4c4a" font-weight="400" text-anchor="start">Ancient proteins reported in 2025</text><text x="82" y="621" font-size="21" fill="#3a4c4a" font-weight="400" text-anchor="start">Dental calculus yielded maternal mtDNA</text>
+<path d="M644 583L676 583" stroke="#276d65" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M666 576L676 583L666 590" stroke="#276d65" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="729" y="574" font-size="27" fill="#276d65" font-weight="700" text-anchor="start">Two lines of evidence agree</text>
+<text x="729" y="613" font-size="21" fill="#233739" font-weight="400" text-anchor="start">Denisovan affiliation supported</text>
+<text x="58" y="723" font-size="22" fill="#51625d" font-weight="400" text-anchor="start">The same individual can be compared through preserved anatomy and molecules.</text>
+</g></svg>
