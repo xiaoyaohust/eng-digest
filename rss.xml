@@ -6,22 +6,46 @@
     <description>Daily digest of engineering blog posts from top tech companies</description>
     <language>en-us</language>
     <atom:link href="https://systemcraftlab.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 05 Dec 2026 17:44:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 22:28:17 GMT</lastBuildDate>
     <generator>Eng Digest</generator>
     <item>
-      <title>Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling</title>
-      <link>https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/</link>
-      <description>Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers This modeling approach adapts retrieval-augmented generation (RAG) techniques from large language models (LLMs) for use in ads recommendations The post Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling appeared first on Engineering at Meta.</description>
-      <pubDate>Fri, 04 Dec 2026 18:56:54 GMT</pubDate>
-      <guid isPermaLink="true">https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/</guid>
+      <title>Longitudinal simulations for evaluating AI health agents</title>
+      <link>https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/</link>
+      <description>This post explores an evaluation framework for personal AI health agents that runs unmodified production code across simulated weeks and months using virtual clocks and stateful simulated users Developers can leverage code-blind agentic judges guided by product guidelines to audit multi-week agent behavior, catch complex regressions, and link findings directly to saved timeline snapshots.</description>
+      <pubDate>Mon, 07 Dec 2026 22:28:13 GMT</pubDate>
+      <guid isPermaLink="true">https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/</guid>
+      <source>Google Developers</source>
+    </item>
+    <item>
+      <title>Meta Is Contributing Velox to the Linux Foundation</title>
+      <link>https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/</link>
+      <description>Today, we’re announcing that Velox, Meta’s open-source unified execution engine, is being released to the Linux Foundation Under the Linux Foundation, Velox will have the resources and neutrality required to continue fostering its open source community, and advocating for its long-term development The post Meta Is Contributing Velox to the Linux Foundation appeared first on Engineering at Meta.</description>
+      <pubDate>Mon, 07 Dec 2026 17:06:43 GMT</pubDate>
+      <guid isPermaLink="true">https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/</guid>
       <source>Meta Engineering</source>
     </item>
     <item>
-      <title>GitHub availability report: October 2026</title>
-      <link>https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/</link>
-      <description>In October, we experienced eight incidents that resulted in degraded performance across GitHub services The post GitHub availability report: October 2026 appeared first on The GitHub Blog.</description>
-      <pubDate>Fri, 13 Nov 2026 00:20:16 GMT</pubDate>
-      <guid isPermaLink="true">https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/</guid>
+      <title>To Catch an Uplift: Measuring the Impact of Ads on Netflix</title>
+      <link>https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4</link>
+      <description>We will demonstrate how this method works, how we use it to build real-world measurement products, and how scaling this system benefits our advertising partners.Ghost Ads (Not Too Scary)Why Use Ghost Ads?Suppose you own an experimentation platform, and you want to determine the effectiveness of a new focal ad campaign This isn’t ideal: instead of replicating the counterfactual that treated members would have seen absent our ad campaign, we’re giving them another unrelated exposure that could shift their mood, behavior, or perception of surrounding advertisements.Ghost ads in a simulated auction: The original implementation of ghost ads excludes the focal ad campaign from control members’ auction entirely, and simultaneously simulates a fake auction that includes the focal ad campaign This lets us allocate new members flexibly, prevents any one member from systematically being in treatment or control across different focal campaigns, and maintains a consistent assignment for each campaign-member pair over time.Enforcement: Instead of touching the auction pipeline in multiple places, we concentrate our activity in a single stage: after bids are evaluated, but before the ads are actually served</description>
+      <pubDate>Mon, 07 Dec 2026 17:01:02 GMT</pubDate>
+      <guid isPermaLink="true">https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4</guid>
+      <source>Netflix TechBlog</source>
+    </item>
+    <item>
+      <title>From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta</title>
+      <link>https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/</link>
+      <description>We’re introducing the Ads Serving Efficiency Agent (ASEA), a top-level orchestration agent that coordinates capacity optimization in Meta’s ads inference fleet In its first four months, ASEA contributed to about two-thirds of the capacity efficiency target for our ads inference service and helped one [...] Read More The post From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta appeared first on Engineering at Meta.</description>
+      <pubDate>Mon, 07 Dec 2026 17:00:57 GMT</pubDate>
+      <guid isPermaLink="true">https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/</guid>
+      <source>Meta Engineering</source>
+    </item>
+    <item>
+      <title>Copilot Fusion: #1 among coding agents, at one-third the cost</title>
+      <link>https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</link>
+      <description>Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog.</description>
+      <pubDate>Mon, 07 Dec 2026 16:54:29 GMT</pubDate>
+      <guid isPermaLink="true">https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</guid>
       <source>GitHub Blog</source>
     </item>
   </channel>
