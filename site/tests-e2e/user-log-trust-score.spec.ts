@@ -6,8 +6,9 @@ const zhTitle = "用户日志筛选与新交易信任评分";
 
 test("purchase scoring is discoverable in Coding with English metadata, share image, and search", async ({ page, request }) => {
   await page.goto("/coding/");
-  await expect(page.locator(`a.article-card[href="${path}"]`)).toBeVisible();
-  await page.locator(`a.article-card[href="${path}"]`).click();
+  const article = page.locator(`a.article-card[href="${path}?lang=en"]`);
+  await expect(article).toBeVisible();
+  await article.click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(enTitle);
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
   const primary = page.locator('.prose [data-lang-pane="primary"]');

@@ -6,6 +6,34 @@ const en = "Layers, Dates, and Past Environments: Reading the Evidence for Prehi
 const zh = "土层、年代与环境：怎样读懂史前中国留下的证据";
 const site = "https://systemcraftlab.com";
 
+const englishPreviews = [
+  ["/ai/", "/ai/hypothesis-spaces-loss-functions-and-empirical-risk/", "Hypothesis Spaces, Loss Functions, and Empirical Risk"],
+  ["/system-design/", "/system-design/end-to-end-encrypted-messaging/", "Design an End-to-End Encrypted Messaging Platform"],
+  ["/field-notes/", "/field-notes/tcp-connection-costs/", "The Cost of a TCP Connection"],
+  ["/coding/", "/coding/user-log-qualification-and-purchase-trust-scores/", "User Log Qualification and Purchase Trust Scores"],
+  ["/personal/china-history/", path, en],
+  ["/personal/history-talks/", "/personal/history-talks/germany-and-italy-after-unification/", "Why Germany and Italy Took Different Paths After Unification"],
+];
+
+for (const [category, article, title] of englishPreviews) {
+  test(`English article previews override the saved Chinese preference in ${category}`, async ({ page }) => {
+    await page.goto(category);
+    await page.evaluate(() => localStorage.setItem("article-lang", "zh-CN"));
+    const card = page.locator("a.article-card").filter({ has: page.getByRole("heading", { name: title, exact: true }) });
+    await card.click();
+    const toggle = page.locator("[data-lang-toggle]").first();
+    await expect(toggle.getByRole("button", { name: "EN", exact: true })).toHaveAttribute("aria-pressed", "true");
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
+    await page.reload();
+    await expect(toggle.getByRole("button", { name: "EN", exact: true })).toHaveAttribute("aria-pressed", "true");
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", site + article);
+    expect(await page.evaluate(() => localStorage.getItem("article-lang"))).toBe("zh-CN");
+    await toggle.getByRole("button", { name: "CN", exact: true }).click();
+    await expect(page.locator("html")).toHaveAttribute("lang", "zh-CN");
+    await expect(page.locator("[data-copy-value]")).toHaveAttribute("data-copy-value", site + "/zh" + article);
+  });
+}
+
 test("a crawler without JavaScript receives separate Chinese and English metadata and readable content", async ({ browser, request }) => {
   const context = await browser.newContext({ javaScriptEnabled: false });
   const page = await context.newPage();

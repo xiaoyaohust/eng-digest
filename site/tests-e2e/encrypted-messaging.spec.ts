@@ -10,7 +10,7 @@ test("encrypted messaging publishes in Real-Time Systems with a LinkedIn image a
     has: page.getByRole("heading", { level: 2, name: "Real-Time Systems", exact: true }),
   });
   await expect(cluster).toHaveCount(1);
-  const article = cluster.locator(`a.article-card[href="${path}"]`);
+  const article = cluster.locator(`a.article-card[href="${path}?lang=en"]`);
   await expect(article).toBeVisible();
   await article.click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);

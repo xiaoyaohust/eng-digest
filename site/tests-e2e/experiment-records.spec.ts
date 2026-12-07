@@ -10,9 +10,10 @@ test("experiment records lesson joins the latest AI topic with reading links, se
   await page.goto("/ai/");
   const group = page.locator(".ai-topic").filter({ has: page.getByRole("heading", { name: topic, exact: true }) });
   const paths = await group.locator("a.article-card").evaluateAll(cards => cards.map(card => card.getAttribute("href")));
-  expect(paths.indexOf(path)).toBeGreaterThanOrEqual(0);
-  expect(paths.indexOf(previous)).toBeGreaterThan(paths.indexOf(path));
-  await group.locator(`a.article-card[href="${path}"]`).click();
+  const previewPath = `${path}?lang=en`;
+  expect(paths.indexOf(previewPath)).toBeGreaterThanOrEqual(0);
+  expect(paths.indexOf(previous)).toBeGreaterThan(paths.indexOf(previewPath));
+  await group.locator(`a.article-card[href="${previewPath}"]`).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
   await expect(page.locator(".prose .mermaid-diagram svg:visible")).toHaveCount(1);

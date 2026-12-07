@@ -42,6 +42,10 @@ export function setArticleShareLanguage(option: ArticleLanguageOption): void {
   const current = new URL(location.href);
   const next = new URL(option.url);
   for (const [key, value] of current.searchParams) if (key !== "lang") next.searchParams.append(key, value);
+  // Retain an English entry link on reload, even if the saved preference is Chinese.
+  if (option.lang === "en" && current.pathname === next.pathname && current.searchParams.get("lang")?.toLowerCase() === "en") {
+    next.searchParams.set("lang", "en");
+  }
   next.hash = current.hash;
   // Use the current deployment origin for local preview and alternate hosting.
   history.replaceState(history.state, "", `${next.pathname}${next.search}${next.hash}`);

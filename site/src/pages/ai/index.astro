@@ -2,6 +2,7 @@
 import { sectionCode } from "@/data/contentSections";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import ArticleCard from "@/components/ArticleCard.astro";
+import { articlePreviewHref } from "@/lib/translations";
 import { published } from "@/lib/content";
 import { groupByLatestArticle } from "@/lib/contentOrdering";
 import { withBase } from "@/lib/url";
@@ -19,7 +20,7 @@ const topics = groupByLatestArticle(articles, (entry) => entry.data.topic);
         <p class="eyebrow">MODULE {sectionCode("ai")} / CONCEPTS + EXPERIMENTS</p>
         <h1>AI <em>Foundations</em></h1>
         <p class="intro">Learn how intelligent systems work, one concept and one experiment at a time. Start with rules and learning, then build toward models, language, and agents.</p>
-        {first && <a class="start-link" href={withBase(aiArticleHref(first))}>Start reading <span>↗</span></a>}
+        {first && <a class="start-link" href={withBase(await articlePreviewHref(aiArticleHref(first)))}>Start reading <span>↗</span></a>}
       </div>
       <aside class="study-panel" aria-label="Learning approach">
         <span class="panel-label">READ / RUN / CHECK</span>

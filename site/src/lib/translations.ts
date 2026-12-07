@@ -1,4 +1,4 @@
-import { getEntry, render } from "astro:content";
+import { getCollection, getEntry, render } from "astro:content";
 import type { MarkdownHeading } from "astro";
 import { readingTime } from "./url";
 
@@ -19,6 +19,17 @@ export interface ArticleTranslation {
  * matching src/content/translations/<section>/<article id>.md. */
 export function translationKey(section: string, id: string): string {
   return `${section}/${id}`;
+}
+
+/** Preview cards display English. Pin it on entry when an article has a Chinese version. */
+export async function articlePreviewHref(path: string): Promise<string> {
+  const segments = path.split("/").filter(Boolean);
+  // Personal and science URLs include a category or project; their translation keys do not.
+  const key = translationKey(segments[0], segments[segments.length - 1]);
+  const translations = await getCollection("translations", (entry) =>
+    entry.id === key && entry.data.lang === "zh-CN" && !entry.data.draft,
+  );
+  return translations.length ? `${path}?lang=en` : path;
 }
 
 /**

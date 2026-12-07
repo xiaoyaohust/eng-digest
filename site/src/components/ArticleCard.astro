@@ -1,5 +1,6 @@
 ---
 import { withBase, formatDate } from "@/lib/url";
+import { articlePreviewHref } from "@/lib/translations";
 
 interface Props {
   href: string;
@@ -14,7 +15,7 @@ interface Props {
 const { href, kicker, title, description, date, tags = [], featured = false } = Astro.props;
 ---
 
-<a class="card article-card" class:list={{ featured }} href={withBase(href)}>
+<a class="card article-card" class:list={{ featured }} href={withBase(await articlePreviewHref(href))}>
   <div class="article-card-top">
     <span class="eyebrow">{kicker}</span>
     <span class="card-arrow" aria-hidden="true">↗</span>
