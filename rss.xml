@@ -6,47 +6,63 @@
     <description>Daily digest of engineering blog posts from top tech companies</description>
     <language>en-us</language>
     <atom:link href="https://systemcraftlab.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 07 Dec 2026 22:28:17 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 21:07:24 GMT</lastBuildDate>
     <generator>Eng Digest</generator>
     <item>
-      <title>Longitudinal simulations for evaluating AI health agents</title>
-      <link>https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/</link>
-      <description>This post explores an evaluation framework for personal AI health agents that runs unmodified production code across simulated weeks and months using virtual clocks and stateful simulated users Developers can leverage code-blind agentic judges guided by product guidelines to audit multi-week agent behavior, catch complex regressions, and link findings directly to saved timeline snapshots.</description>
-      <pubDate>Mon, 07 Dec 2026 22:28:13 GMT</pubDate>
-      <guid isPermaLink="true">https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/</guid>
+      <title>On-device structured decisions in Google AI Edge Gallery</title>
+      <link>https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/</link>
+      <description>Discover how to run single-pass, on-device structured decisions (Boolean, Choice, and Score) in milliseconds using ML Kit and MediaPipe Tasks Explore real-time AI Dino Run and Photo Check interactive showcases in Google AI Edge Gallery to evaluate decisions offline without per-token cloud costs Build fast, calibrated local AI logic into your Android, iOS, web, and desktop applications today.</description>
+      <pubDate>Tue, 08 Dec 2026 21:07:22 GMT</pubDate>
+      <guid isPermaLink="true">https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/</guid>
       <source>Google Developers</source>
     </item>
     <item>
-      <title>Meta Is Contributing Velox to the Linux Foundation</title>
-      <link>https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/</link>
-      <description>Today, we’re announcing that Velox, Meta’s open-source unified execution engine, is being released to the Linux Foundation Under the Linux Foundation, Velox will have the resources and neutrality required to continue fostering its open source community, and advocating for its long-term development The post Meta Is Contributing Velox to the Linux Foundation appeared first on Engineering at Meta.</description>
-      <pubDate>Mon, 07 Dec 2026 17:06:43 GMT</pubDate>
-      <guid isPermaLink="true">https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/</guid>
-      <source>Meta Engineering</source>
+      <title>Securing machine-to-machine access to Gemini Enterprise agents</title>
+      <link>https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/</link>
+      <description>This post explains how to secure machine-to-machine access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation It outlines three keyless authentication patterns—Direct Google Identity, Direct Workload Identity Federation (WIF), and WIF with Service Account impersonation—allowing developers to restrict programmatic callers without relying on static keys Practical code samples and verification scripts are available via the companion GitHub repository.</description>
+      <pubDate>Tue, 08 Dec 2026 21:07:22 GMT</pubDate>
+      <guid isPermaLink="true">https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/</guid>
+      <source>Google Developers</source>
     </item>
     <item>
-      <title>To Catch an Uplift: Measuring the Impact of Ads on Netflix</title>
-      <link>https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4</link>
-      <description>We will demonstrate how this method works, how we use it to build real-world measurement products, and how scaling this system benefits our advertising partners.Ghost Ads (Not Too Scary)Why Use Ghost Ads?Suppose you own an experimentation platform, and you want to determine the effectiveness of a new focal ad campaign This isn’t ideal: instead of replicating the counterfactual that treated members would have seen absent our ad campaign, we’re giving them another unrelated exposure that could shift their mood, behavior, or perception of surrounding advertisements.Ghost ads in a simulated auction: The original implementation of ghost ads excludes the focal ad campaign from control members’ auction entirely, and simultaneously simulates a fake auction that includes the focal ad campaign This lets us allocate new members flexibly, prevents any one member from systematically being in treatment or control across different focal campaigns, and maintains a consistent assignment for each campaign-member pair over time.Enforcement: Instead of touching the auction pipeline in multiple places, we concentrate our activity in a single stage: after bids are evaluated, but before the ads are actually served</description>
-      <pubDate>Mon, 07 Dec 2026 17:01:02 GMT</pubDate>
-      <guid isPermaLink="true">https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4</guid>
-      <source>Netflix TechBlog</source>
+      <title>Optimizing Splash Attention with JAX and XLA on Ironwood (TPU v7x)</title>
+      <link>https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/</link>
+      <description>This post explores how to optimize Splash Attention on Ironwood (TPU v7x) using standard JAX primitives and targeted XLA compiler co-design instead of custom low-level kernels By leveraging declarative layout constraints, user-guided fusions, and multi-buffering, we achieved up to a 1.10x speedup over specialized kernels on benchmark MHA configurations and a 1.15x geomean speedup across 20 attention workloads.</description>
+      <pubDate>Tue, 08 Dec 2026 21:07:22 GMT</pubDate>
+      <guid isPermaLink="true">https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/</guid>
+      <source>Google Developers</source>
     </item>
     <item>
-      <title>From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta</title>
-      <link>https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/</link>
-      <description>We’re introducing the Ads Serving Efficiency Agent (ASEA), a top-level orchestration agent that coordinates capacity optimization in Meta’s ads inference fleet In its first four months, ASEA contributed to about two-thirds of the capacity efficiency target for our ads inference service and helped one [...] Read More The post From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta appeared first on Engineering at Meta.</description>
-      <pubDate>Mon, 07 Dec 2026 17:00:57 GMT</pubDate>
-      <guid isPermaLink="true">https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/</guid>
-      <source>Meta Engineering</source>
-    </item>
-    <item>
-      <title>Copilot Fusion: #1 among coding agents, at one-third the cost</title>
-      <link>https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</link>
-      <description>Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog.</description>
-      <pubDate>Mon, 07 Dec 2026 16:54:29 GMT</pubDate>
-      <guid isPermaLink="true">https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</guid>
+      <title>Secure your repository in two minutes with gh secure</title>
+      <link>https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/</link>
+      <description>Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog.</description>
+      <pubDate>Tue, 08 Dec 2026 20:06:26 GMT</pubDate>
+      <guid isPermaLink="true">https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/</guid>
       <source>GitHub Blog</source>
+    </item>
+    <item>
+      <title>Making sites using Cloudflare easier to find</title>
+      <link>https://blog.cloudflare.com/ai-discovery/</link>
+      <description>Our pilot helped discover hundreds of millions of new pages using just 1% of our network Now we're bringing the same benefit to every site using Cloudflare.</description>
+      <pubDate>Tue, 08 Dec 2026 19:06:08 GMT</pubDate>
+      <guid isPermaLink="true">https://blog.cloudflare.com/ai-discovery/</guid>
+      <source>Cloudflare Engineering</source>
+    </item>
+    <item>
+      <title>90 days to Black Friday: Rewriting Shopify’s Storefront Renderer in Rust</title>
+      <link>https://shopify.engineering/rust</link>
+      <description>How we took a fleet of AI agents from 20 passing specs to 80 billion requests a day.</description>
+      <pubDate>Tue, 08 Dec 2026 13:57:57 GMT</pubDate>
+      <guid isPermaLink="true">https://shopify.engineering/rust</guid>
+      <source>Shopify Engineering</source>
+    </item>
+    <item>
+      <title>What 3.13 quadrillion tokens processed on OpenRouter show about the AI economy in 2026</title>
+      <link>https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026</link>
+      <description>OpenRouter analyzed quadrillions of tokens used across 209 billion requests from December 2025 through November 30, 2026 to track which models people used, what they used them for, and how token prices changed.</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026</guid>
+      <source>Stripe Engineering</source>
     </item>
   </channel>
 </rss>
