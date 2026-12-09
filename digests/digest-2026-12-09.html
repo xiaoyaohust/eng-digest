@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Engineering Daily Digest – 2026-12-09</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #666;
+            font-size: 1.2em;
+            margin-bottom: 20px;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 20px;
+        }
+
+        .stat-item {
+            font-size: 1.1em;
+            color: #555;
+        }
+
+        .stat-item strong {
+            color: #667eea;
+            font-size: 1.5em;
+        }
+
+        main {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .source-section {
+            margin-bottom: 50px;
+        }
+
+        .source-section:last-child {
+            margin-bottom: 0;
+        }
+
+        .source-name {
+            color: #667eea;
+            font-size: 2em;
+            margin-bottom: 25px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #667eea;
+        }
+
+        .articles {
+            display: grid;
+            gap: 25px;
+        }
+
+        .article-card {
+            background: #f8f9fa;
+            border-left: 4px solid #667eea;
+            padding: 25px;
+            border-radius: 8px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .article-card:hover {
+            transform: translateX(5px);
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.2);
+        }
+
+        .article-header {
+            margin-bottom: 15px;
+        }
+
+        .article-number {
+            color: #667eea;
+            font-weight: bold;
+            font-size: 1.1em;
+            margin-right: 8px;
+        }
+
+        .article-title {
+            font-size: 1.4em;
+            margin-bottom: 10px;
+        }
+
+        .article-title a {
+            color: #333;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .article-title a:hover {
+            color: #667eea;
+        }
+
+        .article-date {
+            color: #666;
+            font-size: 0.9em;
+            margin-bottom: 15px;
+        }
+
+        .article-summary {
+            color: #555;
+            line-height: 1.7;
+            margin-bottom: 15px;
+        }
+
+        .keywords {
+            margin-bottom: 15px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .keyword {
+            background: #e0e7ff;
+            color: #4c51bf;
+            padding: 4px 12px;
+            border-radius: 15px;
+            font-size: 0.85em;
+            font-weight: 500;
+        }
+
+        .read-more {
+            display: inline-block;
+            color: #667eea;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.2s;
+        }
+
+        .read-more:hover {
+            color: #764ba2;
+        }
+
+        footer {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            margin-top: 30px;
+            text-align: center;
+            color: #666;
+        }
+
+        footer strong {
+            color: #667eea;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+
+            header, main, footer {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            .stats {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .source-name {
+                font-size: 1.5em;
+            }
+
+            .article-title {
+                font-size: 1.2em;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+
+    <header>
+        <h1>Engineering Daily Digest</h1>
+        <p class="subtitle">2026-12-09</p>
+        <div class="stats">
+            <span class="stat-item"><strong>10</strong> articles</span>
+            <span class="stat-item"><strong>5</strong> sources</span>
+        </div>
+    </header>
+
+    <main>
+
+
+        <section class="source-section">
+            <h2 class="source-name">Cloudflare Engineering</h2>
+            <div class="articles">
+
+
+                <article class="article-card">
+                    <div class="article-header">
+                        <h3 class="article-title">
+                            <span class="article-number">1.</span>
+                            <a href="https://blog.cloudflare.com/new-security-audit-skill/" target="_blank" rel="noopener noreferrer">
+                                Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed
+                            </a>
+                        </h3>
+                    </div>
+                    <p class="article-date">📅 2026-12-09 20:27</p>
+                    <p class="article-summary">Our open source security-audit skill has a new version It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at scale.</p>
+                    
+                    <a href="https://blog.cloudflare.com/new-security-audit-skill/" class="read-more" target="_blank" rel="noopener noreferrer">
+                        Read Full Article →
+                    </a>
+                </article>
+
+
+                <article class="article-card">
+                    <div class="article-header">
+                        <h3 class="article-title">
+                            <span class="article-number">2.</span>
+                            <a href="https://blog.cloudflare.com/consent-aware-rum-zaraz/" target="_blank" rel="noopener noreferrer">
+                                Bringing consent-aware real user monitoring to Cloudflare Zaraz
+                            </a>
+                        </h3>
+                    </div>
+                    <p class="article-date">📅 2026-12-09 14:00</p>
+                    <p class="article-summary">Cloudflare RUM now integrates with our tag manager Zaraz, letting you collect performance data with visitor consent, including in the European Economic Area, the UK, and Switzerland RUM excludes these regions by default on Free plans.</p>
+                    
+                    <a href="https://blog.cloudflare.com/consent-aware-rum-zaraz/" class="read-more" target="_blank" rel="noopener noreferrer">
+                        Read Full Article →
+                    </a>
+                </article>
+
+
+                <article class="article-card">
+                    <div class="article-header">
+                        <h3 class="article-title">
+                            <span class="article-number">3.</span>
+                            <a href="https://blog.cloudflare.com/freedom-on-the-net/" target="_blank" rel="noopener noreferrer">
+                                Why Cloudflare supports Freedom House's Freedom on the Net
+                            </a>
+                        </h3>
+                    </div>
+                    <p class="article-date">📅 2026-12-09 14:00</p>
+                    <p class="article-summary">Global Internet freedom has declined for 16 consecutive years, and funding cuts threaten independent monitoring Starting in 2027, Cloudflare will become the first private-sector lead sponsor of Freedom House’s Freedom on the Net report.</p>
+                    
+                    <a href="https://blog.cloudflare.com/freedom-on-the-net/" class="read-more" target="_blank" rel="noopener noreferrer">
+                        Read Full Article →
+                    </a>
+                </article>
+
+
+            </div>
+        </section>
+
+
+        <section class="source-section">
+            <h2 class="source-name">GitHub Blog</h2>
+            <div class="articles">
+
+
+                <article class="article-card">
+                    <div class="article-header">
+                        <h3 class="article-title">
+                            <span class="article-number">1.</span>
+                            <a href="https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/" target="_blank" rel="noopener noreferrer">
+                                Creative coding from algoraves to quantum computing
+                            </a>
+                        </h3>
+                    </div>
+                    <p class="article-date">📅 2026-12-09 18:29</p>
+                    <p class="article-summary">We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog.</p>
+                    
+                    <a href="https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/" class="read-more" target="_blank" rel="noopener noreferrer">
+                        Read Full Article →
+                    </a>
+                </article>
+
+
+                <article class="article-card">
+                    <div class="article-header">
+                        <h3 class="article-title">
+                            <span class="article-number">2.</span>
+                            <a href="https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/" target="_blank" rel="noopener noreferrer">
+                                12 years of the GitHub Security Bug Bounty program
+                            </a>
+                        </h3>
+                    </div>
+                    <p class="article-date">📅 2026-12-09 17:01</p>
+                    <p class="article-summary">2026 was a year of change for our bug bounty program From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together The post 12 years of the GitHub Security Bug Bounty program appeared first on The GitHub Blog.</p>
+                    
+                    <a href="https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/" class="read-more" target="_blank" rel="noopener noreferrer">
+                        Read Full Article →
+                    </a>
+                </article>
+
+
+            </div>
+        </section>
+
+
+        <section class="source-section">
+            <h2 class="source-name">Google Developers</h2>
+            <div class="articles">
+
+
+                <article class="article-card">
+                    <div class="article-header">
+                        <h3 class="article-title">
+                            <span class="article-number">1.</span>
+                            <a href="https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/" target="_blank" rel="noopener noreferrer">
+                                Bringing Health AI to the Edge with MedGemma 2
+                            </a>
+                        </h3>
+                    </div>
+                    <p class="article-date">📅 2026-12-09 23:52</p>
+                    <p class="article-summary">MedGemma 2 E4B is now available for Google AI Edge, enabling developers to run multimodal, tool-enabled health AI models 100% offline with mixed-precision INT4 quantization (~4–5 GB active RAM) Developers can quickly prototype using pre-converted .litertlm checkpoints via LiteRT-LM or fine-tune and convert custom weights across mobile, desktop, and web environments Additionally, a new Biosafety Docs Demo showcases on-device RAG using EmbeddingGemma 2 for verifiable, line-level document citations.</p>
+                    
+                    <a href="https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/" class="read-more" target="_blank" rel="noopener noreferrer">
+                        Read Full Article →
+                    </a>
+                </article>
+
+
+                <article class="article-card">
+                    <div class="article-header">
+                        <h3 class="article-title">
+                            <span class="article-number">2.</span>
+                            <a href="https://developers.googleblog.com/whats-new-in-tensorflow-222/" target="_blank" rel="noopener noreferrer">
+                                What's new in TensorFlow 2.22
+                            </a>
+                        </h3>
+                    </div>
+                    <p class="article-date">📅 2026-12-09 23:52</p>
+                    <p class="article-summary">TensorFlow 2.22 has been released Highlights include Python 3.14 support, NVIDIA tensorflow-cuda13 ...</p>
+                    
+                    <a href="https://developers.googleblog.com/whats-new-in-tensorflow-222/" class="read-more" target="_blank" rel="noopener noreferrer">
+                        Read Full Article →
+                    </a>
+                </article>
+
+
+                <article class="article-card">
+                    <div class="article-header">
+                        <h3 class="article-title">
+                            <span class="article-number">3.</span>
+                            <a href="https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/" target="_blank" rel="noopener noreferrer">
+                                Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM
+                            </a>
+                        </h3>
+                    </div>
+                    <p class="article-date">📅 2026-12-09 23:52</p>
+                    <p class="article-summary">Agent Development Kit (ADK) for Kotlin 2.0 brings graph-based workflow orchestration to the JVM with an idiomatic Kotlin DSL, typed function nodes, ClassifierNode routing, declarative retries, and human-in-the-loop checkpoints Alongside workflow graphs, the release includes bidirectional live streaming (Runner.runLive), first-party Claude, OpenAI, and Spring AI adapters, EnvironmentToolset, OpenTelemetry tracing, and Dev UI graph visualization.</p>
+                    
+                    <a href="https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/" class="read-more" target="_blank" rel="noopener noreferrer">
+                        Read Full Article →
+                    </a>
+                </article>
+
+
+            </div>
+        </section>
+
+
+        <section class="source-section">
+            <h2 class="source-name">Meta Engineering</h2>
+            <div class="articles">
+
+
+                <article class="article-card">
+                    <div class="article-header">
+                        <h3 class="article-title">
+                            <span class="article-number">1.</span>
+                            <a href="https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/" target="_blank" rel="noopener noreferrer">
+                                Battery Life Engineering for AI Glasses
+                            </a>
+                        </h3>
+                    </div>
+                    <p class="article-date">📅 2026-12-09 18:45</p>
+                    <p class="article-summary">Our last episode delved into the hardware engineering that goes into the ultra-narrow batteries for Meta’s AI Glasses On this episode of the Meta Tech Podcast, Pascal is joined by Rey and Dmitrii to discuss the software side of battery life for AI glasses The post Battery Life Engineering for AI Glasses appeared first on Engineering at Meta.</p>
+                    
+                    <a href="https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/" class="read-more" target="_blank" rel="noopener noreferrer">
+                        Read Full Article →
+                    </a>
+                </article>
+
+
+            </div>
+        </section>
+
+
+        <section class="source-section">
+            <h2 class="source-name">Slack Engineering</h2>
+            <div class="articles">
+
+
+                <article class="article-card">
+                    <div class="article-header">
+                        <h3 class="article-title">
+                            <span class="article-number">1.</span>
+                            <a href="https://slack.engineering/speck-we-moved-the-agent-not-the-work/" target="_blank" rel="noopener noreferrer">
+                                Speck: We moved the agent, not the work
+                            </a>
+                        </h3>
+                    </div>
+                    <p class="article-date">📅 2026-12-09 18:24</p>
+                    <p class="article-summary">At Slack, we now do this work in Slack A task starts as a message, and we plan, write, review, merge and monitor the change in a code channel.</p>
+                    
+                    <a href="https://slack.engineering/speck-we-moved-the-agent-not-the-work/" class="read-more" target="_blank" rel="noopener noreferrer">
+                        Read Full Article →
+                    </a>
+                </article>
+
+
+            </div>
+        </section>
+
+
+    </main>
+
+    <footer>
+        <p>Generated on 2026-12-09 23:52:38</p>
+        <p>Powered by <strong>Eng Digest</strong> - No AI, Pure Algorithms</p>
+    </footer>
+
+
+</div>
+</body>
+</html>
