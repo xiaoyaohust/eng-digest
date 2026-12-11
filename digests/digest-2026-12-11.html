@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Engineering Daily Digest – 2026-12-11</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #666;
+            font-size: 1.2em;
+            margin-bottom: 20px;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 20px;
+        }
+
+        .stat-item {
+            font-size: 1.1em;
+            color: #555;
+        }
+
+        .stat-item strong {
+            color: #667eea;
+            font-size: 1.5em;
+        }
+
+        main {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .source-section {
+            margin-bottom: 50px;
+        }
+
+        .source-section:last-child {
+            margin-bottom: 0;
+        }
+
+        .source-name {
+            color: #667eea;
+            font-size: 2em;
+            margin-bottom: 25px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #667eea;
+        }
+
+        .articles {
+            display: grid;
+            gap: 25px;
+        }
+
+        .article-card {
+            background: #f8f9fa;
+            border-left: 4px solid #667eea;
+            padding: 25px;
+            border-radius: 8px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .article-card:hover {
+            transform: translateX(5px);
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.2);
+        }
+
+        .article-header {
+            margin-bottom: 15px;
+        }
+
+        .article-number {
+            color: #667eea;
+            font-weight: bold;
+            font-size: 1.1em;
+            margin-right: 8px;
+        }
+
+        .article-title {
+            font-size: 1.4em;
+            margin-bottom: 10px;
+        }
+
+        .article-title a {
+            color: #333;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .article-title a:hover {
+            color: #667eea;
+        }
+
+        .article-date {
+            color: #666;
+            font-size: 0.9em;
+            margin-bottom: 15px;
+        }
+
+        .article-summary {
+            color: #555;
+            line-height: 1.7;
+            margin-bottom: 15px;
+        }
+
+        .keywords {
+            margin-bottom: 15px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .keyword {
+            background: #e0e7ff;
+            color: #4c51bf;
+            padding: 4px 12px;
+            border-radius: 15px;
+            font-size: 0.85em;
+            font-weight: 500;
+        }
+
+        .read-more {
+            display: inline-block;
+            color: #667eea;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.2s;
+        }
+
+        .read-more:hover {
+            color: #764ba2;
+        }
+
+        footer {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            margin-top: 30px;
+            text-align: center;
+            color: #666;
+        }
+
+        footer strong {
+            color: #667eea;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+
+            header, main, footer {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            .stats {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .source-name {
+                font-size: 1.5em;
+            }
+
+            .article-title {
+                font-size: 1.2em;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+
+    <header>
+        <h1>Engineering Daily Digest</h1>
+        <p class="subtitle">2026-12-11</p>
+        <div class="stats">
+            <span class="stat-item"><strong>10</strong> articles</span>
+            <span class="stat-item"><strong>6</strong> sources</span>
+        </div>
+    </header>
+
+    <main>
+
+
+        <section class="source-section">
+            <h2 class="source-name">Cloudflare Engineering</h2>
+            <div class="articles">
+
+
+                <article class="article-card">
+                    <div class="article-header">
+                        <h3 class="article-title">
+                            <span class="article-number">1.</span>
+                            <a href="https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/" target="_blank" rel="noopener noreferrer">
+                                What we learned from scaling Git to 40 million repos in 3 months
+                            </a>
+                        </h3>
+                    </div>
+                    <p class="article-date">📅 2026-12-10 14:02</p>
+                    <p class="article-summary">Cloudflare Artifacts is now Generally Available (GA) and on the free tier Here's what we learned from scaling it to more than 40 million repos.</p>
+                    
+                    <a href="https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/" class="read-more" target="_blank" rel="noopener noreferrer">
+                        Read Full Article →
+                    </a>
+                </article>
+
+
+                <article class="article-card">
+                    <div class="article-header">
+                        <h3 class="article-title">
+                            <span class="article-number">2.</span>
+                            <a href="https://blog.cloudflare.com/introducing-cloud-workload-security/" target="_blank" rel="noopener noreferrer">
+                                Introducing Cloud Workload Security: A policy check before cloud changes
+                            </a>
+                        </h3>
+                    </div>
+                    <p class="article-date">📅 2026-12-10 14:00</p>
+                    <p class="article-summary">Most tools find cloud misconfigurations after they're live Cloud Workload Security prevents them, blocking risky AWS, Google Cloud, and Cloudflare API calls before they take effect.</p>
+                    
+                    <a href="https://blog.cloudflare.com/introducing-cloud-workload-security/" class="read-more" target="_blank" rel="noopener noreferrer">
+                        Read Full Article →
+                    </a>
+                </article>
+
+
+                <article class="article-card">
+                    <div class="article-header">
+                        <h3 class="article-title">
+                            <span class="article-number">3.</span>
+                            <a href="https://blog.cloudflare.com/1111-withdrawal-from-belgium/" target="_blank" rel="noopener noreferrer">
+                                Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium
+                            </a>
+                        </h3>
+                    </div>
+                    <p class="article-date">📅 2026-12-10 10:00</p>
+                    <p class="article-summary">On January 2, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium We have serious concerns about the impact this will have on Internet users in Belgium, and about the broader implications for the open Internet We are making this announcement now to try to raise awareness of the issue and minimize disruption.</p>
+                    
+                    <a href="https://blog.cloudflare.com/1111-withdrawal-from-belgium/" class="read-more" target="_blank" rel="noopener noreferrer">
+                        Read Full Article →
+                    </a>
+                </article>
+
+
+            </div>
+        </section>
+
+
+        <section class="source-section">
+            <h2 class="source-name">Dropbox Engineering</h2>
+            <div class="articles">
+
+
+                <article class="article-card">
+                    <div class="article-header">
+                        <h3 class="article-title">
+                            <span class="article-number">1.</span>
+                            <a href="https://dropbox.tech/machine-learning/nova-helps-dropbox-connect-ai-token-spend-to-measurable-engineering-roi" target="_blank" rel="noopener noreferrer">
+                                How Nova helps Dropbox connect AI token spend to measurable engineering ROI
+                            </a>
+                        </h3>
+                    </div>
+                    <p class="article-date">📅 2026-12-09 20:00</p>
+                    <p class="article-summary">Nova gives teams a standardized way to automate defined, repeatable software delivery tasks like testing, debugging, and code review inside our workflows.</p>
+                    
+                    <a href="https://dropbox.tech/machine-learning/nova-helps-dropbox-connect-ai-token-spend-to-measurable-engineering-roi" class="read-more" target="_blank" rel="noopener noreferrer">
+                        Read Full Article →
+                    </a>
+                </article>
+
+
+            </div>
+        </section>
+
+
+        <section class="source-section">
+            <h2 class="source-name">GitHub Blog</h2>
+            <div class="articles">
+
+
+                <article class="article-card">
+                    <div class="article-header">
+                        <h3 class="article-title">
+                            <span class="article-number">1.</span>
+                            <a href="https://blog.github.com/security/update-on-the-may-2026-github-security-incident/" target="_blank" rel="noopener noreferrer">
+                                Update on the May 2026 GitHub security incident
+                            </a>
+                        </h3>
+                    </div>
+                    <p class="article-date">📅 2026-12-10 22:01</p>
+                    <p class="article-summary">We have completed our review of this incident In this post, we’re sharing the root cause, impact, and what we’re changing The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog.</p>
+                    
+                    <a href="https://blog.github.com/security/update-on-the-may-2026-github-security-incident/" class="read-more" target="_blank" rel="noopener noreferrer">
+                        Read Full Article →
+                    </a>
+                </article>
+
+
+                <article class="article-card">
+                    <div class="article-header">
+                        <h3 class="article-title">
+                            <span class="article-number">2.</span>
+                            <a href="https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/" target="_blank" rel="noopener noreferrer">
+                                GitHub availability report: November 2026
+                            </a>
+                        </h3>
+                    </div>
+                    <p class="article-date">📅 2026-12-10 01:36</p>
+                    <p class="article-summary">In November, we experienced five incidents that resulted in degraded performance across GitHub services The post GitHub availability report: November 2026 appeared first on The GitHub Blog.</p>
+                    
+                    <a href="https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/" class="read-more" target="_blank" rel="noopener noreferrer">
+                        Read Full Article →
+                    </a>
+                </article>
+
+
+            </div>
+        </section>
+
+
+        <section class="source-section">
+            <h2 class="source-name">Google Developers</h2>
+            <div class="articles">
+
+
+                <article class="article-card">
+                    <div class="article-header">
+                        <h3 class="article-title">
+                            <span class="article-number">1.</span>
+                            <a href="https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/" target="_blank" rel="noopener noreferrer">
+                                Declare AI agent workloads once and run them from your laptop to Kubernetes with AX
+                            </a>
+                        </h3>
+                    </div>
+                    <p class="article-date">📅 2026-12-11 02:17</p>
+                    <p class="article-summary">An AI agent that runs on your laptop usually needs a second setup on a Kubernetes cluster, because the sandbox, files, network rules, keys, and machine sizes change This post declares a coding agent as three AX manifests (a Workspace, a Gateway, and a Task), runs it on a local Kubernetes cluster, checks what its sandbox can see, and copies the same manifests to GKE It follows the previous post, "Agents are sessions, not requests", and the reader can hand the example to their coding agent.</p>
+                    
+                    <a href="https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/" class="read-more" target="_blank" rel="noopener noreferrer">
+                        Read Full Article →
+                    </a>
+                </article>
+
+
+            </div>
+        </section>
+
+
+        <section class="source-section">
+            <h2 class="source-name">Meta Engineering</h2>
+            <div class="articles">
+
+
+                <article class="article-card">
+                    <div class="article-header">
+                        <h3 class="article-title">
+                            <span class="article-number">1.</span>
+                            <a href="https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/" target="_blank" rel="noopener noreferrer">
+                                Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta
+                            </a>
+                        </h3>
+                    </div>
+                    <p class="article-date">📅 2026-12-10 18:00</p>
+                    <p class="article-summary">As part of our ongoing commitment to enhancing privacy across our products and services, we use Oblivious HTTP (OHTTP) for select features in WhatsApp and Messenger OHTTP is used to separate a user’s identity from the requests they make on WhatsApp and Messenger to help ensure that no single party — including Meta and third [...] Read More The post Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta appeared first on Engineering at Meta.</p>
+                    
+                    <a href="https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/" class="read-more" target="_blank" rel="noopener noreferrer">
+                        Read Full Article →
+                    </a>
+                </article>
+
+
+            </div>
+        </section>
+
+
+        <section class="source-section">
+            <h2 class="source-name">Stripe Engineering</h2>
+            <div class="articles">
+
+
+                <article class="article-card">
+                    <div class="article-header">
+                        <h3 class="article-title">
+                            <span class="article-number">1.</span>
+                            <a href="https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet" target="_blank" rel="noopener noreferrer">
+                                Launch and grow your business faster with Stripe in Claude Duet
+                            </a>
+                        </h3>
+                    </div>
+                    <p class="article-date">📅 2026-12-10 00:00</p>
+                    <p class="article-summary">Today, we’re expanding what you can delegate to Claude Duet with Stripe so you can build, launch, and run your business faster Describe what you want to achieve, like building an app, setting up your business’s tax ID, or managing your business finances Then, let Claude Duet plan and carry out that work for you.</p>
+                    
+                    <a href="https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet" class="read-more" target="_blank" rel="noopener noreferrer">
+                        Read Full Article →
+                    </a>
+                </article>
+
+
+                <article class="article-card">
+                    <div class="article-header">
+                        <h3 class="article-title">
+                            <span class="article-number">2.</span>
+                            <a href="https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data" target="_blank" rel="noopener noreferrer">
+                                Inside the 100 fastest-growing AI companies on Stripe: Insights from our data
+                            </a>
+                        </h3>
+                    </div>
+                    <p class="article-date">📅 2026-12-10 00:00</p>
+                    <p class="article-summary">To see which products and business models are outpacing the market, we ranked AI companies on Stripe using a composite score that combines year-over-year payment volume growth, recent payment volume growth, and total payment volume Here’s what sets the fastest-growing AI companies apart.</p>
+                    
+                    <a href="https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data" class="read-more" target="_blank" rel="noopener noreferrer">
+                        Read Full Article →
+                    </a>
+                </article>
+
+
+            </div>
+        </section>
+
+
+    </main>
+
+    <footer>
+        <p>Generated on 2026-12-11 02:17:52</p>
+        <p>Powered by <strong>Eng Digest</strong> - No AI, Pure Algorithms</p>
+    </footer>
+
+
+</div>
+</body>
+</html>

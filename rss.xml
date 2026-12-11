@@ -6,87 +6,87 @@
     <description>Daily digest of engineering blog posts from top tech companies</description>
     <language>en-us</language>
     <atom:link href="https://systemcraftlab.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 09 Dec 2026 23:52:38 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 02:17:52 GMT</lastBuildDate>
     <generator>Eng Digest</generator>
     <item>
-      <title>Bringing Health AI to the Edge with MedGemma 2</title>
-      <link>https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/</link>
-      <description>MedGemma 2 E4B is now available for Google AI Edge, enabling developers to run multimodal, tool-enabled health AI models 100% offline with mixed-precision INT4 quantization (~4–5 GB active RAM) Developers can quickly prototype using pre-converted .litertlm checkpoints via LiteRT-LM or fine-tune and convert custom weights across mobile, desktop, and web environments Additionally, a new Biosafety Docs Demo showcases on-device RAG using EmbeddingGemma 2 for verifiable, line-level document citations.</description>
-      <pubDate>Wed, 09 Dec 2026 23:52:36 GMT</pubDate>
-      <guid isPermaLink="true">https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/</guid>
+      <title>Declare AI agent workloads once and run them from your laptop to Kubernetes with AX</title>
+      <link>https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/</link>
+      <description>An AI agent that runs on your laptop usually needs a second setup on a Kubernetes cluster, because the sandbox, files, network rules, keys, and machine sizes change This post declares a coding agent as three AX manifests (a Workspace, a Gateway, and a Task), runs it on a local Kubernetes cluster, checks what its sandbox can see, and copies the same manifests to GKE It follows the previous post, &quot;Agents are sessions, not requests&quot;, and the reader can hand the example to their coding agent.</description>
+      <pubDate>Fri, 11 Dec 2026 02:17:49 GMT</pubDate>
+      <guid isPermaLink="true">https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/</guid>
       <source>Google Developers</source>
     </item>
     <item>
-      <title>What's new in TensorFlow 2.22</title>
-      <link>https://developers.googleblog.com/whats-new-in-tensorflow-222/</link>
-      <description>TensorFlow 2.22 has been released Highlights include Python 3.14 support, NVIDIA tensorflow-cuda13 ...</description>
-      <pubDate>Wed, 09 Dec 2026 23:52:36 GMT</pubDate>
-      <guid isPermaLink="true">https://developers.googleblog.com/whats-new-in-tensorflow-222/</guid>
-      <source>Google Developers</source>
+      <title>Update on the May 2026 GitHub security incident</title>
+      <link>https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</link>
+      <description>We have completed our review of this incident In this post, we’re sharing the root cause, impact, and what we’re changing The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog.</description>
+      <pubDate>Thu, 10 Dec 2026 22:01:44 GMT</pubDate>
+      <guid isPermaLink="true">https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</guid>
+      <source>GitHub Blog</source>
     </item>
     <item>
-      <title>Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM</title>
-      <link>https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/</link>
-      <description>Agent Development Kit (ADK) for Kotlin 2.0 brings graph-based workflow orchestration to the JVM with an idiomatic Kotlin DSL, typed function nodes, ClassifierNode routing, declarative retries, and human-in-the-loop checkpoints Alongside workflow graphs, the release includes bidirectional live streaming (Runner.runLive), first-party Claude, OpenAI, and Spring AI adapters, EnvironmentToolset, OpenTelemetry tracing, and Dev UI graph visualization.</description>
-      <pubDate>Wed, 09 Dec 2026 23:52:36 GMT</pubDate>
-      <guid isPermaLink="true">https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/</guid>
-      <source>Google Developers</source>
-    </item>
-    <item>
-      <title>Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed</title>
-      <link>https://blog.cloudflare.com/new-security-audit-skill/</link>
-      <description>Our open source security-audit skill has a new version It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at scale.</description>
-      <pubDate>Wed, 09 Dec 2026 20:27:24 GMT</pubDate>
-      <guid isPermaLink="true">https://blog.cloudflare.com/new-security-audit-skill/</guid>
-      <source>Cloudflare Engineering</source>
-    </item>
-    <item>
-      <title>Battery Life Engineering for AI Glasses</title>
-      <link>https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/</link>
-      <description>Our last episode delved into the hardware engineering that goes into the ultra-narrow batteries for Meta’s AI Glasses On this episode of the Meta Tech Podcast, Pascal is joined by Rey and Dmitrii to discuss the software side of battery life for AI glasses The post Battery Life Engineering for AI Glasses appeared first on Engineering at Meta.</description>
-      <pubDate>Wed, 09 Dec 2026 18:45:05 GMT</pubDate>
-      <guid isPermaLink="true">https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/</guid>
+      <title>Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta</title>
+      <link>https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/</link>
+      <description>As part of our ongoing commitment to enhancing privacy across our products and services, we use Oblivious HTTP (OHTTP) for select features in WhatsApp and Messenger OHTTP is used to separate a user’s identity from the requests they make on WhatsApp and Messenger to help ensure that no single party — including Meta and third [...] Read More The post Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta appeared first on Engineering at Meta.</description>
+      <pubDate>Thu, 10 Dec 2026 18:00:32 GMT</pubDate>
+      <guid isPermaLink="true">https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/</guid>
       <source>Meta Engineering</source>
     </item>
     <item>
-      <title>Creative coding from algoraves to quantum computing</title>
-      <link>https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/</link>
-      <description>We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog.</description>
-      <pubDate>Wed, 09 Dec 2026 18:29:37 GMT</pubDate>
-      <guid isPermaLink="true">https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/</guid>
-      <source>GitHub Blog</source>
-    </item>
-    <item>
-      <title>Speck: We moved the agent, not the work</title>
-      <link>https://slack.engineering/speck-we-moved-the-agent-not-the-work/</link>
-      <description>At Slack, we now do this work in Slack A task starts as a message, and we plan, write, review, merge and monitor the change in a code channel.</description>
-      <pubDate>Wed, 09 Dec 2026 18:24:35 GMT</pubDate>
-      <guid isPermaLink="true">https://slack.engineering/speck-we-moved-the-agent-not-the-work/</guid>
-      <source>Slack Engineering</source>
-    </item>
-    <item>
-      <title>12 years of the GitHub Security Bug Bounty program</title>
-      <link>https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/</link>
-      <description>2026 was a year of change for our bug bounty program From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together The post 12 years of the GitHub Security Bug Bounty program appeared first on The GitHub Blog.</description>
-      <pubDate>Wed, 09 Dec 2026 17:01:50 GMT</pubDate>
-      <guid isPermaLink="true">https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/</guid>
-      <source>GitHub Blog</source>
-    </item>
-    <item>
-      <title>Bringing consent-aware real user monitoring to Cloudflare Zaraz</title>
-      <link>https://blog.cloudflare.com/consent-aware-rum-zaraz/</link>
-      <description>Cloudflare RUM now integrates with our tag manager Zaraz, letting you collect performance data with visitor consent, including in the European Economic Area, the UK, and Switzerland RUM excludes these regions by default on Free plans.</description>
-      <pubDate>Wed, 09 Dec 2026 14:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://blog.cloudflare.com/consent-aware-rum-zaraz/</guid>
+      <title>What we learned from scaling Git to 40 million repos in 3 months</title>
+      <link>https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/</link>
+      <description>Cloudflare Artifacts is now Generally Available (GA) and on the free tier Here's what we learned from scaling it to more than 40 million repos.</description>
+      <pubDate>Thu, 10 Dec 2026 14:02:57 GMT</pubDate>
+      <guid isPermaLink="true">https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/</guid>
       <source>Cloudflare Engineering</source>
     </item>
     <item>
-      <title>Why Cloudflare supports Freedom House's Freedom on the Net</title>
-      <link>https://blog.cloudflare.com/freedom-on-the-net/</link>
-      <description>Global Internet freedom has declined for 16 consecutive years, and funding cuts threaten independent monitoring Starting in 2027, Cloudflare will become the first private-sector lead sponsor of Freedom House’s Freedom on the Net report.</description>
-      <pubDate>Wed, 09 Dec 2026 14:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://blog.cloudflare.com/freedom-on-the-net/</guid>
+      <title>Introducing Cloud Workload Security: A policy check before cloud changes</title>
+      <link>https://blog.cloudflare.com/introducing-cloud-workload-security/</link>
+      <description>Most tools find cloud misconfigurations after they're live Cloud Workload Security prevents them, blocking risky AWS, Google Cloud, and Cloudflare API calls before they take effect.</description>
+      <pubDate>Thu, 10 Dec 2026 14:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://blog.cloudflare.com/introducing-cloud-workload-security/</guid>
       <source>Cloudflare Engineering</source>
+    </item>
+    <item>
+      <title>Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium</title>
+      <link>https://blog.cloudflare.com/1111-withdrawal-from-belgium/</link>
+      <description>On January 2, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium We have serious concerns about the impact this will have on Internet users in Belgium, and about the broader implications for the open Internet We are making this announcement now to try to raise awareness of the issue and minimize disruption.</description>
+      <pubDate>Thu, 10 Dec 2026 10:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://blog.cloudflare.com/1111-withdrawal-from-belgium/</guid>
+      <source>Cloudflare Engineering</source>
+    </item>
+    <item>
+      <title>GitHub availability report: November 2026</title>
+      <link>https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</link>
+      <description>In November, we experienced five incidents that resulted in degraded performance across GitHub services The post GitHub availability report: November 2026 appeared first on The GitHub Blog.</description>
+      <pubDate>Thu, 10 Dec 2026 01:36:41 GMT</pubDate>
+      <guid isPermaLink="true">https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</guid>
+      <source>GitHub Blog</source>
+    </item>
+    <item>
+      <title>Launch and grow your business faster with Stripe in Claude Duet</title>
+      <link>https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet</link>
+      <description>Today, we’re expanding what you can delegate to Claude Duet with Stripe so you can build, launch, and run your business faster Describe what you want to achieve, like building an app, setting up your business’s tax ID, or managing your business finances Then, let Claude Duet plan and carry out that work for you.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet</guid>
+      <source>Stripe Engineering</source>
+    </item>
+    <item>
+      <title>Inside the 100 fastest-growing AI companies on Stripe: Insights from our data</title>
+      <link>https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data</link>
+      <description>To see which products and business models are outpacing the market, we ranked AI companies on Stripe using a composite score that combines year-over-year payment volume growth, recent payment volume growth, and total payment volume Here’s what sets the fastest-growing AI companies apart.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data</guid>
+      <source>Stripe Engineering</source>
+    </item>
+    <item>
+      <title>How Nova helps Dropbox connect AI token spend to measurable engineering ROI</title>
+      <link>https://dropbox.tech/machine-learning/nova-helps-dropbox-connect-ai-token-spend-to-measurable-engineering-roi</link>
+      <description>Nova gives teams a standardized way to automate defined, repeatable software delivery tasks like testing, debugging, and code review inside our workflows.</description>
+      <pubDate>Wed, 09 Dec 2026 20:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://dropbox.tech/machine-learning/nova-helps-dropbox-connect-ai-token-spend-to-measurable-engineering-roi</guid>
+      <source>Dropbox Engineering</source>
     </item>
   </channel>
 </rss>
