@@ -6,87 +6,31 @@
     <description>Daily digest of engineering blog posts from top tech companies</description>
     <language>en-us</language>
     <atom:link href="https://systemcraftlab.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 11 Dec 2026 02:17:52 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 02:07:29 GMT</lastBuildDate>
     <generator>Eng Digest</generator>
     <item>
-      <title>Declare AI agent workloads once and run them from your laptop to Kubernetes with AX</title>
-      <link>https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/</link>
-      <description>An AI agent that runs on your laptop usually needs a second setup on a Kubernetes cluster, because the sandbox, files, network rules, keys, and machine sizes change This post declares a coding agent as three AX manifests (a Workspace, a Gateway, and a Task), runs it on a local Kubernetes cluster, checks what its sandbox can see, and copies the same manifests to GKE It follows the previous post, &quot;Agents are sessions, not requests&quot;, and the reader can hand the example to their coding agent.</description>
-      <pubDate>Fri, 11 Dec 2026 02:17:49 GMT</pubDate>
-      <guid isPermaLink="true">https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/</guid>
-      <source>Google Developers</source>
+      <title>Inference in Netflix’s Model Serving: From Classical ML to LLMs</title>
+      <link>https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4</link>
+      <description>The serving application is deployed with a service-call-based implementation of the model workflow’s inference step that follows the new inference protocol The model workflow service and the inference service emit metrics across the serving lifecycle We also explored other deployment topologies for the inference service: as a second container next to the workflow on the same host, called over loopback, or as a library embedded in the model workflow serving cluster (Figure 6)</description>
+      <pubDate>Fri, 11 Dec 2026 17:01:03 GMT</pubDate>
+      <guid isPermaLink="true">https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4</guid>
+      <source>Netflix TechBlog</source>
     </item>
     <item>
-      <title>Update on the May 2026 GitHub security incident</title>
-      <link>https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</link>
-      <description>We have completed our review of this incident In this post, we’re sharing the root cause, impact, and what we’re changing The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog.</description>
-      <pubDate>Thu, 10 Dec 2026 22:01:44 GMT</pubDate>
-      <guid isPermaLink="true">https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</guid>
-      <source>GitHub Blog</source>
-    </item>
-    <item>
-      <title>Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta</title>
-      <link>https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/</link>
-      <description>As part of our ongoing commitment to enhancing privacy across our products and services, we use Oblivious HTTP (OHTTP) for select features in WhatsApp and Messenger OHTTP is used to separate a user’s identity from the requests they make on WhatsApp and Messenger to help ensure that no single party — including Meta and third [...] Read More The post Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta appeared first on Engineering at Meta.</description>
-      <pubDate>Thu, 10 Dec 2026 18:00:32 GMT</pubDate>
-      <guid isPermaLink="true">https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/</guid>
-      <source>Meta Engineering</source>
-    </item>
-    <item>
-      <title>What we learned from scaling Git to 40 million repos in 3 months</title>
-      <link>https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/</link>
-      <description>Cloudflare Artifacts is now Generally Available (GA) and on the free tier Here's what we learned from scaling it to more than 40 million repos.</description>
-      <pubDate>Thu, 10 Dec 2026 14:02:57 GMT</pubDate>
-      <guid isPermaLink="true">https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/</guid>
+      <title>Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography</title>
+      <link>https://blog.cloudflare.com/pq-your-domain/</link>
+      <description>Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027 Here is how Cloudflare is protecting your domains today and steps you can take for better security.</description>
+      <pubDate>Fri, 11 Dec 2026 15:59:41 GMT</pubDate>
+      <guid isPermaLink="true">https://blog.cloudflare.com/pq-your-domain/</guid>
       <source>Cloudflare Engineering</source>
     </item>
     <item>
-      <title>Introducing Cloud Workload Security: A policy check before cloud changes</title>
-      <link>https://blog.cloudflare.com/introducing-cloud-workload-security/</link>
-      <description>Most tools find cloud misconfigurations after they're live Cloud Workload Security prevents them, blocking risky AWS, Google Cloud, and Cloudflare API calls before they take effect.</description>
-      <pubDate>Thu, 10 Dec 2026 14:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://blog.cloudflare.com/introducing-cloud-workload-security/</guid>
+      <title>Open-sourcing Infire: Lessons from building an inference engine in Rust</title>
+      <link>https://blog.cloudflare.com/open-sourcing-infire/</link>
+      <description>We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code Now, we’re open-sourcing it as a reference implementation and sharing what we learned.</description>
+      <pubDate>Fri, 11 Dec 2026 14:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://blog.cloudflare.com/open-sourcing-infire/</guid>
       <source>Cloudflare Engineering</source>
-    </item>
-    <item>
-      <title>Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium</title>
-      <link>https://blog.cloudflare.com/1111-withdrawal-from-belgium/</link>
-      <description>On January 2, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium We have serious concerns about the impact this will have on Internet users in Belgium, and about the broader implications for the open Internet We are making this announcement now to try to raise awareness of the issue and minimize disruption.</description>
-      <pubDate>Thu, 10 Dec 2026 10:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://blog.cloudflare.com/1111-withdrawal-from-belgium/</guid>
-      <source>Cloudflare Engineering</source>
-    </item>
-    <item>
-      <title>GitHub availability report: November 2026</title>
-      <link>https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</link>
-      <description>In November, we experienced five incidents that resulted in degraded performance across GitHub services The post GitHub availability report: November 2026 appeared first on The GitHub Blog.</description>
-      <pubDate>Thu, 10 Dec 2026 01:36:41 GMT</pubDate>
-      <guid isPermaLink="true">https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</guid>
-      <source>GitHub Blog</source>
-    </item>
-    <item>
-      <title>Launch and grow your business faster with Stripe in Claude Duet</title>
-      <link>https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet</link>
-      <description>Today, we’re expanding what you can delegate to Claude Duet with Stripe so you can build, launch, and run your business faster Describe what you want to achieve, like building an app, setting up your business’s tax ID, or managing your business finances Then, let Claude Duet plan and carry out that work for you.</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet</guid>
-      <source>Stripe Engineering</source>
-    </item>
-    <item>
-      <title>Inside the 100 fastest-growing AI companies on Stripe: Insights from our data</title>
-      <link>https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data</link>
-      <description>To see which products and business models are outpacing the market, we ranked AI companies on Stripe using a composite score that combines year-over-year payment volume growth, recent payment volume growth, and total payment volume Here’s what sets the fastest-growing AI companies apart.</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data</guid>
-      <source>Stripe Engineering</source>
-    </item>
-    <item>
-      <title>How Nova helps Dropbox connect AI token spend to measurable engineering ROI</title>
-      <link>https://dropbox.tech/machine-learning/nova-helps-dropbox-connect-ai-token-spend-to-measurable-engineering-roi</link>
-      <description>Nova gives teams a standardized way to automate defined, repeatable software delivery tasks like testing, debugging, and code review inside our workflows.</description>
-      <pubDate>Wed, 09 Dec 2026 20:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://dropbox.tech/machine-learning/nova-helps-dropbox-connect-ai-token-spend-to-measurable-engineering-roi</guid>
-      <source>Dropbox Engineering</source>
     </item>
   </channel>
 </rss>
