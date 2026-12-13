@@ -74,7 +74,10 @@ async function edgeColor(file, [left, top]) {
 }
 
 async function imageFigure(root, { src, crop, fit }) {
-  const file = path.join(root, "public", src);
+  // Use the same path for Sharp and the browser, including escaped filenames.
+  const pathname = path.posix.normalize(decodeURIComponent(new URL(src, origin).pathname));
+  const file = path.join(root, "public", pathname);
+  const url = pathname.split("/").map(encodeURIComponent).join("/");
   const { width, height } = await sharp(file).metadata();
   const [left, top, cropWidth, cropHeight] = crop;
   const area = { width: width * cropWidth, height: height * cropHeight };
@@ -85,7 +88,7 @@ async function imageFigure(root, { src, crop, fit }) {
   return {
     background: await edgeColor(file, crop),
     html: `<div class="window" style="left:${(figureFrame.width - box.width) / 2}px;top:${(figureFrame.height - box.height) / 2}px;width:${box.width}px;height:${box.height}px">
-      <img src="${origin}/public${encodeURI(src)}" style="width:${width * scale}px;height:${height * scale}px;left:${-left * width * scale}px;top:${-top * height * scale}px"></div>`,
+      <img src="${origin}/public${url}" style="width:${width * scale}px;height:${height * scale}px;left:${-left * width * scale}px;top:${-top * height * scale}px"></div>`,
   };
 }
 

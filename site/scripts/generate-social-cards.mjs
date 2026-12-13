@@ -2,7 +2,7 @@ import { readdir, readFile, mkdir, rm } from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp";
 import YAML from "yaml";
-import { bodyDiagrams, diagramLayouts, mostLegible, pickCover } from "./lib/social-card-figure.mjs";
+import { bodyFigures, mostLegible, pickCover, pickDiagrams } from "./lib/social-card-figure.mjs";
 import { createFigureCards, diagramFrame } from "./lib/social-card-page.mjs";
 import { wrapLocalizedText } from "./lib/social-card-text.mjs";
 
@@ -90,13 +90,12 @@ for (const collection of collections) {
     const source = await readFile(file, "utf8");
     const data = frontmatter(source);
     if (!data.title || data.draft) continue;
+    const original = bodyFigures(source);
     const queue = (cardData, cardDestination, chinese, translated) => {
-      const cover = pickCover(source, data.socialCover, translated);
-      const diagrams = cover ? [] : bodyDiagrams(source).flatMap(diagramLayouts);
-      const localizedDiagrams = translated === undefined ? diagrams : bodyDiagrams(translated).flatMap(diagramLayouts);
+      const cover = pickCover(original, data.socialCover, translated);
+      const { diagrams, localizedDiagrams } = cover ? { diagrams: [], localizedDiagrams: [] } : pickDiagrams(original, translated);
       if (cover || diagrams.length) {
-        figureCards.push({ data: cardData, collection, destination: cardDestination, chinese, cover, diagrams,
-          localizedDiagrams: localizedDiagrams.length === diagrams.length ? localizedDiagrams : diagrams });
+        figureCards.push({ data: cardData, collection, destination: cardDestination, chinese, cover, diagrams, localizedDiagrams });
       } else if (chinese) chineseCards.push([cardData, collection, cardDestination]);
       else return writeCard(cardData, collection, cardDestination);
     };
@@ -116,7 +115,7 @@ for (const collection of collections) {
     if (translated.draft || translatedLang === (data.lang ?? "en")) continue;
     const translatedData = { category: data.category, ...translated };
     const translatedDestination = path.join(outputRoot, collection, `${relative}.${translatedLang}.png`);
-    await queue(translatedData, translatedDestination, translatedLang === "zh-CN", translatedSource);
+    await queue(translatedData, translatedDestination, translatedLang === "zh-CN", bodyFigures(translatedSource));
   }
 }
 if (figureCards.length) {

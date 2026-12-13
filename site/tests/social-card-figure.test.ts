@@ -2,9 +2,9 @@ import assert from "node:assert/strict";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { describe, it } from "node:test";
 import YAML from "yaml";
-import { bodyDiagrams, bodyImages, diagramLayouts, mostLegible, pickCover } from "../scripts/lib/social-card-figure.mjs";
+import { bodyFigures, diagramLayouts, mostLegible, pickCover, pickDiagrams } from "../scripts/lib/social-card-figure.mjs";
 
-const english = `---
+const source = `---
 title: "A"
 ---
 <figure><a href="/x/full.webp"><img src="/x/photo.webp" width="10" alt="p" /></a></figure>
@@ -20,24 +20,63 @@ flowchart LR
 A --> B
 \`\`\`
 `;
-const chinese = english.replace("map-en", "map-zh");
+const english = bodyFigures(source);
+const chinese = bodyFigures(source.replace("map-en", "map-zh"));
 
 describe("social card figures", () => {
   it("reads figures and diagrams in order and skips code samples", () => {
-    assert.deepEqual(bodyImages(english), ["/x/photo.webp", "/x/map-en.svg"]);
-    assert.deepEqual(bodyDiagrams(english), ["flowchart LR\nA --> B"]);
+    assert.deepEqual(english.images, ["/x/photo.webp", "/x/map-en.svg"]);
+    assert.deepEqual(english.diagrams, ["flowchart LR\nA --> B"]);
+  });
+
+  it("distinguishes visible images from comments, inline examples and remote images", () => {
+    const { images } = bodyFigures([
+      "`![Example](/missing.png)`",
+      "<!-- <img src='/old.webp'> -->",
+      "![](//example.org/photo.jpg)",
+      "![Figure](/plot(1).svg)",
+      "<img src='/photo.webp'>",
+      "",
+      "![Chart][chart]",
+      "",
+      "[chart]: /chart.png",
+    ].join("\n"));
+    assert.deepEqual(images, ["/plot(1).svg", "/photo.webp", "/chart.png"]);
+  });
+
+  it("recognizes tilde fences like TCP vs UDP and skips nested examples", () => {
+    const { diagrams } = bodyFigures([
+      "````markdown", "```mermaid", "not a diagram", "```", "````",
+      "~~~mermaid", "flowchart TD", "A ~~~ B", "~~~",
+    ].join("\r\n"));
+    assert.deepEqual(diagrams, ["flowchart TD\nA ~~~ B"]);
+  });
+
+  it("keeps translated figures when the versions contain different diagrams", () => {
+    const original = bodyFigures("~~~mermaid\nflowchart LR\nA --> B\n~~~");
+    const translated = bodyFigures("~~~mermaid\nsequenceDiagram\n甲->>乙: 你好\n~~~");
+    const result = pickDiagrams(original, translated);
+    assert.deepEqual(result.diagrams, translated.diagrams);
+    assert.deepEqual(result.localizedDiagrams, translated.diagrams);
+    assert.equal(pickCover(original, undefined, chinese)?.src, "/x/photo.webp");
+  });
+
+  it("rejects empty or out of bounds crops before rendering", () => {
+    for (const crop of [[0, 0, 0, 1], [0, 0, 1, 0], [0.5, 0, 0.6, 1], [0, 0.5, 1, 0.6], [-1, 0, 1, 1]]) {
+      assert.throws(() => pickCover(english, { src: "/x/photo.webp", crop }), /Invalid socialCover/);
+    }
   });
 
   it("defaults to the first image and keeps diagrams whole", () => {
     assert.deepEqual(pickCover(english, undefined), { src: "/x/photo.webp", crop: [0, 0, 1, 1], fit: "cover" });
     assert.equal(pickCover(english, { src: "/x/map-en.svg" })?.fit, "contain");
-    assert.equal(pickCover("---\ntitle: A\n---\nText only", undefined), undefined);
+    assert.equal(pickCover(bodyFigures("---\ntitle: A\n---\nText only"), undefined), undefined);
   });
 
   it("uses the translated version of the chosen figure", () => {
     const cover = { src: "/x/map-en.svg", crop: [0, 0.2, 1, 0.8] };
     assert.deepEqual(pickCover(english, cover, chinese), { src: "/x/map-zh.svg", crop: cover.crop, fit: "contain" });
-    assert.equal(pickCover(english, cover, "No figures here")?.src, "/x/map-en.svg");
+    assert.equal(pickCover(english, cover, bodyFigures("No figures here"))?.src, "/x/map-en.svg");
   });
 
   it("rejects a cover that is not in the article", () => {
@@ -65,7 +104,7 @@ describe("social card figures", () => {
         const translation = new URL(`translations/${collection}/${name}`, root);
         const translated = existsSync(translation) ? readFileSync(translation, "utf8") : undefined;
         for (const version of [undefined, translated]) {
-          const { src } = pickCover(source, data.socialCover, version)!;
+          const { src } = pickCover(bodyFigures(source), data.socialCover, version && bodyFigures(version))!;
           assert.ok(existsSync(site.pathname + src), `${name}: ${src}`);
         }
       }

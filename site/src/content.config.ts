@@ -2,6 +2,7 @@ import { defineCollection } from "astro:content";
 import { glob } from "astro/loaders";
 import { z } from "astro/zod";
 import { scienceProjectIds } from "./data/scienceProjects";
+import { socialCoverSchema } from "./lib/socialCover";
 import { personalCategoryIds } from "./data/personal";
 
 const baseFields = {
@@ -22,15 +23,7 @@ const baseFields = {
     .optional(),
   // Which figure from the article body its share card shows. Without it the
   // card takes the first image, or the best-shaped Mermaid diagram.
-  socialCover: z
-    .object({
-      src: z.string().startsWith("/"),
-      /** Part of the image to show: left, top, width, height, each from 0 to 1. */
-      crop: z.array(z.number().min(0).max(1)).length(4).optional(),
-      /** "cover" fills the frame and trims edges; "contain" shows everything. */
-      fit: z.enum(["cover", "contain"]).optional(),
-    })
-    .optional(),
+  socialCover: socialCoverSchema.optional(),
   practice: z
     .array(
       z.object({

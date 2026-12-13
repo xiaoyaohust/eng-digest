@@ -45,7 +45,19 @@ test("heritage pages fit a phone, with seals inside their frames", async ({ page
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), href).toBe(true);
   }
   await page.goto("/personal/");
-  expect(await page.locator(".book-slip").evaluateAll((slips) => slips.every((slip) => slip.scrollHeight <= slip.clientHeight))).toBe(true);
+  for (const width of [390, 320]) {
+    await page.setViewportSize({ width, height: 844 });
+    const brand = await page.locator(".brand").boundingBox();
+    const toggle = await page.getByRole("button", { name: "Toggle color theme" }).boundingBox();
+    expect(toggle!.y).toBeLessThan(brand!.y + brand!.height);
+    const slips = page.locator(".book-slip");
+    await expect(slips).toHaveCount(4);
+    expect(await slips.evaluateAll((all) => all.every((slip) => {
+      const seal = slip.querySelector(".book-seal")!.getBoundingClientRect();
+      return seal.bottom <= slip.getBoundingClientRect().bottom - 5 && slip.scrollWidth <= slip.clientWidth;
+    }))).toBe(true);
+  }
+  await page.setViewportSize({ width: 390, height: 844 });
   await page.goto(article);
   const seal = await page.locator(".article-seal").boundingBox();
   const title = await page.getByRole("heading", { level: 1 }).boundingBox();

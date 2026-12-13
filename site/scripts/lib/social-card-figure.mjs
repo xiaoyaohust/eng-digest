@@ -2,42 +2,59 @@
 // card generator does the rendering, and tests/social-card-figure.test.ts
 // covers these rules.
 
-/** Article body without frontmatter. */
-const bodyOf = (source) => source.replace(/^---\s*\n[\s\S]*?\n---\s*(\n|$)/, "");
+import { fromHtml } from "hast-util-from-html";
+import { fromMarkdown } from "mdast-util-from-markdown";
+import { visit } from "unist-util-visit";
+import { socialCoverSchema } from "../../src/lib/socialCover.ts";
 
-/** Local image paths in reading order, ignoring examples inside code fences. */
-export function bodyImages(source) {
-  const body = bodyOf(source).replace(/^(`{3,}|~{3,})[^\n]*\n[\s\S]*?^\1[ \t]*$/gm, "");
-  return [...body.matchAll(/<img\b[^>]*?\ssrc="([^"]+)"|!\[[^\]]*\]\(([^)\s]+)[^)]*\)/g)]
-    .map((match) => match[1] ?? match[2])
-    .filter((src) => src.startsWith("/"));
-}
-
-/** Mermaid sources in reading order. */
-export function bodyDiagrams(source) {
-  return [...bodyOf(source).matchAll(/^```mermaid[^\n]*\n([\s\S]*?)^```[ \t]*$/gm)].map((match) => match[1].trim());
+/** Parse the body once, so examples in code and comments never become figures. */
+export function bodyFigures(source) {
+  const tree = fromMarkdown(source.replace(/^---\s*\n[\s\S]*?\n---\s*(\n|$)/, ""));
+  const images = [];
+  const diagrams = [];
+  const references = new Map();
+  visit(tree, "definition", ({ identifier, url }) => {
+    if (!references.has(identifier)) references.set(identifier, url);
+  });
+  const addImage = (src) => {
+    if (src?.startsWith("/") && !src.startsWith("//")) images.push(src);
+  };
+  visit(tree, (node) => {
+    if (node.type === "image") addImage(node.url);
+    if (node.type === "imageReference") addImage(references.get(node.identifier));
+    if (node.type === "html" && /<img\b/i.test(node.value)) {
+      visit(fromHtml(node.value, { fragment: true }), "element", (element) => {
+        if (element.tagName === "img") addImage(element.properties.src);
+      });
+    }
+    if (node.type === "code" && node.lang === "mermaid") diagrams.push(node.value.trim().replace(/\r\n?/g, "\n"));
+  });
+  return { images, diagrams };
 }
 
 /**
  * The image for a card, as { src, crop, fit }, or undefined if the article has
- * no image files. `translated` is the translation's source: its figures sit in
- * the same order as the original's, so the card gets the localized version.
+ * no image files. A translation normally has the same figures in the same order.
  */
-export function pickCover(source, cover, translated) {
-  const originals = bodyImages(source);
+export function pickCover({ images: originals }, cover, translated) {
+  if (cover !== undefined) {
+    const result = socialCoverSchema.safeParse(cover);
+    if (!result.success) throw new Error(`Invalid socialCover for ${cover?.src}: ${result.error.message}`);
+  }
   const index = cover ? originals.indexOf(cover.src) : 0;
   if (index < 0) {
     throw new Error(`socialCover.src must be an image used in the article body: ${cover.src}`);
   }
-  if (originals.length === 0) return undefined;
-  const localized = translated === undefined ? undefined : bodyImages(translated);
-  // Never guess when the two versions do not carry the same set of figures.
-  const src = localized?.length === originals.length ? localized[index] : originals[index];
+  // Only transfer an explicit crop when the figures line up.
+  const localized = translated?.images;
+  const useLocalized = localized?.length === originals.length || !cover;
+  const src = (useLocalized && localized?.[index]) || originals[index];
+  if (!src) return undefined;
   return {
     src,
     crop: cover?.crop ?? [0, 0, 1, 1],
     // Diagrams lose their meaning when trimmed; photographs fill the frame.
-    fit: cover?.fit ?? (/\.(svg|png)$/i.test(src) ? "contain" : "cover"),
+    fit: cover?.fit ?? (/\.(svg|png)(?:[?#]|$)/i.test(src) ? "contain" : "cover"),
   };
 }
 
@@ -51,6 +68,15 @@ export function diagramLayouts(source) {
   const direction = source.match(header)?.[2];
   if (!direction) return [source];
   return [source, source.replace(header, `$1${/[LR]{2}/.test(direction) ? "TB" : "LR"}`)];
+}
+
+/** Share the winning layout only when each diagram has a matching set of layouts. */
+export function pickDiagrams(original, translated = original) {
+  const layouts = original.diagrams.map(diagramLayouts);
+  const local = translated.diagrams.map(diagramLayouts);
+  const aligned = layouts.length === local.length && layouts.every((group, i) => group.length === local[i].length);
+  const diagrams = (aligned || !local.length ? layouts : local).flat();
+  return { diagrams, localizedDiagrams: local.length ? local.flat() : diagrams };
 }
 
 /** Index of the diagram whose text comes out largest in the frame. */

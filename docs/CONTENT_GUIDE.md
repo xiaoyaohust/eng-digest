@@ -307,7 +307,8 @@ show it when someone shares the link. The card pairs a figure from the article w
 `socialTitle` (or `title`). The figure is chosen in this order:
 
 1. `socialCover` in the article's frontmatter.
-2. The first image in the body.
+2. The first local image in the body with a path starting with a single `/`.
+   Examples in code blocks, inline code and HTML comments are ignored.
 3. The Mermaid diagram that stays most legible at card size. Flowcharts may be turned
    to run the other way.
 4. With no figure at all, a text card.
@@ -321,6 +322,7 @@ socialCover:
   fit: cover                 # optional: cover fills the frame, contain shows everything
 ```
 
+The crop must have positive width and height and fit entirely within the image.
 The frame is 760×627, close to 6:5. Prefer a photograph, painting, or map with one clear
 subject, because the card is often seen at thumbnail size. Crop away a diagram's own title
 and captions. Photographs default to `cover`, SVG and PNG figures to `contain`.

@@ -67,6 +67,9 @@ const { color, seal } = Astro.props;
     color: #25211b;
   }
   .book :global(.book-seal) { --seal-size: 26cqi; }
+  @container (max-width: 155px) {
+    .book-slip { width: 70%; height: 82%; }
+  }
   :global(:root[data-theme="dark"]) .book { filter: brightness(.86); }
   @media (prefers-color-scheme: dark) {
     :global(:root:not([data-theme="light"])) .book { filter: brightness(.86); }

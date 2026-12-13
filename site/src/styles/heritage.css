@@ -206,6 +206,8 @@
 
 @media (max-width: 420px) {
   :root[data-skin="heritage"][data-skin] {
+    & .navbar-inner { gap: 8px; }
+    & .brand { gap: 8px; }
     & .article-card-footer .tag-list { justify-content: flex-start; }
   }
 }
