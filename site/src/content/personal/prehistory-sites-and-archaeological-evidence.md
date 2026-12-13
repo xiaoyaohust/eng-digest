@@ -7,6 +7,8 @@ topic: "Chapter 1: The Natural Environment and Archaeological Evidence of Prehis
 lang: en
 socialTitle: "Discovering Prehistoric China"
 socialDescription: "From Yangshao to Liangzhu: how excavation, stratigraphy, dating, and environmental evidence reshape early history."
+socialCover:
+  src: /images/personal/prehistory/excavation-context.webp
 tags: [chinese-history, archaeology, prehistory, historical-method]
 featured: true
 draft: false

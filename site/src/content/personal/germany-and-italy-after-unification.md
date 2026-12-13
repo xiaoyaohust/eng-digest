@@ -6,6 +6,8 @@ category: history-talks
 lang: en
 socialTitle: "Germany and Italy After Unification"
 socialDescription: "Two countries united in the nineteenth century. Why did their industrial and military power develop so differently?"
+socialCover:
+  src: /images/personal/germany-italy/congress-of-berlin.webp
 tags: [history, european-history, germany, italy, industrialization]
 featured: true
 draft: false

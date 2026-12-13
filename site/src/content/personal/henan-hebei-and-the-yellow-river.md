@@ -6,6 +6,9 @@ category: history-talks
 lang: en
 socialTitle: "What Henan and Hebei Once Meant"
 socialDescription: "How the Yellow River and changing boundaries shaped two Chinese place names."
+socialCover:
+  src: /images/personal/henan-hebei/tang-circuits.webp
+  crop: [0.35, 0.25, 0.65, 0.63]
 tags: [history, chinese-history, historical-geography, yellow-river]
 draft: false
 ---

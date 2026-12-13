@@ -6,6 +6,9 @@ category: history-talks
 lang: en
 socialTitle: "How Wuchang and Ezhou Changed Places on the Map"
 socialDescription: "From Sun Quan’s capital to a Republican county renaming, the story of two names on the Yangtze."
+socialCover:
+  src: /images/personal/wuchang-ezhou/sun-quan.webp
+  crop: [0, 0.05, 1, 0.6]
 tags: [history, chinese-history, historical-geography, three-kingdoms]
 draft: false
 ---

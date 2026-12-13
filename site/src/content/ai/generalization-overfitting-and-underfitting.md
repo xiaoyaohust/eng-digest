@@ -7,6 +7,9 @@ order: 21
 lang: en
 socialTitle: "Generalization and Overfitting"
 socialDescription: "Three fits to the same builds show why low training error can give a misleading picture of future predictions."
+socialCover:
+  src: /images/ai/generalization/training-validation-error-en.webp
+  fit: contain
 tags: [artificial-intelligence, machine-learning, generalization, overfitting]
 featured: true
 draft: false

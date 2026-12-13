@@ -188,7 +188,7 @@ The section and project pages show only projects with published notes, so drafts
 create empty public project pages. Adding an article to an existing project needs no code change.
 
 `socialTitle` and `socialDescription` control only the PNG artwork, allowing shorter
-English text on the share image while preserving the full article title in metadata.
+text on the share image while preserving the full article title in metadata.
 Put measured figures under `site/public/science/`
 and give their source, units, uncertainty, and whether they describe observations or simulations.
 Scientific claims should have dated evidence and distinguish measured results from forecasts.
@@ -212,7 +212,9 @@ date: 2026-11-20
 category: china-history
 lang: en            # or zh-CN if the article is written in Chinese
 tags: [chinese-history, qin-dynasty]
-socialTitle: "The Qin Unification"   # optional, English text for the share image
+socialTitle: "The Qin Unification"   # short title for the share card
+socialCover:                         # figure for the share card, see "Share cards"
+  src: /images/personal/qin/terracotta-army.webp
 draft: false
 ---
 ```
@@ -297,10 +299,39 @@ from the site base, e.g. in Markdown:
 The current custom domain serves from `/`, so public assets use root-relative paths. Astro
 components use `withBase()` when links must also support a GitHub project-site base.
 
-Every published System Design, Coding, Interview, Engineering Field Note, AI Foundations, and Computing for Science article automatically receives a
-1200×627 PNG share card during `npm run build`. The file is generated under
-`public/social/auto/` from the title, description, collection, and tags. To override it with
-bespoke art, add `socialImage: { src, alt, width, height }` to frontmatter.
+## Share cards
+
+Every published article automatically receives a 1200×627 PNG share card per language
+during `npm run build`, written to `public/social/auto/`. LinkedIn, WeChat, and other apps
+show it when someone shares the link. The card pairs a figure from the article with
+`socialTitle` (or `title`). The figure is chosen in this order:
+
+1. `socialCover` in the article's frontmatter.
+2. The first image in the body.
+3. The Mermaid diagram that stays most legible at card size. Flowcharts may be turned
+   to run the other way.
+4. With no figure at all, a text card.
+
+Choose the cover deliberately for Personal Interest articles:
+
+```yaml
+socialCover:
+  src: /images/personal/sea-peoples/naval-relief.webp   # must be used in the article body
+  crop: [0.45, 0, 0.55, 1]   # optional: left, top, width, height as fractions of the image
+  fit: cover                 # optional: cover fills the frame, contain shows everything
+```
+
+The frame is 760×627, close to 6:5. Prefer a photograph, painting, or map with one clear
+subject, because the card is often seen at thumbnail size. Crop away a diagram's own title
+and captions. Photographs default to `cover`, SVG and PNG figures to `contain`.
+
+Set `socialCover` only in the original article. The translated card uses the figure at the
+same position in the translation, so both versions need the same figures in the same order.
+Keep `socialTitle` short in both files. A `src` that is not in the body fails the build.
+
+Run `npm run generate-social-cards` in `site/` and look at
+`public/social/auto/<section>/<slug>.png` and `<slug>.zh-CN.png` before publishing. To
+replace the card with bespoke art, add `socialImage: { src, alt, width, height }`.
 
 ## Mermaid diagrams
 

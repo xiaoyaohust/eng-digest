@@ -7,6 +7,9 @@ topic: "Chapter 1: The Natural Environment and Archaeological Evidence of Prehis
 lang: en
 socialTitle: "Layers, Dates, and Past Environments"
 socialDescription: "How archaeological context, scientific dating, and environmental records support a history of prehistoric China."
+socialCover:
+  src: /images/personal/stratigraphy/sequence-en.svg
+  crop: [0.03, 0.215, 0.575, 0.65]
 tags: [chinese-history, archaeology, chronology, environmental-history]
 featured: true
 draft: false

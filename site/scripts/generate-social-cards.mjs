@@ -2,7 +2,13 @@ import { readdir, readFile, mkdir, rm } from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp";
 import YAML from "yaml";
+import { bodyDiagrams, diagramLayouts, mostLegible, pickCover } from "./lib/social-card-figure.mjs";
+import { createFigureCards, diagramFrame } from "./lib/social-card-page.mjs";
 import { wrapLocalizedText } from "./lib/social-card-text.mjs";
+
+// Every published article gets a 1200x627 card per language. The card shows a
+// figure from the article itself; only articles without any image or Mermaid
+// diagram fall back to the text card drawn by cardSvg below.
 
 const root = process.cwd();
 const contentRoot = path.join(root, "src", "content");
@@ -72,6 +78,7 @@ function cardSvg(data, collection, chinese = false) {
 await rm(outputRoot, { recursive: true, force: true });
 let count = 0;
 const chineseCards = [];
+const figureCards = [];
 const writeCard = async (data, collection, destination, chinese = false) => {
   await mkdir(path.dirname(destination), { recursive: true });
   await sharp(Buffer.from(cardSvg(data, collection, chinese))).png({ quality: 92 }).toFile(destination);
@@ -80,12 +87,22 @@ const writeCard = async (data, collection, destination, chinese = false) => {
 for (const collection of collections) {
   const sourceDirectory = path.join(contentRoot, collection);
   for (const file of await walk(sourceDirectory)) {
-    const data = frontmatter(await readFile(file, "utf8"));
+    const source = await readFile(file, "utf8");
+    const data = frontmatter(source);
     if (!data.title || data.draft) continue;
+    const queue = (cardData, cardDestination, chinese, translated) => {
+      const cover = pickCover(source, data.socialCover, translated);
+      const diagrams = cover ? [] : bodyDiagrams(source).flatMap(diagramLayouts);
+      const localizedDiagrams = translated === undefined ? diagrams : bodyDiagrams(translated).flatMap(diagramLayouts);
+      if (cover || diagrams.length) {
+        figureCards.push({ data: cardData, collection, destination: cardDestination, chinese, cover, diagrams,
+          localizedDiagrams: localizedDiagrams.length === diagrams.length ? localizedDiagrams : diagrams });
+      } else if (chinese) chineseCards.push([cardData, collection, cardDestination]);
+      else return writeCard(cardData, collection, cardDestination);
+    };
     const relative = path.relative(sourceDirectory, file).replace(/\.mdx?$/, "");
     const destination = path.join(outputRoot, collection, `${relative}.png`);
-    if (data.lang === "zh-CN") chineseCards.push([data, collection, destination]);
-    else await writeCard(data, collection, destination);
+    await queue(data, destination, data.lang === "zh-CN");
     const translatedFile = path.join(contentRoot, "translations", collection, `${relative}.md`);
     let translatedSource;
     try { translatedSource = await readFile(translatedFile, "utf8"); }
@@ -99,8 +116,7 @@ for (const collection of collections) {
     if (translated.draft || translatedLang === (data.lang ?? "en")) continue;
     const translatedData = { category: data.category, ...translated };
     const translatedDestination = path.join(outputRoot, collection, `${relative}.${translatedLang}.png`);
-    if (translatedLang === "zh-CN") chineseCards.push([translatedData, collection, translatedDestination]);
-    else await writeCard(translatedData, collection, translatedDestination);
+    await queue(translatedData, translatedDestination, translatedLang === "zh-CN", translatedSource);
   }
 }
 if (chineseCards.length) {
@@ -109,5 +125,22 @@ if (chineseCards.length) {
   process.env.FONTCONFIG_FILE ??= path.join(root, "scripts/fonts/fonts.conf");
   await sharp({ text: { text: "中文", font: "Noto Sans SC 12", fontfile: path.join(root, "scripts/fonts/NotoSansSC-Regular.ttf"), rgba: true } }).png().toBuffer();
   for (const [data, collection, destination] of chineseCards) await writeCard(data, collection, destination, true);
+}
+if (figureCards.length) {
+  // Choose each article's diagram by legibility, from the original so that both
+  // languages show the same one, then draw the localized version.
+  const { render, renderDiagrams, close } = await createFigureCards(root);
+  try {
+    const sources = [...new Set(figureCards.flatMap((card) => [...card.diagrams, ...card.localizedDiagrams]))];
+    const rendered = new Map((await renderDiagrams(sources)).map((diagram, index) => [sources[index], diagram]));
+    await Promise.all(figureCards.map(async ({ diagrams, localizedDiagrams, ...card }) => {
+      const index = diagrams.length ? mostLegible(diagrams.map((diagram) => rendered.get(diagram)), diagramFrame) : 0;
+      await mkdir(path.dirname(card.destination), { recursive: true });
+      await render({ ...card, diagram: rendered.get(localizedDiagrams[index]) });
+      count += 1;
+    }));
+  } finally {
+    await close();
+  }
 }
 console.log(`Generated ${count} social preview cards.`);

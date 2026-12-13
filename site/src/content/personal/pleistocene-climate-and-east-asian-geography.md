@@ -7,6 +7,10 @@ topic: "Chapter 1: The Natural Environment and Archaeological Evidence of Prehis
 lang: en
 socialTitle: "Ice Ages and East Asian Geography"
 socialDescription: "Monsoons changed water and vegetation. Ice volume changed the coast. People lived within these shifting conditions."
+socialCover:
+  src: /images/personal/pleistocene/geography-en.svg
+  crop: [0.25, 0.18, 0.541, 0.63]
+  fit: cover
 tags: [chinese-history, prehistory, pleistocene, environmental-history, geography]
 featured: true
 draft: false

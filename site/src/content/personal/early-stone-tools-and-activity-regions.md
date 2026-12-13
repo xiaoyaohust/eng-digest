@@ -7,6 +7,8 @@ topic: "Chapter 2: Early Humans in China"
 lang: en
 socialTitle: "Early Stone Tools in China"
 socialDescription: "From refitted flakes at Cenjiawan to handaxes at Bose, see what stone preserves about early hominin activity."
+socialCover:
+  src: /images/personal/early-stone-tools/donggutuo-flakes.webp
 tags: [chinese-history, archaeology, prehistory, paleolithic, stone-tools, nihewan]
 featured: true
 draft: false

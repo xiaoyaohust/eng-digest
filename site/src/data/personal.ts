@@ -14,6 +14,8 @@ export const PERSONAL_SECTION_SEAL = "閒情";
 
 export const personalCategories: Record<PersonalCategoryId, {
   name: string;
+  /** Column name on Chinese share cards; the site's listings stay in English. */
+  chineseName: string;
   subtitle: string;
   description: string;
   /** Cover color and seal character of the column's book. */
@@ -22,6 +24,7 @@ export const personalCategories: Record<PersonalCategoryId, {
 }> = {
   "china-history": {
     name: "A General History of China",
+    chineseName: "中国通史",
     subtitle: "Evidence, people, and historical change",
     description: "Chinese history through focused essays on archaeological evidence, people, institutions, and social change.",
     color: "red",
@@ -29,6 +32,7 @@ export const personalCategories: Record<PersonalCategoryId, {
   },
   "history-talks": {
     name: "History Talks",
+    chineseName: "历史漫谈",
     subtitle: "Essays on the past",
     description: "Essays on people, events, and turning points from world history.",
     color: "blue",
@@ -36,6 +40,7 @@ export const personalCategories: Record<PersonalCategoryId, {
   },
   spanish: {
     name: "Spanish Learning",
+    chineseName: "西班牙语学习",
     subtitle: "Aprendiendo español",
     description: "Grammar, vocabulary, and practice notes from learning Spanish.",
     color: "green",
@@ -43,6 +48,7 @@ export const personalCategories: Record<PersonalCategoryId, {
   },
   travel: {
     name: "Travel Blog",
+    chineseName: "旅行札记",
     subtitle: "Places and journeys",
     description: "Trip notes, routes, and impressions from places visited.",
     color: "brown",

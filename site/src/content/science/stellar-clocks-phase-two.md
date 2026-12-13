@@ -4,6 +4,9 @@ description: "What a second round of computational research established about ec
 date: 2026-10-14
 project: eclipse-atlas
 lang: en
+socialCover:
+  src: /science/eclipse-atlas/phase-two/shape-detectability.png
+  fit: contain
 tags: [astrophysics, eclipse-timing, scientific-computing, python, uncertainty]
 featured: true
 draft: false

@@ -7,6 +7,9 @@ topic: "Chapter 1: The Natural Environment and Archaeological Evidence of Prehis
 lang: en
 socialTitle: "Fossils and Ancient DNA"
 socialDescription: "A fragment can change a relationship inference. It cannot tell the complete population history of a region."
+socialCover:
+  src: /images/personal/human-origins/inheritance-en.svg
+  crop: [0.02, 0.2, 0.7, 0.68]
 tags: [chinese-history, prehistory, human-evolution, ancient-dna, archaeology]
 featured: true
 draft: false

@@ -7,6 +7,10 @@ topic: "Chapter 2: Early Humans in China"
 lang: en
 socialTitle: "Yuanmou and Lantian"
 socialDescription: "Teeth, a cranium, and stone tools reveal early human presence across China. Their contexts explain what the dates mean."
+socialCover:
+  src: /images/personal/early-humans/site-map-en.svg
+  crop: [0.28, 0.2, 0.44, 0.595]
+  fit: cover
 tags: [chinese-history, prehistory, early-humans, archaeology, human-evolution]
 featured: true
 draft: false

@@ -6,6 +6,8 @@ category: history-talks
 lang: en
 socialTitle: "Gold, Silver, and the Making of Money"
 socialDescription: "What put gold in royal gifts and silver in debts, markets, and tax accounts."
+socialCover:
+  src: /images/personal/gold-silver-money/mexica-serpent-labret.webp
 tags: [history, economic-history, money, ancient-history, ming-dynasty]
 draft: false
 ---

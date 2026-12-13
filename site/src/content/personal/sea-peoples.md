@@ -6,6 +6,9 @@ category: history-talks
 lang: en
 socialTitle: "Who Were the Sea Peoples?"
 socialDescription: "Seven ships off the Syrian coast, a pharaoh’s victory reliefs, and four children buried at Ashkelon."
+socialCover:
+  src: /images/personal/sea-peoples/naval-relief.webp
+  crop: [0.45, 0, 0.55, 1]
 tags: [history, ancient-egypt, archaeology, bronze-age, mediterranean]
 draft: false
 ---

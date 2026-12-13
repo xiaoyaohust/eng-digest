@@ -7,6 +7,9 @@ topic: "Chapter 2: Early Humans in China"
 lang: en
 socialTitle: "Zhoukoudian and Peking Man"
 socialDescription: "Fossils, tools, and traces of burning changed the study of Homo erectus. Their contexts explain what remains uncertain."
+socialCover:
+  src: /images/personal/zhoukoudian/cave-processes-en.svg
+  crop: [0.06, 0.16, 0.88, 0.72]
 tags: [chinese-history, prehistory, homo-erectus, zhoukoudian, archaeology]
 featured: true
 draft: false
