@@ -220,6 +220,11 @@ draft: false
 The article appears at `/personal/<category>/<slug>/`, in its column and on tag pages.
 All four column pages exist even before their first article. Columns are registered in
 `site/src/data/personal.ts`; add an ID there to create a new one.
+Each column also sets the cover `color` and one-character `seal` of its book there.
+
+Everything under `/personal/` uses the heritage skin in `site/src/styles/heritage.css`
+(paper, ink, indigo, and cinnabar seals) instead of the engineering look. A new page in
+this section needs `skin="heritage"` on its layout and an import of that stylesheet.
 
 ## Adding a Chinese (or English) translation of any article
 

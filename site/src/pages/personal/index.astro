@@ -1,12 +1,14 @@
 ---
-import { sectionCode } from "@/data/contentSections";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import ArticleCard from "@/components/ArticleCard.astro";
+import BookCover from "@/components/BookCover.astro";
+import Seal from "@/components/Seal.astro";
+import "@/styles/heritage.css";
 import { published } from "@/lib/content";
 import { withBase } from "@/lib/url";
 import {
   personalArticleHref, personalCategories, personalCategoryIds,
-  PERSONAL_SECTION_DESCRIPTION, PERSONAL_SECTION_NAME,
+  PERSONAL_SECTION_DESCRIPTION, PERSONAL_SECTION_NAME, PERSONAL_SECTION_SEAL,
 } from "@/data/personal";
 
 const articles = await published("personal");
@@ -18,29 +20,26 @@ const categories = personalCategoryIds.map((id) => ({
 const latest = articles.slice(0, 6);
 ---
 
-<BaseLayout title={PERSONAL_SECTION_NAME} description={PERSONAL_SECTION_DESCRIPTION}>
+<BaseLayout title={PERSONAL_SECTION_NAME} description={PERSONAL_SECTION_DESCRIPTION} skin="heritage">
   <section class="personal-hero">
-    <div class="wrap">
-      <p class="eyebrow">MODULE {sectionCode("personal")} / HISTORY, LANGUAGE &amp; TRAVEL</p>
-      <h1>Personal<br /><em>Interest</em></h1>
+    <div class="wrap hero-inner">
+      <div>
+      <h1>Personal Interest</h1>
       <p class="intro">Reading notes and essays from outside engineering work: Chinese history, history talks, learning Spanish, and travel.</p>
+      </div>
+      <Seal text={PERSONAL_SECTION_SEAL} class="hero-seal" />
     </div>
   </section>
 
   <section class="wrap personal-library" aria-labelledby="personal-columns">
-    <p class="eyebrow">COLUMNS</p>
     <h2 id="personal-columns">Pick a column</h2>
     <div class="column-grid">
       {categories.map((category) => (
         <a class="column-card" href={withBase(`/personal/${category.id}/`)}>
-          <span class="eyebrow">{category.label}</span>
-          <h3>{category.name}</h3>
+          <BookCover color={category.color} seal={category.seal}><h3>{category.name}</h3></BookCover>
           <p class="column-subtitle">{category.subtitle}</p>
-          <p>{category.description}</p>
-          <footer>
-            <span>{category.count === 0 ? "Coming soon" : `${category.count} ${category.count === 1 ? "article" : "articles"}`}</span>
-            <strong>Open column ↗</strong>
-          </footer>
+          <p class="column-description">{category.description}</p>
+          <p class="column-count">{category.count === 0 ? "Coming soon" : `${category.count} ${category.count === 1 ? "article" : "articles"}`}</p>
         </a>
       ))}
     </div>
@@ -60,19 +59,32 @@ const latest = articles.slice(0, 6);
 </BaseLayout>
 
 <style>
-  .personal-hero { padding-block: 64px 54px; border-bottom: 1px solid var(--color-border); background: var(--color-bg-raised); }
-  h1 { margin: 18px 0 22px; font-size: clamp(3rem, 6vw, 5.2rem); line-height: 1.04; }
-  h1 em { color: var(--color-signal); font-style: normal; }
-  .intro { max-width: 620px; color: var(--color-text-muted); }
+  .personal-hero {
+    padding-block: 58px 52px;
+    border-bottom: 4px double var(--color-border-strong);
+    background: repeating-linear-gradient(90deg, var(--color-rule) 0 1px, transparent 1px 46px), var(--color-bg-raised);
+  }
+  .hero-inner { display: flex; align-items: center; justify-content: space-between; gap: 32px; }
+  h1 { margin: 0 0 16px; font-size: clamp(2.5rem, 6vw, 4.4rem); font-weight: 600; letter-spacing: -.02em; line-height: 1.1; }
+  .intro { max-width: 620px; margin: 0; color: var(--color-text-muted); font-size: 1.14rem; }
   .personal-library { padding-block: 45px 70px; }
-  .column-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 20px; }
-  .column-card { display: flex; flex-direction: column; padding: 26px; border: 1px solid var(--color-border); border-top: 3px solid var(--color-signal); border-radius: 8px; background: var(--color-bg-raised); color: var(--color-text); }
-  .column-card:hover { border-color: var(--color-signal); text-decoration: none; }
-  .column-card h3 { margin: 18px 0 4px; font-size: 1.45rem; }
-  .column-subtitle { margin: 0 0 12px; color: var(--color-accent); font-size: .92rem; }
-  .column-card p:not(.column-subtitle) { flex: 1; color: var(--color-text-muted); }
-  .column-card footer { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; padding-top: 16px; border-top: 1px solid var(--color-border); font: .72rem var(--font-mono); }
-  .column-card footer strong { color: var(--color-accent); }
-  .latest-heading { margin-top: 52px; }
-  @media (max-width: 640px) { .personal-hero { padding-block: 40px; } }
+  h2 { margin: 0 0 24px; font-size: 1.65rem; line-height: 1.3; }
+  .column-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 40px 34px; }
+  .column-card { display: block; color: var(--color-text); }
+  .column-card:hover { text-decoration: none; }
+  .column-card :global(.book) { margin-bottom: 18px; transition: transform 200ms ease; }
+  .column-card:hover :global(.book) { transform: translateY(-4px); }
+  .column-card h3 { margin: 0; font-size: clamp(.92rem, 9.2cqi, 1.5rem); font-weight: 600; line-height: 1.28; }
+  .column-subtitle { margin: 0 0 6px; font-size: 1.08rem; font-weight: 600; line-height: 1.4; }
+  .column-card:hover .column-subtitle { color: var(--color-accent); }
+  .column-description { margin: 0 0 8px; color: var(--color-text-muted); font-size: .98rem; line-height: 1.55; }
+  .column-count { margin: 0; color: var(--color-signal); font-size: .9rem; }
+  .latest-heading { margin-top: 68px; }
+  @media (max-width: 900px) { .column-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 640px) {
+    .personal-hero { padding-block: 36px; }
+    .hero-inner { align-items: flex-start; gap: 18px; }
+    .hero-inner :global(.hero-seal) { --seal-size: 46px; }
+    .column-grid { gap: 32px 18px; }
+  }
 </style>

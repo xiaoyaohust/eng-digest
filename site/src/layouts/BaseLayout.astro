@@ -23,6 +23,8 @@ interface Props {
   hasMath?: boolean;
   initialLangView?: "alt";
   languageAlternates?: { lang: string; href: string }[];
+  /** Visual identity. A page that sets "heritage" must also import styles/heritage.css. */
+  skin?: "heritage";
 }
 
 const {
@@ -42,6 +44,7 @@ const {
   hasMath = false,
   initialLangView,
   languageAlternates = [],
+  skin,
 } = Astro.props;
 
 const pageTitle = title === "Eng Knowledge" ? title : `${title} · Eng Knowledge`;
@@ -66,7 +69,7 @@ const schemaJson = JSON.stringify(schemas).replace(/</g, "\\u003c");
 ---
 
 <!doctype html>
-<html lang={lang} data-lang-view={initialLangView}>
+<html lang={lang} data-lang-view={initialLangView} data-skin={skin}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -124,7 +127,7 @@ const schemaJson = JSON.stringify(schemas).replace(/</g, "\\u003c");
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
-    <Navbar />
+    <Navbar skin={skin} />
     <!--
       data-pagefind-body switches Pagefind to opt-in indexing: only content
       inside an element carrying this attribute is indexed anywhere on the
@@ -134,7 +137,7 @@ const schemaJson = JSON.stringify(schemas).replace(/</g, "\\u003c");
     <main id="main-content" data-pagefind-body>
       <slot />
     </main>
-    <Footer />
+    <Footer skin={skin} />
     <!-- Cloudflare Web Analytics: one beacon here tracks every Astro route by path. -->
     <script
       is:inline

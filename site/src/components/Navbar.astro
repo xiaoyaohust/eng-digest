@@ -4,6 +4,13 @@ import ThemeToggle from "./ThemeToggle.astro";
 import { contentSections } from "@/data/contentSections";
 import { articleLanguagePath } from "@/lib/articleLanguages";
 
+interface Props {
+  skin?: "heritage";
+}
+
+const { skin } = Astro.props;
+const heritage = skin === "heritage";
+
 const navItems = [
   ...contentSections.map((section) => ({ label: section.navLabel, href: section.href })),
   { label: "Lab", href: "/architecture-lab/" },
@@ -24,8 +31,8 @@ function isActive(href: string): boolean {
     <a class="brand" href={withBase("/")} aria-label="Eng Knowledge home">
       <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
       <span class="brand-copy">
-        <strong>ENG//KNOWLEDGE</strong>
-        <small>ENGINEERING WORKBENCH</small>
+        <strong>{heritage ? "Eng Knowledge" : "ENG//KNOWLEDGE"}</strong>
+        <small>{heritage ? "Personal Interest" : "ENGINEERING WORKBENCH"}</small>
       </span>
     </a>
 

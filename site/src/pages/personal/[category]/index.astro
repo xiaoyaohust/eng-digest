@@ -1,6 +1,8 @@
 ---
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import ArticleCard from "@/components/ArticleCard.astro";
+import BookCover from "@/components/BookCover.astro";
+import "@/styles/heritage.css";
 import { published } from "@/lib/content";
 import { groupByLatestArticle } from "@/lib/contentOrdering";
 import { withBase } from "@/lib/url";
@@ -20,13 +22,17 @@ const hasTopics = entries.some((entry) => entry.data.topic);
 const topics = groupByLatestArticle(entries, (entry) => entry.data.topic ?? "Other articles");
 ---
 
-<BaseLayout title={`${category.name} · ${PERSONAL_SECTION_NAME}`} description={category.description}>
+<BaseLayout title={`${category.name} · ${PERSONAL_SECTION_NAME}`} description={category.description} skin="heritage">
   <section class="wrap column-page">
-    <a href={withBase("/personal/")}>← {PERSONAL_SECTION_NAME}</a>
-    <p class="eyebrow">{category.label}</p>
-    <h1>{category.name}</h1>
-    <p class="subtitle">{category.subtitle}</p>
-    <p class="intro">{category.description}</p>
+    <header class="column-header">
+      <div>
+        <a href={withBase("/personal/")}>← {PERSONAL_SECTION_NAME}</a>
+        <h1>{category.name}</h1>
+        <p class="subtitle">{category.subtitle}</p>
+        <p class="intro">{category.description}</p>
+      </div>
+      <div class="column-cover" aria-hidden="true"><BookCover color={category.color} seal={category.seal} /></div>
+    </header>
     {hasTopics && <nav class="personal-topic-nav" aria-label="Article chapters">
       {topics.map(([topic, articles]) => <a href={`#${personalTopicId(topic)}`}>{topic} <small>{articles.length}</small></a>)}
     </nav>}
@@ -54,16 +60,25 @@ const topics = groupByLatestArticle(entries, (entry) => entry.data.topic ?? "Oth
 </BaseLayout>
 
 <style>
-  .column-page { padding-block: 50px 70px; }
-  .eyebrow { margin-top: 36px; }
-  h1 { font-size: clamp(2.4rem, 6vw, 4rem); margin-bottom: 8px; }
-  .subtitle { margin-top: 0; color: var(--color-accent); }
-  .intro { max-width: 720px; color: var(--color-text-muted); }
-  h2 { margin-top: 44px; }
-  .personal-topic-nav { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
-  .personal-topic-nav a { max-width: 100%; padding: 9px 12px; border: 1px solid var(--color-border-strong); border-radius: 6px; font-size: .85rem; overflow-wrap: anywhere; }
-  .personal-topic-nav small { margin-left: 8px; color: var(--color-text-muted); }
-  .personal-topic { margin-top: 42px; scroll-margin-top: 100px; }
-  .personal-topic h2 { margin: 0 0 20px; padding-bottom: 14px; border-bottom: 1px solid var(--color-border); font-size: clamp(1.2rem, 3vw, 1.6rem); line-height: 1.55; }
-  .empty-state { padding: 22px; border: 1px dashed var(--color-border-strong); border-radius: 8px; color: var(--color-text-muted); font: .78rem var(--font-mono); }
+  .column-page { padding-block: 44px 70px; }
+  .column-header { display: flex; align-items: center; justify-content: space-between; gap: 40px; padding-bottom: 34px; border-bottom: 4px double var(--color-border-strong); }
+  .column-cover { flex: none; width: 150px; }
+  .column-cover :global(.book .book-seal) { --seal-size: 34cqi; margin: auto; }
+  h1 { margin: 26px 0 8px; font-size: clamp(2.2rem, 5vw, 3.6rem); font-weight: 600; letter-spacing: -.015em; line-height: 1.15; }
+  .subtitle { margin: 0 0 12px; color: var(--color-signal); font-size: 1.14rem; }
+  .intro { max-width: 640px; margin: 0; color: var(--color-text-muted); font-size: 1.08rem; }
+  h2 { margin: 40px 0 24px; font-size: 1.5rem; }
+  /* The page heading already names the column. */
+  .column-page :global(.article-card-top) { display: none; }
+  .personal-topic-nav { display: flex; flex-wrap: wrap; gap: 8px 28px; margin-top: 24px; }
+  .personal-topic-nav a { max-width: 100%; overflow-wrap: anywhere; }
+  .personal-topic-nav small { margin-left: 6px; color: var(--color-text-muted); }
+  .personal-topic { margin-top: 46px; scroll-margin-top: 100px; }
+  .personal-topic h2 { margin: 0 0 24px; font-size: clamp(1.3rem, 3vw, 1.65rem); line-height: 1.45; }
+  .empty-state { margin: 0; color: var(--color-text-muted); font-size: 1.05rem; }
+  @media (max-width: 640px) {
+    .column-page { padding-top: 28px; }
+    .column-header { align-items: flex-start; gap: 18px; }
+    .column-cover { width: 76px; }
+  }
 </style>

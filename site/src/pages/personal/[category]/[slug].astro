@@ -1,5 +1,6 @@
 ---
 import { render } from "astro:content";
+import "@/styles/heritage.css";
 import ArticleLayout from "@/layouts/ArticleLayout.astro";
 import { loadTranslation } from "@/lib/translations";
 import { published, allCandidates, findRelated } from "@/lib/content";
@@ -48,6 +49,7 @@ const socialImage = entry.data.socialImage ?? {
   ]}
   hasMath={remarkPluginFrontmatter.hasMath === true}
   translation={translation}
+  skin="heritage" seal={category.seal}
 >
   <Content />
 </ArticleLayout>

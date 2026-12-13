@@ -6,6 +6,7 @@ import TableOfContents from "@/components/TableOfContents.astro";
 import PracticeMode from "@/components/PracticeMode.astro";
 import ArticleActions from "@/components/ArticleActions.astro";
 import LanguageToggle from "@/components/LanguageToggle.astro";
+import Seal from "@/components/Seal.astro";
 import type { ArticleTranslation } from "@/lib/translations";
 import { withBase } from "@/lib/url";
 import { canonicalPageURL } from "@/lib/canonical";
@@ -54,6 +55,9 @@ interface Props {
   hasMath?: boolean;
   /** Second-language version; when present the article gets an EN / CN switch. */
   translation?: ArticleTranslation;
+  /** Visual identity passed to BaseLayout, with its seal for the header. */
+  skin?: "heritage";
+  seal?: string;
 }
 
 const {
@@ -78,6 +82,8 @@ const {
   relatedPath,
   hasMath = false,
   translation,
+  skin,
+  seal,
 } = Astro.props;
 const TranslatedContent = translation?.Content;
 const altLang = translation?.lang;
@@ -153,6 +159,7 @@ const structuredData = [
   tags={tags}
   structuredData={structuredData}
   hasMath={hasMath || translation?.hasMath === true}
+  skin={skin}
 >
   <article class="article-page">
     {translation && (
@@ -183,14 +190,15 @@ const structuredData = [
     {translation && <div hidden data-article-langs data-primary-lang={lang} data-alt-lang={translation.lang} data-primary-title={title} data-alt-title={translation.title} data-language-options={JSON.stringify(languages)}></div>}
     <header class="article-hero">
       <div class="wrap article-header">
-        <a class="back-link" href={withBase("/")}>&larr; KNOWLEDGE BASE</a>
+        <a class="back-link" href={withBase("/")}>&larr; {skin === "heritage" ? "Home" : "KNOWLEDGE BASE"}</a>
+        {seal && <Seal text={seal} class="article-seal" />}
         {breadcrumbParents && <nav class="article-breadcrumbs" aria-label="Breadcrumb">
           {breadcrumbParents.map((parent, index) => <span class="breadcrumb-item">
             {index > 0 && <span aria-hidden="true">/</span>}
             <a href={withBase(parent.href)}>{parent.title}</a>
           </span>)}
         </nav>}
-        {kicker && <p class="eyebrow">MODULE / {kicker}</p>}
+        {kicker && skin !== "heritage" && <p class="eyebrow">MODULE / {kicker}</p>}
         {translation ? (
           versions.map(version => <div data-lang-pane={version.pane} lang={version.lang}>
             <h1>{version.title}</h1>

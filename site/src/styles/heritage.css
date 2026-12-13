@@ -1,0 +1,211 @@
+/*
+ * Heritage skin: the look of /personal/ and everything below it.
+ *
+ * The rest of the site is an engineering workbench. These pages are about
+ * history, language, and travel, so they borrow from thread-bound Chinese
+ * books instead: paper and ink, indigo, ruled columns, and a cinnabar seal.
+ * Dark mode follows stone rubbings, pale marks on black ink.
+ *
+ * Opt in with <BaseLayout skin="heritage"> and import this file in the page.
+ * Every rule hangs off :root[data-skin="heritage"], so it can never reach an
+ * engineering page. Component rules repeat the attribute ([data-skin] twice):
+ * Astro scopes every part of a selector, and without the extra weight the
+ * winner would depend on the order in which each page bundles its CSS.
+ */
+:root[data-skin="heritage"] {
+  --color-bg: #f2ede1;
+  --color-bg-raised: #f8f4ea;
+  --color-bg-inset: #e8e1d1;
+  --color-surface-strong: #2a2620;
+  --color-border: #d5cbb6;
+  --color-border-strong: #b3a68d;
+  --color-text: #25211b;
+  --color-text-muted: #665d4f;
+  --color-accent: #2c4a6e;
+  --color-accent-bright: #8fa9c4;
+  --color-accent-contrast: #f8f4ea;
+  --color-signal: #a5382b;
+  --color-code-bg: #e8e1d1;
+  --color-tag-bg: transparent;
+  --color-tag-text: #665d4f;
+  --color-rule: rgba(120, 88, 52, 0.13);
+  --color-seal-text: #f8f0e0;
+  --shadow-card: none;
+  --shadow-card-hover: none;
+  --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia,
+    "Songti SC", "Noto Serif SC", "Source Han Serif SC", "Noto Serif CJK SC", STSong, "Microsoft YaHei", serif;
+  --font-sans: var(--font-serif);
+  --font-display: var(--font-serif);
+  /* Components use the mono token for labels and dates. Real code below keeps
+     a monospace face. */
+  --font-mono: var(--font-serif);
+  --font-code: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --font-seal: "Kaiti SC", STKaiti, KaiTi, "Noto Serif SC", "Noto Serif CJK SC", "Songti SC", serif;
+  --content-width: 720px;
+}
+
+:root[data-skin="heritage"][data-theme="dark"] {
+  --color-bg: #161412;
+  --color-bg-raised: #1e1b18;
+  --color-bg-inset: #282420;
+  --color-surface-strong: #0e0d0b;
+  --color-border: #3a342d;
+  --color-border-strong: #5e5548;
+  --color-text: #e8dfcd;
+  --color-text-muted: #aba08e;
+  --color-accent: #a3bfda;
+  --color-accent-bright: #a3bfda;
+  --color-accent-contrast: #161412;
+  --color-signal: #dc7a66;
+  --color-code-bg: #282420;
+  --color-tag-bg: transparent;
+  --color-tag-text: #aba08e;
+  --shadow-card: none;
+  --shadow-card-hover: none;
+  --color-rule: rgba(232, 223, 205, 0.06);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-skin="heritage"]:not([data-theme="light"]) {
+    --color-bg: #161412;
+    --color-bg-raised: #1e1b18;
+    --color-bg-inset: #282420;
+    --color-surface-strong: #0e0d0b;
+    --color-border: #3a342d;
+    --color-border-strong: #5e5548;
+    --color-text: #e8dfcd;
+    --color-text-muted: #aba08e;
+    --color-accent: #a3bfda;
+    --color-accent-bright: #a3bfda;
+    --color-accent-contrast: #161412;
+    --color-signal: #dc7a66;
+    --color-code-bg: #282420;
+    --color-tag-bg: transparent;
+    --color-tag-text: #aba08e;
+    --shadow-card: none;
+    --shadow-card-hover: none;
+    --color-rule: rgba(232, 223, 205, 0.06);
+  }
+}
+
+:root[data-skin="heritage"][data-skin] {
+  & body { background-image: none; }
+
+  /* ---- Site chrome ---- */
+  & .navbar::before { height: 3px; background: #3b5c82; }
+  & .brand-mark { border-radius: 50%; transform: none; }
+  & .brand-mark i { box-shadow: none; background: var(--color-accent); }
+  & .brand-mark i:nth-child(3) { background: var(--color-signal); }
+  & .brand-copy strong { font-size: 1.02rem; letter-spacing: 0; }
+  & .brand-copy small { font-size: 0.76rem; letter-spacing: 0; }
+  & .nav-links a { border-radius: 2px; font-size: 0.88rem; letter-spacing: 0; }
+  & .nav-links a[aria-current="page"] { background: none; box-shadow: inset 0 -2px var(--color-signal); }
+  & .theme-toggle { border-radius: 2px; font-size: 0.78rem; letter-spacing: 0; }
+  & .footer-signal { border-radius: 1px; background: var(--color-signal); box-shadow: none; }
+  & .footer-brand strong { font-size: 0.95rem; }
+  & .footer-links a { font-size: 0.85rem; }
+
+  /* ---- Shared pieces ---- */
+  & .eyebrow {
+    color: var(--color-text-muted);
+    font-size: 0.86rem;
+    font-weight: 400;
+    letter-spacing: 0;
+    text-transform: none;
+  }
+  & .tag { padding: 3px 7px; border-color: var(--color-border); border-radius: 2px; font-size: 0.78rem; font-weight: 400; letter-spacing: 0; }
+  & a.tag:hover { border-color: var(--color-accent); color: var(--color-accent); text-decoration: none; }
+
+  /* Article listings read as a book's contents page, not a dashboard. */
+  & .card-grid { gap: 36px 34px; }
+  & .article-card {
+    padding: 18px 0 0;
+    border: 0;
+    border-top: 4px double var(--color-border-strong);
+    border-radius: 0;
+    background: none;
+  }
+  & .article-card::before,
+  & .article-card::after,
+  & .card-arrow { display: none; }
+  & .article-card:hover { border-top-color: var(--color-accent); transform: none; }
+  & .article-card h3 { margin-top: 0; font-size: 1.32rem; letter-spacing: 0; line-height: 1.35; text-wrap: pretty; }
+  & .article-card:hover h3 { color: var(--color-accent); }
+  & .article-card p { font-size: 0.98rem; }
+  & .article-card-footer { padding-top: 10px; border-top-style: dotted; font-size: 0.82rem; }
+
+  & .article-card-footer time { white-space: nowrap; }
+  & .article-card-footer .tag-list { justify-content: flex-end; }
+
+  /* ---- Article page ---- */
+  & .article-hero {
+    border-bottom: 4px double var(--color-border-strong);
+    /* The ruled columns of a manuscript page. */
+    background:
+      repeating-linear-gradient(90deg, var(--color-rule) 0 1px, transparent 1px 46px),
+      var(--color-bg-raised);
+  }
+  & .article-hero::after { display: none; }
+  & .article-header { position: relative; padding-right: 130px; }
+  & .article-seal { position: absolute; top: 46px; right: 0; }
+  & .back-link { margin-bottom: 22px; font-size: 0.88rem; letter-spacing: 0; }
+  & .article-breadcrumbs { font-size: 0.9rem; }
+  & .article-header h1 { margin-top: 0; font-size: clamp(2rem, 4.4vw, 3.35rem); letter-spacing: -0.01em; line-height: 1.2; text-wrap: balance; }
+  & .article-header [lang="zh-CN"] h1 { letter-spacing: 0.02em; line-height: 1.32; }
+  & .article-description { font-size: 1.14rem; line-height: 1.7; }
+  & .meta-line { font-size: 0.9rem; letter-spacing: 0; }
+  & .lang-toggle-label { font-size: 1rem; font-variant-caps: all-small-caps; letter-spacing: 0.02em; }
+  & .lang-toggle button { border-radius: 2px; font-size: 0.82rem; letter-spacing: 0.02em; }
+  & .toc li a { font-size: 0.9rem; }
+
+  & .prose { font-size: 1.1rem; line-height: 1.78; }
+  & .prose [lang="zh-CN"] { line-height: 1.95; }
+  & .prose h2,
+  & .prose h3,
+  & .prose h4 { letter-spacing: 0; line-height: 1.35; }
+  & .prose :is(h2, h3, h4) > a { color: inherit; }
+  & .prose h2 { padding-left: 26px; }
+  /* The fishtail mark printed at the fold of every old book leaf. */
+  & .prose h2::before {
+    top: 0.3em;
+    bottom: auto;
+    width: 12px;
+    height: 0.82em;
+    background: var(--color-signal);
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 62%, 0 100%);
+  }
+  & .prose a.heading-anchor:hover::after { content: " §"; }
+  & .prose blockquote { border: 0; border-left: 4px double var(--color-border-strong); background: none; }
+  & .prose table,
+  & .prose details,
+  & .prose .mermaid-diagram,
+  & .prose pre { border-radius: 2px; box-shadow: none; }
+  & .prose th { font-size: 0.92rem; letter-spacing: 0; text-transform: none; }
+  & .prose figure img { border-radius: 2px; }
+  & .prose figcaption { font-size: 0.84em; line-height: 1.65; }
+  & .prose code,
+  & .copy-button { font-family: var(--font-code); }
+
+  & .article-actions { border-width: 1px 0; border-radius: 0; background: none; padding-inline: 0; }
+  & [data-share-eyebrow] { display: none; }
+  & .article-actions h2 { margin-top: 0; letter-spacing: 0; }
+  & .action-buttons a,
+  & .action-buttons button { border-radius: 2px; font-size: 0.86rem; font-weight: 400; }
+  & .copy-status { font-size: 0.86rem; }
+  & .prev-next-link { border-radius: 2px; font-weight: 600; }
+}
+
+@media (max-width: 760px) {
+  :root[data-skin="heritage"][data-skin] {
+    & .article-header { padding-right: 0; }
+    & .article-seal { top: 28px; --seal-size: 46px; }
+    & .back-link { margin-bottom: 18px; }
+    & .article-breadcrumbs { padding-right: 60px; }
+  }
+}
+
+@media (max-width: 420px) {
+  :root[data-skin="heritage"][data-skin] {
+    & .article-card-footer .tag-list { justify-content: flex-start; }
+  }
+}

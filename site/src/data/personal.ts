@@ -7,35 +7,46 @@ export const PERSONAL_SECTION_DESCRIPTION =
 export const personalCategoryIds = ["china-history", "history-talks", "spanish", "travel"] as const;
 export type PersonalCategoryId = (typeof personalCategoryIds)[number];
 
+/** The imperial Siku Quanshu bound its four divisions in four cover colors. */
+export type BookColor = "red" | "blue" | "green" | "brown";
+/** 閒情, "leisurely pursuits", after Li Yu's 閒情偶寄. */
+export const PERSONAL_SECTION_SEAL = "閒情";
+
 export const personalCategories: Record<PersonalCategoryId, {
   name: string;
   subtitle: string;
   description: string;
-  label: string;
+  /** Cover color and seal character of the column's book. */
+  color: BookColor;
+  seal: string;
 }> = {
   "china-history": {
     name: "A General History of China",
     subtitle: "Evidence, people, and historical change",
     description: "Chinese history through focused essays on archaeological evidence, people, institutions, and social change.",
-    label: "HISTORY / CHINA",
+    color: "red",
+    seal: "史",
   },
   "history-talks": {
     name: "History Talks",
     subtitle: "Essays on the past",
     description: "Essays on people, events, and turning points from world history.",
-    label: "HISTORY / ESSAYS",
+    color: "blue",
+    seal: "談",
   },
   spanish: {
     name: "Spanish Learning",
     subtitle: "Aprendiendo español",
     description: "Grammar, vocabulary, and practice notes from learning Spanish.",
-    label: "LANGUAGE / SPANISH",
+    color: "green",
+    seal: "語",
   },
   travel: {
     name: "Travel Blog",
     subtitle: "Places and journeys",
     description: "Trip notes, routes, and impressions from places visited.",
-    label: "TRAVEL / JOURNAL",
+    color: "brown",
+    seal: "遊",
   },
 };
 
