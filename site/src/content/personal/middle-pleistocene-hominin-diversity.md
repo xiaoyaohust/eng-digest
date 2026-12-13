@@ -9,7 +9,7 @@ socialTitle: "Middle Pleistocene Hominins in China"
 socialDescription: "From the Dali cranium to the Xujiayao proteome, trace the evidence for Homo erectus and Denisovans, and see why fossils such as Hualongdong remain disputed."
 socialCover:
   src: /images/personal/middle-pleistocene-hominins/ages-en.svg
-  crop: [0.02, 0.2, 0.79, 0.655]
+  crop: [0.02, 0.2, 0.78, 0.655]
 tags: [chinese-history, prehistory, paleoanthropology, denisovans, homo-erectus, archaeology]
 featured: true
 draft: false
