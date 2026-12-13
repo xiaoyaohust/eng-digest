@@ -119,14 +119,9 @@ for (const collection of collections) {
     await queue(translatedData, translatedDestination, translatedLang === "zh-CN", translatedSource);
   }
 }
-if (chineseCards.length) {
-  // Register the bundled font with the same font engine used by SVG rendering.
-  // This runs after English artwork, preserving the existing English cards.
-  process.env.FONTCONFIG_FILE ??= path.join(root, "scripts/fonts/fonts.conf");
-  await sharp({ text: { text: "中文", font: "Noto Sans SC 12", fontfile: path.join(root, "scripts/fonts/NotoSansSC-Regular.ttf"), rgba: true } }).png().toBuffer();
-  for (const [data, collection, destination] of chineseCards) await writeCard(data, collection, destination, true);
-}
 if (figureCards.length) {
+  // Runs before FONTCONFIG_FILE is narrowed to the bundled font below: Chromium
+  // would inherit it and lose the system fonts that figures rely on.
   // Choose each article's diagram by legibility, from the original so that both
   // languages show the same one, then draw the localized version.
   const { render, renderDiagrams, close } = await createFigureCards(root);
@@ -142,5 +137,12 @@ if (figureCards.length) {
   } finally {
     await close();
   }
+}
+if (chineseCards.length) {
+  // Register the bundled font with the same font engine used by SVG rendering.
+  // This runs after English artwork, preserving the existing English cards.
+  process.env.FONTCONFIG_FILE ??= path.join(root, "scripts/fonts/fonts.conf");
+  await sharp({ text: { text: "中文", font: "Noto Sans SC 12", fontfile: path.join(root, "scripts/fonts/NotoSansSC-Regular.ttf"), rgba: true } }).png().toBuffer();
+  for (const [data, collection, destination] of chineseCards) await writeCard(data, collection, destination, true);
 }
 console.log(`Generated ${count} social preview cards.`);
