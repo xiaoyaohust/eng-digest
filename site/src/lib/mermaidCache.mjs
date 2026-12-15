@@ -2,14 +2,59 @@
 // the render prefix into SVG ids and scoped styles, so a cached SVG is stored
 // under a source prefix and rewritten to a page-local prefix at insertion.
 import { createHash } from "node:crypto";
+import { readFileSync } from "node:fs";
 import { mkdir, readFile, rename, writeFile } from "node:fs/promises";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 
-export const mermaidCacheVersion = "1";
+export const mermaidCacheVersion = "2";
+// Arial and Liberation Sans share metrics, so labels measured in CI's Linux
+// Chromium (which ships Liberation) fit the boxes drawn around them when the
+// diagram is viewed on macOS or Windows (which ship Arial).
+export const defaultMermaidFontFamily = 'arial, "Liberation Sans", sans-serif';
+export const defaultMermaidCacheDir = fileURLToPath(new URL("../../.cache/mermaid/", import.meta.url));
 
-export function diagramCacheKey({ source, themeName, mermaidTheme, fontFamily, mermaidVersion }) {
+let cachedRuntimeVersions;
+export function mermaidRuntimeVersions() {
+  if (!cachedRuntimeVersions) {
+    const readVersion = (pkg) =>
+      JSON.parse(readFileSync(new URL(`../../node_modules/${pkg}/package.json`, import.meta.url), "utf8")).version;
+    cachedRuntimeVersions = {
+      mermaidVersion: readVersion("mermaid"),
+      playwrightVersion: readVersion("playwright"),
+      platform: process.platform,
+    };
+  }
+  return cachedRuntimeVersions;
+}
+
+function viewBoxHeight(svg) {
+  const match = svg.match(/\bviewBox="([^"]+)"/i);
+  if (!match) return undefined;
+  const height = Number(match[1].trim().split(/\s+/)[3]);
+  return Number.isFinite(height) && height > 0 ? height : undefined;
+}
+
+export function diagramCacheKey({
+  source,
+  themeName,
+  mermaidTheme,
+  fontFamily,
+  mermaidVersion,
+  playwrightVersion = "",
+  platform = "",
+}) {
   return createHash("sha256")
-    .update(JSON.stringify([mermaidCacheVersion, mermaidVersion, fontFamily, themeName, mermaidTheme, source]))
+    .update(JSON.stringify([
+      mermaidCacheVersion,
+      mermaidVersion,
+      playwrightVersion,
+      platform,
+      fontFamily,
+      themeName,
+      mermaidTheme,
+      source,
+    ]))
     .digest("hex");
 }
 
@@ -19,6 +64,10 @@ export function stablePrefix(cacheKey) {
 
 export function pagePrefix(pageKey, index, themeName) {
   return `mmdp${pageKey}i${index}${themeName}`;
+}
+
+export function pageKeyForFile(fileIdentity, sources) {
+  return createHash("sha1").update([fileIdentity ?? "", ...sources].join("\0")).digest("hex").slice(0, 8);
 }
 
 export function rewritePrefix(svg, from, to) {
@@ -65,9 +114,26 @@ export function createDiagramCache({ readCache, writeCache }) {
   }
 
   return {
-    async render({ sources, themeName, mermaidTheme, fontFamily, mermaidVersion, renderBatch }) {
+    async render({
+      sources,
+      themeName,
+      mermaidTheme,
+      fontFamily,
+      mermaidVersion,
+      playwrightVersion = "",
+      platform = "",
+      renderBatch,
+    }) {
       const slots = sources.map((source) => {
-        const key = diagramCacheKey({ source, themeName, mermaidTheme, fontFamily, mermaidVersion });
+        const key = diagramCacheKey({
+          source,
+          themeName,
+          mermaidTheme,
+          fontFamily,
+          mermaidVersion,
+          playwrightVersion,
+          platform,
+        });
         return { source, key, claim: claim(key) };
       });
       const owned = slots.filter((slot) => slot.claim.kind === "own");
@@ -76,7 +142,11 @@ export function createDiagramCache({ readCache, writeCache }) {
         await Promise.all(owned.map(async (slot) => {
           const hit = await readCache(slot.key);
           if (hit?.svg && Number.isFinite(hit.width) && hit.svg.includes(stablePrefix(slot.key))) {
-            settle(slot.key, { svg: hit.svg, width: hit.width });
+            settle(slot.key, {
+              svg: hit.svg,
+              width: hit.width,
+              ...(Number.isFinite(hit.height) ? { height: hit.height } : {}),
+            });
           } else missing.push(slot);
         }));
         if (missing.length > 0) {
@@ -90,9 +160,12 @@ export function createDiagramCache({ readCache, writeCache }) {
               error.themeName = themeName;
               throw error;
             }
+            const rewrittenSvg = rewritePrefix(result.value.svg, `${prefix}-${index}`, stablePrefix(slot.key));
+            const height = Number.isFinite(result.value.height) ? result.value.height : viewBoxHeight(rewrittenSvg);
             const value = {
-              svg: rewritePrefix(result.value.svg, `${prefix}-${index}`, stablePrefix(slot.key)),
+              svg: rewrittenSvg,
               width: result.value.width,
+              ...(Number.isFinite(height) ? { height } : {}),
             };
             await writeCache(slot.key, value);
             settle(slot.key, value);
@@ -115,7 +188,8 @@ export async function readDiagramCache(cacheDir, key) {
     const parsed = JSON.parse(await readFile(path.join(cacheDir, `${key}.json`), "utf8"));
     if (typeof parsed.svg !== "string" || !Number.isFinite(parsed.width)) return undefined;
     if (!parsed.svg.includes(stablePrefix(key))) return undefined;
-    return { svg: parsed.svg, width: parsed.width };
+    const height = Number.isFinite(parsed.height) ? parsed.height : viewBoxHeight(parsed.svg);
+    return { svg: parsed.svg, width: parsed.width, ...(Number.isFinite(height) ? { height } : {}) };
   } catch (error) {
     if (error.code === "ENOENT" || error instanceof SyntaxError) return undefined;
     throw error;

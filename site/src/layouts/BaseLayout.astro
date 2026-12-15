@@ -25,6 +25,8 @@ interface Props {
   languageAlternates?: { lang: string; href: string }[];
   /** Visual identity. A page that sets "heritage" must also import styles/heritage.css. */
   skin?: "heritage";
+  /** Opt this page's <main> content into Pagefind indexing (keeps tag/archive/search listings out). */
+  searchable?: boolean;
 }
 
 const {
@@ -45,6 +47,7 @@ const {
   initialLangView,
   languageAlternates = [],
   skin,
+  searchable = false,
 } = Astro.props;
 
 const pageTitle = title === "Eng Knowledge" ? title : `${title} · Eng Knowledge`;
@@ -130,11 +133,10 @@ const schemaJson = JSON.stringify(schemas).replace(/</g, "\\u003c");
     <Navbar skin={skin} />
     <!--
       data-pagefind-body switches Pagefind to opt-in indexing: only content
-      inside an element carrying this attribute is indexed anywhere on the
-      site, so the Navbar/Footer (siblings, not descendants, of <main>)
-      never show up in search results.
+      pages that pass searchable={true} are indexed, keeping Navbar/Footer,
+      tag indexes, pagination, and archive listings out of search results.
     -->
-    <main id="main-content" data-pagefind-body>
+    <main id="main-content" data-pagefind-body={searchable ? "" : undefined}>
       <slot />
     </main>
     <Footer skin={skin} />

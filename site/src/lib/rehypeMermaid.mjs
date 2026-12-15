@@ -9,8 +9,7 @@
 //
 // Shiki must skip mermaid (markdown.syntaxHighlight.excludeLangs) so the block
 // reaches this plugin as a plain <pre><code class="language-mermaid">.
-import { createHash } from "node:crypto";
-import { readFileSync } from "node:fs";
+import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { fromHtml } from "hast-util-from-html";
 import { toText } from "hast-util-to-text";
@@ -18,7 +17,11 @@ import { createMermaidRenderer } from "mermaid-isomorphic";
 import { visit } from "unist-util-visit";
 import {
   createDiagramCache,
+  defaultMermaidCacheDir,
+  defaultMermaidFontFamily,
   diagramCacheKey,
+  mermaidRuntimeVersions,
+  pageKeyForFile,
   pagePrefix,
   readDiagramCache,
   rewritePrefix,
@@ -26,10 +29,7 @@ import {
   writeDiagramCache,
 } from "./mermaidCache.mjs";
 
-// Arial and Liberation Sans share metrics, so labels measured in CI's Linux
-// Chromium (which ships Liberation) fit the boxes drawn around them when the
-// diagram is viewed on macOS or Windows (which ship Arial).
-const fontFamily = 'arial, "Liberation Sans", sans-serif';
+const fontFamily = defaultMermaidFontFamily;
 
 const themes = [
   { name: "light", mermaidTheme: "default" },
@@ -42,8 +42,9 @@ const maxDiagramWidth = 1800;
 const diagramScale = 0.75;
 
 let renderer;
-const cacheDir = fileURLToPath(new URL("../../.cache/mermaid/", import.meta.url));
-const mermaidVersion = JSON.parse(readFileSync(new URL("../../node_modules/mermaid/package.json", import.meta.url), "utf8")).version;
+const siteRoot = fileURLToPath(new URL("../../", import.meta.url));
+const cacheDir = defaultMermaidCacheDir;
+const { mermaidVersion, playwrightVersion, platform } = mermaidRuntimeVersions();
 const diagramCache = createDiagramCache({
   readCache: (key) => readDiagramCache(cacheDir, key),
   writeCache: (key, value) => writeDiagramCache(cacheDir, key, value),
@@ -99,8 +100,10 @@ export default function rehypeMermaid({ intrinsicDimensions = true } = {}) {
     const sources = blocks.map((block) => block.source);
     // SVG ids must be unique per page, and Mermaid scopes each diagram's
     // inline <style> by id, so a reused id would restyle another diagram.
-    // Cached SVGs keep a source prefix; rewrite it per occurrence below.
-    const pageKey = createHash("sha1").update(sources.join("\0")).digest("hex").slice(0, 8);
+    // Include the source file path so bilingual articles that share an
+    // untranslated diagram never collide when both panes live in one HTML doc.
+    const fileIdentity = file.path ? path.relative(siteRoot, file.path).split(path.sep).join("/") : "";
+    const pageKey = pageKeyForFile(fileIdentity, sources);
     let rendered;
     try {
       rendered = await Promise.all(themes.map(({ name, mermaidTheme }) => diagramCache.render({
@@ -109,6 +112,8 @@ export default function rehypeMermaid({ intrinsicDimensions = true } = {}) {
         mermaidTheme,
         fontFamily,
         mermaidVersion,
+        playwrightVersion,
+        platform,
         renderBatch: (batch, prefix) => renderer(batch, {
           prefix,
           mermaidConfig: { theme: mermaidTheme, fontFamily },
@@ -130,6 +135,8 @@ export default function rehypeMermaid({ intrinsicDimensions = true } = {}) {
           mermaidTheme,
           fontFamily,
           mermaidVersion,
+          playwrightVersion,
+          platform,
         });
         return toSvgNode(
           rewritePrefix(value.svg, stablePrefix(key), pagePrefix(pageKey, i, name)),

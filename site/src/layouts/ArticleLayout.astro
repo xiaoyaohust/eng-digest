@@ -160,6 +160,7 @@ const structuredData = [
   structuredData={structuredData}
   hasMath={hasMath || translation?.hasMath === true}
   skin={skin}
+  searchable={!useTranslation}
 >
   <article class="article-page">
     {translation && (
@@ -218,7 +219,7 @@ const structuredData = [
     {practice.length > 0 && practiceKey && <PracticeMode questions={practice} storageKey={practiceKey} />}
 
     <div class="wrap article-body">
-      <aside class="article-toc">
+      <aside class="article-toc" data-pagefind-ignore>
         <div class="toc-sticky">
           {translation ? (
             versions.map(version => <div data-lang-pane={version.pane} lang={version.lang}><TableOfContents headings={version.headings} /></div>)
@@ -235,7 +236,7 @@ const structuredData = [
       </div>
     </div>
 
-    <footer class="wrap article-footer">
+    <footer class="wrap article-footer" data-pagefind-ignore>
         {translation && <LanguageToggle placement="bottom" />}
         <ArticleActions title={pageTitle} description={pageDescription} lang={routeLang} canonical={canonical} relatedPath={relatedPath} shareHashtags={shareHashtags} />
         {(prev || next) && (

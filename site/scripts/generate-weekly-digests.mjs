@@ -3,7 +3,7 @@
 // No API, database, or model call is involved: articles are de-duplicated by
 // URL and classified with a small, transparent engineering topic taxonomy.
 
-import { mkdir, readFile, readdir, writeFile } from "node:fs/promises";
+import { mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 
@@ -175,23 +175,36 @@ function markdownText(value) {
   return value.replace(/([\[\]])/g, "\\$1");
 }
 
+async function writeIfChanged(outputPath, content) {
+  try {
+    const existing = await readFile(outputPath, "utf8");
+    if (existing === content) return false;
+  } catch (error) {
+    if (error.code !== "ENOENT") throw error;
+  }
+  await writeFile(outputPath, content, "utf8");
+  return true;
+}
+
 async function generateWeeklyDigests() {
   await mkdir(outputDir, { recursive: true });
   const filenames = (await readdir(digestsDir)).filter((name) => FILENAME_RE.test(name)).sort();
+  const bodies = await Promise.all(filenames.map((filename) => readFile(path.join(digestsDir, filename), "utf8")));
   const weeks = new Map();
 
-  for (const filename of filenames) {
+  for (let index = 0; index < filenames.length; index += 1) {
+    const filename = filenames[index];
     const digestDate = filename.match(FILENAME_RE)[1];
     const date = dateFromIso(digestDate);
     const id = isoWeekId(date);
-    const body = await readFile(path.join(digestsDir, filename), "utf8");
     const week = weeks.get(id) ?? { id, dates: [], articles: [] };
     week.dates.push(digestDate);
-    week.articles.push(...parseDigest(body, digestDate));
+    week.articles.push(...parseDigest(bodies[index], digestDate));
     weeks.set(id, week);
   }
 
-  for (const week of weeks.values()) {
+  const desired = new Set();
+  const writtenFlags = await Promise.all([...weeks.values()].map(async (week) => {
     const weekStart = startOfIsoWeek(dateFromIso(week.dates[0]));
     const weekEnd = new Date(weekStart);
     weekEnd.setUTCDate(weekEnd.getUTCDate() + 6);
@@ -277,10 +290,18 @@ async function generateWeeklyDigests() {
       "",
     ];
 
-    await writeFile(path.join(outputDir, `${week.id}.md`), frontmatter.join("\n") + body.join("\n"), "utf8");
-  }
+    const outputName = `${week.id}.md`;
+    desired.add(outputName);
+    return writeIfChanged(path.join(outputDir, outputName), frontmatter.join("\n") + body.join("\n"));
+  }));
 
-  console.log(`Generated ${weeks.size} weekly trend report(s) -> ${outputDir}`);
+  const existingOutputs = (await readdir(outputDir)).filter((name) => name.endsWith(".md"));
+  const orphans = existingOutputs.filter((name) => !desired.has(name));
+  await Promise.all(orphans.map((name) => rm(path.join(outputDir, name), { force: true })));
+
+  const written = writtenFlags.filter(Boolean).length;
+  const skipped = writtenFlags.length - written;
+  console.log(`Generated ${written} weekly trend report(s) (${skipped} unchanged) -> ${outputDir}`);
 }
 
 generateWeeklyDigests().catch((error) => {

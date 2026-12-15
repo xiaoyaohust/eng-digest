@@ -7,6 +7,7 @@ import { cardFingerprint, planCardWork } from "../scripts/lib/social-card-cache.
 import {
   createDiagramCache,
   diagramCacheKey,
+  pageKeyForFile,
   pagePrefix,
   readDiagramCache,
   rewritePrefix,
@@ -53,8 +54,8 @@ describe("mermaid diagram cache", () => {
   it("renders each source once and reuses the disk cache", async () => {
     const directory = await mkdtemp(path.join(tmpdir(), "mermaid-cache-"));
     const cache = createDiagramCache({
-      readCache: (key) => readDiagramCache(directory, key),
-      writeCache: (key, value) => writeDiagramCache(directory, key, value),
+      readCache: (key: string) => readDiagramCache(directory, key),
+      writeCache: (key: string, value: { svg: string; width: number; height?: number }) => writeDiagramCache(directory, key, value),
     });
     let calls = 0;
     const renderBatch = async (sources: string[], prefix: string) => {
@@ -76,10 +77,43 @@ describe("mermaid diagram cache", () => {
     assert.equal(JSON.parse(await readFile(path.join(directory, `${key}.json`), "utf8")).width, 40);
 
     const again = createDiagramCache({
-      readCache: (key) => readDiagramCache(directory, key),
-      writeCache: (key, value) => writeDiagramCache(directory, key, value),
+      readCache: (key: string) => readDiagramCache(directory, key),
+      writeCache: (key: string, value: { svg: string; width: number; height?: number }) => writeDiagramCache(directory, key, value),
     });
-    await again.render({ sources: ["A"], ...theme, renderBatch });
+    const cached = await again.render({ sources: ["A"], ...theme, renderBatch });
     assert.equal(calls, 1);
+    assert.equal(cached[0].width, 40);
+  });
+
+  it("includes playwright version and platform in the cache key and caches diagram height", async () => {
+    const base = { ...theme, source: "flowchart LR\nA-->B", playwrightVersion: "1.63.0", platform: "linux" };
+    assert.notEqual(diagramCacheKey(base), diagramCacheKey({ ...base, playwrightVersion: "1.64.0" }));
+    assert.notEqual(diagramCacheKey(base), diagramCacheKey({ ...base, platform: "darwin" }));
+
+    const directory = await mkdtemp(path.join(tmpdir(), "mermaid-cache-height-"));
+    const cache = createDiagramCache({
+      readCache: (key: string) => readDiagramCache(directory, key),
+      writeCache: (key: string, value: { svg: string; width: number; height?: number }) => writeDiagramCache(directory, key, value),
+    });
+    const [rendered] = await cache.render({
+      sources: [base.source],
+      ...theme,
+      playwrightVersion: base.playwrightVersion,
+      platform: base.platform,
+      renderBatch: async (_sources: string[], prefix: string) => [{
+        status: "fulfilled" as const,
+        value: { svg: `<svg id="${prefix}-0" viewBox="0 0 320 180"></svg>`, width: 320, height: 180 },
+      }],
+    });
+    assert.equal(rendered.height, 180);
+    const key = diagramCacheKey(base);
+    assert.equal((await readDiagramCache(directory, key))?.height, 180);
+  });
+
+  it("produces distinct page keys for identical diagrams in different source files", () => {
+    const sources = ["flowchart LR\nA-->B"];
+    const enKey = pageKeyForFile("src/content/system-design/demo.md", sources);
+    const zhKey = pageKeyForFile("src/content/translations/system-design/demo.md", sources);
+    assert.notEqual(enKey, zhKey);
   });
 });

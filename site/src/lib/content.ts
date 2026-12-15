@@ -39,8 +39,9 @@ interface RelatedCandidate {
   tags: string[];
 }
 
-/** Flattened, cross-collection candidate list for "Related" lookups. */
-export async function allCandidates(): Promise<RelatedCandidate[]> {
+let cachedCandidatesPromise: Promise<RelatedCandidate[]> | undefined;
+
+async function computeAllCandidates(): Promise<RelatedCandidate[]> {
   const [systemDesign, coding, interviews, fieldNotes, science, ai, personal] = await Promise.all([
     published("system-design"),
     published("coding"),
@@ -102,6 +103,14 @@ export async function allCandidates(): Promise<RelatedCandidate[]> {
       tags: e.data.tags,
     })),
   ];
+}
+
+/** Flattened, cross-collection candidate list for "Related" lookups.
+ * Memoized during static builds so every article page does not rescan all 7 collections. */
+export async function allCandidates(): Promise<RelatedCandidate[]> {
+  if (import.meta.env.DEV) return computeAllCandidates();
+  cachedCandidatesPromise ??= computeAllCandidates();
+  return cachedCandidatesPromise;
 }
 
 /** Up to `limit` entries (any section) sharing the most tags with `tags`. */

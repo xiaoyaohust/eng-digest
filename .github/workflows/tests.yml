@@ -16,6 +16,10 @@ permissions:
 
 jobs:
   site:
+    # deploy-site.yml already runs npm test, check, build, and test:e2e on
+    # pushes to main. Skip the duplicate site job on push so main only builds
+    # once and avoids competing to save the same Actions cache key.
+    if: github.event_name != 'push'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -41,9 +45,16 @@ jobs:
             site/.cache/mermaid
             site/.cache/social-cards.json
             site/public/social/auto
-          key: site-render-v1-${{ github.sha }}
+          key: site-render-v2-${{ runner.os }}-${{ hashFiles('site/package-lock.json', 'site/src/content/**/*.md', 'site/src/content/**/*.mdx', 'site/public/images/**', 'site/scripts/generate-social-cards.mjs', 'site/scripts/lib/social-card-*.mjs', 'site/scripts/fonts/**', 'site/src/data/personal.ts', 'site/src/lib/mermaidCache.mjs', 'site/src/lib/rehypeMermaid.mjs') }}
           restore-keys: |
-            site-render-v1-
+            site-render-v2-${{ runner.os }}-
+
+      - name: Restore Playwright Chromium cache
+        id: playwright-cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('site/package-lock.json') }}
 
       - name: Test client-side feature logic
         working-directory: site
@@ -60,7 +71,13 @@ jobs:
 
       # The build renders Mermaid diagrams in headless Chromium; see
       # build-deploy-site.yml.
-      - name: Install Chromium for diagram rendering
+      - name: Install Chromium system dependencies (cached browser)
+        if: steps.playwright-cache.outputs.cache-hit == 'true'
+        working-directory: site
+        run: npx playwright install-deps chromium
+
+      - name: Install Chromium for diagram rendering and interaction tests
+        if: steps.playwright-cache.outputs.cache-hit != 'true'
         working-directory: site
         run: npx playwright install --with-deps chromium
 
@@ -78,13 +95,7 @@ jobs:
 
       # Browser tests run last, against dist/ from the step above rather than a
       # dev server, so they exercise the bundled assets that actually ship.
-      - name: Install Chromium for interaction tests
-        if: github.event_name != 'push'
-        working-directory: site
-        run: npx playwright install --with-deps chromium
-
       - name: Test browser interactions
-        if: github.event_name != 'push'
         working-directory: site
         run: npm run test:e2e
 

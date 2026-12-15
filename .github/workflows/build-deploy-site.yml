@@ -59,9 +59,16 @@ jobs:
             site/.cache/mermaid
             site/.cache/social-cards.json
             site/public/social/auto
-          key: site-render-v1-${{ github.sha }}
+          key: site-render-v2-${{ runner.os }}-${{ hashFiles('site/package-lock.json', 'site/src/content/**/*.md', 'site/src/content/**/*.mdx', 'site/public/images/**', 'site/scripts/generate-social-cards.mjs', 'site/scripts/lib/social-card-*.mjs', 'site/scripts/fonts/**', 'site/src/data/personal.ts', 'site/src/lib/mermaidCache.mjs', 'site/src/lib/rehypeMermaid.mjs') }}
           restore-keys: |
-            site-render-v1-
+            site-render-v2-${{ runner.os }}-
+
+      - name: Restore Playwright Chromium cache
+        id: playwright-cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('site/package-lock.json') }}
 
       - name: Import Engineering Digest markdown
         working-directory: site
@@ -74,9 +81,15 @@ jobs:
       # Mermaid diagrams are rendered to SVG at build time in headless
       # Chromium (src/lib/rehypeMermaid.mjs), and `astro check` renders
       # content too, so the browser must exist before either runs. The same
-      # browser serves the interaction tests below; --with-deps also installs
-      # fonts-liberation, which the diagram text is measured against.
+      # browser serves the interaction tests below; --with-deps / install-deps
+      # also installs fonts-liberation, which the diagram text is measured against.
+      - name: Install Chromium system dependencies (cached browser)
+        if: steps.playwright-cache.outputs.cache-hit == 'true'
+        working-directory: site
+        run: npx playwright install-deps chromium
+
       - name: Install Chromium for diagram rendering and interaction tests
+        if: steps.playwright-cache.outputs.cache-hit != 'true'
         working-directory: site
         run: npx playwright install --with-deps chromium
 

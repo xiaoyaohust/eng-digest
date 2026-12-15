@@ -11,7 +11,7 @@ const { path } = Astro.props;
 const totalMinutes = learningPathDuration(path);
 ---
 
-<BaseLayout title={path.title} description={path.description}>
+<BaseLayout title={path.title} description={path.description} searchable>
   <div class="path-page" data-learning-path={path.slug}>
     <header class="path-hero">
       <div class="wrap path-hero-inner">

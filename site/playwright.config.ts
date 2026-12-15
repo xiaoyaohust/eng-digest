@@ -8,7 +8,9 @@ export default defineConfig({
   fullyParallel: true,
   forbidOnly: Boolean(process.env.CI),
   retries: process.env.CI ? 2 : 0,
-  workers: process.env.CI ? 1 : undefined,
+  // Run functional browser specs in parallel in CI (ubuntu-latest has 4 vCPUs);
+  // the `performance` project below overrides this to workers: 1 after `chromium`.
+  workers: process.env.CI ? 4 : undefined,
   reporter: "line",
   use: {
     baseURL: `http://${previewHost}:${previewPort}`,

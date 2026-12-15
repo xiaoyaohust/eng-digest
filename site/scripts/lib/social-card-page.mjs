@@ -9,6 +9,17 @@ import { createMermaidRenderer } from "mermaid-isomorphic";
 import { chromium } from "playwright";
 import sharp from "sharp";
 import { personalCategories } from "../../src/data/personal.ts";
+import {
+  createDiagramCache,
+  defaultMermaidCacheDir,
+  defaultMermaidFontFamily,
+  diagramCacheKey,
+  mermaidRuntimeVersions,
+  readDiagramCache,
+  rewritePrefix,
+  stablePrefix,
+  writeDiagramCache,
+} from "../../src/lib/mermaidCache.mjs";
 
 export const figureCardLayoutVersion = 1;
 const diagramInset = 34;
@@ -135,16 +146,44 @@ export async function createFigureCards(root) {
   const acquire = () => idle.pop() ?? new Promise((resolve) => waiting.push(resolve));
   const release = (page) => { const next = waiting.shift(); if (next) next(page); else idle.push(page); };
 
+  let mermaidRenderer;
+  const diagramCache = createDiagramCache({
+    readCache: (key) => readDiagramCache(defaultMermaidCacheDir, key),
+    writeCache: (key, value) => writeDiagramCache(defaultMermaidCacheDir, key, value),
+  });
+  const { mermaidVersion, playwrightVersion, platform } = mermaidRuntimeVersions();
+
   return {
     async renderDiagrams(sources) {
       if (sources.length === 0) return [];
-      const results = await createMermaidRenderer()(sources, {
-        prefix: "card",
-        mermaidConfig: { theme: "default", fontFamily: 'arial, "Liberation Sans", sans-serif' },
+      mermaidRenderer ??= createMermaidRenderer();
+      const rendered = await diagramCache.render({
+        sources,
+        themeName: "light",
+        mermaidTheme: "default",
+        fontFamily: defaultMermaidFontFamily,
+        mermaidVersion,
+        playwrightVersion,
+        platform,
+        renderBatch: (batch, prefix) => mermaidRenderer(batch, {
+          prefix,
+          mermaidConfig: { theme: "default", fontFamily: defaultMermaidFontFamily },
+        }),
       });
-      return results.map((result, index) => {
-        if (result.status === "rejected") throw new Error(`Share card diagram failed to render: ${result.reason}\n${sources[index]}`);
-        return result.value;
+      return rendered.map((value, index) => {
+        const key = diagramCacheKey({
+          source: sources[index],
+          themeName: "light",
+          mermaidTheme: "default",
+          fontFamily: defaultMermaidFontFamily,
+          mermaidVersion,
+          playwrightVersion,
+          platform,
+        });
+        return {
+          ...value,
+          svg: rewritePrefix(value.svg, stablePrefix(key), "card-0"),
+        };
       });
     },
 

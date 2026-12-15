@@ -4,7 +4,7 @@
 // src/content/generated-digests/. The source files under /digests are never
 // modified; the generated copies are gitignored and rebuilt on every `npm run build`.
 
-import { readdir, readFile, writeFile, mkdir } from "node:fs/promises";
+import { readdir, readFile, rm, writeFile, mkdir } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 
@@ -19,6 +19,17 @@ const SOURCE_HEADING_RE = /^##\s+(.+?)\s*$/gm;
 
 function yamlString(value) {
   return JSON.stringify(value);
+}
+
+async function writeIfChanged(outputPath, content) {
+  try {
+    const existing = await readFile(outputPath, "utf-8");
+    if (existing === content) return false;
+  } catch (error) {
+    if (error.code !== "ENOENT") throw error;
+  }
+  await writeFile(outputPath, content, "utf-8");
+  return true;
 }
 
 async function importDigests() {
@@ -39,9 +50,8 @@ async function importDigests() {
     return;
   }
 
-  let imported = 0;
-
-  for (const filename of digestFiles) {
+  const desired = new Set();
+  const writtenFlags = await Promise.all(digestFiles.map(async (filename) => {
     const match = filename.match(FILENAME_RE);
     const date = match[1];
     const sourcePath = path.join(digestsDir, filename);
@@ -77,12 +87,18 @@ async function importDigests() {
     const bodyWithoutTitle = body.replace(TITLE_RE, "").replace(/^\s+/, "");
 
     const outputContent = frontmatterLines.join("\n") + "\n" + bodyWithoutTitle;
-    const outputPath = path.join(outputDir, `${date}.md`);
-    await writeFile(outputPath, outputContent, "utf-8");
-    imported += 1;
-  }
+    const outputName = `${date}.md`;
+    desired.add(outputName);
+    return writeIfChanged(path.join(outputDir, outputName), outputContent);
+  }));
 
-  console.log(`Imported ${imported} digest(s) from ${digestsDir} -> ${outputDir}`);
+  const existingOutputs = (await readdir(outputDir)).filter((name) => name.endsWith(".md"));
+  const orphans = existingOutputs.filter((name) => !desired.has(name));
+  await Promise.all(orphans.map((name) => rm(path.join(outputDir, name), { force: true })));
+
+  const written = writtenFlags.filter(Boolean).length;
+  const skipped = writtenFlags.length - written;
+  console.log(`Imported ${written} digest(s) (${skipped} unchanged) from ${digestsDir} -> ${outputDir}`);
 }
 
 importDigests().catch((err) => {

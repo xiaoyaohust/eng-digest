@@ -111,6 +111,7 @@ async function layoutFingerprint() {
     new URL("./lib/social-card-figure.mjs", import.meta.url),
     new URL("../src/data/personal.ts", import.meta.url),
     new URL("./fonts/NotoSansSC-Regular.ttf", import.meta.url),
+    new URL("./fonts/fonts.conf", import.meta.url),
   ]) hash.update(await readFile(file));
   return hash.digest("hex");
 }
@@ -189,7 +190,9 @@ for (const collection of collections) {
     };
     const relative = path.relative(sourceDirectory, file).replace(/\.mdx?$/, "");
     const destination = path.join(outputRoot, collection, `${relative}.png`);
-    await queue(data, destination, data.lang === "zh-CN");
+    // Articles with bespoke socialImage do not use an auto-generated primary card,
+    // though a translated version still renders its localized auto card below.
+    if (!data.socialImage) await queue(data, destination, data.lang === "zh-CN");
     const translatedFile = path.join(contentRoot, "translations", collection, `${relative}.md`);
     let translatedSource;
     try { translatedSource = await readFile(translatedFile, "utf8"); }

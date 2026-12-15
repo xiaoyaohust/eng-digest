@@ -15,15 +15,21 @@ async function walk(directory) {
 const files = await walk(dist);
 const failures = [];
 let checked = 0;
-for (const file of files) {
+const htmlFiles = files.filter((file) => {
   const relative = path.relative(dist, file).split(path.sep).join("/");
   // Copied historic Digest HTML is an archival artifact, not an Astro page.
-  if (!relative.endsWith(".html") || relative.startsWith("digests/")) continue;
-  const pagePath = relative.replace(/(?:^|\/)index\.html$/, "/").replace(/^\//, "");
-  const expected = new URL(pagePath, site).href;
-  const errors = checkPageURLs(await readFile(file, "utf8"), expected, site);
-  failures.push(...errors.map((error) => `${relative}: ${error}`));
-  checked++;
+  return relative.endsWith(".html") && !relative.startsWith("digests/");
+});
+const batchSize = 32;
+for (let offset = 0; offset < htmlFiles.length; offset += batchSize) {
+  await Promise.all(htmlFiles.slice(offset, offset + batchSize).map(async (file) => {
+    const relative = path.relative(dist, file).split(path.sep).join("/");
+    const pagePath = relative.replace(/(?:^|\/)index\.html$/, "/").replace(/^\//, "");
+    const expected = new URL(pagePath, site).href;
+    const errors = checkPageURLs(await readFile(file, "utf8"), expected, site);
+    failures.push(...errors.map((error) => `${relative}: ${error}`));
+    checked++;
+  }));
 }
 for (const file of files.filter((file) => /^sitemap.*\.xml$/.test(path.basename(file)))) {
   const xml = await readFile(file, "utf8");
