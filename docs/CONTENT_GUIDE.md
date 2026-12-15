@@ -332,7 +332,8 @@ same position in the translation, so both versions need the same figures in the 
 Keep `socialTitle` short in both files. A `src` that is not in the body fails the build.
 
 Run `npm run generate-social-cards` in `site/` and look at
-`public/social/auto/<section>/<slug>.png` and `<slug>.zh-CN.png` before publishing. To
+`public/social/auto/<section>/<slug>.png` and `<slug>.zh-CN.png` before publishing.
+Unchanged cards are skipped. Set `SOCIAL_CARDS_FORCE=1` to redraw them. To
 replace the card with bespoke art, add `socialImage: { src, alt, width, height }`.
 
 ## Mermaid diagrams

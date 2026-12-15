@@ -1,0 +1,131 @@
+// Chromium diagram renders are reused across pages and builds. Mermaid bakes
+// the render prefix into SVG ids and scoped styles, so a cached SVG is stored
+// under a source prefix and rewritten to a page-local prefix at insertion.
+import { createHash } from "node:crypto";
+import { mkdir, readFile, rename, writeFile } from "node:fs/promises";
+import path from "node:path";
+
+export const mermaidCacheVersion = "1";
+
+export function diagramCacheKey({ source, themeName, mermaidTheme, fontFamily, mermaidVersion }) {
+  return createHash("sha256")
+    .update(JSON.stringify([mermaidCacheVersion, mermaidVersion, fontFamily, themeName, mermaidTheme, source]))
+    .digest("hex");
+}
+
+export function stablePrefix(cacheKey) {
+  return `mmdc${cacheKey.slice(0, 16)}`;
+}
+
+export function pagePrefix(pageKey, index, themeName) {
+  return `mmdp${pageKey}i${index}${themeName}`;
+}
+
+export function rewritePrefix(svg, from, to) {
+  if (from === to) return svg;
+  if (!svg.includes(from)) throw new Error(`Mermaid SVG is missing id prefix ${from}`);
+  return svg.replaceAll(from, to);
+}
+
+function batchPrefix(sources) {
+  let prefix;
+  do {
+    prefix = `tmp${createHash("sha256").update(`${Date.now()}-${Math.random()}`).digest("hex").slice(0, 12)}`;
+  } while (sources.some((source) => source.includes(prefix)));
+  return prefix;
+}
+
+export function createDiagramCache({ readCache, writeCache }) {
+  const memory = new Map();
+  const pending = new Map();
+
+  function claim(key) {
+    if (memory.has(key)) return { kind: "ready", value: memory.get(key) };
+    const existing = pending.get(key);
+    if (existing) return { kind: "wait", promise: existing.promise };
+    let resolve;
+    let reject;
+    const promise = new Promise((res, rej) => {
+      resolve = res;
+      reject = rej;
+    });
+    pending.set(key, { promise, resolve, reject });
+    return { kind: "own", promise, resolve, reject };
+  }
+
+  function settle(key, value) {
+    memory.set(key, value);
+    pending.get(key)?.resolve(value);
+    pending.delete(key);
+  }
+
+  function fail(key, error) {
+    pending.get(key)?.reject(error);
+    pending.delete(key);
+  }
+
+  return {
+    async render({ sources, themeName, mermaidTheme, fontFamily, mermaidVersion, renderBatch }) {
+      const slots = sources.map((source) => {
+        const key = diagramCacheKey({ source, themeName, mermaidTheme, fontFamily, mermaidVersion });
+        return { source, key, claim: claim(key) };
+      });
+      const owned = slots.filter((slot) => slot.claim.kind === "own");
+      const missing = [];
+      try {
+        await Promise.all(owned.map(async (slot) => {
+          const hit = await readCache(slot.key);
+          if (hit?.svg && Number.isFinite(hit.width) && hit.svg.includes(stablePrefix(slot.key))) {
+            settle(slot.key, { svg: hit.svg, width: hit.width });
+          } else missing.push(slot);
+        }));
+        if (missing.length > 0) {
+          const prefix = batchPrefix(missing.map((slot) => slot.source));
+          const rendered = await renderBatch(missing.map((slot) => slot.source), prefix);
+          for (let index = 0; index < missing.length; index += 1) {
+            const result = rendered[index];
+            const slot = missing[index];
+            if (!result || result.status === "rejected") {
+              const error = new Error(`${result?.reason ?? "render failed"}\n${slot.source.slice(0, 180)}`);
+              error.themeName = themeName;
+              throw error;
+            }
+            const value = {
+              svg: rewritePrefix(result.value.svg, `${prefix}-${index}`, stablePrefix(slot.key)),
+              width: result.value.width,
+            };
+            await writeCache(slot.key, value);
+            settle(slot.key, value);
+          }
+        }
+      } catch (error) {
+        for (const slot of missing) fail(slot.key, error);
+        for (const slot of owned) if (pending.has(slot.key)) fail(slot.key, error);
+        throw error;
+      }
+      return Promise.all(slots.map((slot) => (
+        slot.claim.kind === "ready" ? slot.claim.value : slot.claim.promise
+      )));
+    },
+  };
+}
+
+export async function readDiagramCache(cacheDir, key) {
+  try {
+    const parsed = JSON.parse(await readFile(path.join(cacheDir, `${key}.json`), "utf8"));
+    if (typeof parsed.svg !== "string" || !Number.isFinite(parsed.width)) return undefined;
+    if (!parsed.svg.includes(stablePrefix(key))) return undefined;
+    return { svg: parsed.svg, width: parsed.width };
+  } catch (error) {
+    if (error.code === "ENOENT" || error instanceof SyntaxError) return undefined;
+    throw error;
+  }
+}
+
+export async function writeDiagramCache(cacheDir, key, value) {
+  await mkdir(cacheDir, { recursive: true });
+  const file = path.join(cacheDir, `${key}.json`);
+  const temporary = `${file}.${process.pid}.tmp`;
+  await writeFile(temporary, JSON.stringify(value));
+  await rename(temporary, file);
+}

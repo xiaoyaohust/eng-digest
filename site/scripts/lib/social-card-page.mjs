@@ -10,6 +10,7 @@ import { chromium } from "playwright";
 import sharp from "sharp";
 import { personalCategories } from "../../src/data/personal.ts";
 
+export const figureCardLayoutVersion = 1;
 const diagramInset = 34;
 /** Room for a Mermaid diagram inside the 760x627 figure. */
 export const diagramFrame = { width: 760 - diagramInset * 2, height: 627 - diagramInset * 2 };
@@ -92,15 +93,22 @@ async function imageFigure(root, { src, crop, fit }) {
   };
 }
 
-function textColumn({ data, collection, chinese }) {
+export function figureCardText({ data, collection, chinese }) {
   const heading = data.socialTitle ?? data.title;
-  const title = chinese ? chineseWords(heading) : escapeHtml(heading);
   if (collection === "personal") {
     const category = personalCategories[data.category];
-    const kicker = chinese ? category.chineseName : category.name;
-    return `<p class="kicker">${escapeHtml(kicker)}</p><h1>${title}</h1><div class="foot"><span class="site">systemcraftlab.com</span><span class="seal">${category.seal}</span></div>`;
+    return { heading, kicker: chinese ? category.chineseName : category.name, seal: category.seal };
   }
-  return `<p class="kicker">${sections[collection][chinese ? 1 : 0]}</p><h1>${title}</h1><div class="foot"><span class="brand">ENG//KNOWLEDGE</span><span class="site">systemcraftlab.com</span></div>`;
+  return { heading, kicker: sections[collection][chinese ? 1 : 0] };
+}
+
+function textColumn(card) {
+  const { heading, kicker, seal } = figureCardText(card);
+  const title = card.chinese ? chineseWords(heading) : escapeHtml(heading);
+  if (seal) {
+    return `<p class="kicker">${escapeHtml(kicker)}</p><h1>${title}</h1><div class="foot"><span class="site">systemcraftlab.com</span><span class="seal">${seal}</span></div>`;
+  }
+  return `<p class="kicker">${escapeHtml(kicker)}</p><h1>${title}</h1><div class="foot"><span class="brand">ENG//KNOWLEDGE</span><span class="site">systemcraftlab.com</span></div>`;
 }
 
 export async function createFigureCards(root) {

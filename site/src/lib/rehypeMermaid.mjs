@@ -10,10 +10,21 @@
 // Shiki must skip mermaid (markdown.syntaxHighlight.excludeLangs) so the block
 // reaches this plugin as a plain <pre><code class="language-mermaid">.
 import { createHash } from "node:crypto";
+import { readFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
 import { fromHtml } from "hast-util-from-html";
 import { toText } from "hast-util-to-text";
 import { createMermaidRenderer } from "mermaid-isomorphic";
 import { visit } from "unist-util-visit";
+import {
+  createDiagramCache,
+  diagramCacheKey,
+  pagePrefix,
+  readDiagramCache,
+  rewritePrefix,
+  stablePrefix,
+  writeDiagramCache,
+} from "./mermaidCache.mjs";
 
 // Arial and Liberation Sans share metrics, so labels measured in CI's Linux
 // Chromium (which ships Liberation) fit the boxes drawn around them when the
@@ -31,6 +42,12 @@ const maxDiagramWidth = 1800;
 const diagramScale = 0.75;
 
 let renderer;
+const cacheDir = fileURLToPath(new URL("../../.cache/mermaid/", import.meta.url));
+const mermaidVersion = JSON.parse(readFileSync(new URL("../../node_modules/mermaid/package.json", import.meta.url), "utf8")).version;
+const diagramCache = createDiagramCache({
+  readCache: (key) => readDiagramCache(cacheDir, key),
+  writeCache: (key, value) => writeDiagramCache(cacheDir, key, value),
+});
 
 function isMermaidBlock(node) {
   if (node.type !== "element" || node.tagName !== "pre") return false;
@@ -82,25 +99,44 @@ export default function rehypeMermaid({ intrinsicDimensions = true } = {}) {
     const sources = blocks.map((block) => block.source);
     // SVG ids must be unique per page, and Mermaid scopes each diagram's
     // inline <style> by id, so a reused id would restyle another diagram.
+    // Cached SVGs keep a source prefix; rewrite it per occurrence below.
     const pageKey = createHash("sha1").update(sources.join("\0")).digest("hex").slice(0, 8);
-    const rendered = await Promise.all(
-      themes.map(({ name, mermaidTheme }) =>
-        renderer(sources, {
-          prefix: `mermaid-${pageKey}-${name}`,
+    let rendered;
+    try {
+      rendered = await Promise.all(themes.map(({ name, mermaidTheme }) => diagramCache.render({
+        sources,
+        themeName: name,
+        mermaidTheme,
+        fontFamily,
+        mermaidVersion,
+        renderBatch: (batch, prefix) => renderer(batch, {
+          prefix,
           mermaidConfig: { theme: mermaidTheme, fontFamily },
-        })
-      )
-    );
+        }),
+      })));
+    } catch (error) {
+      throw new Error(
+        `${file.path ?? "markdown"}: Mermaid diagram (${error.themeName ?? "unknown"} theme) failed to render: ${error.message}`,
+        { cause: error },
+      );
+    }
 
     blocks.forEach((block, i) => {
-      const svgs = themes.map(({ name }, t) => {
-        const result = rendered[t][i];
-        if (result.status === "rejected") {
-          throw new Error(
-            `${file.path ?? "markdown"}: Mermaid diagram ${i + 1} (${name} theme) failed to render: ${result.reason}`
-          );
-        }
-        return toSvgNode(result.value.svg, name, result.value.width, intrinsicDimensions);
+      const svgs = themes.map(({ name, mermaidTheme }, t) => {
+        const value = rendered[t][i];
+        const key = diagramCacheKey({
+          source: block.source,
+          themeName: name,
+          mermaidTheme,
+          fontFamily,
+          mermaidVersion,
+        });
+        return toSvgNode(
+          rewritePrefix(value.svg, stablePrefix(key), pagePrefix(pageKey, i, name)),
+          name,
+          value.width,
+          intrinsicDimensions,
+        );
       });
       const container = {
         type: "element",

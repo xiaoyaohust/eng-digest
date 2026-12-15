@@ -1,9 +1,12 @@
-import { readdir, readFile, mkdir, rm } from "node:fs/promises";
+import { createHash } from "node:crypto";
+import { readFileSync } from "node:fs";
+import { readdir, readFile, mkdir, rename, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp";
 import YAML from "yaml";
 import { bodyFigures, mostLegible, pickCover, pickDiagrams } from "./lib/social-card-figure.mjs";
-import { createFigureCards, diagramFrame } from "./lib/social-card-page.mjs";
+import { cardFingerprint, planCardWork } from "./lib/social-card-cache.mjs";
+import { createFigureCards, diagramFrame, figureCardLayoutVersion, figureCardText } from "./lib/social-card-page.mjs";
 import { wrapLocalizedText } from "./lib/social-card-text.mjs";
 
 // Every published article gets a 1200x627 card per language. The card shows a
@@ -47,6 +50,9 @@ function frontmatter(source) {
   return match ? YAML.parse(match[1]) : {};
 }
 
+// Bump when cardSvg's pixels change. Figure-card layout is versioned in social-card-page.mjs.
+const textCardLayoutVersion = 1;
+
 function cardSvg(data, collection, chinese = false) {
   const titleLines = chinese ? wrapLocalizedText(data.socialTitle ?? data.title, 36, 3) : wrap(data.socialTitle ?? data.title, 31).slice(0, 3);
   const descriptionLines = chinese ? wrapLocalizedText(data.socialDescription ?? data.description ?? "", 96, 2) : wrap(data.socialDescription ?? data.description ?? "", 72).slice(0, 2);
@@ -75,14 +81,60 @@ function cardSvg(data, collection, chinese = false) {
   return chinese ? svg.replaceAll(/font-family="[^"]+"/g, 'font-family="Noto Sans SC"') : svg;
 }
 
-await rm(outputRoot, { recursive: true, force: true });
-let count = 0;
-const chineseCards = [];
-const figureCards = [];
+const manifestPath = path.join(root, ".cache", "social-cards.json");
+const force = process.env.SOCIAL_CARDS_FORCE === "1";
+
+function packageVersion(name) {
+  return JSON.parse(readFileSync(new URL(`../node_modules/${name}/package.json`, import.meta.url), "utf8")).version;
+}
+
+async function hashFile(file) {
+  return createHash("sha256").update(await readFile(file)).digest("hex");
+}
+
+async function publicFileHash(src) {
+  const pathname = path.posix.normalize(decodeURIComponent(new URL(src, "http://cards.invalid").pathname));
+  return hashFile(path.join(root, "public", pathname));
+}
+
+async function layoutFingerprint() {
+  const hash = createHash("sha256");
+  hash.update(String(textCardLayoutVersion));
+  hash.update(String(figureCardLayoutVersion));
+  hash.update(packageVersion("mermaid"));
+  hash.update(packageVersion("playwright"));
+  hash.update(packageVersion("sharp"));
+  hash.update(packageVersion("@fontsource-variable/noto-serif-sc"));
+  for (const file of [
+    new URL("./lib/social-card-page.mjs", import.meta.url),
+    new URL("./lib/social-card-text.mjs", import.meta.url),
+    new URL("./lib/social-card-figure.mjs", import.meta.url),
+    new URL("../src/data/personal.ts", import.meta.url),
+    new URL("./fonts/NotoSansSC-Regular.ttf", import.meta.url),
+  ]) hash.update(await readFile(file));
+  return hash.digest("hex");
+}
+
+async function listPngs(directory, prefix = "") {
+  let entries;
+  try {
+    entries = await readdir(directory, { withFileTypes: true });
+  } catch (error) {
+    if (error.code === "ENOENT") return [];
+    throw error;
+  }
+  const files = await Promise.all(entries.map(async (entry) => {
+    const relative = prefix ? `${prefix}/${entry.name}` : entry.name;
+    return entry.isDirectory() ? listPngs(path.join(directory, entry.name), relative) : (entry.name.endsWith(".png") ? [relative] : []);
+  }));
+  return files.flat();
+}
+
+const layout = await layoutFingerprint();
+const cards = [];
 const writeCard = async (data, collection, destination, chinese = false) => {
   await mkdir(path.dirname(destination), { recursive: true });
   await sharp(Buffer.from(cardSvg(data, collection, chinese))).png({ quality: 92 }).toFile(destination);
-  count += 1;
 };
 for (const collection of collections) {
   const sourceDirectory = path.join(contentRoot, collection);
@@ -91,13 +143,49 @@ for (const collection of collections) {
     const data = frontmatter(source);
     if (!data.title || data.draft) continue;
     const original = bodyFigures(source);
-    const queue = (cardData, cardDestination, chinese, translated) => {
+    const queue = async (cardData, cardDestination, chinese, translated) => {
       const cover = pickCover(original, data.socialCover, translated);
       const { diagrams, localizedDiagrams } = cover ? { diagrams: [], localizedDiagrams: [] } : pickDiagrams(original, translated);
+      const relative = path.relative(outputRoot, cardDestination);
+      const text = figureCardText({ data: cardData, collection, chinese });
+      const payload = {
+        layout,
+        collection,
+        chinese,
+        text,
+        description: cardData.socialDescription ?? cardData.description ?? "",
+        tags: cardData.tags ?? [],
+        category: cardData.category ?? "",
+      };
       if (cover || diagrams.length) {
-        figureCards.push({ data: cardData, collection, destination: cardDestination, chinese, cover, diagrams, localizedDiagrams });
-      } else if (chinese) chineseCards.push([cardData, collection, cardDestination]);
-      else return writeCard(cardData, collection, cardDestination);
+        cards.push({
+          kind: "figure",
+          data: cardData,
+          collection,
+          destination: cardDestination,
+          relative,
+          chinese,
+          cover,
+          diagrams,
+          localizedDiagrams,
+          fingerprint: cardFingerprint({
+            ...payload,
+            cover: cover && { ...cover, bytes: await publicFileHash(cover.src) },
+            diagrams,
+            localizedDiagrams,
+          }),
+        });
+      } else {
+        cards.push({
+          kind: "text",
+          data: cardData,
+          collection,
+          destination: cardDestination,
+          relative,
+          chinese,
+          fingerprint: cardFingerprint(payload),
+        });
+      }
     };
     const relative = path.relative(sourceDirectory, file).replace(/\.mdx?$/, "");
     const destination = path.join(outputRoot, collection, `${relative}.png`);
@@ -118,30 +206,49 @@ for (const collection of collections) {
     await queue(translatedData, translatedDestination, translatedLang === "zh-CN", bodyFigures(translatedSource));
   }
 }
-if (figureCards.length) {
+let manifest = {};
+if (!force) {
+  try { manifest = JSON.parse(await readFile(manifestPath, "utf8")); }
+  catch (error) {
+    if (error.code !== "ENOENT" && !(error instanceof SyntaxError)) throw error;
+  }
+  if (!manifest || typeof manifest !== "object" || Array.isArray(manifest)) manifest = {};
+}
+const existing = new Set(await listPngs(outputRoot));
+const { stale, fresh, orphans, nextManifest } = planCardWork(cards, force ? {} : manifest, existing);
+await Promise.all(orphans.map((relative) => rm(path.join(outputRoot, relative), { force: true })));
+
+const staleText = stale.filter((card) => card.kind === "text" && !card.chinese);
+const staleChineseText = stale.filter((card) => card.kind === "text" && card.chinese);
+const staleFigures = stale.filter((card) => card.kind === "figure");
+for (const card of staleText) await writeCard(card.data, card.collection, card.destination, card.chinese);
+if (staleFigures.length) {
   // Runs before FONTCONFIG_FILE is narrowed to the bundled font below: Chromium
   // would inherit it and lose the system fonts that figures rely on.
   // Choose each article's diagram by legibility, from the original so that both
   // languages show the same one, then draw the localized version.
   const { render, renderDiagrams, close } = await createFigureCards(root);
   try {
-    const sources = [...new Set(figureCards.flatMap((card) => [...card.diagrams, ...card.localizedDiagrams]))];
+    const sources = [...new Set(staleFigures.flatMap((card) => [...card.diagrams, ...card.localizedDiagrams]))];
     const rendered = new Map((await renderDiagrams(sources)).map((diagram, index) => [sources[index], diagram]));
-    await Promise.all(figureCards.map(async ({ diagrams, localizedDiagrams, ...card }) => {
+    await Promise.all(staleFigures.map(async ({ diagrams, localizedDiagrams, ...card }) => {
       const index = diagrams.length ? mostLegible(diagrams.map((diagram) => rendered.get(diagram)), diagramFrame) : 0;
       await mkdir(path.dirname(card.destination), { recursive: true });
       await render({ ...card, diagram: rendered.get(localizedDiagrams[index]) });
-      count += 1;
     }));
   } finally {
     await close();
   }
 }
-if (chineseCards.length) {
+if (staleChineseText.length) {
   // Register the bundled font with the same font engine used by SVG rendering.
   // This runs after English artwork, preserving the existing English cards.
   process.env.FONTCONFIG_FILE ??= path.join(root, "scripts/fonts/fonts.conf");
   await sharp({ text: { text: "中文", font: "Noto Sans SC 12", fontfile: path.join(root, "scripts/fonts/NotoSansSC-Regular.ttf"), rgba: true } }).png().toBuffer();
-  for (const [data, collection, destination] of chineseCards) await writeCard(data, collection, destination, true);
+  for (const card of staleChineseText) await writeCard(card.data, card.collection, card.destination, true);
 }
-console.log(`Generated ${count} social preview cards.`);
+await mkdir(path.dirname(manifestPath), { recursive: true });
+const temporaryManifest = `${manifestPath}.${process.pid}.tmp`;
+await writeFile(temporaryManifest, JSON.stringify(nextManifest));
+await rename(temporaryManifest, manifestPath);
+console.log(`Generated ${stale.length} social preview cards, skipped ${fresh.length} unchanged.`);

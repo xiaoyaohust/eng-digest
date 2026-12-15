@@ -12,6 +12,7 @@ on:
 
 permissions:
   contents: read
+  actions: write
 
 jobs:
   site:
@@ -32,6 +33,17 @@ jobs:
       - name: Install site dependencies
         working-directory: site
         run: npm ci
+
+      - name: Restore diagram and social-card caches
+        uses: actions/cache@v4
+        with:
+          path: |
+            site/.cache/mermaid
+            site/.cache/social-cards.json
+            site/public/social/auto
+          key: site-render-v1-${{ github.sha }}
+          restore-keys: |
+            site-render-v1-
 
       - name: Test client-side feature logic
         working-directory: site
