@@ -28,12 +28,12 @@ test("co-purchase article is discoverable with executable examples and social me
   expect(png.readUInt32BE(16)).toBe(1200);
   expect(png.readUInt32BE(20)).toBe(627);
   expect(await (await request.get("/sitemap-0.xml")).text()).toContain(`https://systemcraftlab.com${path}`);
-  await page.locator(".prose .mermaid-diagram").screenshot({
+  if (process.env.E2E_SCREENSHOTS === "1") await page.locator(".prose .mermaid-diagram").screenshot({
     path: "test-results/co-purchase-diagram-light.png",
     style: ".navbar { visibility: hidden !important; }",
   });
   await page.evaluate(() => document.documentElement.setAttribute("data-theme", "dark"));
-  await page.locator(".prose .mermaid-diagram").screenshot({
+  if (process.env.E2E_SCREENSHOTS === "1") await page.locator(".prose .mermaid-diagram").screenshot({
     path: "test-results/co-purchase-diagram-dark.png",
     style: ".navbar { visibility: hidden !important; }",
   });
@@ -51,7 +51,7 @@ test("co-purchase article stays readable on mobile without JavaScript", async ({
   await expect(page.getByRole("region", { name: "Shopping basket pair counts" }).locator("table")).toBeVisible();
   const dimensions = await page.locator("html").evaluate(element => ({ width: element.scrollWidth, viewport: innerWidth }));
   expect(dimensions.width).toBeLessThanOrEqual(dimensions.viewport);
-  await page.locator(".prose .mermaid-diagram").screenshot({
+  if (process.env.E2E_SCREENSHOTS === "1") await page.locator(".prose .mermaid-diagram").screenshot({
     path: "test-results/co-purchase-diagram-mobile.png",
     style: ".navbar { visibility: hidden !important; }",
   });

@@ -96,19 +96,20 @@ const pageImage = useTranslation ? { src: `/social/auto/${translation.key}.${tra
 const canonical = canonicalPageURL(Astro.url.pathname, Astro.site).toString();
 const absoluteImageURL = (src: string) => new URL(src.startsWith("/") ? withBase(src) : src, Astro.site).toString();
 const imageURL = pageImage ? absoluteImageURL(pageImage.src) : undefined;
-const primaryURL = canonicalPageURL(articleLanguagePath(Astro.url.pathname, lang as ArticleLanguage, lang as ArticleLanguage, base), Astro.site).toString();
-const alternateURL = translation ? canonicalPageURL(articleLanguagePath(Astro.url.pathname, translation.lang, lang as ArticleLanguage, base), Astro.site).toString() : undefined;
+const primaryPath = articleLanguagePath(Astro.url.pathname, lang as ArticleLanguage, lang as ArticleLanguage, base);
+const alternatePath = translation ? articleLanguagePath(Astro.url.pathname, translation.lang, lang as ArticleLanguage, base) : undefined;
+const primaryURL = canonicalPageURL(primaryPath, Astro.site).toString();
+const alternateURL = alternatePath ? canonicalPageURL(alternatePath, Astro.site).toString() : undefined;
 const languages = translation ? [
-  { lang, title, description, url: primaryURL, image: socialImage ? absoluteImageURL(socialImage.src) : undefined },
-  { lang: translation.lang, title: translation.title, description: translation.description, url: alternateURL!, image: absoluteImageURL(`/social/auto/${translation.key}.${translation.lang}.png`) },
+  { lang, path: primaryPath, title, description, url: primaryURL, image: socialImage ? absoluteImageURL(socialImage.src) : undefined },
+  { lang: translation.lang, path: alternatePath!, title: translation.title, description: translation.description, url: alternateURL!, image: absoluteImageURL(`/social/auto/${translation.key}.${translation.lang}.png`) },
 ] : [];
-const versions = translation ? [
-  { pane: "primary", lang, title, description, headings, Content: undefined },
-  { pane: "alt", lang: translation.lang, title: translation.title, description: translation.description, headings: translation.headings, Content: TranslatedContent },
-] : [];
-// Some link previews inspect body text or the first image as a fallback.
-// Put the requested language first in the source as well as on screen.
-if (useTranslation) versions.reverse();
+// Render only the language that belongs to this static URL so readers never
+// download or parse a hidden second copy of the article and its SVG diagrams.
+const activePane = useTranslation ? "alt" : "primary";
+const activeHeadings = useTranslation ? translation.headings : headings;
+const activeHasMath = useTranslation ? translation.hasMath === true : hasMath;
+const activeReadingMinutes = useTranslation ? translation.readingMinutes : readingMinutes;
 const sectionName = kicker ?? "Knowledge Base";
 const parents = breadcrumbParents ?? [{ title: sectionName, href: sectionHref }];
 const structuredData = [
@@ -158,37 +159,51 @@ const structuredData = [
   articleSection={sectionName}
   tags={tags}
   structuredData={structuredData}
-  hasMath={hasMath || translation?.hasMath === true}
+  hasMath={activeHasMath}
   skin={skin}
-  searchable={!useTranslation}
+  searchable
 >
-  <article class="article-page">
-    {translation && (
-      <script is:inline define:vars={{ primaryLang: lang, altLang, routeLang }}>
-        // Runs before the article paints so a remembered or linked language
-        // never flashes the other version first. LanguageToggle wires clicks.
-        (function () {
-          var wanted = null;
-          try {
-            var query = (new URLSearchParams(location.search).get("lang") || "").toLowerCase();
-            if (query === "en") wanted = "en";
-            else if (query === "zh" || query === "cn" || query === "zh-cn") wanted = "zh-CN";
-          } catch (e) {}
-          if (!wanted && routeLang !== primaryLang) wanted = routeLang;
-          if (!wanted) { try { wanted = localStorage.getItem("article-lang"); } catch (e) {} }
-          var root = document.documentElement;
-          root.dataset.langReady = "true";
-          if (wanted === altLang && wanted !== primaryLang) {
-            root.dataset.langView = "alt";
-            root.lang = altLang;
-          } else {
-            delete root.dataset.langView;
-            root.lang = primaryLang;
+  {translation && (
+    <script slot="head" is:inline define:vars={{ primaryLang: lang, altLang, routeLang, primaryPath, alternatePath }}>
+      // Redirect before body paint when a legacy ?lang= query or remembered
+      // preference selects the other static language route.
+      (function () {
+        var params;
+        var query = "";
+        try {
+          params = new URLSearchParams(location.search);
+          query = (params.get("lang") || "").toLowerCase();
+        } catch (e) {
+          params = new URLSearchParams();
+        }
+        var wanted = null;
+        if (query === "en") wanted = "en";
+        else if (query === "zh" || query === "cn" || query === "zh-cn") wanted = "zh-CN";
+        var stored = null;
+        try { stored = localStorage.getItem("article-lang"); } catch (e) {}
+        if (!wanted && routeLang !== primaryLang) wanted = routeLang;
+        if (!wanted) wanted = stored;
+        if (wanted && wanted !== routeLang && (wanted === primaryLang || wanted === altLang)) {
+          var nextPath = wanted === altLang ? alternatePath : primaryPath;
+          var nextParams = new URLSearchParams();
+          params.forEach(function (value, key) {
+            if (key !== "lang") nextParams.append(key, value);
+          });
+          // If an explicit ?lang=en link overrides a saved Chinese preference,
+          // keep ?lang=en on the primary route so it does not bounce back to /zh/.
+          if (wanted === primaryLang && query && stored === altLang) {
+            nextParams.set("lang", primaryLang === "en" ? "en" : "zh");
           }
-        })();
-      </script>
-    )}
-    {translation && <div hidden data-article-langs data-primary-lang={lang} data-alt-lang={translation.lang} data-primary-title={title} data-alt-title={translation.title} data-language-options={JSON.stringify(languages)}></div>}
+          var search = nextParams.toString();
+          location.replace(nextPath + (search ? "?" + search : "") + location.hash);
+          return;
+        }
+        document.documentElement.dataset.langReady = "true";
+      })();
+    </script>
+  )}
+  <article class="article-page">
+    {translation && <div hidden data-article-langs data-primary-lang={lang} data-alt-lang={translation.lang} data-route-lang={routeLang} data-primary-path={primaryPath} data-alt-path={alternatePath}></div>}
     <header class="article-hero">
       <div class="wrap article-header">
         <a class="back-link" href={withBase("/")}>&larr; {skin === "heritage" ? "Home" : "KNOWLEDGE BASE"}</a>
@@ -201,18 +216,18 @@ const structuredData = [
         </nav>}
         {kicker && skin !== "heritage" && <p class="eyebrow">MODULE / {kicker}</p>}
         {translation ? (
-          versions.map(version => <div data-lang-pane={version.pane} lang={version.lang}>
-            <h1>{version.title}</h1>
-            <p class="article-description">{version.description}</p>
-          </div>)
+          <div data-lang-pane={activePane} lang={routeLang}>
+            <h1>{pageTitle}</h1>
+            <p class="article-description">{pageDescription}</p>
+          </div>
         ) : (
           <>
             <h1>{title}</h1>
             <p class="article-description">{description}</p>
           </>
         )}
-        <ArticleMeta date={date} updated={updated} tags={tags} readingMinutes={readingMinutes} />
-        {translation && <LanguageToggle placement="top" />}
+        <ArticleMeta date={date} updated={updated} tags={tags} readingMinutes={activeReadingMinutes} />
+        {translation && <LanguageToggle placement="top" activeLang={routeLang} />}
       </div>
     </header>
 
@@ -222,22 +237,19 @@ const structuredData = [
       <aside class="article-toc" data-pagefind-ignore>
         <div class="toc-sticky">
           {translation ? (
-            versions.map(version => <div data-lang-pane={version.pane} lang={version.lang}><TableOfContents headings={version.headings} /></div>)
+            <div data-lang-pane={activePane} lang={routeLang}><TableOfContents headings={activeHeadings} /></div>
           ) : <TableOfContents headings={headings} />}
         </div>
       </aside>
       <div class="prose">
-        {TranslatedContent ? (
-          versions.map(version => {
-            const Content = version.Content;
-            return <div data-lang-pane={version.pane} lang={version.lang}>{Content ? <Content /> : <slot />}</div>;
-          })
+        {translation ? (
+          <div data-lang-pane={activePane} lang={routeLang}>{useTranslation && TranslatedContent ? <TranslatedContent /> : <slot />}</div>
         ) : <slot />}
       </div>
     </div>
 
     <footer class="wrap article-footer" data-pagefind-ignore>
-        {translation && <LanguageToggle placement="bottom" />}
+        {translation && <LanguageToggle placement="bottom" activeLang={routeLang} />}
         <ArticleActions title={pageTitle} description={pageDescription} lang={routeLang} canonical={canonical} relatedPath={relatedPath} shareHashtags={shareHashtags} />
         {(prev || next) && (
           <nav class="prev-next" aria-label="Article navigation">
@@ -276,8 +288,6 @@ const structuredData = [
 </BaseLayout>
 
 <style>
-  :global(html:not([data-lang-view="alt"]) [data-lang-pane="alt"]),
-  :global(html[data-lang-view="alt"] [data-lang-pane="primary"]) { display: none; }
   /* Without JavaScript the switch could not work, so it is not shown. */
   :global(html:not([data-lang-ready]) [data-lang-toggle]) { display: none; }
   .article-breadcrumbs { position: relative; z-index: 1; display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 18px; font: .72rem var(--font-mono); }

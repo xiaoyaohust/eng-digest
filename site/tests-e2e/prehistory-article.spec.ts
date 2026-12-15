@@ -43,13 +43,14 @@ test("English primary and Chinese alternate keep aligned figures and remember ei
   const primary = page.locator('.prose [data-lang-pane="primary"]');
   const alternate = page.locator('.prose [data-lang-pane="alt"]');
   const outline = (element: Element) => [...element.querySelectorAll("h2, figure, .mermaid-diagram")].map(node => node.matches("h2") ? "heading" : node.matches("figure") ? "illustration" : "diagram");
-  expect(await primary.evaluate(outline)).toEqual(await alternate.evaluate(outline));
+  const primaryOutline = await primary.evaluate(outline);
   await expect(primary.locator(".mermaid-diagram svg:visible")).toHaveCount(2);
   await page.locator("[data-lang-toggle]").first().getByRole("button", { name: "CN", exact: true }).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(zhTitle);
   await expect(page.locator("html")).toHaveAttribute("lang", "zh-CN");
-  await expect(primary).toBeHidden();
+  await expect(primary).toHaveCount(0);
   await expect(alternate).toBeVisible();
+  expect(await alternate.evaluate(outline)).toEqual(primaryOutline);
   await expect(alternate.locator(".mermaid-diagram svg:visible")).toHaveCount(2);
   await page.locator(".article-toc").getByRole("link", { name: "后冈的土层，怎样排出了先后", exact: true }).click();
   await expect(page.getByRole("heading", { name: "后冈的土层，怎样排出了先后", exact: true })).toBeInViewport();
@@ -79,11 +80,11 @@ test("history figures load without overflow on a phone in both languages", async
       await expect(image).toHaveAttribute("width", "1536");
       await expect(image).toHaveAttribute("height", "1024");
       expect(await image.evaluate(element => element.getBoundingClientRect().right)).toBeLessThanOrEqual(390);
-      await image.locator("..").screenshot({ path: `test-results/prehistory-${lang}-illustration-${index}.png`, style: ".navbar { visibility: hidden !important; }" });
+      if (process.env.E2E_SCREENSHOTS === "1") await image.locator("..").screenshot({ path: `test-results/prehistory-${lang}-illustration-${index}.png`, style: ".navbar { visibility: hidden !important; }" });
     }
     for (const [index, diagram] of (await pane.locator(".mermaid-diagram").all()).entries()) {
       expect(await diagram.evaluate(element => element.getBoundingClientRect().height)).toBeLessThan(1200);
-      await diagram.screenshot({ path: `test-results/prehistory-${lang}-diagram-${index}.png`, style: ".navbar { visibility: hidden !important; }" });
+      if (process.env.E2E_SCREENSHOTS === "1") await diagram.screenshot({ path: `test-results/prehistory-${lang}-diagram-${index}.png`, style: ".navbar { visibility: hidden !important; }" });
     }
   }
   await page.goto("/personal/china-history/");

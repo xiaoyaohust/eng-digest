@@ -42,12 +42,12 @@ test("LLM and agents lesson joins the AI sequence with rendered teaching materia
   expect(await (await request.get("/sitemap-0.xml")).text()).toContain(`https://systemcraftlab.com${path}`);
   for (const [index, diagram] of (await page.locator(".prose .mermaid-diagram").all()).entries()) {
     expect(await diagram.evaluate((element) => element.scrollWidth <= element.clientWidth + 1)).toBe(true);
-    await diagram.screenshot({ path: `test-results/llm-agents-diagram-${index + 1}.png`, style: ".navbar { visibility: hidden !important; }" });
+    if (process.env.E2E_SCREENSHOTS === "1") await diagram.screenshot({ path: `test-results/llm-agents-diagram-${index + 1}.png`, style: ".navbar { visibility: hidden !important; }" });
   }
-  await page.locator(".prose .katex-display").first().screenshot({ path: "test-results/llm-agents-equation.png" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.locator(".prose .katex-display").first().screenshot({ path: "test-results/llm-agents-equation.png" });
   await page.evaluate(() => { document.documentElement.dataset.theme = "dark"; });
   await expect(page.locator(".prose .mermaid-dark:visible")).toHaveCount(2);
-  await page.locator(".prose .mermaid-diagram").last().screenshot({ path: "test-results/llm-agents-diagram-dark.png", style: ".navbar { visibility: hidden !important; }" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.locator(".prose .mermaid-diagram").last().screenshot({ path: "test-results/llm-agents-diagram-dark.png", style: ".navbar { visibility: hidden !important; }" });
   await page.goto(previous);
   await page.locator(".prev-next-link.next").click();
   await expect(page).toHaveURL(new RegExp(path));
@@ -70,7 +70,7 @@ test("agent diagrams, equations, and tables remain usable on mobile", async ({ p
   await page.keyboard.press("ArrowRight");
   await expect.poll(() => table.evaluate((element) => element.scrollLeft)).toBeGreaterThan(0);
   await page.goto(path);
-  await page.screenshot({ path: "test-results/llm-agents-mobile.png" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.screenshot({ path: "test-results/llm-agents-mobile.png" });
 });
 
 test("agent teaching diagrams and equations render without JavaScript", async ({ browser, baseURL }) => {

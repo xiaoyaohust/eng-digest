@@ -32,7 +32,7 @@ test("ad accounting guide publishes five diagrams and a LinkedIn image", async (
   const schemas = JSON.parse(await page.locator('script[type="application/ld+json"]').textContent() ?? "[]");
   expect(schemas.find((schema: { "@type": string }) => schema["@type"] === "Article").headline).toBe(title);
   for (const [index, diagram] of (await page.locator(".prose .mermaid-diagram").all()).entries()) {
-    await diagram.screenshot({ path: `test-results/ad-budget-diagram-${index + 1}.png`, style: ".navbar { visibility: hidden !important; }" });
+    if (process.env.E2E_SCREENSHOTS === "1") await diagram.screenshot({ path: `test-results/ad-budget-diagram-${index + 1}.png`, style: ".navbar { visibility: hidden !important; }" });
   }
   // The homepage rotates its latest six articles as new guides are published.
   await page.goto("/tags/ad-tech/");
@@ -58,5 +58,5 @@ test("ad accounting diagrams and reference tables stay usable on mobile", async 
   await page.keyboard.press("ArrowRight");
   await expect.poll(() => diagram.evaluate((element) => element.scrollLeft)).toBeGreaterThan(0);
   await page.goto(path);
-  await page.screenshot({ path: "test-results/ad-budget-mobile.png" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.screenshot({ path: "test-results/ad-budget-mobile.png" });
 });

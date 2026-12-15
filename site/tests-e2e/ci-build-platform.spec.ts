@@ -38,12 +38,12 @@ test("CI design joins developer platforms with five rendered figures and a Linke
   expect(schemas.find((schema: { "@type": string }) => schema["@type"] === "Article").headline).toBe(title);
   expect(await (await request.get("/sitemap-0.xml")).text()).toContain(`https://systemcraftlab.com${path}`);
   for (const [index, diagram] of (await page.locator(".prose .mermaid-diagram").all()).entries()) {
-    await diagram.screenshot({ path: `test-results/ci-figure-${index + 1}.png`, style: ".navbar { visibility: hidden !important; }" });
+    if (process.env.E2E_SCREENSHOTS === "1") await diagram.screenshot({ path: `test-results/ci-figure-${index + 1}.png`, style: ".navbar { visibility: hidden !important; }" });
     expect(await diagram.evaluate(element => element.scrollWidth <= element.clientWidth + 1), `Figure ${index + 1}`).toBe(true);
   }
   await page.getByRole("button", { name: "Toggle color theme" }).click();
   await expect(page.locator(".prose .mermaid-dark:visible")).toHaveCount(5);
-  await page.locator(".mermaid-diagram").first().screenshot({ path: "test-results/ci-architecture-dark.png", style: ".navbar { visibility: hidden !important; }" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.locator(".mermaid-diagram").first().screenshot({ path: "test-results/ci-architecture-dark.png", style: ".navbar { visibility: hidden !important; }" });
   await page.goto("/search/");
   await page.locator(".pagefind-ui__search-input").fill("CI Build Platform");
   await expect(page.locator(`.pagefind-ui__result-link[href="${path}"]`)).toBeVisible();
@@ -69,7 +69,7 @@ test("CI figures and tables stay usable on a phone without page overflow", async
     }
   }
   await page.goto(path);
-  await page.screenshot({ path: "test-results/ci-mobile.png" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.screenshot({ path: "test-results/ci-mobile.png" });
 });
 
 test("CI design diagrams and protocol remain readable without client JavaScript", async ({ browser, baseURL }) => {

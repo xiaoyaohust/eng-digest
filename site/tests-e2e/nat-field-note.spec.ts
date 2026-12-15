@@ -46,11 +46,11 @@ test("NAT note joins networking with rendered mechanisms, search, structured dat
   expect(await (await request.get("/sitemap-0.xml")).text()).toContain(`https://systemcraftlab.com${path}`);
   for (const [index, diagram] of (await page.locator(".prose .mermaid-diagram").all()).entries()) {
     expect(await diagram.evaluate(element => element.scrollWidth <= element.clientWidth + 1)).toBe(true);
-    await diagram.screenshot({ path: `test-results/nat-diagram-${index + 1}.png`, style: ".navbar { visibility: hidden !important; }" });
+    if (process.env.E2E_SCREENSHOTS === "1") await diagram.screenshot({ path: `test-results/nat-diagram-${index + 1}.png`, style: ".navbar { visibility: hidden !important; }" });
   }
   await page.getByRole("button", { name: "Toggle color theme" }).click();
   await expect(page.locator(".prose .mermaid-dark:visible")).toHaveCount(3);
-  await page.locator(".mermaid-diagram").first().screenshot({ path: "test-results/nat-diagram-dark.png", style: ".navbar { visibility: hidden !important; }" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.locator(".mermaid-diagram").first().screenshot({ path: "test-results/nat-diagram-dark.png", style: ".navbar { visibility: hidden !important; }" });
   await page.goto("/tags/nat/");
   await expect(page.locator(`a[href="${path}"]`)).toBeVisible();
   await page.goto("/search/");
@@ -80,7 +80,7 @@ test("NAT diagrams, math, and tables stay contained and keyboard-scrollable on m
   for (const equation of await page.locator(".katex-display").all())
     expect(await equation.evaluate(element => element.getBoundingClientRect().right)).toBeLessThanOrEqual(390);
   await page.goto(path);
-  await page.screenshot({ path: "test-results/nat-mobile.png" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.screenshot({ path: "test-results/nat-mobile.png" });
 });
 
 test("NAT teaching material remains available without client JavaScript", async ({ browser, baseURL }) => {

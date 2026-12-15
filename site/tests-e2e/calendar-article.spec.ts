@@ -41,7 +41,7 @@ test("calendar design publishes five rendered diagrams and a LinkedIn share imag
     diagramSizes.push(await diagram.evaluate((element, number) => ({
       number, width: element.clientWidth, contentWidth: element.scrollWidth,
     }), index + 1));
-    await diagram.screenshot({
+    if (process.env.E2E_SCREENSHOTS === "1") await diagram.screenshot({
       path: `test-results/calendar-diagram-${index + 1}.png`,
       style: ".navbar { visibility: hidden !important; }",
     });
@@ -68,5 +68,5 @@ test("calendar diagrams and tables remain usable on a small screen", async ({ pa
   await page.keyboard.press("ArrowRight");
   await expect.poll(() => diagram.evaluate((element) => element.scrollLeft)).toBeGreaterThan(0);
   await page.goto(path);
-  await page.screenshot({ path: "test-results/calendar-mobile.png" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.screenshot({ path: "test-results/calendar-mobile.png" });
 });

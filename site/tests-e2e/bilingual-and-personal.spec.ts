@@ -61,13 +61,16 @@ test("EN / CN switch changes the article language and remembers the choice", asy
   await expect(toggles).toHaveCount(2);
   await expect(toggles.first()).toBeVisible();
   const englishTitle = await page.getByRole("heading", { level: 1 }).textContent();
+  // Each language URL only embeds its own HTML pane, never a hidden duplicate copy.
+  await expect(page.locator('.prose [data-lang-pane="primary"]')).toHaveCount(1);
+  await expect(page.locator('.prose [data-lang-pane="alt"]')).toHaveCount(0);
 
   await toggles.first().getByRole("button", { name: "CN" }).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
   await expect(page.locator("html")).toHaveAttribute("lang", "zh-CN");
   await expect(page).toHaveURL(new RegExp(`/zh${href}$`));
   await expect(page.locator('[data-lang-choice="zh-CN"][aria-pressed="true"]')).toHaveCount(2);
-  await expect(page.locator('.prose [data-lang-pane="primary"]')).toBeHidden();
+  await expect(page.locator('.prose [data-lang-pane="primary"]')).toHaveCount(0);
   await expect(page.locator('.prose [data-lang-pane="alt"]')).toBeVisible();
 
   // The choice carries over to a fresh visit without the query string.

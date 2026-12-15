@@ -39,7 +39,7 @@ test("version search article publishes runnable solutions, static diagram, and a
   expect(await (await request.get("/sitemap-0.xml")).text()).toContain(`https://systemcraftlab.com${path}`);
   const diagram = page.locator(".prose .mermaid-diagram");
   expect(await diagram.evaluate((element) => element.scrollWidth <= element.clientWidth + 1)).toBe(true);
-  await diagram.screenshot({
+  if (process.env.E2E_SCREENSHOTS === "1") await diagram.screenshot({
     path: "test-results/earliest-supported-version-diagram.png",
     style: ".navbar { visibility: hidden !important; }",
   });
@@ -51,7 +51,7 @@ test("version search article publishes runnable solutions, static diagram, and a
   await page.keyboard.press("ArrowRight");
   await expect.poll(() => table.evaluate((element) => element.scrollLeft)).toBeGreaterThan(0);
   await page.goto(path);
-  await page.screenshot({ path: "test-results/earliest-supported-version-mobile.png" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.screenshot({ path: "test-results/earliest-supported-version-mobile.png" });
   await page.goto("/search/");
   await page.locator(".pagefind-ui__search-input").fill("Earliest Supported Library Version");
   await expect(page.locator(`.pagefind-ui__result-link[href="${path}"]`)).toBeVisible();

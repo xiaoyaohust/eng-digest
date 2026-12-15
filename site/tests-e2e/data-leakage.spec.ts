@@ -44,7 +44,7 @@ test("leakage lesson stays discoverable in its AI topic with static teaching and
   expect(await (await request.get("/sitemap-0.xml")).text()).toContain(`https://systemcraftlab.com${path}`);
   const diagram = page.locator(".mermaid-diagram");
   expect(await diagram.evaluate(element => element.scrollWidth <= element.clientWidth + 1)).toBe(true);
-  await diagram.screenshot({ path: "test-results/data-leakage.png", style: ".navbar { visibility: hidden !important; }" });
+  if (process.env.E2E_SCREENSHOTS === "1") await diagram.screenshot({ path: "test-results/data-leakage.png", style: ".navbar { visibility: hidden !important; }" });
   await page.getByRole("button", { name: "Toggle color theme" }).click();
   await expect(page.locator(".mermaid-dark:visible")).toHaveCount(1);
   await page.goto(previous);
@@ -80,7 +80,7 @@ test("leakage lesson tables and formulas remain usable on mobile", async ({ page
   for (const equation of await page.locator(".katex-display").all())
     expect(await equation.evaluate(element => element.getBoundingClientRect().right)).toBeLessThanOrEqual(390);
   await page.goto(path);
-  await page.screenshot({ path: "test-results/data-leakage-mobile.png" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.screenshot({ path: "test-results/data-leakage-mobile.png" });
 });
 
 test("leakage explanation and topic links work without client JavaScript", async ({ browser, baseURL }) => {

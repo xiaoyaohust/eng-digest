@@ -35,10 +35,10 @@ test("random dictionary article publishes both solutions, sampling rules, search
   const diagram = page.locator(".mermaid-diagram");
   expect(await diagram.evaluate(element => element.scrollWidth <= element.clientWidth + 1)).toBe(true);
   expect(await diagram.evaluate(element => element.getBoundingClientRect().height)).toBeLessThan(1000);
-  await diagram.screenshot({ path: "test-results/random-dictionary-light.png", style: ".navbar { visibility: hidden !important; }" });
+  if (process.env.E2E_SCREENSHOTS === "1") await diagram.screenshot({ path: "test-results/random-dictionary-light.png", style: ".navbar { visibility: hidden !important; }" });
   await page.getByRole("button", { name: "Toggle color theme" }).click();
   await expect(page.locator(".mermaid-dark:visible")).toHaveCount(1);
-  await diagram.screenshot({ path: "test-results/random-dictionary-dark.png", style: ".navbar { visibility: hidden !important; }" });
+  if (process.env.E2E_SCREENSHOTS === "1") await diagram.screenshot({ path: "test-results/random-dictionary-dark.png", style: ".navbar { visibility: hidden !important; }" });
   await page.goto("/tags/randomization/");
   await expect(page.locator(`a.article-card[href="${path}"]`)).toBeVisible();
   await page.goto("/search/");
@@ -71,6 +71,6 @@ test("random dictionary teaching remains usable on mobile without browser JavaSc
       await expect.poll(() => diagram.evaluate(element => element.scrollLeft)).toBeGreaterThan(0);
     }
     await page.goto(path);
-    await page.screenshot({ path: "test-results/random-dictionary-mobile.png" });
+    if (process.env.E2E_SCREENSHOTS === "1") await page.screenshot({ path: "test-results/random-dictionary-mobile.png" });
   } finally { await context.close(); }
 });

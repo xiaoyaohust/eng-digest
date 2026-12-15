@@ -35,14 +35,19 @@ test("purchase scoring languages keep the same code and figure placement with wo
   const primary = page.locator('.prose [data-lang-pane="primary"]');
   const alternate = page.locator('.prose [data-lang-pane="alt"]');
   const outline = (element: Element) => [...element.querySelectorAll("h2, pre, .table-scroll, .mermaid-diagram")].map(node => node.matches("h2") ? "heading" : node.matches(".table-scroll") ? "table" : node.matches(".mermaid-diagram") ? "diagram" : "code");
-  expect(await primary.evaluate(outline)).toEqual(await alternate.evaluate(outline));
+  const primaryOutline = await primary.evaluate(outline);
+  const primaryCode: Record<string, string | null> = {};
   for (const language of ["java", "python"]) {
-    expect(await primary.locator(`pre[data-language="${language}"]`).textContent()).toEqual(await alternate.locator(`pre[data-language="${language}"]`).textContent());
+    primaryCode[language] = await primary.locator(`pre[data-language="${language}"]`).textContent();
   }
   await page.locator("[data-lang-toggle]").first().getByRole("button", { name: "CN", exact: true }).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(zhTitle);
   await expect(page.locator("html")).toHaveAttribute("lang", "zh-CN");
-  await expect(primary).toBeHidden();
+  await expect(primary).toHaveCount(0);
+  expect(await alternate.evaluate(outline)).toEqual(primaryOutline);
+  for (const language of ["java", "python"]) {
+    expect(await alternate.locator(`pre[data-language="${language}"]`).textContent()).toEqual(primaryCode[language]);
+  }
   await expect(alternate.locator(".mermaid-diagram svg:visible")).toHaveCount(1);
   await page.locator(".article-toc").getByRole("link", { name: "时间与空间复杂度", exact: true }).click();
   await expect(page.getByRole("heading", { name: "时间与空间复杂度", exact: true })).toBeInViewport();
@@ -66,7 +71,7 @@ test("purchase scoring tables and code fit a phone in either language", async ({
     await expect.poll(() => table.evaluate(element => element.scrollLeft)).toBeGreaterThan(0);
     const diagram = pane.locator(".mermaid-diagram");
     expect(await diagram.evaluate(element => element.getBoundingClientRect().right)).toBeLessThanOrEqual(390);
-    await diagram.screenshot({ path: `test-results/purchase-scoring-${language}-diagram.png`, style: ".navbar { visibility: hidden !important; }" });
+    if (process.env.E2E_SCREENSHOTS === "1") await diagram.screenshot({ path: `test-results/purchase-scoring-${language}-diagram.png`, style: ".navbar { visibility: hidden !important; }" });
     if (await pane.locator(".mermaid-dark:visible").count() === 0) {
       await page.getByRole("button", { name: "Toggle color theme" }).click();
     }

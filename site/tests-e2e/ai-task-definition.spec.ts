@@ -33,7 +33,7 @@ test("AI categories group existing lessons, preserve reading order, and provide 
   await expect(page.locator(".prev-next-link").first()).toHaveAttribute("href", previous);
   await page.getByRole("navigation", { name: "Breadcrumb", exact: true }).getByRole("link", { name: topic, exact: true }).click();
   await expect.poll(() => page.getByRole("heading", { name: topic, exact: true }).evaluate((element) => element.matches(":target"))).toBe(true);
-  await page.screenshot({ path: "test-results/ai-categories-desktop.png", fullPage: true });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.screenshot({ path: "test-results/ai-categories-desktop.png", fullPage: true });
 });
 
 test("task definition publishes its worked example, static visuals, and social preview", async ({ page, request }) => {
@@ -64,10 +64,10 @@ test("task definition publishes its worked example, static visuals, and social p
   expect(png.readUInt32BE(20)).toBe(627);
   expect(await (await request.get("/sitemap-0.xml")).text()).toContain(`https://systemcraftlab.com${path}`);
   expect(await page.locator(".mermaid-diagram").evaluate((element) => element.scrollWidth <= element.clientWidth + 1)).toBe(true);
-  await page.locator(".mermaid-diagram").screenshot({ path: "test-results/ai-task-flow.png", style: ".navbar { visibility: hidden !important; }" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.locator(".mermaid-diagram").screenshot({ path: "test-results/ai-task-flow.png", style: ".navbar { visibility: hidden !important; }" });
   await page.getByRole("button", { name: "Toggle color theme" }).click();
   await expect(page.locator(".mermaid-dark:visible")).toHaveCount(1);
-  await page.locator(".mermaid-diagram").screenshot({ path: "test-results/ai-task-flow-dark.png", style: ".navbar { visibility: hidden !important; }" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.locator(".mermaid-diagram").screenshot({ path: "test-results/ai-task-flow-dark.png", style: ".navbar { visibility: hidden !important; }" });
   await page.goto("/tags/problem-framing/");
   await expect(page.locator(`a[href="${path}"]`)).toBeVisible();
   await page.goto("/search/");
@@ -81,7 +81,7 @@ test("AI category navigation and the task lesson remain usable on mobile", async
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   await page.getByRole("navigation", { name: "AI Foundations topics" }).getByRole("link", { name: topic, exact: false }).click();
   await expect.poll(() => page.getByRole("heading", { name: topic, exact: true }).evaluate((element) => element.matches(":target"))).toBe(true);
-  await page.screenshot({ path: "test-results/ai-categories-mobile.png" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.screenshot({ path: "test-results/ai-categories-mobile.png" });
   await page.goto(path);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   for (const name of regionNames) {
@@ -97,7 +97,7 @@ test("AI category navigation and the task lesson remain usable on mobile", async
     expect(await equation.evaluate((element) => element.getBoundingClientRect().right)).toBeLessThanOrEqual(390);
   }
   await page.goto(path);
-  await page.screenshot({ path: "test-results/ai-task-mobile.png" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.screenshot({ path: "test-results/ai-task-mobile.png" });
 });
 
 test("task lesson and category links work without JavaScript", async ({ browser, baseURL }) => {

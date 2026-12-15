@@ -41,9 +41,9 @@ test("model lifecycle lesson joins AI Foundations with static diagrams, math, an
   expect(png.readUInt32BE(20)).toBe(627);
   expect(await (await request.get("/sitemap-0.xml")).text()).toContain(`https://systemcraftlab.com${path}`);
   for (const [index, diagram] of (await page.locator(".prose .mermaid-diagram").all()).entries()) {
-    await diagram.screenshot({ path: `test-results/model-lifecycle-diagram-${index + 1}.png`, style: ".navbar { visibility: hidden !important; }" });
+    if (process.env.E2E_SCREENSHOTS === "1") await diagram.screenshot({ path: `test-results/model-lifecycle-diagram-${index + 1}.png`, style: ".navbar { visibility: hidden !important; }" });
   }
-  await page.locator(".katex-display").screenshot({ path: "test-results/model-lifecycle-equation.png" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.locator(".katex-display").screenshot({ path: "test-results/model-lifecycle-equation.png" });
   await page.getByRole("button", { name: "Toggle color theme" }).click();
   await expect(page.locator(".prose .mermaid-dark:visible")).toHaveCount(2);
   await page.goto(previous);
@@ -79,7 +79,7 @@ test("model lifecycle diagrams, equation, and table remain accessible on mobile"
     }
   }
   await page.goto(path);
-  await page.screenshot({ path: "test-results/model-lifecycle-mobile.png" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.screenshot({ path: "test-results/model-lifecycle-mobile.png" });
 });
 
 test("model lifecycle teaching material renders without JavaScript", async ({ browser, baseURL }) => {

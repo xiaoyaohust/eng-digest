@@ -39,13 +39,13 @@ test("generative models section follows the AI sequence and publishes math, diag
   const sizes = [];
   for (const [index, diagram] of (await page.locator(".prose .mermaid-diagram").all()).entries()) {
     sizes.push(await diagram.evaluate((element, number) => ({ number, width: element.clientWidth, contentWidth: element.scrollWidth }), index + 1));
-    await diagram.screenshot({ path: `test-results/generative-models-diagram-${index + 1}.png`, style: ".navbar { visibility: hidden !important; }" });
+    if (process.env.E2E_SCREENSHOTS === "1") await diagram.screenshot({ path: `test-results/generative-models-diagram-${index + 1}.png`, style: ".navbar { visibility: hidden !important; }" });
   }
   expect(sizes.filter((diagram) => diagram.contentWidth > diagram.width + 1)).toEqual([]);
-  await page.locator(".prose .katex-display").last().screenshot({ path: "test-results/generative-models-equations.png", style: ".navbar { visibility: hidden !important; }" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.locator(".prose .katex-display").last().screenshot({ path: "test-results/generative-models-equations.png", style: ".navbar { visibility: hidden !important; }" });
   await page.evaluate(() => { document.documentElement.dataset.theme = "dark"; });
   await expect(page.locator(".prose .mermaid-dark:visible")).toHaveCount(2);
-  await page.locator(".prose .katex-display").last().screenshot({ path: "test-results/generative-models-equations-dark.png", style: ".navbar { visibility: hidden !important; }" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.locator(".prose .katex-display").last().screenshot({ path: "test-results/generative-models-equations-dark.png", style: ".navbar { visibility: hidden !important; }" });
   await page.goto(previous);
   await page.locator('.prev-next .prev-next-link.next').click();
   await expect(page).toHaveURL(new RegExp(path));
@@ -71,5 +71,5 @@ test("generative models formulas, diagrams, and tables stay within the mobile pa
     expect(await formula.evaluate((element) => element.scrollWidth <= element.clientWidth + 1)).toBe(true);
   }
   await page.goto(path);
-  await page.screenshot({ path: "test-results/generative-models-mobile.png" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.screenshot({ path: "test-results/generative-models-mobile.png" });
 });

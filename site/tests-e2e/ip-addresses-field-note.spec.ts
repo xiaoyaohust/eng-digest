@@ -46,7 +46,7 @@ test("IP addressing article joins the existing networking category and publishes
     const diagram = page.locator(".prose .mermaid-diagram").nth(index);
     // Desktop readers can see the complete diagram without horizontal scrolling.
     expect(await diagram.evaluate((element) => element.scrollWidth <= element.clientWidth + 1)).toBe(true);
-    await diagram.screenshot({
+    if (process.env.E2E_SCREENSHOTS === "1") await diagram.screenshot({
       path: `test-results/ip-address-diagram-${index + 1}.png`,
       style: ".navbar { visibility: hidden !important; }",
     });
@@ -72,5 +72,5 @@ test("IP addressing diagrams and tables remain usable on mobile", async ({ page 
   await page.keyboard.press("ArrowRight");
   await expect.poll(() => diagram.evaluate((element) => element.scrollLeft)).toBeGreaterThan(0);
   await page.goto(path);
-  await page.screenshot({ path: "test-results/ip-address-mobile.png" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.screenshot({ path: "test-results/ip-address-mobile.png" });
 });

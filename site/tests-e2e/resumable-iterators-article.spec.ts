@@ -31,7 +31,7 @@ test("resumable iterator guide publishes both runnable solutions and a share car
   expect(png.subarray(0, 8)).toEqual(Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]));
   expect(png.readUInt32BE(16)).toBe(1200);
   expect(png.readUInt32BE(20)).toBe(627);
-  await page.locator(".prose .mermaid-diagram").screenshot({
+  if (process.env.E2E_SCREENSHOTS === "1") await page.locator(".prose .mermaid-diagram").screenshot({
     path: "test-results/resumable-iterator-diagram.png",
     style: ".navbar { visibility: hidden !important; }",
   });
@@ -46,7 +46,7 @@ test("resumable iterator guide publishes both runnable solutions and a share car
   // The code wrapper may scroll internally or wrap, but must stay within the page.
   expect(await code.evaluate((element) => element.getBoundingClientRect().right <= innerWidth)).toBe(true);
   await page.goto(path);
-  await page.screenshot({ path: "test-results/resumable-iterator-mobile.png" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.screenshot({ path: "test-results/resumable-iterator-mobile.png" });
   await page.goto("/search/");
   await page.locator(".pagefind-ui__search-input").fill("Resumable Iterators");
   await expect(page.locator(`.pagefind-ui__result-link[href="${path}"]`)).toBeVisible();

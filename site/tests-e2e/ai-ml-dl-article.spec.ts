@@ -38,12 +38,12 @@ test("AI relationships section follows the first lesson and publishes diagrams a
   const diagramSizes = [];
   for (const [index, diagram] of (await page.locator(".prose .mermaid-diagram").all()).entries()) {
     diagramSizes.push(await diagram.evaluate((element, number) => ({ number, width: element.clientWidth, contentWidth: element.scrollWidth }), index + 1));
-    await diagram.screenshot({ path: `test-results/ai-relationships-diagram-${index + 1}.png`, style: ".navbar { visibility: hidden !important; }" });
+    if (process.env.E2E_SCREENSHOTS === "1") await diagram.screenshot({ path: `test-results/ai-relationships-diagram-${index + 1}.png`, style: ".navbar { visibility: hidden !important; }" });
   }
   expect(diagramSizes.filter((diagram) => diagram.contentWidth > diagram.width + 1)).toEqual([]);
   await page.evaluate(() => { document.documentElement.dataset.theme = "dark"; });
   await expect(page.locator(".prose .mermaid-dark:visible")).toHaveCount(2);
-  await page.locator(".prose .mermaid-diagram").first().screenshot({ path: "test-results/ai-relationships-dark.png", style: ".navbar { visibility: hidden !important; }" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.locator(".prose .mermaid-diagram").first().screenshot({ path: "test-results/ai-relationships-dark.png", style: ".navbar { visibility: hidden !important; }" });
   await page.goto(previous);
   await page.locator('.prev-next .prev-next-link.next').click();
   await expect(page).toHaveURL(new RegExp(path));
@@ -70,5 +70,5 @@ test("AI relationships diagrams and tables remain usable on mobile", async ({ pa
   await page.keyboard.press("ArrowRight");
   await expect.poll(() => diagram.evaluate((element) => element.scrollLeft)).toBeGreaterThan(0);
   await page.goto(path);
-  await page.screenshot({ path: "test-results/ai-relationships-mobile.png" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.screenshot({ path: "test-results/ai-relationships-mobile.png" });
 });

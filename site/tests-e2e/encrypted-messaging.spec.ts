@@ -46,27 +46,28 @@ test("EN and CN retain figure placement, switch both TOCs, and remember the read
   const layout = async (pane: string) => page.locator(`.prose [data-lang-pane="${pane}"]`).evaluate(element =>
     [...element.querySelectorAll("h2, .mermaid-diagram, .table-scroll, pre")]
       .map(node => node.matches("h2") ? "heading" : node.matches(".mermaid-diagram") ? "figure" : node.matches(".table-scroll") ? "table" : "code"));
-  expect(await layout("alt")).toEqual(await layout("primary"));
+  const primaryLayout = await layout("primary");
   for (const [index, diagram] of (await page.locator('.prose [data-lang-pane="primary"] .mermaid-diagram').all()).entries()) {
     expect(await diagram.evaluate(element => element.getBoundingClientRect().height)).toBeLessThan(1500);
-    await diagram.screenshot({ path: `test-results/messaging-en-figure-${index + 1}.png`, style: ".navbar { visibility: hidden !important; }" });
+    if (process.env.E2E_SCREENSHOTS === "1") await diagram.screenshot({ path: `test-results/messaging-en-figure-${index + 1}.png`, style: ".navbar { visibility: hidden !important; }" });
   }
   await page.locator("[data-lang-toggle]").first().getByRole("button", { name: "CN", exact: true }).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(chineseTitle);
   await expect(page.locator("html")).toHaveAttribute("lang", "zh-CN");
   await expect(page).toHaveURL(new RegExp(`/zh${path}$`));
-  await expect(page.locator('.prose [data-lang-pane="primary"]')).toBeHidden();
+  await expect(page.locator('.prose [data-lang-pane="primary"]')).toHaveCount(0);
+  expect(await layout("alt")).toEqual(primaryLayout);
   await expect(page.locator(".prose .mermaid-diagram svg:visible")).toHaveCount(5);
   await expect(page.locator(".article-toc").getByRole("link", { name: "3. 总体架构", exact: true })).toBeVisible();
   await page.locator(".article-toc").getByRole("link", { name: "3. 总体架构", exact: true }).click();
   await expect(page.getByRole("heading", { name: "3. 总体架构", exact: true })).toBeInViewport();
   for (const [index, diagram] of (await page.locator('.prose [data-lang-pane="alt"] .mermaid-diagram').all()).entries()) {
     expect(await diagram.evaluate(element => element.getBoundingClientRect().height)).toBeLessThan(1500);
-    await diagram.screenshot({ path: `test-results/messaging-cn-figure-${index + 1}.png`, style: ".navbar { visibility: hidden !important; }" });
+    if (process.env.E2E_SCREENSHOTS === "1") await diagram.screenshot({ path: `test-results/messaging-cn-figure-${index + 1}.png`, style: ".navbar { visibility: hidden !important; }" });
   }
   await page.getByRole("button", { name: "Toggle color theme" }).click();
   await expect(page.locator(".prose .mermaid-dark:visible")).toHaveCount(5);
-  await page.locator('.prose [data-lang-pane="alt"] .mermaid-diagram').first().screenshot({ path: "test-results/messaging-cn-dark.png", style: ".navbar { visibility: hidden !important; }" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.locator('.prose [data-lang-pane="alt"] .mermaid-diagram').first().screenshot({ path: "test-results/messaging-cn-dark.png", style: ".navbar { visibility: hidden !important; }" });
   await page.goto(path);
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(chineseTitle);
   await page.locator("[data-lang-toggle]").last().getByRole("button", { name: "EN", exact: true }).click();
@@ -99,7 +100,7 @@ test("both language versions keep figures and tables usable on a phone", async (
       }
     }
     await page.goto(`${path}?lang=${lang}`);
-    await page.screenshot({ path: `test-results/messaging-mobile-${lang}.png` });
+    if (process.env.E2E_SCREENSHOTS === "1") await page.screenshot({ path: `test-results/messaging-mobile-${lang}.png` });
   }
 });
 

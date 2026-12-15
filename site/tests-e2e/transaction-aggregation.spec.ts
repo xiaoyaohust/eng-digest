@@ -34,7 +34,7 @@ test("transaction aggregation publishes tested solutions, a diagram, and share m
   expect(await (await request.get("/sitemap-0.xml")).text()).toContain(`https://systemcraftlab.com${path}`);
   const diagram = page.locator(".prose .mermaid-diagram");
   expect(await diagram.evaluate(element => element.scrollWidth <= element.clientWidth + 1)).toBe(true);
-  await diagram.screenshot({ path: "test-results/transaction-aggregation.png", style: ".navbar { visibility: hidden !important; }" });
+  if (process.env.E2E_SCREENSHOTS === "1") await diagram.screenshot({ path: "test-results/transaction-aggregation.png", style: ".navbar { visibility: hidden !important; }" });
   await page.getByRole("button", { name: "Toggle color theme" }).click();
   await expect(page.locator(".prose .mermaid-dark:visible")).toHaveCount(1);
   await page.goto("/search/");
@@ -65,6 +65,6 @@ test("transaction aggregation remains readable on mobile without JavaScript", as
       await expect.poll(() => diagram.evaluate(element => element.scrollLeft)).toBeGreaterThan(0);
     }
     await page.goto(path);
-    await page.screenshot({ path: "test-results/transaction-aggregation-mobile.png" });
+    if (process.env.E2E_SCREENSHOTS === "1") await page.screenshot({ path: "test-results/transaction-aggregation-mobile.png" });
   } finally { await context.close(); }
 });

@@ -27,7 +27,7 @@ test("distributed counting guide publishes runnable solutions, a diagram, and a 
   const png = await response.body();
   expect(png.readUInt32BE(16)).toBe(1200);
   expect(png.readUInt32BE(20)).toBe(627);
-  await page.locator(".prose .mermaid-diagram").screenshot({
+  if (process.env.E2E_SCREENSHOTS === "1") await page.locator(".prose .mermaid-diagram").screenshot({
     path: "test-results/distributed-tree-count-diagram.png",
   });
   await page.setViewportSize({ width: 390, height: 844 });

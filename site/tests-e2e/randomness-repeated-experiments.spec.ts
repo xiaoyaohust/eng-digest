@@ -43,10 +43,10 @@ test("randomness lesson continues the AI series with working reading links, sear
   const diagram = page.locator(".mermaid-diagram");
   expect(await diagram.evaluate(element => element.scrollWidth <= element.clientWidth + 1)).toBe(true);
   expect(await diagram.evaluate(element => element.getBoundingClientRect().height)).toBeLessThan(1000);
-  await diagram.screenshot({ path: "test-results/randomness-experiment.png", style: ".navbar { visibility: hidden !important; }" });
+  if (process.env.E2E_SCREENSHOTS === "1") await diagram.screenshot({ path: "test-results/randomness-experiment.png", style: ".navbar { visibility: hidden !important; }" });
   await page.getByRole("button", { name: "Toggle color theme" }).click();
   await expect(page.locator(".mermaid-dark:visible")).toHaveCount(1);
-  await diagram.screenshot({ path: "test-results/randomness-experiment-dark.png", style: ".navbar { visibility: hidden !important; }" });
+  if (process.env.E2E_SCREENSHOTS === "1") await diagram.screenshot({ path: "test-results/randomness-experiment-dark.png", style: ".navbar { visibility: hidden !important; }" });
   await page.goto(previous);
   await page.locator(".prev-next-link.next").click();
   await expect(page).toHaveURL(new RegExp(path));
@@ -76,7 +76,7 @@ test("randomness lesson table, formulas, code, and diagram stay within the mobil
   for (const equation of await page.locator(".katex-display").all())
     expect(await equation.evaluate(element => element.getBoundingClientRect().right)).toBeLessThanOrEqual(390);
   await page.goto(path);
-  await page.screenshot({ path: "test-results/randomness-experiment-mobile.png" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.screenshot({ path: "test-results/randomness-experiment-mobile.png" });
 });
 
 test("randomness lesson and its topic links remain available without browser JavaScript", async ({ browser, baseURL }) => {

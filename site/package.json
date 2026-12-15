@@ -14,7 +14,7 @@
     "prepare-math-assets": "node scripts/prepare-math-assets.mjs",
     "prebuild": "npm run import-digests && npm run generate-social-cards && npm run prepare-math-assets",
     "build": "astro build && npm run search-index && npm run copy-legacy && npm run check-links && npm run check-urls",
-    "search-index": "pagefind --site dist",
+    "search-index": "pagefind --site dist --force-language en",
     "copy-legacy": "node scripts/copy-legacy-artifacts.mjs",
     "check-links": "node scripts/check-internal-links.mjs",
     "check-urls": "node scripts/check-canonical-urls.mjs",

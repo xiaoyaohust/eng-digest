@@ -19,7 +19,7 @@ test("phase two publishes in the same science project with evidence and an accur
   await expect(page.locator(".prose .table-scroll table")).toHaveCount(3);
   for (const [index, figure] of (await page.locator(".prose img").all()).entries()) {
     await expect.poll(() => figure.evaluate((element) => (element as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
-    await figure.screenshot({ path: `test-results/science-phase-two-figure-${index + 1}.png`, style: ".navbar { visibility: hidden !important; }" });
+    if (process.env.E2E_SCREENSHOTS === "1") await figure.screenshot({ path: `test-results/science-phase-two-figure-${index + 1}.png`, style: ".navbar { visibility: hidden !important; }" });
   }
   const schemas = JSON.parse(await page.locator('script[type="application/ld+json"]').textContent() ?? "[]");
   const article = schemas.find((entry: { "@type": string }) => entry["@type"] === "Article");
@@ -49,7 +49,7 @@ test("phase two publishes in the same science project with evidence and an accur
   await page.keyboard.press("ArrowRight");
   await expect.poll(() => table.evaluate((element) => element.scrollLeft)).toBeGreaterThan(0);
   await page.goto(path);
-  await page.screenshot({ path: "test-results/science-phase-two-mobile.png" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.screenshot({ path: "test-results/science-phase-two-mobile.png" });
   await page.goto("/science/eclipse-atlas/stellar-clocks/");
   await expect(page.getByRole("link", { name: "phase-two validation report", exact: true })).toHaveAttribute("href", path);
   await page.goto("/search/");

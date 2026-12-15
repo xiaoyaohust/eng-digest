@@ -46,7 +46,7 @@ test("networking Field Note creates a manual category and publishes diagrams and
   expect(png.readUInt32BE(20)).toBe(627);
 
   for (let index = 0; index < 3; index++) {
-    await page.locator(".prose .mermaid-diagram").nth(index).screenshot({
+    if (process.env.E2E_SCREENSHOTS === "1") await page.locator(".prose .mermaid-diagram").nth(index).screenshot({
       path: `test-results/networking-diagram-${index + 1}.png`,
       style: ".navbar { visibility: hidden !important; }",
     });

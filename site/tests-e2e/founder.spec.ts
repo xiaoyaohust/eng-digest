@@ -28,10 +28,10 @@ test("home introduces Yao Xiao with the real portrait, concise background, and p
   await expect(linkedIn).toHaveAttribute("href", "https://www.linkedin.com/in/yaoxiaoduke/");
   await expect(linkedIn).toHaveAttribute("target", "_blank");
   await expect(linkedIn).toHaveAttribute("rel", "noopener noreferrer");
-  await introduction.screenshot({ path: "test-results/founder-desktop-light.png", style: ".navbar { visibility: hidden !important; }" });
+  if (process.env.E2E_SCREENSHOTS === "1") await introduction.screenshot({ path: "test-results/founder-desktop-light.png", style: ".navbar { visibility: hidden !important; }" });
   await page.getByRole("button", { name: "Toggle color theme" }).click();
   await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
-  await introduction.screenshot({ path: "test-results/founder-desktop-dark.png", style: ".navbar { visibility: hidden !important; }" });
+  if (process.env.E2E_SCREENSHOTS === "1") await introduction.screenshot({ path: "test-results/founder-desktop-dark.png", style: ".navbar { visibility: hidden !important; }" });
   await introduction.getByRole("link", { name: "Read my field notes" }).click();
   await expect(page).toHaveURL(/\/field-notes\/$/);
 });
@@ -48,7 +48,7 @@ test("founder card and original section order fit phone, tablet, and desktop wid
     expect(await introduction.evaluate((element) => element.scrollWidth <= element.clientWidth)).toBe(true);
     const hrefs = await page.locator(".track-card").evaluateAll((links) => links.map((link) => link.getAttribute("href")));
     expect(hrefs).toEqual(["/system-design/", "/ai/", "/field-notes/", "/eng-digest/", "/science/", "/coding/", "/personal/"]);
-    if (width === 390) await introduction.screenshot({ path: "test-results/founder-mobile.png", style: ".navbar { visibility: hidden !important; }" });
+    if (process.env.E2E_SCREENSHOTS === "1" && width === 390) await introduction.screenshot({ path: "test-results/founder-mobile.png", style: ".navbar { visibility: hidden !important; }" });
   }
 });
 

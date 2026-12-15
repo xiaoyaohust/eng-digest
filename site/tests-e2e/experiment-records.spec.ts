@@ -55,15 +55,16 @@ test("experiment records English and Chinese keep aligned teaching content and r
   const alternate = page.locator('.prose [data-lang-pane="alt"]');
   const structure = (element: Element) => [...element.querySelectorAll("h2, pre, .mermaid-diagram, .table-scroll, .katex-display")]
     .map(node => node.matches("h2") ? "heading" : node.matches(".mermaid-diagram") ? "figure" : node.matches(".table-scroll") ? "table" : node.matches(".katex-display") ? "equation" : "code");
-  expect(await alternate.evaluate(structure)).toEqual(await primary.evaluate(structure));
+  const primaryStructure = await primary.evaluate(structure);
   const englishDiagram = primary.locator(".mermaid-diagram");
   expect(await englishDiagram.evaluate(element => element.getBoundingClientRect().height)).toBeLessThan(1000);
-  await englishDiagram.screenshot({ path: "test-results/records-en-diagram.png", style: ".navbar { visibility: hidden !important; }" });
+  if (process.env.E2E_SCREENSHOTS === "1") await englishDiagram.screenshot({ path: "test-results/records-en-diagram.png", style: ".navbar { visibility: hidden !important; }" });
   await page.locator("[data-lang-toggle]").first().getByRole("button", { name: "CN", exact: true }).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(chineseTitle);
   await expect(page.locator("html")).toHaveAttribute("lang", "zh-CN");
-  await expect(primary).toBeHidden();
+  await expect(primary).toHaveCount(0);
   await expect(alternate).toBeVisible();
+  expect(await alternate.evaluate(structure)).toEqual(primaryStructure);
   await expect(alternate.locator(".mermaid-diagram svg:visible")).toHaveCount(1);
   await expect(alternate.locator(".katex-display:visible")).toHaveCount(1);
   await expect(alternate.locator('.katex-mathml math')).toHaveCount(1);
@@ -71,10 +72,10 @@ test("experiment records English and Chinese keep aligned teaching content and r
   await expect(page.getByRole("heading", { name: "完成一个完整的合成示例", exact: true })).toBeInViewport();
   const chineseDiagram = alternate.locator(".mermaid-diagram");
   expect(await chineseDiagram.evaluate(element => element.getBoundingClientRect().height)).toBeLessThan(1000);
-  await chineseDiagram.screenshot({ path: "test-results/records-cn-diagram.png", style: ".navbar { visibility: hidden !important; }" });
+  if (process.env.E2E_SCREENSHOTS === "1") await chineseDiagram.screenshot({ path: "test-results/records-cn-diagram.png", style: ".navbar { visibility: hidden !important; }" });
   await page.getByRole("button", { name: "Toggle color theme" }).click();
   await expect(alternate.locator(".mermaid-dark:visible")).toHaveCount(1);
-  await chineseDiagram.screenshot({ path: "test-results/records-cn-dark.png", style: ".navbar { visibility: hidden !important; }" });
+  if (process.env.E2E_SCREENSHOTS === "1") await chineseDiagram.screenshot({ path: "test-results/records-cn-dark.png", style: ".navbar { visibility: hidden !important; }" });
   await page.goto(path);
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(chineseTitle);
   await page.locator("[data-lang-toggle]").last().getByRole("button", { name: "EN", exact: true }).click();
@@ -105,7 +106,7 @@ test("both experiment records versions fit a phone with scrollable tables and eq
       await expect.poll(() => diagram.evaluate(element => element.scrollLeft)).toBeGreaterThan(0);
     }
     await page.goto(`${path}?lang=${lang}`);
-    await page.screenshot({ path: `test-results/records-mobile-${lang}.png` });
+    if (process.env.E2E_SCREENSHOTS === "1") await page.screenshot({ path: `test-results/records-mobile-${lang}.png` });
   }
 });
 

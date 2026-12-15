@@ -89,7 +89,7 @@ npm run preview
 ```
 
 `npm run build` imports `../digests/*.md`, builds all static pages, generates search, copies
-`rss.xml` and legacy `digests/*.{md,html}`, and fails if a generated page contains a broken
+`rss.xml`, and fails if a generated page contains a broken
 internal link.
 
 The build also checks canonical URLs, Open Graph URLs, LinkedIn/Copy link targets,

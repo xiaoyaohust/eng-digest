@@ -31,7 +31,7 @@ test("loan matching article publishes in Coding with executable solutions and sh
   expect(await (await request.get("/sitemap-0.xml")).text()).toContain(`https://systemcraftlab.com${path}`);
   const diagram = page.locator(".prose .mermaid-diagram");
   expect(await diagram.evaluate(element => element.scrollWidth <= element.clientWidth + 1)).toBe(true);
-  await diagram.screenshot({ path: "test-results/loan-request-diagram.png", style: ".navbar { visibility: hidden !important; }" });
+  if (process.env.E2E_SCREENSHOTS === "1") await diagram.screenshot({ path: "test-results/loan-request-diagram.png", style: ".navbar { visibility: hidden !important; }" });
   await page.getByRole("button", { name: "Toggle color theme" }).click();
   await expect(page.locator(".mermaid-dark:visible")).toHaveCount(1);
   await page.goto("/tags/request-matching/");
@@ -59,6 +59,6 @@ test("loan matching explanation, code, and tables work on mobile without JavaScr
       await expect.poll(() => table.evaluate(element => element.scrollLeft)).toBeGreaterThan(0);
     }
     await page.goto(path);
-    await page.screenshot({ path: "test-results/loan-request-mobile.png" });
+    if (process.env.E2E_SCREENSHOTS === "1") await page.screenshot({ path: "test-results/loan-request-mobile.png" });
   } finally { await context.close(); }
 });

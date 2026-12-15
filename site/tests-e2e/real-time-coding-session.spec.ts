@@ -33,12 +33,12 @@ test("coding session design has rendered diagrams, working discovery, and a Link
   expect(schemas.find((schema: { "@type": string }) => schema["@type"] === "Article").headline).toBe(title);
   expect(await (await request.get("/sitemap-0.xml")).text()).toContain(`https://systemcraftlab.com${path}`);
   for (const [index, diagram] of (await page.locator(".prose .mermaid-diagram").all()).entries()) {
-    await diagram.screenshot({ path: `test-results/coding-session-figure-${index + 1}.png`, style: ".navbar { visibility: hidden !important; }" });
+    if (process.env.E2E_SCREENSHOTS === "1") await diagram.screenshot({ path: `test-results/coding-session-figure-${index + 1}.png`, style: ".navbar { visibility: hidden !important; }" });
     expect(await diagram.evaluate(element => element.scrollWidth <= element.clientWidth + 1), `Figure ${index + 1}`).toBe(true);
   }
   await page.getByRole("button", { name: "Toggle color theme" }).click();
   await expect(page.locator(".prose .mermaid-dark:visible")).toHaveCount(5);
-  await page.locator(".mermaid-diagram").first().screenshot({ path: "test-results/coding-session-architecture-dark.png", style: ".navbar { visibility: hidden !important; }" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.locator(".mermaid-diagram").first().screenshot({ path: "test-results/coding-session-architecture-dark.png", style: ".navbar { visibility: hidden !important; }" });
   await page.goto("/search/");
   await page.locator(".pagefind-ui__search-input").fill("Real-Time Coding Session");
   await expect(page.locator(`.pagefind-ui__result-link[href="${path}"]`)).toBeVisible();
@@ -64,7 +64,7 @@ test("coding session figures and tables are keyboard-scrollable on a phone", asy
     }
   }
   await page.goto(path);
-  await page.screenshot({ path: "test-results/coding-session-mobile.png" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.screenshot({ path: "test-results/coding-session-mobile.png" });
 });
 
 test("coding session design remains readable without browser JavaScript", async ({ browser, baseURL }) => {

@@ -46,7 +46,7 @@ test("subnets article joins the networking series with diagrams and share metada
     dimensions.push(await diagram.evaluate((element, number) => ({
       number, width: element.clientWidth, contentWidth: element.scrollWidth,
     }), index + 1));
-    await diagram.screenshot({
+    if (process.env.E2E_SCREENSHOTS === "1") await diagram.screenshot({
       path: `test-results/subnets-diagram-${index + 1}.png`,
       style: ".navbar { visibility: hidden !important; }",
     });
@@ -73,5 +73,5 @@ test("subnets diagrams and tables remain usable on mobile", async ({ page }) => 
   await page.keyboard.press("ArrowRight");
   await expect.poll(() => diagram.evaluate((element) => element.scrollLeft)).toBeGreaterThan(0);
   await page.goto(path);
-  await page.screenshot({ path: "test-results/subnets-mobile.png" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.screenshot({ path: "test-results/subnets-mobile.png" });
 });

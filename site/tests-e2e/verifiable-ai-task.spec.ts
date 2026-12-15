@@ -41,10 +41,10 @@ test("case study joins the current AI topic with static teaching material, searc
   expect(png.readUInt32BE(20)).toBe(627);
   expect(await (await request.get("/sitemap-0.xml")).text()).toContain(`https://systemcraftlab.com${path}`);
   expect(await page.locator(".mermaid-diagram").evaluate((element) => element.scrollWidth <= element.clientWidth + 1)).toBe(true);
-  await page.locator(".mermaid-diagram").screenshot({ path: "test-results/verifiable-ai-task.png", style: ".navbar { visibility: hidden !important; }" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.locator(".mermaid-diagram").screenshot({ path: "test-results/verifiable-ai-task.png", style: ".navbar { visibility: hidden !important; }" });
   await page.getByRole("button", { name: "Toggle color theme" }).click();
   await expect(page.locator(".mermaid-dark:visible")).toHaveCount(1);
-  await page.locator(".mermaid-diagram").screenshot({ path: "test-results/verifiable-ai-task-dark.png", style: ".navbar { visibility: hidden !important; }" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.locator(".mermaid-diagram").screenshot({ path: "test-results/verifiable-ai-task-dark.png", style: ".navbar { visibility: hidden !important; }" });
   await page.goto(previous);
   await page.locator(".prev-next-link.next").click();
   await expect(page).toHaveURL(new RegExp(path));
@@ -79,7 +79,7 @@ test("case study tables and math remain contained and keyboard-scrollable on mob
   }
   expect(await page.locator(".katex-display").evaluate((element) => element.getBoundingClientRect().right)).toBeLessThanOrEqual(390);
   await page.goto(path);
-  await page.screenshot({ path: "test-results/verifiable-ai-task-mobile.png" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.screenshot({ path: "test-results/verifiable-ai-task-mobile.png" });
 });
 
 test("case study and its topic link work without client JavaScript", async ({ browser, baseURL }) => {

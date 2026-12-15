@@ -37,7 +37,7 @@ test("ports note joins networking with rendered diagrams, math, and a LinkedIn p
   expect(await (await request.get("/sitemap-0.xml")).text()).toContain(`https://systemcraftlab.com${path}`);
   for (const [index, diagram] of (await page.locator(".prose .mermaid-diagram").all()).entries()) {
     expect(await diagram.evaluate(element => element.scrollWidth <= element.clientWidth + 1)).toBe(true);
-    await diagram.screenshot({ path: `test-results/ports-diagram-${index + 1}.png`, style: ".navbar { visibility: hidden !important; }" });
+    if (process.env.E2E_SCREENSHOTS === "1") await diagram.screenshot({ path: `test-results/ports-diagram-${index + 1}.png`, style: ".navbar { visibility: hidden !important; }" });
   }
   await page.getByRole("button", { name: "Toggle color theme" }).click();
   await expect(page.locator(".prose .mermaid-dark:visible")).toHaveCount(3);
@@ -71,7 +71,7 @@ test("ports diagrams, equations, and tables fit a mobile page", async ({ page })
     }
   }
   await page.goto(path);
-  await page.screenshot({ path: "test-results/ports-mobile.png" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.screenshot({ path: "test-results/ports-mobile.png" });
 });
 
 test("ports teaching material remains readable without client JavaScript", async ({ browser }) => {

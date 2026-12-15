@@ -30,7 +30,7 @@ test("experimentation article publishes five diagrams and a LinkedIn preview", a
   const schemas = JSON.parse(await page.locator('script[type="application/ld+json"]').textContent() ?? "[]");
   expect(schemas.find((schema: { "@type": string }) => schema["@type"] === "Article").headline).toBe(title);
   for (const [index, diagram] of (await page.locator(".prose .mermaid-diagram").all()).entries()) {
-    await diagram.screenshot({
+    if (process.env.E2E_SCREENSHOTS === "1") await diagram.screenshot({
       path: `test-results/ab-testing-diagram-${index + 1}.png`,
       style: ".navbar { visibility: hidden !important; }",
     });

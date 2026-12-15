@@ -44,7 +44,7 @@ test("IPv4 and IPv6 article joins the networking series with diagrams and sharin
   expect(await sitemap.text()).toContain(`https://systemcraftlab.com${path}`);
   for (const [index, diagram] of (await page.locator(".prose .mermaid-diagram").all()).entries()) {
     expect(await diagram.evaluate((element) => element.scrollWidth <= element.clientWidth + 1)).toBe(true);
-    await diagram.screenshot({
+    if (process.env.E2E_SCREENSHOTS === "1") await diagram.screenshot({
       path: `test-results/ipv4-ipv6-diagram-${index + 1}.png`,
       style: ".navbar { visibility: hidden !important; }",
     });
@@ -70,5 +70,5 @@ test("IPv4 and IPv6 article stays usable on mobile", async ({ page }) => {
   await page.keyboard.press("ArrowRight");
   await expect.poll(() => diagram.evaluate((element) => element.scrollLeft)).toBeGreaterThan(0);
   await page.goto(path);
-  await page.screenshot({ path: "test-results/ipv4-ipv6-mobile.png" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.screenshot({ path: "test-results/ipv4-ipv6-mobile.png" });
 });

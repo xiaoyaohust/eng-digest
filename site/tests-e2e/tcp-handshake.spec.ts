@@ -40,11 +40,11 @@ test("TCP handshake note joins networking with static figures, math, search, and
   for (const [index, diagram] of (await page.locator(".prose .mermaid-diagram").all()).entries()) {
     expect(await diagram.evaluate(element => element.scrollWidth <= element.clientWidth + 1), `Figure ${index + 1}`).toBe(true);
     expect(await diagram.evaluate(element => element.getBoundingClientRect().height), `Figure ${index + 1} height`).toBeLessThan(1000);
-    await diagram.screenshot({ path: `test-results/tcp-handshake-figure-${index + 1}.png`, style: ".navbar { visibility: hidden !important; }" });
+    if (process.env.E2E_SCREENSHOTS === "1") await diagram.screenshot({ path: `test-results/tcp-handshake-figure-${index + 1}.png`, style: ".navbar { visibility: hidden !important; }" });
   }
   await page.getByRole("button", { name: "Toggle color theme" }).click();
   await expect(page.locator(".prose .mermaid-dark:visible")).toHaveCount(4);
-  await page.locator(".mermaid-diagram").first().screenshot({ path: "test-results/tcp-handshake-dark.png", style: ".navbar { visibility: hidden !important; }" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.locator(".mermaid-diagram").first().screenshot({ path: "test-results/tcp-handshake-dark.png", style: ".navbar { visibility: hidden !important; }" });
   await page.goto("/tags/tcp/");
   await expect(page.locator(`a.article-card[href="${path}"]`)).toBeVisible();
   await page.goto("/search/");
@@ -74,7 +74,7 @@ test("TCP handshake figures, tables, and formulas stay usable on a phone", async
   for (const equation of await page.locator(".katex-display").all())
     expect(await equation.evaluate(element => element.getBoundingClientRect().right)).toBeLessThanOrEqual(390);
   await page.goto(path);
-  await page.screenshot({ path: "test-results/tcp-handshake-mobile.png" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.screenshot({ path: "test-results/tcp-handshake-mobile.png" });
 });
 
 test("TCP handshake teaching remains available without browser JavaScript", async ({ browser, baseURL }) => {

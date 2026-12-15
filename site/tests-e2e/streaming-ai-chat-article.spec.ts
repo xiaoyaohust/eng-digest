@@ -39,14 +39,14 @@ test("AI chat design publishes in its cluster with rendered diagrams and a Linke
   for (const [index, diagram] of (await page.locator(".prose .mermaid-diagram").all()).entries()) {
     const dimensions = await diagram.evaluate(element => ({ client: element.clientWidth, scroll: element.scrollWidth }));
     expect(dimensions.scroll, `diagram ${index + 1} desktop width`).toBeLessThanOrEqual(dimensions.client + 1);
-    await diagram.screenshot({
+    if (process.env.E2E_SCREENSHOTS === "1") await diagram.screenshot({
       path: `test-results/ai-chat-diagram-${index + 1}.png`,
       style: ".navbar { visibility: hidden !important; }",
     });
   }
   await page.getByRole("button", { name: "Toggle color theme" }).click();
   await expect(page.locator(".prose .mermaid-diagram svg:visible")).toHaveCount(5);
-  await page.locator(".prose .mermaid-diagram").first().screenshot({
+  if (process.env.E2E_SCREENSHOTS === "1") await page.locator(".prose .mermaid-diagram").first().screenshot({
     path: "test-results/ai-chat-architecture-dark.png",
     style: ".navbar { visibility: hidden !important; }",
   });
@@ -81,7 +81,7 @@ test("AI chat diagrams, tables, and formulas stay contained on mobile", async ({
   await page.keyboard.press("ArrowRight");
   await expect.poll(() => architecture.evaluate(element => element.scrollLeft)).toBeGreaterThan(0);
   await page.goto(path);
-  await page.screenshot({ path: "test-results/ai-chat-mobile.png" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.screenshot({ path: "test-results/ai-chat-mobile.png" });
 });
 
 test("AI chat teaching material remains visible without client JavaScript", async ({ browser }) => {

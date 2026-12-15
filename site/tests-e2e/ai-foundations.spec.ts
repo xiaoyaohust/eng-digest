@@ -41,10 +41,10 @@ test("AI Foundations is a top-level track with an English lesson, formulas, code
   expect(sitemap).toContain("https://systemcraftlab.com/ai/");
   expect(sitemap).toContain(`https://systemcraftlab.com${path}`);
 
-  await page.locator(".prose .mermaid-diagram").screenshot({ path: "test-results/ai-learning-diagram.png", style: ".navbar { visibility: hidden !important; }" });
-  await page.locator(".prose .katex-display").last().screenshot({ path: "test-results/ai-learning-equation.png" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.locator(".prose .mermaid-diagram").screenshot({ path: "test-results/ai-learning-diagram.png", style: ".navbar { visibility: hidden !important; }" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.locator(".prose .katex-display").last().screenshot({ path: "test-results/ai-learning-equation.png" });
   await page.evaluate(() => { document.documentElement.dataset.theme = "dark"; });
-  await page.locator(".prose .katex-display").last().screenshot({ path: "test-results/ai-learning-equation-dark.png" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.locator(".prose .katex-display").last().screenshot({ path: "test-results/ai-learning-equation-dark.png" });
   await page.goto("/tags/ai-fundamentals/");
   await expect(page.locator(`a[href="${path}"]`)).toBeVisible();
   await page.goto("/search/");
@@ -64,7 +64,7 @@ test("new navigation, lesson tables, and math fit tablet and mobile screens", as
   }
   await page.setViewportSize({ width: 1280, height: 900 });
   await page.goto("/ai/");
-  await page.screenshot({ path: "test-results/ai-foundations-desktop.png", fullPage: true });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.screenshot({ path: "test-results/ai-foundations-desktop.png", fullPage: true });
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto(path);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
@@ -77,7 +77,7 @@ test("new navigation, lesson tables, and math fit tablet and mobile screens", as
   await page.keyboard.press("ArrowRight");
   await expect.poll(() => table.evaluate((element) => element.scrollLeft)).toBeGreaterThan(0);
   await page.goto(path);
-  await page.screenshot({ path: "test-results/ai-foundations-mobile.png" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.screenshot({ path: "test-results/ai-foundations-mobile.png" });
 });
 
 test("formulas and the learning diagram are present without JavaScript", async ({ browser, baseURL }) => {

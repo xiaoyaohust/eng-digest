@@ -44,7 +44,7 @@ test("scientific computing navigation opens the project and its English research
   await page.locator('label[for="nav-toggle"]').click();
   await expect(page.locator('.navbar a[aria-label="Search the knowledge base"]')).toHaveAttribute("href", "/search/");
   await expect(page.locator('.navbar .nav-links a[href="/science/"]')).toBeVisible();
-  await page.screenshot({ path: "test-results/science-article-mobile.png", fullPage: true });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.screenshot({ path: "test-results/science-article-mobile.png", fullPage: true });
 });
 
 test("English search finds the science article and existing engineering content", async ({ page }) => {
@@ -68,5 +68,5 @@ test("science section is linked from home and historical notes remain in tags wi
   }
   await page.setViewportSize({ width: 1280, height: 900 });
   await page.goto("/science/");
-  await page.screenshot({ path: "test-results/science-observatory-desktop.png", fullPage: true });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.screenshot({ path: "test-results/science-observatory-desktop.png", fullPage: true });
 });

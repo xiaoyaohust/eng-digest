@@ -1,21 +1,19 @@
 ---
-// EN / CN switch for articles that have a translation. Every instance on the
-// page stays in sync; the choice is remembered across articles and can be
-// linked with a static /zh/ (or /en/) URL. Old ?lang= links remain supported.
-// The early script in ArticleLayout applies
-// a stored choice before the article paints, so there is no flash of the
-// other language.
+// EN / CN switch for articles that have a translation. Each language is served
+// from its own static HTML page (/article/ and /zh/article/) so readers never
+// download or parse a hidden second copy of the article and its SVG diagrams.
 interface Props {
   placement: "top" | "bottom";
+  activeLang?: string;
 }
 
-const { placement } = Astro.props;
+const { placement, activeLang = "en" } = Astro.props;
 ---
 
 <div class:list={["lang-toggle", `lang-toggle-${placement}`]} role="group" aria-label="Article language / 文章语言" data-lang-toggle>
   <span class="lang-toggle-label" aria-hidden="true">{placement === "top" ? "READ IN" : "LANGUAGE"}</span>
-  <button type="button" data-lang-choice="en" lang="en" aria-pressed="false" title="Read in English">EN</button>
-  <button type="button" data-lang-choice="zh-CN" lang="zh-CN" aria-pressed="false" title="切换到中文">CN</button>
+  <button type="button" data-lang-choice="en" lang="en" aria-pressed={activeLang === "en" ? "true" : "false"} title="Read in English">EN</button>
+  <button type="button" data-lang-choice="zh-CN" lang="zh-CN" aria-pressed={activeLang === "zh-CN" ? "true" : "false"} title="切换到中文">CN</button>
 </div>
 
 <style>
@@ -35,37 +33,32 @@ const { placement } = Astro.props;
 </style>
 
 <script>
-  import { readArticleLanguages, setArticleShareLanguage } from "@/lib/articleSharing";
-  const root = document.documentElement;
   const config = document.querySelector<HTMLElement>("[data-article-langs]");
 
   if (config) {
     const primary = config.dataset.primaryLang ?? "en";
     const alternate = config.dataset.altLang ?? "zh-CN";
-    const options = readArticleLanguages();
-    const titles: Record<string, string> = {
-      [primary]: config.dataset.primaryTitle ?? document.title,
-      [alternate]: config.dataset.altTitle ?? document.title,
+    const routeLang = config.dataset.routeLang ?? primary;
+    const paths: Record<string, string> = {
+      [primary]: config.dataset.primaryPath ?? location.pathname,
+      [alternate]: config.dataset.altPath ?? location.pathname,
     };
 
-    const show = (lang: string, remember: boolean) => {
-      const useAlternate = lang === alternate;
-      if (useAlternate) root.dataset.langView = "alt";
-      else delete root.dataset.langView;
-      root.lang = useAlternate ? alternate : primary;
-      document.title = `${titles[root.lang]} · Eng Knowledge`;
-      const selected = options.find(option => option.lang === root.lang);
-      if (selected) setArticleShareLanguage(selected);
-      document.querySelectorAll<HTMLButtonElement>("[data-lang-choice]").forEach((button) => {
-        button.setAttribute("aria-pressed", String(button.dataset.langChoice === root.lang));
-      });
-      if (!remember) return;
-      try { localStorage.setItem("article-lang", root.lang); } catch { /* private mode: still switches */ }
+    const switchTo = (lang: string) => {
+      try { localStorage.setItem("article-lang", lang); } catch { /* private mode: still switches */ }
+      if (lang === routeLang) return;
+      const targetPath = paths[lang];
+      if (!targetPath) return;
+      const nextParams = new URLSearchParams();
+      for (const [key, value] of new URLSearchParams(location.search)) {
+        if (key !== "lang") nextParams.append(key, value);
+      }
+      const search = nextParams.toString();
+      location.assign(`${targetPath}${search ? `?${search}` : ""}${location.hash}`);
     };
 
-    show(root.dataset.langView === "alt" ? alternate : primary, false);
     document.querySelectorAll<HTMLButtonElement>("[data-lang-choice]").forEach((button) => {
-      button.addEventListener("click", () => show(button.dataset.langChoice ?? primary, true));
+      button.addEventListener("click", () => switchTo(button.dataset.langChoice ?? primary));
     });
   }
 </script>

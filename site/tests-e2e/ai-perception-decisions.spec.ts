@@ -25,7 +25,7 @@ test("perception and decisions lesson publishes in the latest topic with share a
   await expect(maskFigure).toBeVisible();
   await expect(maskFigure).toHaveAttribute("width", "960");
   expect(await maskFigure.evaluate((element) => (element as HTMLImageElement).naturalWidth)).toBe(960);
-  await maskFigure.screenshot({ path: "test-results/ai-perception-masks.png", style: ".navbar { visibility: hidden !important; }" });
+  if (process.env.E2E_SCREENSHOTS === "1") await maskFigure.screenshot({ path: "test-results/ai-perception-masks.png", style: ".navbar { visibility: hidden !important; }" });
   await expect(page.locator('.prose pre[data-language="python"]')).toHaveCount(1);
   await expect(page.getByRole("heading", { name: "References consulted", exact: true }).locator("+ ul a")).toHaveCount(5);
   await expect(page.getByRole("heading", { name: "Answer guidance", exact: true })).toBeVisible();
@@ -44,10 +44,10 @@ test("perception and decisions lesson publishes in the latest topic with share a
   expect(png.readUInt32BE(20)).toBe(627);
   expect(await (await request.get("/sitemap-0.xml")).text()).toContain(`https://systemcraftlab.com${path}`);
   expect(await page.locator(".mermaid-diagram").evaluate((element) => element.scrollWidth <= element.clientWidth + 1)).toBe(true);
-  await page.locator(".mermaid-diagram").screenshot({ path: "test-results/ai-perception-flow.png", style: ".navbar { visibility: hidden !important; }" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.locator(".mermaid-diagram").screenshot({ path: "test-results/ai-perception-flow.png", style: ".navbar { visibility: hidden !important; }" });
   await page.getByRole("button", { name: "Toggle color theme" }).click();
   await expect(page.locator(".mermaid-dark:visible")).toHaveCount(1);
-  await page.locator(".mermaid-diagram").screenshot({ path: "test-results/ai-perception-flow-dark.png", style: ".navbar { visibility: hidden !important; }" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.locator(".mermaid-diagram").screenshot({ path: "test-results/ai-perception-flow-dark.png", style: ".navbar { visibility: hidden !important; }" });
   await page.goto(previous);
   await page.locator(".prev-next-link.next").click();
   await expect(page).toHaveURL(new RegExp(path));
@@ -82,7 +82,7 @@ test("perception lesson tables and formulas fit mobile pages", async ({ page }) 
     expect(await equation.evaluate((element) => element.getBoundingClientRect().right)).toBeLessThanOrEqual(390);
   }
   await page.goto(path);
-  await page.screenshot({ path: "test-results/ai-perception-mobile.png" });
+  if (process.env.E2E_SCREENSHOTS === "1") await page.screenshot({ path: "test-results/ai-perception-mobile.png" });
 });
 
 test("perception lesson and its topic link work without client JavaScript", async ({ browser, baseURL }) => {
