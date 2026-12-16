@@ -6,70 +6,46 @@
     <description>Daily digest of engineering blog posts from top tech companies</description>
     <language>en-us</language>
     <atom:link href="https://systemcraftlab.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 15 Dec 2026 06:05:38 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:05:31 GMT</lastBuildDate>
     <generator>Eng Digest</generator>
     <item>
-      <title>Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog</title>
-      <link>https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/</link>
-      <description>Researchers from MIT Media Lab (Project NANDA), Cisco (AGNTCY), and Google have published a joint architecture connecting enterprise AI Catalogs, SMBs, and individual agents using Agentic Resource Discovery (ARD) and verifiable governance.</description>
-      <pubDate>Tue, 15 Dec 2026 06:05:35 GMT</pubDate>
-      <guid isPermaLink="true">https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/</guid>
+      <title>Google AI Studio: Publish more, see your data, track usage</title>
+      <link>https://developers.googleblog.com/publish-more-apps-google-ai-studio/</link>
+      <description>Google AI Studio is rolling out three upgrades for building apps: publish up to 10 apps at no cost, inspect and edit live data with a built-in Firestore Database Viewer, and monitor real-time traffic with automatic Published App Analytics.</description>
+      <pubDate>Wed, 16 Dec 2026 04:05:29 GMT</pubDate>
+      <guid isPermaLink="true">https://developers.googleblog.com/publish-more-apps-google-ai-studio/</guid>
       <source>Google Developers</source>
     </item>
     <item>
-      <title>Tuning evaluation metrics to your agent's domain</title>
-      <link>https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/</link>
-      <description>Built-in AutoRaters give you zero-setup triage across simulated and production agent traces, but hill-climbing prompt, tool, and harness fixes needs metrics tuned to your domain rules This walkthrough shows how to inspect failing sessions with an open-source coding-agent skill, implement deterministic trace checks and multi-step judges in Gemini platform Evaluation Service, calibrate against human labels, and register pinned metric resources.</description>
-      <pubDate>Tue, 15 Dec 2026 06:05:35 GMT</pubDate>
-      <guid isPermaLink="true">https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/</guid>
-      <source>Google Developers</source>
+      <title>Isolating, observing and controlling AI agents</title>
+      <link>https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4</link>
+      <description>Rolling it out is not.Now that we have the isolation technology, how do we ensure that agents are actually using it?To solve this problem we identified all major agentic “entry points” and worked with their owners to integrate the sandbox into the startup sequence of their harness, ensuring it launches by default without users of the agentic framework needing to do anything As users opted-out, we got more information about what friction the users encountered so that we added additional knobs to the sandbox that cover those use-cases or allowed use-case specific concessions to the overall sandbox security without having to opt-out those use-cases entirely in the long-run.The reality of policy managementOur original approach was to let owners of agentic workloads decide what their agents can and cannot do outside of their runtime at the network level To make this work, we gave agents context, teaching them to run such commands through the escalation mechanism: sandbox escalate — zone=&lt;zone&gt; &lt;command&gt;</description>
+      <pubDate>Tue, 15 Dec 2026 18:05:53 GMT</pubDate>
+      <guid isPermaLink="true">https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4</guid>
+      <source>Netflix TechBlog</source>
     </item>
     <item>
-      <title>Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements</title>
-      <link>https://blog.cloudflare.com/terms-and-privacy-policy-update/</link>
-      <description>AI-driven attacks now move in minutes We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.</description>
-      <pubDate>Mon, 14 Dec 2026 17:16:25 GMT</pubDate>
-      <guid isPermaLink="true">https://blog.cloudflare.com/terms-and-privacy-policy-update/</guid>
-      <source>Cloudflare Engineering</source>
+      <title>How Netflix Sees Inside GenAI Requests</title>
+      <link>https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4</link>
+      <description>Understanding how an interaction was assembled and what it produced requires access to request and response bodies for offline analysis.The capture mechanism has to work across gateway APIs and provider formats, without requiring every application team to adopt the same logging library or schema.The limits of a consistent observation pointNetflix provides centralized gateways for GenAI platform primitives, including models and tools Operating it exposed four limits:Capture, batching, and file I/O consumed resources on the gateway host and competed with serving traffic.A crash-safe local queue protected against a processor restart, but not against losing unread data when the host disappeared or the collector fell behind.Each server-sent event became a separate row, leaving every consumer to reconstruct interactions.Bodies over the DataMesh limit could not be retained through the same path.The improved design embraces those constraints Small content stays inline, while large request or response bodies are represented by a URI content part in the same OpenTelemetry GenAI event</description>
+      <pubDate>Tue, 15 Dec 2026 18:05:43 GMT</pubDate>
+      <guid isPermaLink="true">https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4</guid>
+      <source>Netflix TechBlog</source>
     </item>
     <item>
-      <title>Exploring AI-Assisted Privacy Vulnerability Discovery</title>
-      <link>https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/</link>
-      <description>We’re experimenting with an AI-assisted pipeline that takes our large library of privacy requirements as input, makes them specific enough to test, and tests them against our codebase By bringing the AI-assisted techniques [...] Read More The post Exploring AI-Assisted Privacy Vulnerability Discovery appeared first on Engineering at Meta.</description>
-      <pubDate>Mon, 14 Dec 2026 17:00:41 GMT</pubDate>
-      <guid isPermaLink="true">https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/</guid>
-      <source>Meta Engineering</source>
+      <title>How GitHub Copilot Fusion can save energy on coding agent tasks</title>
+      <link>https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/</link>
+      <description>In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1 The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog.</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/</guid>
+      <source>GitHub Blog</source>
     </item>
     <item>
-      <title>From Batch to Streaming: Reusing a Migration Methodology at Meta Scale</title>
-      <link>https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/</link>
-      <description>We’re sharing how we applied the methodology we recently used to migrate Meta’s data ingestion system to the migration of our ads ranking data pipelines This post covers what we reused, what we had to build from scratch, and where we see opportunities to make the next migration easier still In our previous post, we [...] Read More</description>
-      <pubDate>Mon, 14 Dec 2026 16:59:59 GMT</pubDate>
-      <guid isPermaLink="true">https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/</guid>
-      <source>Meta Engineering</source>
-    </item>
-    <item>
-      <title>AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent</title>
-      <link>https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/</link>
-      <description>Analyze costs across AWS Organizations, ask natural language questions about resource-level cost data in Billing and Cost Management Data Hub, and let engineers check costs from AWS Ops Agent.</description>
-      <pubDate>Mon, 14 Dec 2026 16:30:02 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/</guid>
-      <source>AWS News</source>
-    </item>
-    <item>
-      <title>Programmable Flow Protection is now generally available</title>
-      <link>https://blog.cloudflare.com/programmable-flow-protection-ga/</link>
-      <description>Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier Test logic locally, replay PCAPs, and roll out rules safely for gaming, media, QUIC, and VPNs.</description>
-      <pubDate>Mon, 14 Dec 2026 14:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://blog.cloudflare.com/programmable-flow-protection-ga/</guid>
-      <source>Cloudflare Engineering</source>
-    </item>
-    <item>
-      <title>Expanding Stripe Radar to protect AI companies from token abuse</title>
-      <link>https://stripe.com/blog/expanding-stripe-radar-to-protect-ai-companies-from-token-abuse</link>
-      <description>You can now more easily add abuse checks to your sign-up and login flows and block abuse across more payment methods and checkout surfaces You can also evaluate a customer’s overall risk of fraud and abuse for the first time rather than assessing risk at the payment level alone.</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://stripe.com/blog/expanding-stripe-radar-to-protect-ai-companies-from-token-abuse</guid>
+      <title>Giving Tuesday 2026 on Stripe, and four new ways nonprofits can build for 2027</title>
+      <link>https://stripe.com/blog/giving-tuesday-2026-on-stripe-and-four-new-ways-nonprofits-can-build-for-2027</link>
+      <description>More than 3.5 million donors gave to 157,000 organizations on Stripe this Giving Tuesday We’ve also added new features to help nonprofits accept agentic donations, distribute money globally, and expand their impact.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://stripe.com/blog/giving-tuesday-2026-on-stripe-and-four-new-ways-nonprofits-can-build-for-2027</guid>
       <source>Stripe Engineering</source>
     </item>
   </channel>
