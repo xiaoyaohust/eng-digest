@@ -47,7 +47,6 @@ async function importDigests() {
 
   if (digestFiles.length === 0) {
     console.warn(`No digest-*.md files found in ${digestsDir}`);
-    return;
   }
 
   const desired = new Set();

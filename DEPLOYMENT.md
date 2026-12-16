@@ -88,8 +88,10 @@ npm run build
 npm run preview
 ```
 
-`npm run build` imports `../digests/*.md`, builds all static pages, generates search, copies
-`rss.xml`, and fails if a generated page contains a broken
+`npm run build` imports `../digests/*.md`, builds all static pages, generates search,
+and copies `rss.xml`. Old `/digests/digest-YYYY-MM-DD.html` URLs point to the dated
+Astro archive through a small static redirect. The corresponding `.md` URLs still
+serve the original Markdown. The build fails if a generated page contains a broken
 internal link.
 
 The build also checks canonical URLs, Open Graph URLs, LinkedIn/Copy link targets,

@@ -102,14 +102,19 @@ async function layoutFingerprint() {
   hash.update(String(textCardLayoutVersion));
   hash.update(String(figureCardLayoutVersion));
   hash.update(packageVersion("mermaid"));
+  hash.update(packageVersion("mermaid-isomorphic"));
   hash.update(packageVersion("playwright"));
   hash.update(packageVersion("sharp"));
   hash.update(packageVersion("@fontsource-variable/noto-serif-sc"));
+  hash.update(JSON.stringify([process.platform, process.arch, process.versions.icu]));
   for (const file of [
+    new URL(import.meta.url),
     new URL("./lib/social-card-page.mjs", import.meta.url),
     new URL("./lib/social-card-text.mjs", import.meta.url),
     new URL("./lib/social-card-figure.mjs", import.meta.url),
     new URL("../src/data/personal.ts", import.meta.url),
+    new URL("../src/lib/mermaidCache.mjs", import.meta.url),
+    new URL("../src/lib/socialCover.ts", import.meta.url),
     new URL("./fonts/NotoSansSC-Regular.ttf", import.meta.url),
     new URL("./fonts/fonts.conf", import.meta.url),
   ]) hash.update(await readFile(file));

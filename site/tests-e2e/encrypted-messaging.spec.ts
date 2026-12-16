@@ -38,7 +38,7 @@ test("encrypted messaging publishes in Real-Time Systems with a LinkedIn image a
   await expect(page.locator('head link[rel="stylesheet"][href*="/vendor/katex/"]')).toHaveCount(0);
   await page.goto("/search/");
   await page.locator(".pagefind-ui__search-input").fill("Encrypted Messaging Platform");
-  await expect(page.locator(`.pagefind-ui__result-link[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`.pagefind-ui__result-link[href="${path}?lang=en"]`)).toBeVisible();
 });
 
 test("EN and CN retain figure placement, switch both TOCs, and remember the reading language", async ({ page }) => {

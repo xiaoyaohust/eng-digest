@@ -15,11 +15,7 @@ async function walk(directory) {
 const files = await walk(dist);
 const failures = [];
 let checked = 0;
-const htmlFiles = files.filter((file) => {
-  const relative = path.relative(dist, file).split(path.sep).join("/");
-  // Copied historic Digest HTML is an archival artifact, not an Astro page.
-  return relative.endsWith(".html") && !relative.startsWith("digests/");
-});
+const htmlFiles = files.filter((file) => file.endsWith(".html"));
 const batchSize = 32;
 for (let offset = 0; offset < htmlFiles.length; offset += batchSize) {
   await Promise.all(htmlFiles.slice(offset, offset + batchSize).map(async (file) => {

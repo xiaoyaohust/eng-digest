@@ -98,8 +98,11 @@ export function createDiagramCache({ readCache, writeCache }) {
       resolve = res;
       reject = rej;
     });
+    // The owner can fail before it or another caller reaches the final await.
+    // Observe that rejection immediately and keep the original promise for callers.
+    void promise.catch(() => {});
     pending.set(key, { promise, resolve, reject });
-    return { kind: "own", promise, resolve, reject };
+    return { kind: "own", promise };
   }
 
   function settle(key, value) {
@@ -139,8 +142,9 @@ export function createDiagramCache({ readCache, writeCache }) {
       const owned = slots.filter((slot) => slot.claim.kind === "own");
       const missing = [];
       try {
-        await Promise.all(owned.map(async (slot) => {
-          const hit = await readCache(slot.key);
+        const hits = await Promise.all(owned.map((slot) => readCache(slot.key)));
+        for (const [index, slot] of owned.entries()) {
+          const hit = hits[index];
           if (hit?.svg && Number.isFinite(hit.width) && hit.svg.includes(stablePrefix(slot.key))) {
             settle(slot.key, {
               svg: hit.svg,
@@ -148,7 +152,7 @@ export function createDiagramCache({ readCache, writeCache }) {
               ...(Number.isFinite(hit.height) ? { height: hit.height } : {}),
             });
           } else missing.push(slot);
-        }));
+        }
         if (missing.length > 0) {
           const prefix = batchPrefix(missing.map((slot) => slot.source));
           const rendered = await renderBatch(missing.map((slot) => slot.source), prefix);
@@ -172,8 +176,7 @@ export function createDiagramCache({ readCache, writeCache }) {
           }
         }
       } catch (error) {
-        for (const slot of missing) fail(slot.key, error);
-        for (const slot of owned) if (pending.has(slot.key)) fail(slot.key, error);
+        for (const slot of owned) fail(slot.key, error);
         throw error;
       }
       return Promise.all(slots.map((slot) => (
@@ -186,7 +189,7 @@ export function createDiagramCache({ readCache, writeCache }) {
 export async function readDiagramCache(cacheDir, key) {
   try {
     const parsed = JSON.parse(await readFile(path.join(cacheDir, `${key}.json`), "utf8"));
-    if (typeof parsed.svg !== "string" || !Number.isFinite(parsed.width)) return undefined;
+    if (typeof parsed?.svg !== "string" || !Number.isFinite(parsed.width)) return undefined;
     if (!parsed.svg.includes(stablePrefix(key))) return undefined;
     const height = Number.isFinite(parsed.height) ? parsed.height : viewBoxHeight(parsed.svg);
     return { svg: parsed.svg, width: parsed.width, ...(Number.isFinite(height) ? { height } : {}) };

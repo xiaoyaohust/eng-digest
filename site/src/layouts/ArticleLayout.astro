@@ -94,6 +94,9 @@ const pageTitle = useTranslation ? translation.title : title;
 const pageDescription = useTranslation ? translation.description : description;
 const pageImage = useTranslation ? { src: `/social/auto/${translation.key}.${translation.lang}.png`, alt: translation.title, width: 1200, height: 627 } : socialImage;
 const canonical = canonicalPageURL(Astro.url.pathname, Astro.site).toString();
+// A search result should open the indexed language even if the reader has a
+// saved preference. Alternate routes already select their language explicitly.
+const searchURL = translation && routeLang === lang ? `${Astro.url.pathname}?lang=${lang}` : undefined;
 const absoluteImageURL = (src: string) => new URL(src.startsWith("/") ? withBase(src) : src, Astro.site).toString();
 const imageURL = pageImage ? absoluteImageURL(pageImage.src) : undefined;
 const primaryPath = articleLanguagePath(Astro.url.pathname, lang as ArticleLanguage, lang as ArticleLanguage, base);
@@ -203,7 +206,17 @@ const structuredData = [
     </script>
   )}
   <article class="article-page">
-    {translation && <div hidden data-article-langs data-primary-lang={lang} data-alt-lang={translation.lang} data-route-lang={routeLang} data-primary-path={primaryPath} data-alt-path={alternatePath}></div>}
+    {translation && <div
+      hidden
+      data-article-langs
+      data-primary-lang={lang}
+      data-alt-lang={translation.lang}
+      data-route-lang={routeLang}
+      data-primary-path={primaryPath}
+      data-alt-path={alternatePath}
+      data-pagefind-meta={searchURL ? "url[data-search-url]" : undefined}
+      data-search-url={searchURL}
+    ></div>}
     <header class="article-hero">
       <div class="wrap article-header">
         <a class="back-link" href={withBase("/")}>&larr; {skin === "heritage" ? "Home" : "KNOWLEDGE BASE"}</a>

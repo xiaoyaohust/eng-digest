@@ -1,8 +1,10 @@
 import assert from "node:assert/strict";
-import { mkdtemp, readFile } from "node:fs/promises";
+import { execFileSync } from "node:child_process";
+import { copyFile, cp, mkdir, mkdtemp, readFile, rm, symlink, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { describe, it } from "node:test";
+import { fileURLToPath } from "node:url";
 import { cardFingerprint, planCardWork } from "../scripts/lib/social-card-cache.mjs";
 import {
   createDiagramCache,
@@ -38,6 +40,37 @@ describe("social card cache", () => {
     const base = { layout: "1", title: "Same" };
     assert.equal(cardFingerprint(base), cardFingerprint({ layout: "1", title: "Same" }));
     assert.notEqual(cardFingerprint(base), cardFingerprint({ ...base, title: "Different" }));
+  });
+
+  it("redraws a text card when its layout implementation changes", async (t) => {
+    const root = await mkdtemp(path.join(tmpdir(), "social-card-layout-"));
+    t.after(() => rm(root, { recursive: true, force: true }));
+    await cp(new URL("../scripts/", import.meta.url), path.join(root, "scripts"), { recursive: true });
+    await mkdir(path.join(root, "src", "lib"), { recursive: true });
+    await mkdir(path.join(root, "src", "data"), { recursive: true });
+    for (const file of ["lib/mermaidCache.mjs", "lib/socialCover.ts", "data/personal.ts"]) {
+      await copyFile(new URL(`../src/${file}`, import.meta.url), path.join(root, "src", file));
+    }
+    await symlink(fileURLToPath(new URL("../node_modules/", import.meta.url)), path.join(root, "node_modules"), "junction");
+    for (const collection of ["system-design", "coding", "interviews", "field-notes", "science", "ai", "personal"]) {
+      await mkdir(path.join(root, "src/content", collection), { recursive: true });
+    }
+    await writeFile(path.join(root, "src/content/ai/example.md"), "---\ntitle: Example\ndescription: A text card\n---\n");
+    const script = path.join(root, "scripts/generate-social-cards.mjs");
+    const output = path.join(root, "public/social/auto/ai/example.png");
+    const render = () => execFileSync(process.execPath, [
+      "--experimental-strip-types", "--disable-warning=ExperimentalWarning", script,
+    ], { cwd: root, env: { ...process.env, SOCIAL_CARDS_FORCE: "0" }, encoding: "utf8" });
+    assert.match(render(), /Generated 1 social preview cards/);
+    const original = await readFile(output);
+    assert.match(render(), /skipped 1 unchanged/);
+
+    const source = await readFile(script, "utf8");
+    const changed = source.replace("? 52 : 58", "? 52 : 66");
+    assert.notEqual(changed, source);
+    await writeFile(script, changed);
+    assert.match(render(), /Generated 1 social preview cards/);
+    assert.notDeepEqual(await readFile(output), original);
   });
 });
 
@@ -83,6 +116,38 @@ describe("mermaid diagram cache", () => {
     const cached = await again.render({ sources: ["A"], ...theme, renderBatch });
     assert.equal(calls, 1);
     assert.equal(cached[0].width, 40);
+  });
+
+  it("reports a render failure even when no other caller is waiting, and allows a retry", async () => {
+    const cache = createDiagramCache({ readCache: async () => undefined, writeCache: async () => {} });
+    const request = { ...theme, sources: ["flowchart LR\nA-->B"] };
+    await assert.rejects(cache.render({
+      ...request,
+      renderBatch: async () => [{ status: "rejected", reason: "sample syntax error" }],
+    }), /sample syntax error/);
+    const [diagram] = await cache.render({
+      ...request,
+      renderBatch: async (_sources: string[], prefix: string) => [{
+        status: "fulfilled",
+        value: { svg: `<svg id="${prefix}-0"></svg>`, width: 42 },
+      }],
+    });
+    assert.equal(diagram.width, 42);
+  });
+
+  it("settles all callers that share a failed render", async () => {
+    const cache = createDiagramCache({ readCache: async () => undefined, writeCache: async () => {} });
+    const failure = new Error("diagram renderer is unavailable");
+    const request = {
+      ...theme,
+      sources: ["A", "B"],
+      renderBatch: async () => { throw failure; },
+    };
+    const results = await Promise.allSettled([cache.render(request), cache.render(request)]);
+    assert.deepEqual(results, [
+      { status: "rejected", reason: failure },
+      { status: "rejected", reason: failure },
+    ]);
   });
 
   it("includes playwright version and platform in the cache key and caches diagram height", async () => {

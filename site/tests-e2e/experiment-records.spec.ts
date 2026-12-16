@@ -46,7 +46,7 @@ test("experiment records lesson joins the latest AI topic with reading links, se
   await expect.poll(() => page.getByRole("heading", { name: topic, exact: true }).evaluate(element => element.matches(":target"))).toBe(true);
   await page.goto("/search/");
   await page.locator(".pagefind-ui__search-input").fill("Experiment Records Version Control Reproduction");
-  await expect(page.locator(`.pagefind-ui__result-link[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`.pagefind-ui__result-link[href="${path}?lang=en"]`)).toBeVisible();
 });
 
 test("experiment records English and Chinese keep aligned teaching content and remember the language", async ({ page }) => {

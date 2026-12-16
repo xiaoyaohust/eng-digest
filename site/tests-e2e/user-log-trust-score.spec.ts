@@ -27,7 +27,7 @@ test("purchase scoring is discoverable in Coding with English metadata, share im
   expect(await (await request.get("/sitemap-0.xml")).text()).toContain(`https://systemcraftlab.com${path}`);
   await page.goto("/search/");
   await page.locator(".pagefind-ui__search-input").fill(enTitle);
-  await expect(page.locator(`.pagefind-ui__result-link[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`.pagefind-ui__result-link[href="${path}?lang=en"]`)).toBeVisible();
 });
 
 test("purchase scoring languages keep the same code and figure placement with working language memory", async ({ page }) => {
