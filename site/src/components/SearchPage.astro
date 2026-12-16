@@ -1,22 +1,53 @@
 ---
 import BaseLayout from "@/layouts/BaseLayout.astro";
+import { withBase } from "@/lib/url";
+
+interface Props {
+  lang?: "en" | "zh-CN";
+}
+
+const { lang = "en" } = Astro.props;
+const chinese = lang === "zh-CN";
+// Both pages search both languages; only the interface text differs.
+const text = chinese
+  ? {
+      title: "搜索",
+      description: "用中文或英文搜索系统设计、AI 基础、工程札记、Digest、计算与科学、编程面试和个人随笔。",
+      intro: "可以用中文或英文搜索系统设计、AI 基础、工程札记、Digest、计算与科学、编程面试和个人随笔。中文关键词会打开中文版文章，英文关键词会打开英文版。",
+    }
+  : {
+      title: "Search",
+      description: "Search engineering, AI, scientific computing, and personal essays in English and Chinese.",
+      intro: "Search System Design, AI Foundations, Field Notes, Digest, Computing for Science, Coding, and Personal Interest in English or Chinese.",
+    };
+const languageAlternates = [
+  { lang: "en", href: new URL(withBase("/search/"), Astro.site).toString() },
+  { lang: "zh-CN", href: new URL(withBase("/zh/search/"), Astro.site).toString() },
+];
 ---
 
 <BaseLayout
-  title="Search"
-  description="Search engineering, AI, scientific computing, and personal essays in English and Chinese."
+  lang={lang}
+  title={text.title}
+  description={text.description}
+  languageAlternates={languageAlternates}
 >
   <div class="wrap section">
-    <h1>Search</h1>
-    <p class="muted section-intro">
-      Search System Design, AI Foundations, Field Notes, Digest, Computing for Science, Coding, and Personal Interest in English or Chinese.
-    </p>
+    <h1>{text.title}</h1>
+    <p class="muted section-intro">{text.intro}</p>
     <div id="pagefind-search"></div>
-    <p id="search-fallback" class="muted" hidden>
-      Search index not found. It's only built as part of <code>npm run build</code>
-      (which runs Pagefind) — try <code>npm run build &amp;&amp; npm run preview</code>
-      to test search locally; it works normally once deployed.
-    </p>
+    {chinese ? (
+      <p id="search-fallback" class="muted" hidden>
+        未找到搜索索引。索引只在 <code>npm run build</code>（会运行 Pagefind）时生成，
+        本地测试搜索请运行 <code>npm run build &amp;&amp; npm run preview</code>；部署后可以正常使用。
+      </p>
+    ) : (
+      <p id="search-fallback" class="muted" hidden>
+        Search index not found. It's only built as part of <code>npm run build</code>
+        (which runs Pagefind) — try <code>npm run build &amp;&amp; npm run preview</code>
+        to test search locally; it works normally once deployed.
+      </p>
+    )}
   </div>
 </BaseLayout>
 

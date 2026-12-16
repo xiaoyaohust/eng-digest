@@ -31,8 +31,8 @@ function engineFor(term) {
 }
 
 function searchTerm(term) {
-  // The search page itself is English. Give the Chinese index word boundaries
-  // even when Pagefind detects English as the page language.
+  // Give the Chinese index word boundaries whichever search page (/search/
+  // or /zh/search/) the query was typed on.
   if (!segmenter) return term;
   return term.replace(hanWords, (text) => {
     const words = Array.from(segmenter.segment(text), ({ segment }) => segment);

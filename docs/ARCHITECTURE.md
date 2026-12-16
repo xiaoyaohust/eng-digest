@@ -68,9 +68,11 @@ A fully static site (`output: 'static'`, no SSR adapter). Three kinds of content
 - **Generated digest Markdown** under `site/src/content/generated-digests/` — never
   hand-written, never committed (see `.gitignore`), rebuilt from `digests/*.md` by
   `site/scripts/import-digests.mjs` on every `npm run build` (via the `prebuild` script).
-- **Legacy artifacts** (`rss.xml`, `digests/*.html`, `digests/*.md`) — copied into `site/dist/`
-  as-is by the deploy workflow, alongside the new site, so old links keep working. They are
-  never touched by Astro's build.
+- **Legacy artifacts** — `site/scripts/copy-legacy-artifacts.mjs` copies `rss.xml` and the raw
+  `digests/*.md` into `site/dist/`, and writes a small redirect at each old
+  `/digests/digest-YYYY-MM-DD.html` URL to the dated `/eng-digest/YYYY-MM-DD/` page. The
+  pipeline no longer saves a daily `.html` (email renders it in memory); the older
+  `digests/*.html` files in the repo are not read by the build.
 
 Build pipeline: `npm run import-digests` → `astro build` → `pagefind --site dist` (static
 search index) → copy backward-compatible RSS/digest artifacts → validate internal links.

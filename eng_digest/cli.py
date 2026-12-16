@@ -148,7 +148,8 @@ def render_digest(summaries: List[Summary], config) -> dict:
     md_renderer = MarkdownRenderer()
     digests["markdown"] = md_renderer.render(summaries)
 
-    # Always generate HTML
+    # Always render HTML: email delivery sends it. save_digest writes it to
+    # disk only when output.type is "html"; the website builds from Markdown.
     html_renderer = HTMLRenderer()
     digests["html"] = html_renderer.render(summaries)
 
@@ -197,6 +198,10 @@ def save_digest(digests: dict, config) -> List[str]:
     }
 
     for format_name, content in digests.items():
+        # The site reads digest Markdown and writes its own redirects for old
+        # digest-*.html URLs, so a daily HTML file would only grow the repo.
+        if format_name == "html" and config.output.type != "html":
+            continue
         extension = format_extensions.get(format_name, "txt")
 
         # RSS feed is saved to root directory as rss.xml (not dated)
@@ -591,18 +596,17 @@ def send_email(config_path: str, date_str: str = None):
 
         date_formatted = digest_date.strftime("%Y-%m-%d")
 
-        # Load digest HTML file
+        # Digests are saved as Markdown; HTML is written only when
+        # output.type is "html". Without a saved HTML file, the email is
+        # rendered below from the same summaries it lists.
         output_dir = Path(config.output.path)
         html_file = output_dir / f"digest-{date_formatted}.html"
+        markdown_file = output_dir / f"digest-{date_formatted}.md"
 
-        if not html_file.exists():
-            print(f"✗ Digest file not found: {html_file}")
+        if not html_file.exists() and not markdown_file.exists():
+            print(f"✗ Digest file not found: {markdown_file}")
             print(f"  Run 'eng-digest run --config {config_path}' first to generate digest.")
             sys.exit(1)
-
-        # Read HTML content
-        with open(html_file, "r", encoding="utf-8") as f:
-            html_content = f.read()
 
         # Load summaries from database to get article count
         db = ArticleDatabase()
@@ -638,6 +642,12 @@ def send_email(config_path: str, date_str: str = None):
                 published=pub_date,
                 keywords=[]
             ))
+
+        if html_file.exists():
+            with open(html_file, "r", encoding="utf-8") as f:
+                html_content = f.read()
+        else:
+            html_content = HTMLRenderer().render(summaries)
 
         # Send email
         logger.info(f"Sending digest email for {date_formatted}...")

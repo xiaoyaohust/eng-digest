@@ -6,10 +6,15 @@ import { articleLanguagePath } from "@/lib/articleLanguages";
 
 interface Props {
   skin?: "heritage";
+  lang?: string;
 }
 
-const { skin } = Astro.props;
+const { skin, lang = "en" } = Astro.props;
 const heritage = skin === "heritage";
+// Chinese pages open the Chinese search page; both search both languages.
+const search = lang === "zh-CN"
+  ? { href: "/zh/search/", label: "搜索", ariaLabel: "搜索知识库" }
+  : { href: "/search/", label: "Search", ariaLabel: "Search the knowledge base" };
 
 const navItems = [
   ...contentSections.map((section) => ({ label: section.navLabel, href: section.href })),
@@ -49,9 +54,9 @@ function isActive(href: string): boolean {
           </a>
         ))
       }
-      <a href={withBase("/search/")} class="nav-search" aria-label="Search the knowledge base">
+      <a href={withBase(search.href)} class="nav-search" aria-label={search.ariaLabel}>
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
-        <span class="nav-search-label">Search</span>
+        <span class="nav-search-label">{search.label}</span>
         <kbd>/</kbd>
       </a>
     </nav>

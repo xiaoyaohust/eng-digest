@@ -34,7 +34,7 @@ Both are static-only: no production database, no auth, no server. See
   `interviews` collection remains for drafts and has no public listing.
 - **Engineering Digest** (`/eng-digest/`) — the daily archive described below, in the site's
   own layout (not a standalone page).
-- **Search** (`/search/`) — static full-text search (Pagefind) across all of the above.
+- **Search** (`/search/`, Chinese interface at `/zh/search/`) — static full-text search (Pagefind) across all of the above.
 - **Tags** (`/tags/[tag]/`) — every article's tags, generated at build time.
 - **About** (`/about/`).
 
@@ -45,10 +45,11 @@ are fully responsive.
 
 Every day, `eng_digest` fetches engineering blog posts (RSS/Atom, with an HTML-parsing
 fallback), deduplicates, summarizes with TextRank, and writes
-`digests/digest-YYYY-MM-DD.md` (+ `.html`, + `rss.xml`) — committed straight to this repo. The
+`digests/digest-YYYY-MM-DD.md` (+ `rss.xml`) — committed straight to this repo. The
 website reads that same Markdown at build time (`site/scripts/import-digests.mjs`) and renders
 it at `/eng-digest/YYYY-MM-DD/`; the source files under `digests/` are never modified by the
-import.
+import. HTML digests are rendered for email but only saved to disk when `output.type` is
+`html`; the `digests/*.html` files already in the repo are history from before that change.
 
 Deduplication happens twice: against the local SQLite database, and against the URLs already
 present in the committed `digests/*.md`. The second pass is the one that works in CI, where
@@ -161,7 +162,7 @@ site renders as unstyled HTML. See [DEPLOYMENT.md](DEPLOYMENT.md#custom-domain).
 ```
 eng-digest/
 ├── eng_digest/              # Python digest engine (CLI, fetchers, summarizer, output, db)
-├── digests/                 # Committed digest-YYYY-MM-DD.{md,html} — canonical archive
+├── digests/                 # Committed digest-YYYY-MM-DD.md — canonical archive (older days also have .html)
 ├── rss.xml, index.html      # Legacy digest-only artifacts, kept for backward compatibility
 ├── site/                    # Astro website
 │   ├── src/
