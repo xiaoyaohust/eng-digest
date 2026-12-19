@@ -9,6 +9,7 @@ export interface ArticleTranslation {
   lang: ArticleLang;
   title: string;
   description: string;
+  socialImage?: CollectionEntry<"translations">["data"]["socialImage"];
   headings: MarkdownHeading[];
   readingMinutes: number;
   hasMath: boolean;
@@ -62,6 +63,7 @@ export async function loadTranslation(
     lang: entry.data.lang,
     title: entry.data.title,
     description: entry.data.description,
+    socialImage: entry.data.socialImage,
     headings,
     readingMinutes: readingTime(entry.body ?? ""),
     hasMath: remarkPluginFrontmatter.hasMath === true,

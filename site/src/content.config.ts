@@ -5,6 +5,13 @@ import { scienceProjectIds } from "./data/scienceProjects";
 import { socialCoverSchema } from "./lib/socialCover";
 import { personalCategoryIds } from "./data/personal";
 
+const socialImage = z.object({
+  src: z.string(),
+  alt: z.string(),
+  width: z.number().int().positive(),
+  height: z.number().int().positive(),
+}).optional();
+
 const baseFields = {
   title: z.string(),
   description: z.string(),
@@ -13,14 +20,7 @@ const baseFields = {
   tags: z.array(z.string()).default([]),
   featured: z.boolean().default(false),
   draft: z.boolean().default(false),
-  socialImage: z
-    .object({
-      src: z.string(),
-      alt: z.string(),
-      width: z.number().int().positive(),
-      height: z.number().int().positive(),
-    })
-    .optional(),
+  socialImage,
   // Which figure from the article body its share card shows. Without it the
   // card takes the first image, or the best-shaped Mermaid diagram.
   socialCover: socialCoverSchema.optional(),
@@ -127,6 +127,7 @@ const translations = defineCollection({
     description: z.string(),
     socialTitle: z.string().optional(),
     socialDescription: z.string().optional(),
+    socialImage,
     // The language of this file. Most articles are written in English, so a
     // translation defaults to Simplified Chinese; set "en" for the English
     // version of an article originally written in Chinese.

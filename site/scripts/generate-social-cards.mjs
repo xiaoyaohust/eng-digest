@@ -195,8 +195,7 @@ for (const collection of collections) {
     };
     const relative = path.relative(sourceDirectory, file).replace(/\.mdx?$/, "");
     const destination = path.join(outputRoot, collection, `${relative}.png`);
-    // Articles with bespoke socialImage do not use an auto-generated primary card,
-    // though a translated version still renders its localized auto card below.
+    // Each language can provide its own bespoke social image.
     if (!data.socialImage) await queue(data, destination, data.lang === "zh-CN");
     const translatedFile = path.join(contentRoot, "translations", collection, `${relative}.md`);
     let translatedSource;
@@ -208,7 +207,7 @@ for (const collection of collections) {
     }
     const translated = frontmatter(translatedSource);
     const translatedLang = translated.lang ?? "zh-CN";
-    if (translated.draft || translatedLang === (data.lang ?? "en")) continue;
+    if (translated.draft || translated.socialImage || translatedLang === (data.lang ?? "en")) continue;
     const translatedData = { category: data.category, ...translated };
     const translatedDestination = path.join(outputRoot, collection, `${relative}.${translatedLang}.png`);
     await queue(translatedData, translatedDestination, translatedLang === "zh-CN", bodyFigures(translatedSource));

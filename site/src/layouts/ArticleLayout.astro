@@ -92,7 +92,13 @@ const routeLang = translation ? articleRouteLanguage(Astro.url.pathname, lang as
 const useTranslation = translation && routeLang === translation.lang;
 const pageTitle = useTranslation ? translation.title : title;
 const pageDescription = useTranslation ? translation.description : description;
-const pageImage = useTranslation ? { src: `/social/auto/${translation.key}.${translation.lang}.png`, alt: translation.title, width: 1200, height: 627 } : socialImage;
+const translatedImage = translation && (translation.socialImage ?? {
+  src: `/social/auto/${translation.key}.${translation.lang}.png`,
+  alt: translation.title,
+  width: 1200,
+  height: 627,
+});
+const pageImage = useTranslation ? translatedImage : socialImage;
 const canonical = canonicalPageURL(Astro.url.pathname, Astro.site).toString();
 // A search result should open the indexed language even if the reader has a
 // saved preference. Alternate routes already select their language explicitly.
@@ -105,7 +111,7 @@ const primaryURL = canonicalPageURL(primaryPath, Astro.site).toString();
 const alternateURL = alternatePath ? canonicalPageURL(alternatePath, Astro.site).toString() : undefined;
 const languages = translation ? [
   { lang, path: primaryPath, title, description, url: primaryURL, image: socialImage ? absoluteImageURL(socialImage.src) : undefined },
-  { lang: translation.lang, path: alternatePath!, title: translation.title, description: translation.description, url: alternateURL!, image: absoluteImageURL(`/social/auto/${translation.key}.${translation.lang}.png`) },
+  { lang: translation.lang, path: alternatePath!, title: translation.title, description: translation.description, url: alternateURL!, image: translatedImage ? absoluteImageURL(translatedImage.src) : undefined },
 ] : [];
 // Render only the language that belongs to this static URL so readers never
 // download or parse a hidden second copy of the article and its SVG diagrams.
