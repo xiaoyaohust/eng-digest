@@ -9,6 +9,7 @@
 //
 // Shiki must skip mermaid (markdown.syntaxHighlight.excludeLangs) so the block
 // reaches this plugin as a plain <pre><code class="language-mermaid">.
+import { readFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { fromHtml } from "hast-util-from-html";
@@ -40,6 +41,23 @@ const themes = [
 // unreadable. Keep a useful scale and let the container scroll instead.
 const maxDiagramWidth = 1800;
 const diagramScale = 0.75;
+const cjkDiagramFont = "Build Noto Sans SC";
+let cjkDiagramFontStyles;
+
+function diagramFontStyles() {
+  if (!cjkDiagramFontStyles) {
+    const font = readFileSync(new URL("../../scripts/fonts/NotoSansSC-Regular.ttf", import.meta.url));
+    // The render page uses a file URL. Data URLs let Chromium load this font
+    // without allowing cross-file font requests or changing browser flags.
+    const css = `@font-face {
+      font-family: "${cjkDiagramFont}";
+      src: url(data:font/ttf;base64,${font.toString("base64")}) format("truetype");
+      unicode-range: U+3000-303F, U+3400-9FFF, U+FF00-FFEF;
+    }`;
+    cjkDiagramFontStyles = `data:text/css;base64,${Buffer.from(css).toString("base64")}`;
+  }
+  return cjkDiagramFontStyles;
+}
 
 let renderer;
 const siteRoot = fileURLToPath(new URL("../../", import.meta.url));
@@ -116,6 +134,9 @@ export default function rehypeMermaid({ intrinsicDimensions = true } = {}) {
         platform,
         renderBatch: (batch, prefix) => renderer(batch, {
           prefix,
+          // Load the same measurement font on every build host for diagrams
+          // that opt in, independent of the host's system font discovery.
+          css: batch.some((source) => source.includes(cjkDiagramFont)) ? diagramFontStyles() : undefined,
           mermaidConfig: { theme: mermaidTheme, fontFamily },
         }),
       })));

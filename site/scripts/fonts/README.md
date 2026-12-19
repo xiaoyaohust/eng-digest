@@ -1,8 +1,9 @@
 # Font for Chinese social preview cards
 
-`NotoSansSC-Regular.ttf` is used only by the build-time image generator. It is
-not included in the public site's font downloads. The resulting PNGs contain
-the rendered text and need no fonts on the reader's device.
+`NotoSansSC-Regular.ttf` is used at build time to render Chinese social cards
+and measure Mermaid diagrams that opt in to `Build Noto Sans SC`. The site
+serves the rendered PNGs and SVGs. The SVG labels use the reader's local font
+fallbacks.
 
 Source: Fontsource's Noto Sans SC 5.3.1 distribution, file
 `noto-sans-sc-chinese-simplified-400-normal.woff2`, obtained from

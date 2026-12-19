@@ -117,7 +117,7 @@ socialImage:
 ```mermaid
 ---
 config:
-  fontFamily: 'Arial, "Liberation Sans", "WenQuanYi Zen Hei", "Heiti SC", "Microsoft YaHei", sans-serif'
+  fontFamily: 'Arial, "Liberation Sans", "Build Noto Sans SC", "Noto Sans SC", "WenQuanYi Zen Hei", "Heiti SC", "Microsoft YaHei", sans-serif'
   flowchart:
     nodeSpacing: 20
     rankSpacing: 34
@@ -277,7 +277,7 @@ Try 冻结付款方余额，并让收款方做好接收准备。付款方将 COM
 ```mermaid
 ---
 config:
-  fontFamily: 'Arial, "Liberation Sans", "WenQuanYi Zen Hei", "Heiti SC", "Microsoft YaHei", sans-serif'
+  fontFamily: 'Arial, "Liberation Sans", "Build Noto Sans SC", "Noto Sans SC", "WenQuanYi Zen Hei", "Heiti SC", "Microsoft YaHei", sans-serif'
 ---
 flowchart TB
     accTitle: 跨分片 TCC 转账流程
@@ -436,7 +436,7 @@ FROM completed;
 ```mermaid
 ---
 config:
-  fontFamily: 'Arial, "Liberation Sans", "WenQuanYi Zen Hei", "Heiti SC", "Microsoft YaHei", sans-serif'
+  fontFamily: 'Arial, "Liberation Sans", "Build Noto Sans SC", "Noto Sans SC", "WenQuanYi Zen Hei", "Heiti SC", "Microsoft YaHei", sans-serif'
 ---
 flowchart TB
     accTitle: 转账协调者和收款参与者状态
@@ -521,7 +521,7 @@ FROM wallets WHERE wallet_id = :wallet_id;
 ```mermaid
 ---
 config:
-  fontFamily: 'Arial, "Liberation Sans", "WenQuanYi Zen Hei", "Heiti SC", "Microsoft YaHei", sans-serif'
+  fontFamily: 'Arial, "Liberation Sans", "Build Noto Sans SC", "Noto Sans SC", "WenQuanYi Zen Hei", "Heiti SC", "Microsoft YaHei", sans-serif'
 ---
 flowchart TB
     accTitle: 事务型 Outbox 与端到端幂等
@@ -644,7 +644,7 @@ LIMIT 50;
 ```mermaid
 ---
 config:
-  fontFamily: 'Arial, "Liberation Sans", "WenQuanYi Zen Hei", "Heiti SC", "Microsoft YaHei", sans-serif'
+  fontFamily: 'Arial, "Liberation Sans", "Build Noto Sans SC", "Noto Sans SC", "WenQuanYi Zen Hei", "Heiti SC", "Microsoft YaHei", sans-serif'
 ---
 flowchart TB
     accTitle: 事件回放与三级对账
