@@ -1,0 +1,101 @@
+---
+import { getCollection } from "astro:content";
+import { sectionCode } from "@/data/contentSections";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import ArticleCard from "@/components/ArticleCard.astro";
+import { articlePreviewHref } from "@/lib/translations";
+import { published } from "@/lib/content";
+import { groupByLatestArticle } from "@/lib/contentOrdering";
+import { withBase } from "@/lib/url";
+import { articleLanguagePath, type ArticleLanguage } from "@/lib/articleLanguages";
+import { AI_SECTION_NAME, AI_SECTION_DESCRIPTION, aiArticleHref, aiIndexHref, aiSectionName, aiTopicId, aiTopicName, orderAIArticles } from "@/data/ai";
+
+interface Props {
+  lang: ArticleLanguage;
+}
+const { lang } = Astro.props;
+const chinese = lang === "zh-CN";
+const sectionName = aiSectionName(lang);
+const description = chinese ? "通过概念讲解、小型实验和练习学习人工智能，从基本原理学到模型与智能体。" : AI_SECTION_DESCRIPTION;
+const languageAlternates = (["en", "zh-CN"] as const).map(lang => ({
+  lang, href: new URL(withBase(aiIndexHref(lang)), Astro.site).href,
+}));
+
+const articles = await published("ai");
+const first = orderAIArticles(articles)[0];
+const topics = groupByLatestArticle(articles, entry => entry.data.topic);
+const translations = new Map(chinese
+  ? (await getCollection("translations", entry => entry.data.lang === lang && !entry.data.draft && entry.id.startsWith("ai/"))).map(entry => [entry.id, entry.data])
+  : []);
+
+function articleListing(entry: (typeof articles)[number]) {
+  const translation = entry.data.lang === lang ? undefined : translations.get(`ai/${entry.id}`);
+  const href = translation ? articleLanguagePath(aiArticleHref(entry), lang, entry.data.lang) : aiArticleHref(entry);
+  return { href, title: translation?.title ?? entry.data.title, description: translation?.description ?? entry.data.description };
+}
+---
+
+<BaseLayout title={sectionName} description={description} lang={lang} languageAlternates={languageAlternates}>
+  <section class="ai-hero">
+    <div class="wrap ai-hero-grid">
+      <div>
+        <p class="eyebrow">{chinese ? `模块 ${sectionCode("ai")} / 概念与实验` : `MODULE ${sectionCode("ai")} / CONCEPTS + EXPERIMENTS`}</p>
+        <h1>{chinese ? <>人工智能<em>基础</em></> : <>AI <em>Foundations</em></>}</h1>
+        <p class="intro">{chinese ? "从规则与学习入手，通过概念和实验认识智能系统，逐步学习模型、语言与智能体。" : "Learn how intelligent systems work, one concept and one experiment at a time. Start with rules and learning, then build toward models, language, and agents."}</p>
+        {first && <a class="start-link" href={withBase(await articlePreviewHref(articleListing(first).href))}>{chinese ? "开始阅读" : "Start reading"} <span>↗</span></a>}
+      </div>
+      <aside class="study-panel" aria-label={chinese ? "学习方法" : "Learning approach"}>
+        <span class="panel-label">{chinese ? "阅读 / 实践 / 自测" : "READ / RUN / CHECK"}</span>
+        <ol>
+          <li><b>01</b><span>{chinese ? "理解机制" : "Understand the mechanism"}</span></li>
+          <li><b>02</b><span>{chinese ? "完成算例" : "Work through an example"}</span></li>
+          <li><b>03</b><span>{chinese ? "检验掌握情况" : "Test what you learned"}</span></li>
+        </ol>
+        <p>{chinese ? `已发布 ${articles.length} 节 · Python 实验 · 练习` : `${articles.length} published ${articles.length === 1 ? "section" : "sections"} · Python experiments · Exercises`}</p>
+      </aside>
+    </div>
+  </section>
+  <section class="wrap ai-library" aria-labelledby="library-title">
+    <a class="index-language" href={withBase(aiIndexHref(chinese ? "en" : "zh-CN"))} hreflang={chinese ? "en" : "zh-CN"} lang={chinese ? "en" : "zh-CN"}>{chinese ? "English" : "中文"}</a>
+    <p class="eyebrow">{chinese ? "学习目录 / 最新优先" : "STUDY LIBRARY / NEWEST FIRST"}</p>
+    <h2 id="library-title">{chinese ? "浏览各节" : "Build your understanding"}</h2>
+    <p class="muted">{chinese ? "目录按发布时间从新到旧排列。点击「开始阅读」或文章中的前后篇链接，按教学顺序阅读。每节包含前置知识、算例与练习，并提供解题思路。" : "Browse the latest sections first. Use Start reading and each article's previous and next links to follow the teaching sequence. Each section includes prerequisites, worked examples, and exercises with answer guidance."}</p>
+    {topics.length > 0 && <nav class="ai-topic-nav" aria-label={chinese ? "人工智能基础子栏目" : `${AI_SECTION_NAME} topics`}>
+      {topics.map(([topic, entries]) => <a href={`#${aiTopicId(topic)}`}>{aiTopicName(topic, lang)} <small>{entries.length}</small></a>)}
+    </nav>}
+    {topics.map(([topic, entries]) => <section class="ai-topic">
+      <h3 id={aiTopicId(topic)}>{aiTopicName(topic, lang)}</h3>
+      <div class="card-grid">{entries.map(entry =>
+        <ArticleCard {...articleListing(entry)} kicker={sectionName} date={entry.data.date} tags={entry.data.tags} />
+      )}</div>
+    </section>)}
+    {articles.length === 0 && <p class="muted">{chinese ? "暂无已发布的章节。" : "No sections published yet."}</p>}
+  </section>
+</BaseLayout>
+
+<style>
+  .ai-hero { background: #0b1320; color: #edf5f8; border-bottom: 1px solid #26364a; }
+  .ai-hero-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); align-items: center; gap: 64px; padding-block: 70px; }
+  .ai-hero .eyebrow { color: #62efdb; }
+  h1 { margin: 18px 0 24px; font-size: clamp(3rem, 6vw, 5.5rem); line-height: 1.04; letter-spacing: -.04em; }
+  h1 em { display: block; color: #62efdb; font-style: normal; }
+  .intro { max-width: 590px; color: #b4c4d4; }
+  .start-link { display: inline-flex; gap: 30px; margin-top: 18px; padding: 12px 18px; border: 1px solid #62efdb; border-radius: 5px; color: #62efdb; }
+  .study-panel { padding: 28px; border: 1px solid #334a60; background: #101e2e; }
+  .panel-label { color: #f4b942; font: .65rem var(--font-mono); letter-spacing: .08em; }
+  ol { list-style: none; margin: 25px 0; padding: 0; }
+  li { display: flex; gap: 16px; padding-block: 15px; border-bottom: 1px solid #334a60; }
+  li b { color: #62efdb; font: .75rem var(--font-mono); padding-top: 3px; }
+  li span { color: #edf5f8; }
+  .study-panel p { margin: 0; font-size: .75rem; color: #a5b8ca; }
+  .ai-library { padding-block: 45px 70px; }
+  .index-language { float: inline-end; font-size: .9rem; text-decoration: underline; }
+  .ai-library > p { max-width: 760px; }
+  .ai-topic-nav { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+  .ai-topic-nav a { padding: 8px 12px; border: 1px solid var(--color-border); border-radius: 5px; font: .72rem var(--font-mono); overflow-wrap: anywhere; }
+  .ai-topic-nav a:hover, .ai-topic-nav a:focus-visible { border-color: var(--color-accent); }
+  .ai-topic-nav small { margin-left: 6px; color: var(--color-text-muted); }
+  .ai-topic { margin-top: 38px; }
+  .ai-topic > h3 { border-bottom: 1px solid var(--color-border); padding-bottom: 12px; scroll-margin-top: 100px; }
+  @media (max-width: 760px) { .ai-hero-grid { grid-template-columns: 1fr; gap: 30px; padding-block: 40px; } }
+</style>

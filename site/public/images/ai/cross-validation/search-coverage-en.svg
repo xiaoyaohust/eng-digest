@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="280" viewBox="0 0 480 280" role="img" aria-labelledby="title" xml:lang="en">
+  <title id="title">Grid and random search with 16 candidates</title>
+  <defs><marker id="tip" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="context-stroke"/></marker></defs>
+  <rect x="0" y="0" width="480" height="280" rx="12" fill="#f6f9fc" stroke="none" stroke-width="1.5"/>
+  <g font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+    <text x="137.0" y="37" text-anchor="middle" font-size="19" fill="#142937" font-weight="700">Grid search</text>
+    <rect x="52" y="55" width="170" height="136" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+    <rect x="126.8" y="55" width="23.8" height="136" rx="0" fill="#e2f4ec" stroke="none" stroke-width="1.5"/>
+    <path d="M126.8 55V191M150.6 55V191" fill="none" stroke="#006d62" stroke-width="2" stroke-linejoin="round" stroke-dasharray="5 4"/>
+    <path d="M52 55V191H222" fill="none" stroke="#527183" stroke-width="2" stroke-linejoin="round"/>
+    <circle cx="75.8" cy="170.6" r="4.2" fill="#142937"/>
+    <circle cx="75.8" cy="139.3" r="4.2" fill="#142937"/>
+    <circle cx="75.8" cy="106.7" r="4.2" fill="#142937"/>
+    <circle cx="75.8" cy="75.4" r="4.2" fill="#142937"/>
+    <circle cx="114.9" cy="170.6" r="4.2" fill="#142937"/>
+    <circle cx="114.9" cy="139.3" r="4.2" fill="#142937"/>
+    <circle cx="114.9" cy="106.7" r="4.2" fill="#142937"/>
+    <circle cx="114.9" cy="75.4" r="4.2" fill="#142937"/>
+    <circle cx="159.1" cy="170.6" r="4.2" fill="#142937"/>
+    <circle cx="159.1" cy="139.3" r="4.2" fill="#142937"/>
+    <circle cx="159.1" cy="106.7" r="4.2" fill="#142937"/>
+    <circle cx="159.1" cy="75.4" r="4.2" fill="#142937"/>
+    <circle cx="198.2" cy="170.6" r="4.2" fill="#142937"/>
+    <circle cx="198.2" cy="139.3" r="4.2" fill="#142937"/>
+    <circle cx="198.2" cy="106.7" r="4.2" fill="#142937"/>
+    <circle cx="198.2" cy="75.4" r="4.2" fill="#142937"/>
+    <text x="350.0" y="37" text-anchor="middle" font-size="19" fill="#142937" font-weight="700">Random search</text>
+    <rect x="265" y="55" width="170" height="136" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+    <rect x="339.8" y="55" width="23.8" height="136" rx="0" fill="#e2f4ec" stroke="none" stroke-width="1.5"/>
+    <path d="M339.8 55V191M363.6 55V191" fill="none" stroke="#006d62" stroke-width="2" stroke-linejoin="round" stroke-dasharray="5 4"/>
+    <path d="M265 55V191H435" fill="none" stroke="#527183" stroke-width="2" stroke-linejoin="round"/>
+    <circle cx="271.8" cy="169.2" r="4.2" fill="#142937"/>
+    <circle cx="282.0" cy="93.1" r="4.2" fill="#142937"/>
+    <circle cx="297.3" cy="143.4" r="4.2" fill="#142937"/>
+    <circle cx="309.2" cy="67.2" r="4.2" fill="#142937"/>
+    <circle cx="322.8" cy="120.3" r="4.2" fill="#142937"/>
+    <circle cx="334.7" cy="162.4" r="4.2" fill="#142937"/>
+    <circle cx="343.2" cy="104.0" r="4.2" fill="#006d62"/>
+    <circle cx="346.6" cy="138.0" r="4.2" fill="#006d62"/>
+    <circle cx="353.4" cy="74.0" r="4.2" fill="#006d62"/>
+    <circle cx="358.5" cy="174.7" r="4.2" fill="#006d62"/>
+    <circle cx="361.9" cy="117.6" r="4.2" fill="#006d62"/>
+    <circle cx="377.2" cy="91.7" r="4.2" fill="#142937"/>
+    <circle cx="389.1" cy="148.8" r="4.2" fill="#142937"/>
+    <circle cx="401.0" cy="112.1" r="4.2" fill="#142937"/>
+    <circle cx="418.0" cy="166.5" r="4.2" fill="#142937"/>
+    <circle cx="426.5" cy="80.8" r="4.2" fill="#142937"/>
+    <g transform="translate(27 123) rotate(-90)"><text x="0" y="0" text-anchor="middle" font-size="16" fill="#37576b">Less sensitive</text></g>
+    <text x="244" y="218" text-anchor="middle" font-size="17" fill="#37576b">Sensitive coordinate →</text>
+    <rect x="135" y="235" width="20" height="20" rx="3" fill="#e2f4ec" stroke="#006d62" stroke-width="1.5"/>
+    <text x="163" y="251" text-anchor="start" font-size="17" fill="#142937">Low-loss interval</text>
+  </g>
+</svg>

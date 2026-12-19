@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="260" viewBox="0 0 480 260" role="img" aria-labelledby="title" xml:lang="en">
+  <title id="title">K-fold cross-validation and fold-local scaling</title>
+  <defs><marker id="tip" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="context-stroke"/></marker></defs>
+  <rect x="0" y="0" width="480" height="260" rx="12" fill="#f6f9fc" stroke="none" stroke-width="1.5"/>
+  <g font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+    <text x="25" y="32" text-anchor="start" font-size="19" fill="#142937" font-weight="700">Three validation rounds</text>
+    <rect x="282" y="19" width="14" height="14" rx="3" fill="#e3edf5" stroke="none" stroke-width="1.5"/>
+    <text x="302" y="31" text-anchor="start" font-size="15" fill="#37576b">Train</text>
+    <rect x="356" y="19" width="14" height="14" rx="3" fill="#e2f4ec" stroke="#006d62" stroke-width="1.5"/>
+    <text x="376" y="31" text-anchor="start" font-size="15" fill="#37576b">Validate</text>
+    <text x="25" y="70" text-anchor="start" font-size="16" fill="#142937">Round 1</text>
+    <rect x="113" y="49" width="103" height="29" rx="7" fill="#e2f4ec" stroke="#006d62" stroke-width="1.5"/><text x="164.5" y="69.5" text-anchor="middle" font-size="17" fill="#142937" font-weight="700">Fold 1</text>
+    <rect x="226" y="49" width="103" height="29" rx="7" fill="#e3edf5" stroke="none" stroke-width="1.5"/><text x="277.5" y="69.5" text-anchor="middle" font-size="17" fill="#142937">Fold 2</text>
+    <rect x="339" y="49" width="103" height="29" rx="7" fill="#e3edf5" stroke="none" stroke-width="1.5"/><text x="390.5" y="69.5" text-anchor="middle" font-size="17" fill="#142937">Fold 3</text>
+    <text x="25" y="107" text-anchor="start" font-size="16" fill="#142937">Round 2</text>
+    <rect x="113" y="86" width="103" height="29" rx="7" fill="#e3edf5" stroke="none" stroke-width="1.5"/><text x="164.5" y="106.5" text-anchor="middle" font-size="17" fill="#142937">Fold 1</text>
+    <rect x="226" y="86" width="103" height="29" rx="7" fill="#e2f4ec" stroke="#006d62" stroke-width="1.5"/><text x="277.5" y="106.5" text-anchor="middle" font-size="17" fill="#142937" font-weight="700">Fold 2</text>
+    <rect x="339" y="86" width="103" height="29" rx="7" fill="#e3edf5" stroke="none" stroke-width="1.5"/><text x="390.5" y="106.5" text-anchor="middle" font-size="17" fill="#142937">Fold 3</text>
+    <text x="25" y="144" text-anchor="start" font-size="16" fill="#142937">Round 3</text>
+    <rect x="113" y="123" width="103" height="29" rx="7" fill="#e3edf5" stroke="none" stroke-width="1.5"/><text x="164.5" y="143.5" text-anchor="middle" font-size="17" fill="#142937">Fold 1</text>
+    <rect x="226" y="123" width="103" height="29" rx="7" fill="#e3edf5" stroke="none" stroke-width="1.5"/><text x="277.5" y="143.5" text-anchor="middle" font-size="17" fill="#142937">Fold 2</text>
+    <rect x="339" y="123" width="103" height="29" rx="7" fill="#e2f4ec" stroke="#006d62" stroke-width="1.5"/><text x="390.5" y="143.5" text-anchor="middle" font-size="17" fill="#142937" font-weight="700">Fold 3</text>
+    <path d="M25 166H455" fill="none" stroke="#527183" stroke-width="2" stroke-linejoin="round"/>
+    <text x="25" y="192" text-anchor="start" font-size="17" fill="#142937" font-weight="700">Round 2 in detail</text>
+    <rect x="25" y="207" width="130" height="34" rx="7" fill="#e3edf5" stroke="none" stroke-width="1.5"/><text x="90.0" y="230.0" text-anchor="middle" font-size="17" fill="#142937">Fit on 1 + 3</text>
+    <rect x="181" y="207" width="117" height="34" rx="7" fill="#e3edf5" stroke="none" stroke-width="1.5"/><text x="239.5" y="230.0" text-anchor="middle" font-size="17" fill="#142937">Apply scaling</text>
+    <rect x="324" y="207" width="131" height="34" rx="7" fill="#e2f4ec" stroke="#006d62" stroke-width="1.5"/><text x="389.5" y="230.0" text-anchor="middle" font-size="17" fill="#142937" font-weight="700">Score fold 2</text>
+    <path d="M156 224H177" fill="none" stroke="#527183" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+    <path d="M299 224H320" fill="none" stroke="#527183" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+  </g>
+</svg>

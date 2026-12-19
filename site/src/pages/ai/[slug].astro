@@ -4,7 +4,8 @@ import ArticleLayout from "@/layouts/ArticleLayout.astro";
 import { loadTranslation } from "@/lib/translations";
 import { published, allCandidates, findRelated } from "@/lib/content";
 import { readingTime } from "@/lib/url";
-import { AI_SECTION_NAME, aiArticleHref, aiTopicId, orderAIArticles } from "@/data/ai";
+import { articleRouteLanguage } from "@/lib/articleLanguages";
+import { aiArticleHref, aiIndexHref, aiSectionName, aiTopicId, aiTopicName, orderAIArticles } from "@/data/ai";
 
 export async function getStaticPaths() {
   const entries = orderAIArticles(await published("ai"));
@@ -17,6 +18,9 @@ export async function getStaticPaths() {
 const { entry, prevEntry, nextEntry } = Astro.props;
 const { Content, headings, remarkPluginFrontmatter } = await render(entry);
 const translation = await loadTranslation("ai", entry.id, entry.data.lang);
+const routeLang = articleRouteLanguage(Astro.url.pathname, entry.data.lang, import.meta.env.BASE_URL);
+const sectionName = aiSectionName(routeLang);
+const sectionHref = aiIndexHref(routeLang);
 const related = findRelated(entry.data.tags, await allCandidates(), aiArticleHref(entry));
 const socialImage = entry.data.socialImage ?? {
   src: `/social/auto/ai/${entry.id}.png`,
@@ -28,16 +32,16 @@ const socialImage = entry.data.socialImage ?? {
 
 <ArticleLayout
   title={entry.data.title} description={entry.data.description}
-  lang={entry.data.lang} kicker={AI_SECTION_NAME}
+  lang={entry.data.lang} kicker={sectionName}
   date={entry.data.date} updated={entry.data.updated} tags={entry.data.tags}
   readingMinutes={readingTime(entry.body ?? "")} headings={headings}
-  socialImage={socialImage} related={related} sectionHref="/ai/"
+  socialImage={socialImage} related={related} sectionHref={sectionHref}
   prev={prevEntry && { title: prevEntry.data.title, href: aiArticleHref(prevEntry) }}
   next={nextEntry && { title: nextEntry.data.title, href: aiArticleHref(nextEntry) }}
   shareHashtags={["ArtificialIntelligence", "MachineLearning", "LearningAI"]}
   breadcrumbParents={[
-    { title: AI_SECTION_NAME, href: "/ai/" },
-    { title: entry.data.topic, href: `/ai/#${aiTopicId(entry.data.topic)}` },
+    { title: sectionName, href: sectionHref },
+    { title: aiTopicName(entry.data.topic, routeLang), href: `${sectionHref}#${aiTopicId(entry.data.topic)}` },
   ]}
   hasMath={remarkPluginFrontmatter.hasMath === true}
   translation={translation}

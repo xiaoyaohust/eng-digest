@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="286" viewBox="0 0 480 286" role="img" aria-labelledby="title" xml:lang="zh-CN">
+  <title id="title">内层调参、外层评估与预留测试集</title>
+  <defs><marker id="tip" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="context-stroke"/></marker></defs>
+  <rect x="0" y="0" width="480" height="286" rx="12" fill="#f6f9fc" stroke="none" stroke-width="1.5"/>
+  <g font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+    <text x="25" y="34" text-anchor="start" font-size="20" fill="#142937" font-weight="700">一轮外层验证</text>
+    <rect x="25" y="48" width="430" height="160" rx="7" fill="#ffffff" stroke="#b9cdd8" stroke-width="1.5"/>
+    <rect x="39" y="62" width="239" height="34" rx="7" fill="#e3edf5" stroke="none" stroke-width="1.5"/><text x="158.5" y="85.0" text-anchor="middle" font-size="17" fill="#142937" font-weight="700">外层训练行</text>
+    <rect x="306" y="62" width="135" height="34" rx="7" fill="#e2f4ec" stroke="#006d62" stroke-width="1.5"/><text x="373.5" y="85.0" text-anchor="middle" font-size="17" fill="#142937" font-weight="700">外层验证数据</text>
+    <rect x="39" y="110" width="239" height="34" rx="7" fill="#e3edf5" stroke="none" stroke-width="1.5"/><text x="158.5" y="133.0" text-anchor="middle" font-size="17" fill="#142937">内层交叉验证选择 λ</text>
+    <rect x="39" y="159" width="239" height="34" rx="7" fill="#e3edf5" stroke="none" stroke-width="1.5"/><text x="158.5" y="182.0" text-anchor="middle" font-size="17" fill="#142937">用全部外层训练行重训</text>
+    <rect x="306" y="159" width="135" height="34" rx="7" fill="#e2f4ec" stroke="#006d62" stroke-width="1.5"/><text x="373.5" y="182.0" text-anchor="middle" font-size="17" fill="#142937" font-weight="700">给外层折评分</text>
+    <path d="M159 96V107" fill="none" stroke="#527183" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+    <path d="M159 144V156" fill="none" stroke="#527183" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+    <path d="M278 176H302" fill="none" stroke="#527183" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+    <path d="M374 96V155" fill="none" stroke="#006d62" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+    <rect x="25" y="229" width="430" height="36" rx="7" fill="#f9ecce" stroke="none" stroke-width="1.5"/><text x="240.0" y="253.0" text-anchor="middle" font-size="17" fill="#142937">预留测试集：只对最终重训模型评分一次</text>
+  </g>
+</svg>
