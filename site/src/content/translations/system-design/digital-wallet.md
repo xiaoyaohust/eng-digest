@@ -117,6 +117,7 @@ socialImage:
 ```mermaid
 ---
 config:
+  fontFamily: 'Arial, "Liberation Sans", "WenQuanYi Zen Hei", "Heiti SC", "Microsoft YaHei", sans-serif'
   flowchart:
     nodeSpacing: 20
     rankSpacing: 34
@@ -274,6 +275,10 @@ GET /v1/wallets/{wallet_id}/balance?as_of=2026-12-01T00:00:00Z
 Try 冻结付款方余额，并让收款方做好接收准备。付款方将 COMMIT 与扣款一同持久化后才能执行 Confirm。Cancel 以 COMMIT 之前的 ABORT 决策为起点，释放冻结额并结束收款方参与状态。COMMIT 之后，处理程序只能向前重试。
 
 ```mermaid
+---
+config:
+  fontFamily: 'Arial, "Liberation Sans", "WenQuanYi Zen Hei", "Heiti SC", "Microsoft YaHei", sans-serif'
+---
 flowchart TB
     accTitle: 跨分片 TCC 转账流程
     accDescr: 付款方冻结资金，收款方做好准备。持久化提交时扣款并计入清算，收款方入账后冲销在途头寸。提交前选择中止可以释放冻结资金。
@@ -429,6 +434,10 @@ FROM completed;
 ### 状态机与取消
 
 ```mermaid
+---
+config:
+  fontFamily: 'Arial, "Liberation Sans", "WenQuanYi Zen Hei", "Heiti SC", "Microsoft YaHei", sans-serif'
+---
 flowchart TB
     accTitle: 转账协调者和收款参与者状态
     accDescr: 协调者可以提前失败或在提交前中止。提交后收款方必须先入账，协调者才能标记成功。
@@ -510,6 +519,10 @@ FROM wallets WHERE wallet_id = :wallet_id;
 至少一次投递配合受状态约束的数据库迁移，可以实现恰好一次的业务效果。每一层都有持久化标识。
 
 ```mermaid
+---
+config:
+  fontFamily: 'Arial, "Liberation Sans", "WenQuanYi Zen Hei", "Heiti SC", "Microsoft YaHei", sans-serif'
+---
 flowchart TB
     accTitle: 事务型 Outbox 与端到端幂等
     accDescr: 通过稳定的转账 ID、事务内写入的 Outbox，以及数据库中的状态校验，让各层都能安全重试。
@@ -629,6 +642,10 @@ LIMIT 50;
 对账独立核验账目。恢复程序根据持久化状态推进未完成的协议。将二者职责区分开，才能避免把终态标记当成资金正确的证据。
 
 ```mermaid
+---
+config:
+  fontFamily: 'Arial, "Liberation Sans", "WenQuanYi Zen Hei", "Heiti SC", "Microsoft YaHei", sans-serif'
+---
 flowchart TB
     accTitle: 事件回放与三级对账
     accDescr: 用快照和事件重建余额，分别核对单钱包、单笔转账和全局资金。恢复程序依据权威状态继续未完成的转账并写入新事件。
