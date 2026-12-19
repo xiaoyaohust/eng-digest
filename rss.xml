@@ -6,54 +6,62 @@
     <description>Daily digest of engineering blog posts from top tech companies</description>
     <language>en-us</language>
     <atom:link href="https://systemcraftlab.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 18 Dec 2026 15:34:44 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 14:51:44 GMT</lastBuildDate>
     <generator>Eng Digest</generator>
     <item>
-      <title>Run Gemma 4 faster on desktop with new LiteRT accelerators</title>
-      <link>https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/</link>
-      <description>LiteRT is expanding Gemma 4 acceleration on desktop across three vendor-native backends: NVIDIA TensorRT RTX, Apple Core AI, and OpenVINO™ Desktop-grade models are now available on Hugging Face and runnable with the Google AI Edge stack Read on for hardware benchmarks and demos in the Antigravity SDK, Foresight, and Eloquent.</description>
-      <pubDate>Fri, 18 Dec 2026 15:34:42 GMT</pubDate>
-      <guid isPermaLink="true">https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/</guid>
+      <title>Go agentic across robotics domains with Gemini Helium and Google Antigravity</title>
+      <link>https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/</link>
+      <description>We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium.</description>
+      <pubDate>Sat, 19 Dec 2026 14:51:41 GMT</pubDate>
+      <guid isPermaLink="true">https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/</guid>
       <source>Google Developers</source>
     </item>
     <item>
-      <title>Beyond the chat window: Calling Gemini Enterprise agents with A2A</title>
-      <link>https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/</link>
-      <description>Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators without standing up a standalone A2A server This guide covers the managed A2A 0.3.0 (HTTP+JSON) proxy architecture, when to pick A2A versus streamAssist, least-privilege IAM, and runnable curl, Python, and ADK code.</description>
-      <pubDate>Fri, 18 Dec 2026 15:34:42 GMT</pubDate>
-      <guid isPermaLink="true">https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/</guid>
+      <title>Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs</title>
+      <link>https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/</link>
+      <description>This post details how Google used end-to-end reinforcement learning (RL) with Group Relative Policy Optimization (GRPO) to fine-tune Gemma 4 31B for BigQuery Conversational Analytics Using Google Tunix on Cloud TPU v6e (Trillium), the team achieved a 44.4% reduction in mean thinking tokens and a 26.4% drop in multi-turn latency while improving overall execution accuracy Developers can leverage this reusable architecture blueprint and reward design strategy to optimize their own multi-turn tool-using agents.</description>
+      <pubDate>Sat, 19 Dec 2026 14:51:41 GMT</pubDate>
+      <guid isPermaLink="true">https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/</guid>
       <source>Google Developers</source>
     </item>
     <item>
-      <title>Self evolving AI in practice: Six emerging enterprise patterns</title>
-      <link>https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/</link>
-      <description>This post examines recursive self-improving AI (RSI) architectural patterns across six enterprise domains, including agent harness evolution, system optimization, cybersecurity defenses, and content workflows It details closed-loop evaluation architectures, safety gates, and engineering trade-offs for deploying governed, self-evolving agents on the Gemini Agent Platform Developers learn how to build bounded feedback loops that continuously optimize runtime prompts, code, and control logic without risking production stability.</description>
-      <pubDate>Fri, 18 Dec 2026 15:34:42 GMT</pubDate>
-      <guid isPermaLink="true">https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/</guid>
+      <title>Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps</title>
+      <link>https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/</link>
+      <description>Learn how upgrading from TensorFlow Lite to LiteRT unlocks faster GPU inference via ML Drift, dedicated NPU acceleration, and seamless cross-platform deployment for mobile and edge devices This migration guide covers keeping your existing Interpreter code while adopting modern APIs like CompiledModel and LiteRT-LM for high-performance generative AI models Explore sample implementations and Android Studio tooling to streamline your app's performance today.</description>
+      <pubDate>Sat, 19 Dec 2026 14:51:41 GMT</pubDate>
+      <guid isPermaLink="true">https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/</guid>
       <source>Google Developers</source>
     </item>
     <item>
-      <title>How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day</title>
-      <link>https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/</link>
-      <description>Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog.</description>
-      <pubDate>Thu, 17 Dec 2026 23:34:10 GMT</pubDate>
-      <guid isPermaLink="true">https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/</guid>
+      <title>Generative Recommendation at Netflix with Semantic IDs</title>
+      <link>https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4</link>
+      <description>A new title receives a SID from its content, connecting it to similar titles the model already knows Therefore, we can recommend this new title to users based on the prefix similarities with existing titles.A shared model for recommendations and content questionsWe add SID tokens to the LLM’s vocabulary and train it on recommendation examples, questions about titles, and general instructions The comparison with our earlier non-SID model is reported separately in Table 1.We chose autoregressive generation as the default for this setup because of its overall quality and training cost</description>
+      <pubDate>Sat, 19 Dec 2026 11:16:31 GMT</pubDate>
+      <guid isPermaLink="true">https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4</guid>
+      <source>Netflix TechBlog</source>
+    </item>
+    <item>
+      <title>Observing BGP during an RPKI outage</title>
+      <link>https://blog.cloudflare.com/bgp-during-rpki-outage/</link>
+      <description>On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.</description>
+      <pubDate>Fri, 18 Dec 2026 16:45:08 GMT</pubDate>
+      <guid isPermaLink="true">https://blog.cloudflare.com/bgp-during-rpki-outage/</guid>
+      <source>Cloudflare Engineering</source>
+    </item>
+    <item>
+      <title>Adding custom CodeQL queries to Code Scanning</title>
+      <link>https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/</link>
+      <description>Learn how to configure options in the advanced setup and add custom CodeQL queries The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog.</description>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/</guid>
       <source>GitHub Blog</source>
     </item>
     <item>
-      <title>How AI Protected helps creators share their work with an invisible watermark</title>
-      <link>https://dropbox.tech/machine-learning/how-ai-protected-helps-creators-share-work-invisible-watermark</link>
-      <description>When you use AI Protected on an image, Dropbox saves a new copy with an invisible watermark that gives your work an extra layer of protection when you share it.</description>
-      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://dropbox.tech/machine-learning/how-ai-protected-helps-creators-share-work-invisible-watermark</guid>
-      <source>Dropbox Engineering</source>
-    </item>
-    <item>
-      <title>The 10-year Stripe Atlas census: How AI is reshaping startups</title>
-      <link>https://stripe.com/blog/atlas-10-year-census</link>
-      <description>We asked more than 1,000 Stripe Atlas founders who started companies over the past decade how AI has affected their decisions across hiring, fundraising, and spending The data shows how much the work of starting and running a company has changed.</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://stripe.com/blog/atlas-10-year-census</guid>
+      <title>Store and protect payment credentials with Stripe Vault</title>
+      <link>https://stripe.com/blog/introducing-stripe-vault</link>
+      <description>Stripe has run a vault for over a decade, helping you reduce the PCI burden by keeping sensitive card credentials in Stripe Today, we’re introducing Stripe Vault for every transaction, human or agentic, whether you process on Stripe or elsewhere.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://stripe.com/blog/introducing-stripe-vault</guid>
       <source>Stripe Engineering</source>
     </item>
   </channel>
