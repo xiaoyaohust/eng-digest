@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660">
+  <title>Illustrative distribution of stone and bone near a hearth</title>
+  <defs>
+    <pattern id="grid" width="74" height="74" patternUnits="userSpaceOnUse">
+      <path d="M74 0H0v74" fill="none" stroke="#a99377" stroke-width="2"/>
+    </pattern>
+    <pattern id="paper" width="29" height="25" patternUnits="userSpaceOnUse">
+      <path d="M4 4h1m12 16h1m9-13h1" stroke="#816344" stroke-width="2" stroke-linecap="round" opacity=".21"/>
+    </pattern>
+    <path id="flake" d="M-9 8l3-15 15-2-2 13z" fill="#355e60" stroke="#223f41" stroke-width="1.4"/>
+    <path id="fragment" d="M-11 1l0-4 6-2 12 2 5-2 3 5-4 5-17-2-5 1z" fill="#fbebc8" stroke="#6f4f37" stroke-width="1.6"/>
+  </defs>
+  <rect width="1200" height="660" fill="#f4ead8"/>
+  <rect width="1200" height="660" fill="url(#paper)"/>
+  <rect x="55" y="70" width="849" height="520" rx="22" fill="#e6d6b6" stroke="#ab8e6a" stroke-width="2"/>
+  <rect x="76" y="92" width="814" height="474" fill="url(#grid)" stroke="#a99377" stroke-width="2"/>
+  <rect x="76" y="92" width="814" height="474" fill="url(#paper)"/>
+  <path d="M370 349c-20-36-1-92 47-116 38-18 92-11 120 12 31 26 28 82 2 118-22 30-57 41-95 32-39-9-62-21-74-46z" fill="#b75a3a" stroke="#70432d" stroke-width="5"/>
+  <path d="M394 334c-13-28 4-65 35-77 37-16 79-5 99 15 17 18 12 53-10 76-20 20-48 25-80 18-19-4-36-16-44-32z" fill="#d48853"/>
+  <path d="M417 326c-6-14 3-37 23-47 26-13 55-2 66 11 10 12 7 30-11 45-21 16-68 13-78-9z" fill="#37312b"/>
+  <path d="M447 315l14 4 16-8m-22-10 8-5 11 2" fill="none" stroke="#d28853" stroke-width="4" stroke-linecap="round"/>
+  <g>
+    <use href="#flake" transform="translate(300 257) rotate(18)"/><use href="#flake" transform="translate(337 294) rotate(39)"/>
+    <use href="#flake" transform="translate(321 326) rotate(78)"/><use href="#flake" transform="translate(340 372) rotate(11)"/>
+    <use href="#flake" transform="translate(312 340) rotate(117) scale(.68)"/><use href="#flake" transform="translate(355 273) rotate(83) scale(.72)"/>
+    <use href="#flake" transform="translate(311 290) rotate(6) scale(.76)"/><use href="#flake" transform="translate(365 315) rotate(28) scale(.63)"/>
+    <use href="#flake" transform="translate(330 220) rotate(104) scale(.78)"/><use href="#flake" transform="translate(384 228) rotate(37) scale(.73)"/>
+    <use href="#flake" transform="translate(290 390) rotate(28) scale(.83)"/><use href="#flake" transform="translate(280 333) rotate(75) scale(.76)"/>
+    <use href="#flake" transform="translate(371 393) rotate(123) scale(.74)"/><use href="#flake" transform="translate(427 429) rotate(35)"/>
+    <use href="#flake" transform="translate(461 413) rotate(16) scale(.65)"/><use href="#flake" transform="translate(555 404) rotate(80) scale(.76)"/>
+    <use href="#flake" transform="translate(538 388) rotate(5) scale(.6)"/><use href="#flake" transform="translate(635 440) rotate(14) scale(.71)"/>
+    <use href="#flake" transform="translate(218 417) rotate(58) scale(.71)"/><use href="#flake" transform="translate(142 240) rotate(32) scale(.64)"/>
+    <use href="#flake" transform="translate(313 505) rotate(19) scale(.63)"/><use href="#flake" transform="translate(702 151) rotate(76) scale(.69)"/>
+    <use href="#flake" transform="translate(775 396) rotate(122) scale(.72)"/><use href="#flake" transform="translate(610 222) rotate(12) scale(.61)"/>
+    <use href="#flake" transform="translate(589 325) rotate(12) scale(.58)"/>
+  </g>
+  <g>
+    <use href="#fragment" transform="translate(551 239) rotate(27)"/><use href="#fragment" transform="translate(570 263) rotate(89)"/>
+    <use href="#fragment" transform="translate(545 211) rotate(3) scale(.73)"/><use href="#fragment" transform="translate(509 195) rotate(18)"/>
+    <use href="#fragment" transform="translate(590 285) rotate(118) scale(.8)"/><use href="#fragment" transform="translate(611 322) rotate(34)"/>
+    <use href="#fragment" transform="translate(597 356) rotate(-12) scale(.73)"/><use href="#fragment" transform="translate(570 350) rotate(25) scale(.62)"/>
+    <use href="#fragment" transform="translate(629 387) rotate(13)"/><use href="#fragment" transform="translate(560 379) rotate(86) scale(.72)"/>
+    <use href="#fragment" transform="translate(579 407) rotate(38) scale(.71)"/><use href="#fragment" transform="translate(515 429) rotate(4) scale(.74)"/>
+    <use href="#fragment" transform="translate(510 379) rotate(19) scale(.7)"/><use href="#fragment" transform="translate(650 268) rotate(18) scale(.7)"/>
+    <use href="#fragment" transform="translate(698 345) rotate(61) scale(.81)"/><use href="#fragment" transform="translate(756 220) rotate(57) scale(.74)"/>
+    <use href="#fragment" transform="translate(820 484) rotate(25) scale(.7)"/><use href="#fragment" transform="translate(190 516) rotate(4) scale(.65)"/>
+    <use href="#fragment" transform="translate(375 448) rotate(120) scale(.69)"/><use href="#fragment" transform="translate(444 186) rotate(125) scale(.65)"/>
+  </g>
+  <g fill="#e6d6b6" stroke="#ab8e6a" stroke-width="2">
+    <circle cx="1039" cy="234" r="74"/><circle cx="1039" cy="426" r="74"/>
+  </g>
+  <use href="#flake" transform="translate(1038 235) rotate(16) scale(4.6)"/>
+  <use href="#fragment" transform="translate(1040 426) rotate(-19) scale(4.2)"/>
+</svg>

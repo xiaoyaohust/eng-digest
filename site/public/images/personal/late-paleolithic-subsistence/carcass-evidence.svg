@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660">
+  <title>Cut marks, impact damage, and skeletal elements</title>
+  <defs>
+    <pattern id="paper" width="32" height="28" patternUnits="userSpaceOnUse">
+      <path d="M4 5h1m14 16h1m10-14h1M9 25h1" stroke="#745740" stroke-width="2" stroke-linecap="round" opacity=".2"/>
+    </pattern>
+    <path id="bone" d="M-47-139c-15-9-24-31-12-45 13-17 32-15 44-2 9 10 20 11 30 1 15-15 34-12 44 1 11 14 4 36-11 46-24 18-26 51-23 80l7 134c2 25 10 46 25 62 16 17 12 39-2 49-14 10-31 6-43-6-8-8-16-9-25 0-12 12-30 16-44 5-14-12-16-32 0-49 15-16 23-38 24-63l8-133c1-36-4-61-22-80z"/>
+  </defs>
+  <rect width="1200" height="660" fill="#f4ead8"/>
+  <rect width="1200" height="660" fill="url(#paper)"/>
+  <g fill="#e8d9bf" stroke="#ab8e6a" stroke-width="2">
+    <rect x="48" y="130" width="344" height="400" rx="30"/>
+    <rect x="428" y="130" width="344" height="400" rx="30"/>
+    <rect x="808" y="130" width="344" height="400" rx="30"/>
+  </g>
+  <g fill="#fff3d8" stroke="#6a513b" stroke-width="4" stroke-linejoin="round">
+    <use href="#bone" transform="translate(220 325) rotate(-18) scale(.81)"/>
+    <path d="M568 170q20-6 31 9 7 10 14 5 15-12 29-5 18 9 9 33-6 15-21 29-12 13-11 40l1 29-16 12-19-6-13 12-15-15 4-34q4-27-7-45-15-19-18-37-2-22 32-27z"/>
+    <path d="M564 365l20-20 18 8 15-8 4 24q2 29 22 59 13 20 6 39-14 26-36 11-11-8-20 1-19 16-38-1-18-18-2-43 16-26 13-48z"/>
+    <use href="#bone" transform="translate(927 320) rotate(-11) scale(.61)"/>
+    <use href="#bone" transform="translate(1013 354) rotate(15) scale(.46 .58)"/>
+    <use href="#bone" transform="translate(1070 391) rotate(24) scale(.24 .37)"/>
+  </g>
+  <g fill="none" stroke="#9f3d2b" stroke-linecap="round" stroke-width="7">
+    <path d="M179 291l27-19m-24 33 30-20m-24 33 30-21"/>
+    <path d="M574 326l11-10 19 6 17-12"/>
+  </g>
+  <g fill="none" stroke="#9f3d2b" stroke-width="3">
+    <ellipse cx="199" cy="294" rx="45" ry="44" transform="rotate(-18 199 294)"/>
+    <ellipse cx="597" cy="326" rx="49" ry="43"/>
+  </g>
+  <path d="M874 487v10h220v-10" fill="none" stroke="#6a513b" stroke-width="3"/>
+  <path d="M214 74h772M214 586h772" stroke="#ab8e6a" stroke-width="2"/>
+</svg>

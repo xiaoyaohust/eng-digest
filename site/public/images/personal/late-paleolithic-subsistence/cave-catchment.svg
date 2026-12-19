@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660">
+  <title>Cave, woodland, stream, and wetlands in a southern valley</title>
+  <defs>
+    <pattern id="paper" width="33" height="28" patternUnits="userSpaceOnUse">
+      <path d="M5 4h1m12 16h1m11-13h1m-25 19h1" stroke="#6f6141" stroke-width="2" stroke-linecap="round" opacity=".2"/>
+    </pattern>
+    <clipPath id="frame"><rect x="48" y="70" width="1104" height="520" rx="28"/></clipPath>
+    <g id="tree">
+      <path d="M0 2v38m0-14-11-13M0 22l11-11" fill="none" stroke="#514839" stroke-width="4" stroke-linecap="round"/>
+      <path d="M-19 17c-15-6-7-23 2-23-1-15 17-23 26-12 14-1 23 14 17 24 7 10-4 21-15 17-11 5-22 0-30-6z" fill="#55725a" stroke="#415741" stroke-width="2"/>
+    </g>
+    <path id="reed" d="M0 0q-6-30-16-39M0 0q0-31 4-56M0 0q8-26 19-38" fill="none" stroke="#4e684d" stroke-width="3" stroke-linecap="round"/>
+  </defs>
+  <rect width="1200" height="660" fill="#f4ead8"/>
+  <rect width="1200" height="660" fill="url(#paper)"/>
+  <g clip-path="url(#frame)">
+    <rect x="48" y="70" width="1104" height="520" fill="#f1e8cf"/>
+    <path d="M48 256l82-82 81-42 75 17 82 70 77-20 98 51 129-109 67-10 103 99 57-18 96-83 69-3 116 100v281H48z" fill="#d7d9b9"/>
+    <path d="M48 291l73-53 81-71 74-28 71 38 55 76 60 43 55 62 64 29 65 41 95 27 125-33 70-40 68 7 74-39 74-24v273H48z" fill="#8c9e76"/>
+    <path d="M48 214l73-53 58-28 68 16 38 54 33 28 31 79 63 36 40 66 49 25 39 50 102 49v70H48z" fill="#b1a27d"/>
+    <path d="M73 214l53-13 39-24 65 26m-171 47 60-8 62-24 52 13 47 31m-227 26 79-11 69-18 61 20 35 48 44 31M53 322l80-14 40 4 88-10 33 42 40 20m-281 27 68-16 64 7 69-4 63 46 74 28-18 26m-318-14 82-22 147 31 52 22" fill="none" stroke="#7f765e" stroke-width="4"/>
+    <path d="M83 392c29-2 38-12 62-21 28-10 28-34 55-51 25-20 58-14 76 9 17 25 25 60 21 87H83z" fill="#3d4138"/>
+    <path d="M117 399c57-15 68-59 116-59 21 0 36 32 40 76H109z" fill="#575348"/>
+    <path d="M48 418l86-9 112 1 89 19 48-2 110 39 123 21 65 26 114-24 149-47 83-12 125 10v165H48z" fill="#c1ad83"/>
+    <path d="M598 460c91 52 117 65 216 31 71-23 159-61 232-49 52 8 81 21 106 17v142H615c67-37 61-53 22-70-72-32-82-48-39-71z" fill="#688e8a"/>
+    <path d="M606 489c105 55 136 43 230 13 91-27 162-44 231-34 35 6 52 12 85 14m-457 84c38-30 103-25 150-43 109-42 157-39 215-32m-203 59c46-17 106-28 164-23 73 6 101 16 123 15" fill="none" stroke="#b4cbc1" stroke-width="4" stroke-linecap="round"/>
+    <path d="M765 576c57-41 88-12 147-32 82-29 98-11 154 6 33 10 63 9 86 2v49H765z" fill="#829671"/>
+    <use href="#tree" transform="translate(371 306) scale(.9)"/>
+    <use href="#tree" transform="translate(421 317) scale(1.18)"/>
+    <use href="#tree" transform="translate(475 357) scale(.92)"/>
+    <use href="#tree" transform="translate(528 372) scale(.78)"/>
+    <use href="#tree" transform="translate(581 390) scale(.95)"/>
+    <use href="#tree" transform="translate(726 387) scale(.85)"/>
+    <use href="#tree" transform="translate(795 400) scale(.8)"/>
+    <use href="#tree" transform="translate(925 362) scale(.68)"/>
+    <use href="#tree" transform="translate(1000 375) scale(1.04)"/>
+    <use href="#reed" transform="translate(824 574) scale(.7)"/>
+    <use href="#reed" transform="translate(886 585) scale(.92)"/>
+    <use href="#reed" transform="translate(974 550) scale(.68)"/>
+    <use href="#reed" transform="translate(1083 572) scale(.86)"/>
+    <path d="M242 411c-12-6-12-13-6-22 1 7 4 8 6 7 4-5 4-10 2-16 12 9 17 21 4 31z" fill="#bd6940"/>
+    <rect width="1200" height="660" fill="url(#paper)"/>
+  </g>
+  <rect x="48" y="70" width="1104" height="520" rx="28" fill="none" stroke="#a7936e" stroke-width="2"/>
+</svg>
