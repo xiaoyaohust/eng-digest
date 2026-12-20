@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+  <title>Sites and raw materials in northern and southwestern China</title>
+  <defs>
+    <pattern id="paper" width="23" height="27" patternUnits="userSpaceOnUse">
+      <path d="M4 5h1m10 13h1" stroke="#856344" opacity=".22" stroke-linecap="round"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="520" rx="18" fill="#f6edde"/>
+  <rect width="900" height="520" rx="18" fill="url(#paper)"/>
+  <g font-family="system-ui, Arial, sans-serif" font-weight="600">
+  <path d="M0 0H710L730 65L703 132L770 172L737 224L785 267L748 307L809 361L787 418L849 468L846 520H0Z" fill="#efdfc2" stroke="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M710 0L730 65L703 132L770 172L737 224L785 267L748 307L809 361L787 418L849 468L846 520H900V0Z" fill="#d9ebe4" stroke="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M162 208Q204 139 254 140T360 178L467 238L603 263Q662 275 740 228" fill="none" stroke="#80a5a0" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M786 174Q685 131 581 113" fill="none" stroke="#a7422d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M588 103L578 113L591 119" fill="none" stroke="#a7422d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="557" cy="113" r="10" fill="#a7422d" stroke="#f6edde" stroke-width="3"/>
+  <text x="338" y="91" font-size="33" fill="#3d3027">Upper Cave</text>
+  <circle cx="174" cy="189" r="10" fill="#a7422d" stroke="#f6edde" stroke-width="3"/>
+  <text x="38" y="134" font-size="33" fill="#3d3027">Shuidonggou</text>
+  <circle cx="378" cy="246" r="10" fill="#a7422d" stroke="#f6edde" stroke-width="3"/>
+  <text x="252" y="295" font-size="33" fill="#3d3027">Shizitan</text>
+  <circle cx="502" cy="304" r="10" fill="#a7422d" stroke="#f6edde" stroke-width="3"/>
+  <text x="533" y="323" font-size="33" fill="#3d3027">Lingjing</text>
+  <circle cx="349" cy="406" r="10" fill="#a7422d" stroke="#f6edde" stroke-width="3"/>
+  <text x="380" y="420" font-size="33" fill="#3d3027">Guizhou caves</text>
+  <circle cx="651" cy="62" r="10" fill="#a7422d" stroke="#f6edde" stroke-width="3"/>
+  <text x="636" y="42" font-size="33" fill="#3d3027">Xiaonanshan</text>
+  <g transform="translate(818 176) scale(0.52)">
+  <path d="M0 -47C-30 -55 -64 -19 -69 10Q-53 49 0 55Q53 49 69 10C64 -19 30 -55 0 -47Z" fill="#edcf95" stroke="#3d3027" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M0 -38L-55 28" fill="none" stroke="#9d6a43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M0 -38L-34 44" fill="none" stroke="#9d6a43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M0 -38L0 52" fill="none" stroke="#9d6a43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M0 -38L34 44" fill="none" stroke="#9d6a43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M0 -38L55 28" fill="none" stroke="#9d6a43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="0" cy="-36" r="8" fill="#f6edde" stroke="#3d3027" stroke-width="3"/>
+  </g>
+  <text x="811" y="247" font-size="30" fill="#306565">Sea</text>
+  <text x="36" y="484" font-size="28" fill="#3d3027">Schematic geography</text>
+  </g>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+  <title>Four kinds of evidence from Upper Paleolithic Eurasian sites</title>
+  <defs>
+    <pattern id="paper" width="23" height="27" patternUnits="userSpaceOnUse">
+      <path d="M4 5h1m10 13h1" stroke="#856344" opacity=".22" stroke-linecap="round"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="520" rx="18" fill="#f6edde"/>
+  <rect width="900" height="520" rx="18" fill="url(#paper)"/>
+  <g font-family="system-ui, Arial, sans-serif" font-weight="600">
+  <rect x="40" y="38" width="396" height="196" rx="16" fill="#eadbc1" stroke="#d1ba95" stroke-width="2"/>
+  <text x="197" y="120" font-size="35" fill="#3d3027">Chauvet</text>
+  <text x="197" y="167" font-size="29" fill="#634c3a">Painted wall</text>
+  <rect x="464" y="38" width="396" height="196" rx="16" fill="#eadbc1" stroke="#d1ba95" stroke-width="2"/>
+  <text x="621" y="120" font-size="35" fill="#3d3027">Sunghir</text>
+  <text x="621" y="167" font-size="29" fill="#634c3a">Ivory beads</text>
+  <rect x="40" y="283" width="396" height="196" rx="16" fill="#eadbc1" stroke="#d1ba95" stroke-width="2"/>
+  <text x="197" y="365" font-size="35" fill="#3d3027">Mal’ta</text>
+  <text x="197" y="412" font-size="29" fill="#634c3a">Child burial</text>
+  <rect x="464" y="283" width="396" height="196" rx="16" fill="#eadbc1" stroke="#d1ba95" stroke-width="2"/>
+  <text x="621" y="365" font-size="35" fill="#3d3027">Upper Cave</text>
+  <text x="621" y="412" font-size="29" fill="#634c3a">Pierced teeth</text>
+  <path d="M65 160Q75 81 129 91Q166 112 165 172L65 190Z" fill="#ba9b72" stroke="#3d3027" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M76 139l12 -18l42 4l12 -14l11 8l-7 9l-9 26m-14 -24l-10 27m-23 -33l-7 30" fill="none" stroke="#a7422d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="508" cy="110" r="13" fill="#edcf95" stroke="#3d3027" stroke-width="4"/>
+  <circle cx="508" cy="110" r="3.25" fill="#f6edde" stroke="#3d3027" stroke-width="3"/>
+  <circle cx="534" cy="132" r="13" fill="#edcf95" stroke="#3d3027" stroke-width="4"/>
+  <circle cx="534" cy="132" r="3.25" fill="#f6edde" stroke="#3d3027" stroke-width="3"/>
+  <circle cx="560" cy="153" r="13" fill="#edcf95" stroke="#3d3027" stroke-width="4"/>
+  <circle cx="560" cy="153" r="3.25" fill="#f6edde" stroke="#3d3027" stroke-width="3"/>
+  <circle cx="586" cy="165" r="13" fill="#edcf95" stroke="#3d3027" stroke-width="4"/>
+  <circle cx="586" cy="165" r="3.25" fill="#f6edde" stroke="#3d3027" stroke-width="3"/>
+  <path d="M79 364Q87 334 114 327L157 332Q171 344 173 376L171 420Q144 439 95 427Q73 419 79 364Z" fill="none" stroke="#a17e57" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="123" cy="354" r="17" fill="#edcf95" stroke="#3d3027" stroke-width="4"/>
+  <path d="M122 372l8 27l23 -9l-15 -19m-12 16l-21 -13" fill="none" stroke="#715a41" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(552 379) scale(0.58)">
+  <path d="M-37 -50C-27 -77 16 -82 31 -56C48 -24 27 0 19 22C9 47 -1 77 -24 80C-42 76 -28 43 -30 25C-34 1 -48 -26 -37 -50Z" fill="#edcf95" stroke="#3d3027" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-40 -36C-44 -62 -22 -76 -3 -73C17 -75 29 -58 34 -44C21 -27 -14 -29 -40 -36Z" fill="#a7422d" stroke="#a7422d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="0" cy="-51" r="10" fill="#f6edde" stroke="#3d3027" stroke-width="3"/>
+  </g>
+  </g>
+</svg>

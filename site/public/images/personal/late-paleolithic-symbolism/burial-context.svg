@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+  <title>Two in situ observations used to assess burial and pigment</title>
+  <defs>
+    <pattern id="paper" width="23" height="27" patternUnits="userSpaceOnUse">
+      <path d="M4 5h1m10 13h1" stroke="#856344" opacity=".22" stroke-linecap="round"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="520" rx="18" fill="#f6edde"/>
+  <rect width="900" height="520" rx="18" fill="url(#paper)"/>
+  <g font-family="system-ui, Arial, sans-serif" font-weight="600">
+  <rect x="36" y="48" width="397" height="408" rx="16" fill="#eee0c7" stroke="#cbb697" stroke-width="2"/>
+  <rect x="466" y="48" width="397" height="408" rx="16" fill="#ece4d1" stroke="#cbb697" stroke-width="2"/>
+  <text x="233" y="110" font-size="34" fill="#3d3027" text-anchor="middle">Bones in place</text>
+  <path d="M74 360Q74 171 149 151L342 150Q395 180 395 352" fill="none" stroke="#a1805a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="168" cy="221" r="31" fill="#edcf95" stroke="#3d3027" stroke-width="4"/>
+  <path d="M198 233Q244 232 274 252L287 274L241 276M251 260L326 266L291 309L245 307M219 243L265 215L292 233" fill="none" stroke="#715a41" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="233" y="409" font-size="29" fill="#3d3027" text-anchor="middle">Posture and joints</text>
+  <text x="665" y="110" font-size="34" fill="#3d3027" text-anchor="middle">Pigment in place</text>
+  <path d="M524 225Q583 180 665 188Q755 181 807 213L790 264Q700 286 552 269Z" fill="#c5a783" stroke="#3d3027" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M552 269Q701 286 790 264L778 282Q700 309 558 290Z" fill="#a7422d" stroke="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M648 340v-30m-9 10l9 -10l9 10" fill="none" stroke="#306565" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="665" y="409" font-size="29" fill="#3d3027" text-anchor="middle">Contact surface</text>
+  </g>
+</svg>

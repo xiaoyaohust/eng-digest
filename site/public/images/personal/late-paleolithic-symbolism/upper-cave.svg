@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+  <title>Upper Cave lower chamber and two examples of ornament materials</title>
+  <defs>
+    <pattern id="paper" width="23" height="27" patternUnits="userSpaceOnUse">
+      <path d="M4 5h1m10 13h1" stroke="#856344" opacity=".22" stroke-linecap="round"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="520" rx="18" fill="#f6edde"/>
+  <rect width="900" height="520" rx="18" fill="url(#paper)"/>
+  <g font-family="system-ui, Arial, sans-serif" font-weight="600">
+  <rect x="33" y="39" width="834" height="432" rx="16" fill="#ead8b7" stroke="#bb9d73" stroke-width="2"/>
+  <path d="M34 40H567Q568 91 530 112Q485 144 510 177L567 218Q579 263 548 286L559 347Q556 410 506 470H34Z" fill="#b69066" stroke="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M48 143Q113 60 219 89Q285 98 315 151Q336 187 308 223Q309 245 348 252Q387 257 402 310L429 376H48Z" fill="#6d5742" stroke="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M54 201Q126 146 213 150Q300 148 306 206L278 236Q287 267 342 287Q367 306 377 357H54Z" fill="#4e4134" stroke="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M47 350Q149 315 266 358T439 383L473 415L47 447Z" fill="#c99f73" stroke="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="182" cy="313" r="8" fill="#a7422d" stroke="none" stroke-width="4"/>
+  <circle cx="209" cy="325" r="5" fill="#a7422d" stroke="none" stroke-width="4"/>
+  <circle cx="235" cy="310" r="6" fill="#a7422d" stroke="none" stroke-width="4"/>
+  <circle cx="277" cy="326" r="9" fill="#a7422d" stroke="none" stroke-width="4"/>
+  <circle cx="300" cy="337" r="4" fill="#a7422d" stroke="none" stroke-width="4"/>
+  <circle cx="253" cy="337" r="3" fill="#a7422d" stroke="none" stroke-width="4"/>
+  <circle cx="193" cy="330" r="4" fill="#a7422d" stroke="none" stroke-width="4"/>
+  <text x="92" y="402" font-size="33" fill="#3d3027">Lower chamber</text>
+  <g transform="translate(666 167) scale(1.02)">
+  <path d="M-37 -50C-27 -77 16 -82 31 -56C48 -24 27 0 19 22C9 47 -1 77 -24 80C-42 76 -28 43 -30 25C-34 1 -48 -26 -37 -50Z" fill="#edcf95" stroke="#3d3027" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-40 -36C-44 -62 -22 -76 -3 -73C17 -75 29 -58 34 -44C21 -27 -14 -29 -40 -36Z" fill="#a7422d" stroke="#a7422d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="0" cy="-51" r="10" fill="#f6edde" stroke="#3d3027" stroke-width="3"/>
+  </g>
+  <g transform="translate(766 344) scale(0.88)">
+  <path d="M0 -47C-30 -55 -64 -19 -69 10Q-53 49 0 55Q53 49 69 10C64 -19 30 -55 0 -47Z" fill="#edcf95" stroke="#3d3027" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M0 -38L-55 28" fill="none" stroke="#9d6a43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M0 -38L-34 44" fill="none" stroke="#9d6a43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M0 -38L0 52" fill="none" stroke="#9d6a43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M0 -38L34 44" fill="none" stroke="#9d6a43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M0 -38L55 28" fill="none" stroke="#9d6a43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="0" cy="-36" r="8" fill="#f6edde" stroke="#3d3027" stroke-width="3"/>
+  </g>
+  <text x="666" y="281" font-size="30" fill="#3d3027" text-anchor="middle">Perforated tooth</text>
+  <text x="766" y="443" font-size="31" fill="#3d3027" text-anchor="middle">Ark shell</text>
+  </g>
+</svg>
