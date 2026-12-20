@@ -37,7 +37,7 @@ draft: false
   <figcaption>龙凤朝廷从亳州迁到汴梁，后来退守安丰。朱元璋救出韩林儿后，仍沿用了几年的龙凤年号。</figcaption>
 </figure>
 
-白莲会、弥勒降生和明王出世常被连在一起谈，其中最难坐实的是明王称号背后的教派关系。明教是摩尼教在中国的称呼之一。吴晗把红巾军与明教相联系，认为大明国号也由此而来。杨讷反对白莲教与明教已经合流的说法，仍重视“明王出世”对于国号的意义。陈学霖则追索这个称号在佛教净土文献中的来历。北方红巾军用过的宗教号召与它建立的宋政权有史料可查，凭一个“明”字就把韩氏父子归进摩尼教的组织谱系，证据还差了一截。金庸给教派安排了波斯渊源，又让分散的反元力量共认光明顶的总坛，才有了一个能让主角号令群雄的明教。 [陈学霖《明朝“国号”的缘起及“火德”问题》](https://www.cuhk.edu.hk/ics/journal/articles/v50p071.pdf)、[《文汇报》评杨讷《元代白莲教研究》](https://dzb.whb.cn/images/2018-03/19/DS5/DS5B0319.pdf)、[新修版第四十回](https://yitian.5000yan.com/42050.html)
+白莲会、弥勒降生和明王出世常被连在一起谈，其中最难坐实的是明王称号背后的教派关系。明教是摩尼教在中国的称呼之一。吴晗把红巾军与明教相联系，认为大明国号也由此而来。杨讷反对白莲教与明教已经合流的说法，仍重视“明王出世”对于国号的意义。陈学霖则追索这个称号在佛教净土文献中的来历。北方红巾军用过的宗教号召与它建立的宋政权有史料可查，凭一个“明”字就把韩氏父子归进摩尼教的组织谱系，证据还差了一截。金庸给教派安排了波斯渊源，又让分散的反元力量共认光明顶的总坛，才有了一个能让主角号令群雄的明教。 [陈学霖《明朝“国号”的缘起及“火德”问题》](https://www.cuhk.edu.hk/ics/journal/articles/v50p071.pdf)、[陈学霖述杨讷的考证](https://www.cuhk.edu.hk/ics/journal/articles/v50p071.pdf#page=21)、[新修版第四十回](https://yitian.5000yan.com/42050.html)
 
 ## 总坛的号令到了应天
 
@@ -52,7 +52,7 @@ draft: false
 
 史实里，朱元璋在应天经营自己的军队和官署，长期仍以龙凤纪年。1363年，张士诚部将吕珍围安丰，据《明史》记载，刘福通被杀，朱元璋亲自领兵击退吕珍，将韩林儿安置在滁州。《庚申外史》又提到一位与小明王同船遇难的“刘太保”，通常被解作刘福通，因而也有刘福通未在安丰死去的说法。可以确定的是，韩林儿离开安丰之后，政治处境已取决于奉他年号的人。 [《明史》韩林儿传](https://zh.wikisource.org/wiki/明史/卷122)、[《庚申外史》卷下](https://zh.wikisource.org/wiki/庚申外史/卷下)、[故宫博物院《洪武皇帝》](https://www.dpm.org.cn/court/lineage/226244.html)
 
-龙凤十二年冬，朱元璋遣廖永忠自滁州迎韩林儿赴应天。旧历的年末通常随至正二十六年记为1366年，十二月换算为西历已是1367年1月。《明史》廖永忠传记船在瓜步倾覆，朱元璋归咎于廖。《庚申外史》写作瓜州渡，并记风浪覆舟。清人夏燮在《明通鉴》里援引明代朱权直书廖永忠沉韩林儿的说法，推想朱元璋已有去掉小明王之意。吴晗在《朱元璋传》中也按有意凿舟来写。韩林儿一死，朱元璋得以停用龙凤纪年，改称吴元年，1368年登基建明。谁从沉船得利可以辨明，现存记载仍不足以坐实谁下了命令。 [《明史》廖永忠传](https://zh.wikisource.org/wiki/明史/卷129)、[《明通鉴》卷三](https://zh.wikisource.org/wiki/明通鑑/卷003)、[吴晗《朱元璋传》](https://read.99csw.com/book/11021/397389.html)、[《剑桥中国明代史》明朝的兴起](https://www.cambridge.org/core/books/abs/cambridge-history-of-china/rise-of-the-ming-dynasty-13301367/D8227D9C62A49136D877034FB0715356)
+龙凤十二年冬，朱元璋遣廖永忠自滁州迎韩林儿赴应天。旧历的年末通常随至正二十六年记为1366年，十二月换算为西历已是1367年1月。《明史》廖永忠传记船在瓜步倾覆，朱元璋归咎于廖。《庚申外史》写作瓜州渡，并记风浪覆舟。清人夏燮在《明通鉴》里援引明代朱权直书廖永忠沉韩林儿的说法，推想朱元璋已有去掉小明王之意。吴晗在《朱元璋传》中也按有意凿舟来写。韩林儿一死，朱元璋得以停用龙凤纪年，改称吴元年，1368年登基建明。谁从沉船得利可以辨明，现存记载仍不足以坐实谁下了命令。 [《明史》廖永忠传](https://zh.wikisource.org/wiki/明史/卷129)、[《明通鉴》卷三](https://zh.wikisource.org/wiki/明通鑑/卷003)、[吴晗《朱元璋传》](https://fanqienovel.com/reader/7313873925006429246)、[《剑桥中国明代史》明朝的兴起](https://www.cambridge.org/core/books/abs/cambridge-history-of-china/rise-of-the-ming-dynasty-13301367/D8227D9C62A49136D877034FB0715356)
 
 ## 两种退场
 
@@ -64,5 +64,5 @@ draft: false
 
 - 金庸《倚天屠龙记》，生活·读书·新知三联书店修订版与世纪新修版。 [修订版末回文本](https://s.bailushuyuan.org/novel/traditional/chapters/60)、[远流出版目录](https://www.ylib.com/activity/catalogue_sales/2023catalogue.pdf#page=38)、[新修版章回文本](https://yitian.5000yan.com/)
 - 宋濂等《元史》、张廷玉等《明史》、权衡《庚申外史》、夏燮《明通鉴》。 [《元史》卷四十二](https://zh.wikisource.org/wiki/元史/卷042)、[《明史》卷一百二十二](https://zh.wikisource.org/wiki/明史/卷122)、[《明史》卷一百二十九](https://zh.wikisource.org/wiki/明史/卷129)、[《庚申外史》卷下](https://zh.wikisource.org/wiki/庚申外史/卷下)、[《明通鉴》卷三](https://zh.wikisource.org/wiki/明通鑑/卷003)
-- 陈学霖《明朝“国号”的缘起及“火德”问题》、杨讷《元代白莲教研究》、吴晗《朱元璋传》。 [香港中文大学论文](https://www.cuhk.edu.hk/ics/journal/articles/v50p071.pdf)、[杨讷著作与争论述评](https://dzb.whb.cn/images/2018-03/19/DS5/DS5B0319.pdf)、[吴晗原文](https://read.99csw.com/book/11021/397389.html)
+- 陈学霖《明朝“国号”的缘起及“火德”问题》、杨讷《元代白莲教研究》、吴晗《朱元璋传》。 [香港中文大学论文](https://www.cuhk.edu.hk/ics/journal/articles/v50p071.pdf)、[杨讷著作书目](https://book.douban.com/subject/36872346/)、[吴晗原文](https://fanqienovel.com/reader/7313873925006429246)
 - 韩坤《峨眉山佛教源流考》、国立台湾历史博物馆拂尘藏品记录。 [论文](https://www.social.uestc.edu.cn/article/doi/1008-8105%282010%2904-0035-05?viewType=citedby-info)、[藏品记录](https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2006.003.0161)
