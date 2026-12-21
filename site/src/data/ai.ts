@@ -10,6 +10,7 @@ const chineseTopics: Readonly<Record<string, string>> = {
   "Building Good Experimental Habits": "建立正确的实验习惯",
   "A Unified Framework for Machine Learning": "机器学习的统一框架",
   "Model Evaluation and Tuning": "模型评估与调参",
+  "End-to-End Learning Pipelines": "端到端学习流程",
 };
 
 export function aiSectionName(lang: ArticleLanguage): string {

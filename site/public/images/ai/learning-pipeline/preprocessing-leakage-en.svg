@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 480 340" role="img" aria-labelledby="title" xml:lang="en">
+  <title id="title">Preprocessing state fitted before or inside each fold</title>
+  <defs><marker id="tip" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="context-stroke"/></marker></defs>
+  <rect x="0" y="0" width="480" height="340" rx="12" fill="#f6f9fc"/>
+  <g font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+    <text x="25" y="30" text-anchor="start" font-size="17" fill="#8a4b00" font-weight="700">Leaky order</text>
+    <rect x="25" y="44" width="150" height="34" rx="7" fill="#f9ecce" stroke="#8a4b00" stroke-width="1.5"/><text x="100.0" y="66.4" text-anchor="middle" font-size="15" fill="#8a4b00">All 120 dev rows</text>
+    <path d="M175 61H197" fill="none" stroke="#527183" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+    <rect x="200" y="44" width="255" height="34" rx="7" fill="#ffffff" stroke="#b9cdd8" stroke-width="1.5"/><text x="327.5" y="66.4" text-anchor="middle" font-size="15" fill="#142937">fit: fill values, μ, σ, 8 columns</text>
+    <path d="M260 78V95" fill="none" stroke="#527183" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+    <path d="M395 78V95" fill="none" stroke="#527183" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+    <rect x="200" y="98" width="120" height="32" rx="7" fill="#e3edf5" stroke="none" stroke-width="1.5"/><text x="260.0" y="119.4" text-anchor="middle" font-size="15" fill="#142937">Train 96</text>
+    <rect x="335" y="98" width="120" height="32" rx="7" fill="#e2f4ec" stroke="#006d62" stroke-width="1.5"/><text x="395.0" y="119.4" text-anchor="middle" font-size="15" fill="#142937" font-weight="700">Validate 24</text>
+    <text x="25" y="156" text-anchor="start" font-size="14" fill="#8a4b00">The 24 validation rows helped pick the 8 columns.</text>
+    <path d="M25 174H455" fill="none" stroke="#527183" stroke-width="1.5"/>
+    <text x="25" y="202" text-anchor="start" font-size="17" fill="#006d62" font-weight="700">Fold-local order</text>
+    <rect x="25" y="216" width="150" height="34" rx="7" fill="#e3edf5" stroke="none" stroke-width="1.5"/><text x="100.0" y="238.4" text-anchor="middle" font-size="15" fill="#142937">Train 96</text>
+    <path d="M175 233H197" fill="none" stroke="#527183" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+    <rect x="200" y="216" width="255" height="34" rx="7" fill="#ffffff" stroke="#b9cdd8" stroke-width="1.5"/><text x="327.5" y="238.4" text-anchor="middle" font-size="15" fill="#142937">fit: fill values, μ, σ, 8 columns</text>
+    <path d="M260 250V267" fill="none" stroke="#527183" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+    <path d="M395 250V267" fill="none" stroke="#527183" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+    <rect x="200" y="270" width="120" height="32" rx="7" fill="#e3edf5" stroke="none" stroke-width="1.5"/><text x="260.0" y="291.4" text-anchor="middle" font-size="15" fill="#142937">Transform 96</text>
+    <rect x="335" y="270" width="120" height="32" rx="7" fill="#e2f4ec" stroke="#006d62" stroke-width="1.5"/><text x="395.0" y="291.4" text-anchor="middle" font-size="15" fill="#142937" font-weight="700">Validate 24</text>
+    <text x="25" y="326" text-anchor="start" font-size="14" fill="#006d62">Validation rows only pass through transform().</text>
+  </g>
+</svg>

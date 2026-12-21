@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="318" viewBox="0 0 480 318" role="img" aria-labelledby="title" xml:lang="zh-CN">
+  <title id="title">泄漏预处理与折内预处理的交叉验证 MSE 实测结果</title>
+  <defs><marker id="tip" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="context-stroke"/></marker></defs>
+  <rect x="0" y="0" width="480" height="318" rx="12" fill="#f6f9fc"/>
+  <g font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+    <text x="25" y="30" text-anchor="start" font-size="18" fill="#142937" font-weight="700">不同 λ 下的交叉验证 MSE（实测）</text>
+    <path d="M62 254.0H455" fill="none" stroke="#dbe5ec" stroke-width="1"/>
+    <text x="54" y="259.0" text-anchor="end" font-size="14" fill="#37576b">4</text>
+    <path d="M62 209.0H455" fill="none" stroke="#dbe5ec" stroke-width="1"/>
+    <text x="54" y="214.0" text-anchor="end" font-size="14" fill="#37576b">6</text>
+    <path d="M62 164.0H455" fill="none" stroke="#dbe5ec" stroke-width="1"/>
+    <text x="54" y="169.0" text-anchor="end" font-size="14" fill="#37576b">8</text>
+    <path d="M62 119.0H455" fill="none" stroke="#dbe5ec" stroke-width="1"/>
+    <text x="54" y="124.0" text-anchor="end" font-size="14" fill="#37576b">10</text>
+    <path d="M62 74.0H455" fill="none" stroke="#dbe5ec" stroke-width="1"/>
+    <text x="54" y="79.0" text-anchor="end" font-size="14" fill="#37576b">12</text>
+    <text x="62.0" y="274" text-anchor="middle" font-size="14" fill="#37576b">0.001</text>
+    <text x="160.2" y="274" text-anchor="middle" font-size="14" fill="#37576b">0.01</text>
+    <text x="258.5" y="274" text-anchor="middle" font-size="14" fill="#37576b">0.1</text>
+    <text x="356.8" y="274" text-anchor="middle" font-size="14" fill="#37576b">1</text>
+    <text x="455.0" y="274" text-anchor="middle" font-size="14" fill="#37576b">10</text>
+    <path d="M62 74V254H455" fill="none" stroke="#527183" stroke-width="1.5"/>
+    <text x="258.5" y="296" text-anchor="middle" font-size="14" fill="#37576b">惩罚强度 λ（对数刻度）</text>
+    <text x="25" y="56" text-anchor="start" font-size="14" fill="#37576b">MSE（kWh²）</text>
+    <path d="M62 216.5H455" fill="none" stroke="#142937" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <polyline points="62.0,239.2 111.1,239.3 160.2,239.5 209.3,240.1 258.5,240.4 307.6,234.3 356.8,201.4 405.8,137.9 455.0,84.2" fill="none" stroke="#c77700" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="62.0" cy="239.2" r="3" fill="#c77700"/>
+    <circle cx="111.1" cy="239.3" r="3" fill="#c77700"/>
+    <circle cx="160.2" cy="239.5" r="3" fill="#c77700"/>
+    <circle cx="209.3" cy="240.1" r="3" fill="#c77700"/>
+    <circle cx="258.5" cy="240.4" r="3" fill="#c77700"/>
+    <circle cx="307.6" cy="234.3" r="3" fill="#c77700"/>
+    <circle cx="356.8" cy="201.4" r="3" fill="#c77700"/>
+    <circle cx="405.8" cy="137.9" r="3" fill="#c77700"/>
+    <circle cx="455.0" cy="84.2" r="3" fill="#c77700"/>
+    <circle cx="258.5" cy="240.4" r="7" fill="none" stroke="#c77700" stroke-width="2"/>
+    <polyline points="62.0,222.3 111.1,222.3 160.2,222.2 209.3,221.8 258.5,219.5 307.6,208.6 356.8,174.2 405.8,119.7 455.0,76.2" fill="none" stroke="#006d62" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="62.0" cy="222.3" r="3" fill="#006d62"/>
+    <circle cx="111.1" cy="222.3" r="3" fill="#006d62"/>
+    <circle cx="160.2" cy="222.2" r="3" fill="#006d62"/>
+    <circle cx="209.3" cy="221.8" r="3" fill="#006d62"/>
+    <circle cx="258.5" cy="219.5" r="3" fill="#006d62"/>
+    <circle cx="307.6" cy="208.6" r="3" fill="#006d62"/>
+    <circle cx="356.8" cy="174.2" r="3" fill="#006d62"/>
+    <circle cx="405.8" cy="119.7" r="3" fill="#006d62"/>
+    <circle cx="455.0" cy="76.2" r="3" fill="#006d62"/>
+    <circle cx="62.0" cy="222.3" r="7" fill="none" stroke="#006d62" stroke-width="2"/>
+    <path d="M76 87H100" fill="none" stroke="#c77700" stroke-width="2.5"/>
+    <text x="108" y="92" text-anchor="start" font-size="14" fill="#142937">泄漏的交叉验证</text>
+    <path d="M76 109H100" fill="none" stroke="#006d62" stroke-width="2.5"/>
+    <text x="108" y="114" text-anchor="start" font-size="14" fill="#142937">折内交叉验证</text>
+    <path d="M76 131H100" fill="none" stroke="#142937" stroke-width="2.5" stroke-dasharray="6 4"/>
+    <text x="108" y="136" text-anchor="start" font-size="14" fill="#142937">最终模型，10 万条新数据</text>
+    <text x="455" y="68" text-anchor="end" font-size="13" fill="#37576b">圆圈 = 选中的 λ</text>
+  </g>
+</svg>

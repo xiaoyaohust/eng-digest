@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="384" viewBox="0 0 480 384" role="img" aria-labelledby="title" xml:lang="en">
+  <title id="title">Data boundaries in a complete learning pipeline</title>
+  <defs><marker id="tip" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="context-stroke"/></marker></defs>
+  <rect x="0" y="0" width="480" height="384" rx="12" fill="#f6f9fc"/>
+  <g font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+    <text x="25" y="32" text-anchor="start" font-size="19" fill="#142937" font-weight="700">Which rows each stage may see</text>
+    <rect x="25" y="46" width="430" height="32" rx="7" fill="#ffffff" stroke="#b9cdd8" stroke-width="1.5"/><text x="240.0" y="67.76" text-anchor="middle" font-size="16" fill="#142937">150 synthetic rows, seed 7, fixed column contract</text>
+    <path d="M150 78V95" fill="none" stroke="#527183" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+    <path d="M380 78V95" fill="none" stroke="#527183" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+    <rect x="25" y="98" width="262" height="34" rx="7" fill="#e3edf5" stroke="none" stroke-width="1.5"/><text x="156.0" y="120.76" text-anchor="middle" font-size="16" fill="#142937" font-weight="700">Development: 120 rows</text>
+    <rect x="305" y="98" width="150" height="34" rx="7" fill="#f9ecce" stroke="none" stroke-width="1.5"/><text x="380.0" y="120.76" text-anchor="middle" font-size="16" fill="#142937" font-weight="700">Test: 30 rows</text>
+    <rect x="25" y="146" width="262" height="124" rx="7" fill="#ffffff" stroke="#b9cdd8" stroke-width="1.5"/>
+    <text x="39" y="169" text-anchor="start" font-size="16" fill="#142937" font-weight="700">5-fold CV for every candidate λ</text>
+    <rect x="39" y="180" width="234" height="25" rx="7" fill="#e3edf5" stroke="none" stroke-width="1.5"/><text x="156.0" y="197.9" text-anchor="middle" font-size="15" fill="#142937">Fit preprocessing on 96 rows</text>
+    <rect x="39" y="209" width="234" height="25" rx="7" fill="#e3edf5" stroke="none" stroke-width="1.5"/><text x="156.0" y="226.9" text-anchor="middle" font-size="15" fill="#142937">Fit ridge model on 96 rows</text>
+    <rect x="39" y="238" width="234" height="25" rx="7" fill="#e2f4ec" stroke="#006d62" stroke-width="1.5"/><text x="156.0" y="255.9" text-anchor="middle" font-size="15" fill="#142937">Score the other 24 rows</text>
+    <path d="M156 132V143" fill="none" stroke="#527183" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+    <path d="M156 270V283" fill="none" stroke="#527183" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+    <rect x="25" y="286" width="262" height="34" rx="7" fill="#e3edf5" stroke="none" stroke-width="1.5"/><text x="156.0" y="308.76" text-anchor="middle" font-size="16" fill="#142937">Pick λ, refit on all 120 rows</text>
+    <path d="M380 132V283" fill="none" stroke="#8a4b00" stroke-width="2" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#tip)"/>
+    <rect x="305" y="286" width="150" height="34" rx="7" fill="#f9ecce" stroke="#8a4b00" stroke-width="1.5"/><text x="380.0" y="308.76" text-anchor="middle" font-size="16" fill="#8a4b00" font-weight="700">Score test once</text>
+    <path d="M287 303H302" fill="none" stroke="#527183" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+    <rect x="318" y="196" width="124" height="46" fill="#f6f9fc"/>
+    <text x="380" y="214" text-anchor="middle" font-size="14" fill="#8a4b00">Locked until</text>
+    <text x="380" y="234" text-anchor="middle" font-size="14" fill="#8a4b00">the final step</text>
+    <path d="M156 320V333" fill="none" stroke="#527183" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+    <path d="M380 320V333" fill="none" stroke="#527183" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+    <rect x="25" y="336" width="430" height="32" rx="7" fill="#ffffff" stroke="#b9cdd8" stroke-width="1.5"/><text x="240.0" y="357.4" text-anchor="middle" font-size="15" fill="#142937">Record seed, split hash, λ, columns, and metrics</text>
+  </g>
+</svg>
