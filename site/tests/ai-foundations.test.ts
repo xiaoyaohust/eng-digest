@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { readFileSync, readdirSync } from "node:fs";
 import { describe, it } from "node:test";
+import { parse as parseYaml } from "yaml";
 import { AI_SECTION_NAME, aiArticleHref, aiTopicId, orderAIArticles } from "../src/data/ai.ts";
 import rehypeMath from "../src/lib/rehypeMath.mjs";
 import { createMarkdownProcessor } from "@astrojs/markdown-remark";
@@ -86,5 +87,22 @@ describe("AI Foundations publication", () => {
     assert.equal((article.match(/class="table-scroll"/g) ?? []).length, 3);
     assert.doesNotMatch(article, /[\u3400-\u9fff]/);
     assert.doesNotMatch(article, /\b(?:delv\w* into|promot\w*|leverag\w*|really|truly|unlock\w*|navigat\w*|embrac\w*|elevat\w*|revolutioniz\w*|groundbreaking|game-changing|robust\w*|landscapes?|paradigms?|ecosystems?|journeys?|roadmaps?)\b|in this digital age|at the end of the day|think outside the box|Conclusion:|In short|The simplest mental model is|it['’]s worth noting|what['’]s important is/i);
+  });
+
+  it("keeps every AI Foundations title free of chapter numbers in both languages", () => {
+    const directories = ["../src/content/ai/", "../src/content/translations/ai/"];
+    let checked = 0;
+    for (const directory of directories) {
+      const files = readdirSync(new URL(directory, import.meta.url)).filter(name => name.endsWith(".md"));
+      assert.ok(files.length > 0, directory);
+      for (const name of files) {
+        const source = readFileSync(new URL(`${directory}${name}`, import.meta.url), "utf8");
+        const { title } = parseYaml(source.split("---")[1]) ?? {};
+        assert.equal(typeof title, "string", `${directory}${name} has no title`);
+        assert.doesNotMatch(title, /^\d+\.\d+/, `${directory}${name}: ${title}`);
+        checked += 1;
+      }
+    }
+    assert.ok(checked >= 30, `checked ${checked} titles`);
   });
 });
