@@ -17,16 +17,18 @@ const withoutComments = (code: string) => code.split("\n")
 const figures = (text: string) => [...text.matchAll(/<img src="([^"]+)"[^>]*width="(\d+)" height="(\d+)"/g)].map(match => match.slice(1));
 
 describe("bilingual complete learning pipeline lesson", () => {
-  it("opens the newest AI Foundations topic and follows section 11.5 in reading order", () => {
+  it("opens the newest AI Foundations topic and follows the previous lesson in reading order", () => {
     const en = metadata(english), zh = metadata(chinese);
-    assert.equal(en.title, "11.6 Implementing a Complete Learning Pipeline from Scratch");
+    assert.equal(en.title, "Implementing a Complete Learning Pipeline from Scratch");
+    assert.doesNotMatch(en.title, /^\d+\.\d+\s/);
+    assert.doesNotMatch(zh.title, /^\d+\.\d+\s/);
     assert.equal(en.topic, "End-to-End Learning Pipelines");
     assert.equal(aiTopicName(en.topic, "zh-CN"), "端到端学习流程");
     assert.equal(en.order, 25);
     assert.equal(en.lang, "en");
     assert.equal(en.draft, false);
     assert.ok(en.socialTitle.length < 65 && en.socialDescription.length < 145);
-    assert.equal(zh.title, "11.6 从头实现一个完整学习流程");
+    assert.equal(zh.title, "从头实现一个完整学习流程");
     assert.equal(zh.lang, "zh-CN");
     assert.equal(zh.draft, false);
     const entries = [slug, previous].map(id => {
