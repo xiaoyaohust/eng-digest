@@ -6,55 +6,15 @@
     <description>Daily digest of engineering blog posts from top tech companies</description>
     <language>en-us</language>
     <atom:link href="https://systemcraftlab.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 21 Dec 2026 18:36:03 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:28:15 GMT</lastBuildDate>
     <generator>Eng Digest</generator>
     <item>
-      <title>Using decision models with A2UI</title>
-      <link>https://developers.googleblog.com/using-decision-models-with-a2ui/</link>
-      <description>A2UI is an open protocol that lets an AI agent show a user interface instead of only text</description>
-      <pubDate>Mon, 21 Dec 2026 18:36:00 GMT</pubDate>
-      <guid isPermaLink="true">https://developers.googleblog.com/using-decision-models-with-a2ui/</guid>
-      <source>Google Developers</source>
-    </item>
-    <item>
-      <title>Building a Real-Time Ads Entity Graph</title>
-      <link>https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4</link>
-      <description>Any concept in the model can be onboarded to the graph programmatically without affecting other pipelines, as we generate a completely new and independent pipeline.What makes a type an entity is the fact that it has an identifier We onboard the account pipeline first and the campaign pipeline later, and watch what each one does to the graph Without having to ask owning teams to absorb additional complexity, the graph makes it a single traversal.Through Ads Entity Graph a question’s cost no longer grows with the number of services, or teams, it crosses, so we can scale reads in one place</description>
-      <pubDate>Mon, 21 Dec 2026 18:20:37 GMT</pubDate>
-      <guid isPermaLink="true">https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4</guid>
-      <source>Netflix TechBlog</source>
-    </item>
-    <item>
-      <title>Highlights from Git 2.98</title>
-      <link>https://blog.github.com/open-source/git/highlights-from-git-2-98/</link>
-      <description>Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0 The post Highlights from Git 2.98 appeared first on The GitHub Blog.</description>
-      <pubDate>Mon, 21 Dec 2026 17:30:16 GMT</pubDate>
-      <guid isPermaLink="true">https://blog.github.com/open-source/git/highlights-from-git-2-98/</guid>
+      <title>What if your data analytics agent can learn in between requests?</title>
+      <link>https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</link>
+      <description>This is a first step toward a self-improving analytics agent The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog.</description>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</guid>
       <source>GitHub Blog</source>
-    </item>
-    <item>
-      <title>Accelerating Meta’s Migration to Post-Quantum Cryptography</title>
-      <link>https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/</link>
-      <description>We are accelerating our transition from classical-only public-key cryptography to vetted post-quantum protection We plan [...] Read More The post Accelerating Meta’s Migration to Post-Quantum Cryptography appeared first on Engineering at Meta.</description>
-      <pubDate>Mon, 21 Dec 2026 17:00:08 GMT</pubDate>
-      <guid isPermaLink="true">https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/</guid>
-      <source>Meta Engineering</source>
-    </item>
-    <item>
-      <title>These are the Copilot skills GitHub employees use every day</title>
-      <link>https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/</link>
-      <description>Five GitHub employees share how they work, what they automate, and how you can build a skill of your own The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog.</description>
-      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/</guid>
-      <source>GitHub Blog</source>
-    </item>
-    <item>
-      <title>Introducing global rate limiting</title>
-      <link>https://blog.cloudflare.com/global-rate-limiting/</link>
-      <description>Cloudflare's new global rate limiting protects origin servers from highly distributed attacks Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.</description>
-      <pubDate>Mon, 21 Dec 2026 14:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://blog.cloudflare.com/global-rate-limiting/</guid>
-      <source>Cloudflare Engineering</source>
     </item>
   </channel>
 </rss>
