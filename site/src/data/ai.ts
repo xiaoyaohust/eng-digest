@@ -11,6 +11,7 @@ const chineseTopics: Readonly<Record<string, string>> = {
   "A Unified Framework for Machine Learning": "机器学习的统一框架",
   "Model Evaluation and Tuning": "模型评估与调参",
   "End-to-End Learning Pipelines": "端到端学习流程",
+  "Regression and Classification Models": "回归与分类模型",
 };
 
 export function aiSectionName(lang: ArticleLanguage): string {

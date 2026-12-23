@@ -9,10 +9,10 @@ const topic = "End-to-End Learning Pipelines";
 const chineseTopic = "端到端学习流程";
 const figureNames = ["pipeline-boundaries", "preprocessing-leakage", "cv-leakage-curves"];
 
-test("learning pipeline lesson opens the newest AI topic with math, figures, code, and share metadata", async ({ page, request }) => {
+test("learning pipeline lesson opens its AI topic with math, figures, code, and share metadata", async ({ page, request }) => {
   await page.goto("/ai/");
-  await expect(page.locator(".ai-topic-nav a").first()).toContainText(topic);
-  const group = page.locator(".ai-topic").first();
+  await expect(page.locator(".ai-topic-nav a", { hasText: topic })).toHaveCount(1);
+  const group = page.locator(".ai-topic").filter({ has: page.getByRole("heading", { level: 3, name: topic, exact: true }) });
   await expect(group.locator("> h3")).toHaveText(topic);
   await group.locator(`a.article-card[href="${path}?lang=en"]`).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
@@ -73,7 +73,7 @@ test("learning pipeline Chinese version mirrors the English structure and figure
   await page.goto(chinesePath);
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(chineseTitle);
   await page.goto("/zh/ai/");
-  await expect(page.locator(".ai-topic > h3").first()).toHaveText(chineseTopic);
+  await expect(page.locator(".ai-topic > h3", { hasText: chineseTopic })).toHaveCount(1);
 });
 
 test("both learning pipeline versions fit a phone without page overflow", async ({ page }) => {

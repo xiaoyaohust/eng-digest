@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320" role="img" aria-labelledby="title" xml:lang="zh-CN">
+  <title id="title">拟合向量 ŷ 是 y 在 X 列空间上的正交投影</title>
+  <defs><marker id="tip" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="context-stroke"/></marker></defs>
+  <rect x="0" y="0" width="480" height="320" rx="12" fill="#f6f9fc"/>
+  <g font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+    <text x="25.0" y="30.0" text-anchor="start" font-size="18" fill="#142937" font-weight="700">最小二乘就是正交投影</text>
+    <path d="M40 300L310 300L440 196L170 196Z" fill="#e3edf5" stroke="#b9cdd8" stroke-width="1.5"/>
+    <text x="60.0" y="288.0" text-anchor="start" font-size="14" fill="#37576b">col(X)：所有 Xw 组成的平面</text>
+    <path d="M95.0 262.0L326.0 78.0" fill="none" stroke="#142937" stroke-width="2.5" stroke-linecap="round" marker-end="url(#tip)"/>
+    <path d="M95.0 262.0L324.0 213.3" fill="none" stroke="#006d62" stroke-width="2.5" stroke-linecap="round" marker-end="url(#tip)"/>
+    <path d="M330.0 76.0L330.0 208.0" fill="none" stroke="#c77700" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 4" marker-end="url(#tip)"/>
+    <path d="M330 198H317V209" fill="none" stroke="#c77700" stroke-width="1.5"/>
+    <circle cx="95" cy="262" r="3.5" fill="#142937"/>
+    <text x="87.0" y="266.0" text-anchor="end" font-size="14" fill="#37576b">0</text>
+    <text x="340.0" y="78.0" text-anchor="start" font-size="17" fill="#142937" font-weight="700" font-style="italic">y</text>
+    <text x="340.0" y="98.0" text-anchor="start" font-size="13" fill="#37576b">观测到的目标值</text>
+    <text x="342.0" y="214.0" text-anchor="start" font-size="15" fill="#006d62" font-weight="700">ŷ = Xŵ = P<tspan dy="3" font-size="11">X</tspan><tspan dy="-3">y</tspan></text>
+    <text x="342.0" y="233.0" text-anchor="start" font-size="13" fill="#37576b">col(X) 中离 y 最近的点</text>
+    <text x="342.0" y="147.0" text-anchor="start" font-size="15" fill="#c77700" font-weight="700">r = y − ŷ</text>
+    <text x="342.0" y="167.0" text-anchor="start" font-size="13" fill="#37576b">Xᵀr = 0</text>
+    <text x="25.0" y="54.0" text-anchor="start" font-size="13" fill="#37576b">目标向量所在的 n 维空间，此处以 n = 3 示意</text>
+  </g>
+</svg>
