@@ -2,7 +2,7 @@
 title: "Cross-Validation and Hyperparameter Search"
 description: "Choose a validation split, tune ridge regression within folds, and measure the selected procedure on held-out data."
 date: 2026-12-19T22:07:48Z
-topic: "Model Evaluation and Tuning"
+topic: "A Unified Framework for Machine Learning"
 order: 24
 lang: en
 socialTitle: "Cross-Validation and Hyperparameter Search"

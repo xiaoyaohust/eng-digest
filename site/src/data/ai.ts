@@ -9,8 +9,6 @@ const chineseTopics: Readonly<Record<string, string>> = {
   "From Real-World Problems to AI Tasks": "从现实问题到 AI 任务",
   "Building Good Experimental Habits": "建立正确的实验习惯",
   "A Unified Framework for Machine Learning": "机器学习的统一框架",
-  "Model Evaluation and Tuning": "模型评估与调参",
-  "End-to-End Learning Pipelines": "端到端学习流程",
   "Regression and Classification Models": "回归与分类模型",
 };
 

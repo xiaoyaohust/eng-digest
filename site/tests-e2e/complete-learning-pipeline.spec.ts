@@ -5,15 +5,19 @@ const chinesePath = "/zh/ai/complete-learning-pipeline-from-scratch/";
 const previous = "/ai/cross-validation-and-hyperparameter-search/";
 const title = "Implementing a Complete Learning Pipeline from Scratch";
 const chineseTitle = "从头实现一个完整学习流程";
-const topic = "End-to-End Learning Pipelines";
-const chineseTopic = "端到端学习流程";
+const topic = "A Unified Framework for Machine Learning";
+const chineseTopic = "机器学习的统一框架";
 const figureNames = ["pipeline-boundaries", "preprocessing-leakage", "cv-leakage-curves"];
 
 test("learning pipeline lesson opens its AI topic with math, figures, code, and share metadata", async ({ page, request }) => {
   await page.goto("/ai/");
   await expect(page.locator(".ai-topic-nav a", { hasText: topic })).toHaveCount(1);
+  await expect(page.locator(".ai-topic-nav a", { hasText: "Model Evaluation and Tuning" })).toHaveCount(0);
+  await expect(page.locator(".ai-topic-nav a", { hasText: "End-to-End Learning Pipelines" })).toHaveCount(0);
   const group = page.locator(".ai-topic").filter({ has: page.getByRole("heading", { level: 3, name: topic, exact: true }) });
   await expect(group.locator("> h3")).toHaveText(topic);
+  await expect(group.locator(`a.article-card[href="/ai/cross-validation-and-hyperparameter-search/?lang=en"]`)).toHaveCount(1);
+  await expect(group.locator(`a.article-card[href="${path}?lang=en"]`)).toHaveCount(1);
   await group.locator(`a.article-card[href="${path}?lang=en"]`).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
@@ -74,6 +78,11 @@ test("learning pipeline Chinese version mirrors the English structure and figure
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(chineseTitle);
   await page.goto("/zh/ai/");
   await expect(page.locator(".ai-topic > h3", { hasText: chineseTopic })).toHaveCount(1);
+  await expect(page.locator(".ai-topic > h3", { hasText: "端到端学习流程" })).toHaveCount(0);
+  await expect(page.locator(".ai-topic > h3", { hasText: "模型评估与调参" })).toHaveCount(0);
+  const chineseGroup = page.locator(".ai-topic").filter({ has: page.getByRole("heading", { level: 3, name: chineseTopic, exact: true }) });
+  await expect(chineseGroup.locator('a.article-card[href="/zh/ai/cross-validation-and-hyperparameter-search/"]')).toHaveCount(1);
+  await expect(chineseGroup.locator(`a.article-card[href="${chinesePath}"]`)).toHaveCount(1);
 });
 
 test("both learning pipeline versions fit a phone without page overflow", async ({ page }) => {

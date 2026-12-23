@@ -17,13 +17,13 @@ const withoutComments = (code: string) => code.split("\n")
 const figures = (text: string) => [...text.matchAll(/<img src="([^"]+)"[^>]*width="(\d+)" height="(\d+)"/g)].map(match => match.slice(1));
 
 describe("bilingual complete learning pipeline lesson", () => {
-  it("opens the newest AI Foundations topic and follows the previous lesson in reading order", () => {
+  it("joins its AI Foundations topic and follows the previous lesson in reading order", () => {
     const en = metadata(english), zh = metadata(chinese);
     assert.equal(en.title, "Implementing a Complete Learning Pipeline from Scratch");
     assert.doesNotMatch(en.title, /^\d+\.\d+\s/);
     assert.doesNotMatch(zh.title, /^\d+\.\d+\s/);
-    assert.equal(en.topic, "End-to-End Learning Pipelines");
-    assert.equal(aiTopicName(en.topic, "zh-CN"), "端到端学习流程");
+    assert.equal(en.topic, "A Unified Framework for Machine Learning");
+    assert.equal(aiTopicName(en.topic, "zh-CN"), "机器学习的统一框架");
     assert.equal(en.order, 25);
     assert.equal(en.lang, "en");
     assert.equal(en.draft, false);
@@ -35,6 +35,8 @@ describe("bilingual complete learning pipeline lesson", () => {
       const data = metadata(readFileSync(new URL(`../src/content/ai/${id}.md`, import.meta.url), "utf8"));
       return { id, data: { ...data, date: new Date(data.date) } };
     });
+    assert.equal(entries[1].data.topic, en.topic);
+    assert.equal(entries[1].data.order, 24);
     assert.equal(newestFirst(entries)[0].id, slug);
     assert.deepEqual(orderAIArticles(entries).map(entry => entry.id), [previous, slug]);
     assert.ok(english.includes(`/ai/${previous}/`) && chinese.includes(`/zh/ai/${previous}/`));

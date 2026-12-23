@@ -2,7 +2,7 @@
 title: "Implementing a Complete Learning Pipeline from Scratch"
 description: "Assemble a locked test split, fold-local preprocessing, a checked ridge objective, cross-validation, refitting, and one test evaluation into a reproducible NumPy pipeline."
 date: 2026-12-21T07:28:35Z
-topic: "End-to-End Learning Pipelines"
+topic: "A Unified Framework for Machine Learning"
 order: 25
 lang: en
 socialTitle: "Implementing a Complete Learning Pipeline from Scratch"
