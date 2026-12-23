@@ -6,15 +6,47 @@
     <description>Daily digest of engineering blog posts from top tech companies</description>
     <language>en-us</language>
     <atom:link href="https://systemcraftlab.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 22 Dec 2026 16:28:15 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 16:16:03 GMT</lastBuildDate>
     <generator>Eng Digest</generator>
     <item>
-      <title>What if your data analytics agent can learn in between requests?</title>
-      <link>https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</link>
-      <description>This is a first step toward a self-improving analytics agent The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog.</description>
-      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</guid>
-      <source>GitHub Blog</source>
+      <title>How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP</title>
+      <link>https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/</link>
+      <description>Reconciling 100+ data sources across Google's data center supply chain requires deterministic control and strict governance This post walks through how we built a unified Agent Development Kit and Remote MCP platform over Spanner, BigQuery, and agent search in Gemini, serving both operations teams and IDE coding agents through one entry boundary IAM guardrail and concept first semantic router.</description>
+      <pubDate>Wed, 23 Dec 2026 16:16:01 GMT</pubDate>
+      <guid isPermaLink="true">https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/</guid>
+      <source>Google Developers</source>
+    </item>
+    <item>
+      <title>Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU</title>
+      <link>https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/</link>
+      <description>This technical deep dive explores serving GLM-5.3-Flash on Ironwood TPU using SGLang-TorchTPU We details runtime kernel heuristics, targeted XLA fusions, and single-host prefill/decode topology choices that achieve up to 45k tok/s/chip—outperforming colocated setups by +15% to +62% throughput.</description>
+      <pubDate>Wed, 23 Dec 2026 16:16:01 GMT</pubDate>
+      <guid isPermaLink="true">https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/</guid>
+      <source>Google Developers</source>
+    </item>
+    <item>
+      <title>Introducing Autonomous WAF: The attack is in the pattern</title>
+      <link>https://blog.cloudflare.com/autonomous-waf/</link>
+      <description>AI agents probe applications with requests that look harmless one at a time Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them It’s available in closed beta and will be an optional feature of Cloudflare WAF.</description>
+      <pubDate>Tue, 22 Dec 2026 20:50:57 GMT</pubDate>
+      <guid isPermaLink="true">https://blog.cloudflare.com/autonomous-waf/</guid>
+      <source>Cloudflare Engineering</source>
+    </item>
+    <item>
+      <title>How we built UDP flood protection for Cloudflare Realtime</title>
+      <link>https://blog.cloudflare.com/dos-protection-stun-turn/</link>
+      <description>Cloudflare Realtime powers global, high-performance real-time products After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.</description>
+      <pubDate>Tue, 22 Dec 2026 18:28:16 GMT</pubDate>
+      <guid isPermaLink="true">https://blog.cloudflare.com/dos-protection-stun-turn/</guid>
+      <source>Cloudflare Engineering</source>
+    </item>
+    <item>
+      <title>Lessons from the front lines: Defending against AI-powered cyber attacks</title>
+      <link>https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/</link>
+      <description>Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens Here is how those attacks unfold and how to block them.</description>
+      <pubDate>Tue, 22 Dec 2026 17:10:18 GMT</pubDate>
+      <guid isPermaLink="true">https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/</guid>
+      <source>Cloudflare Engineering</source>
     </item>
   </channel>
 </rss>
