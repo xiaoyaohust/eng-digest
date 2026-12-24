@@ -440,4 +440,4 @@ Grading guide: all four items are present; the listening region matches the peop
 
 Two days from now, rewrite the message from Question 10 without looking at this section, and address it to three friends in Madrid. Then check the greeting against the table of address to see whether *están* has become *estáis*. After you study letters and basic sounds in Chapter 2, come back, read *gracias*, *cinco*, and *zapato* aloud, and confirm that you use the same system throughout.
 
-With a region to listen to and a set of forms to speak, you are ready for the next section, which looks at where Chinese native speakers tend to spend extra effort in learning Spanish and how to prepare for it.
+With a region to listen to and a set of forms to speak, you are ready for the [next section](/personal/spanish/main-difficulties-for-chinese-speakers/), which looks at where Chinese native speakers tend to spend extra effort in learning Spanish and how to prepare for it.

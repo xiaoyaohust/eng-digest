@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 import { contentSections, sectionCode } from "../src/data/contentSections.ts";
-import { newestFirst, groupByLatestArticle } from "../src/lib/contentOrdering.ts";
+import { newestFirst, groupByLatestArticle, inReadingOrder } from "../src/lib/contentOrdering.ts";
 import { orderAIArticles } from "../src/data/ai.ts";
 
 const entry = (id: string, topic: string, date: string, order = 1) =>
@@ -37,6 +37,13 @@ describe("content listing order", () => {
     const added = [...entries, entry("new-b", "B", "2026-10-26")];
     assert.equal(groupByLatestArticle(added, (item) => item.data.topic)[0][0], "B");
     assert.equal(entries[0].id, "old-a");
+  });
+
+  it("lists numbered textbook sections in book order and leaves other groups alone", () => {
+    const titled = (...titles: string[]) => titles.map((title) => ({ data: { title } }));
+    const titles = (entries: { data: { title: string } }[]) => inReadingOrder(entries).map((item) => item.data.title);
+    assert.deepEqual(titles(titled("2.1 D", "1.10 C", "1.2 B", "1.1 A")), ["1.1 A", "1.2 B", "1.10 C", "2.1 D"]);
+    assert.deepEqual(titles(titled("1.2 B", "Essay", "1.1 A")), ["1.2 B", "Essay", "1.1 A"]);
   });
 
   it("supports science project IDs and manually named topics without predefined categories", () => {
