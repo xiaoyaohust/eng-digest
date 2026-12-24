@@ -42,7 +42,7 @@ export const personalCategories: Record<PersonalCategoryId, {
     name: "Spanish Learning",
     chineseName: "西班牙语学习",
     subtitle: "Aprendiendo español",
-    description: "Grammar, vocabulary, and practice notes from learning Spanish.",
+    description: "Spanish from Zero to Advanced, a textbook for Chinese speakers published section by section, with grammar, vocabulary, and practice.",
     color: "green",
     seal: "語",
   },
