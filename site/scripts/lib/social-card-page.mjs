@@ -70,6 +70,8 @@ const css = `
   .workbench .text { border-top: 7px solid #21d4c2; background: linear-gradient(#17304a 1px, transparent 1px) 0 0 / 38px 38px, linear-gradient(90deg, #17304a 1px, transparent 1px) 0 0 / 38px 38px, #07111f; color: #f5f8fc; font-family: Inter, Arial, "Liberation Sans", "Card Sans SC", sans-serif; }
   .workbench .kicker { margin-bottom: 24px; color: #21d4c2; font-size: 21px; font-weight: 700; }
   .workbench h1 { font-weight: 750; letter-spacing: -.02em; }
+  /* Lead with the bundled font: as a later fallback it can lose to the empty boxes of a Latin system font. */
+  .workbench.chinese .text { font-family: "Card Sans SC", sans-serif; }
   .workbench.chinese h1 { letter-spacing: 0; }
   .workbench .site { color: #9db0c3; font: 17px ui-monospace, "Liberation Mono", monospace; }
   .workbench .brand { color: #f4b942; font: 700 17px ui-monospace, "Liberation Mono", monospace; }

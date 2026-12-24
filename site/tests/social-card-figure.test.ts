@@ -111,4 +111,10 @@ describe("social card figures", () => {
     }
     assert.ok(covers > 0);
   });
+
+  it("leads Chinese engineering cards with the bundled CJK font", () => {
+    // Listed after Latin system fonts, it was skipped on Linux and titles became empty boxes.
+    const page = readFileSync(new URL("../scripts/lib/social-card-page.mjs", import.meta.url), "utf8");
+    assert.match(page, /\.workbench\.chinese \.text \{ font-family: "Card Sans SC"/);
+  });
 });
