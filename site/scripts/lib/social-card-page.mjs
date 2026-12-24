@@ -4,6 +4,7 @@
 // centered square that chat apps such as WeChat cut out for their thumbnails.
 // Cards are laid out in headless Chromium, the browser the build already needs
 // for Mermaid, so SVG figures look the same here as they do in the article.
+import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { createMermaidRenderer } from "mermaid-isomorphic";
 import { chromium } from "playwright";
@@ -21,7 +22,7 @@ import {
   writeDiagramCache,
 } from "../../src/lib/mermaidCache.mjs";
 
-export const figureCardLayoutVersion = 1;
+export const figureCardLayoutVersion = 2;
 const diagramInset = 34;
 /** Room for a Mermaid diagram inside the 760x627 figure. */
 export const diagramFrame = { width: 760 - diagramInset * 2, height: 627 - diagramInset * 2 };
@@ -77,6 +78,25 @@ const css = `
   .workbench .brand { color: #f4b942; font: 700 17px ui-monospace, "Liberation Mono", monospace; }
 `;
 
+const cjkRange = "U+2E80-303F, U+31C0-31EF, U+3400-4DBF, U+4E00-9FFF, U+F900-FAFF, U+FE30-FE4F, U+FF00-FFEF";
+const hasCjk = /[\u2e80-\u303f\u31c0-\u31ef\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff\ufe30-\ufe4f\uff00-\uffef]/;
+
+/**
+ * An SVG shown through <img> cannot use the card's web fonts, so live Chinese
+ * labels depended on the build machine's fallback and could become empty boxes.
+ * Carry the bundled font inside the SVG, for CJK characters only: Latin text and
+ * math keep the figure's own fonts and widths.
+ */
+export function embedCjkFont(svg, fontBase64) {
+  if (!/<text\b/.test(svg) || !hasCjk.test(svg)) return svg;
+  const face = `<style>@font-face { font-family: "Card CJK"; src: url("data:font/ttf;base64,${fontBase64}"); unicode-range: ${cjkRange}; }</style>`;
+  return svg
+    .replace(/(\bfont-family\s*=\s*)(["'])/g, (_, name, quote) => `${name}${quote}${quote === '"' ? "'Card CJK'" : '"Card CJK"'}, `)
+    // An unquoted family name is valid here whichever quotes a style attribute uses.
+    .replace(/(\bfont-family\s*:\s*)/g, "$1Card CJK, ")
+    .replace(/<svg\b[^>]*>/, (open) => `${open}${face}`);
+}
+
 /** Background that continues the figure's own edge, so letterboxing is invisible. */
 async function edgeColor(file, [left, top]) {
   const image = sharp(file);
@@ -129,14 +149,19 @@ export async function createFigureCards(root) {
   const context = await browser.newContext({ viewport: { width: 1200, height: 627 } });
   // Serve local files to the cards and nothing else; the build stays offline.
   const serif = path.join(root, "node_modules/@fontsource-variable/noto-serif-sc");
+  const sansPath = path.join(root, "scripts/fonts/NotoSansSC-Regular.ttf");
+  const sansBase64 = (await readFile(sansPath)).toString("base64");
   await context.route("**/*", async (route) => {
     const { origin: from, pathname } = new URL(route.request().url());
     const name = decodeURIComponent(pathname);
     if (from !== origin) return route.abort();
     if (name === "/") return route.fulfill({ contentType: "text/html", body: "" });
-    const file = name === "/sans-sc.ttf" ? path.join(root, "scripts/fonts/NotoSansSC-Regular.ttf")
+    const file = name === "/sans-sc.ttf" ? sansPath
       : name.startsWith("/serif/") ? path.join(serif, name.slice(7))
       : path.join(root, name);
+    if (name.startsWith("/public/") && /\.svg$/i.test(name)) {
+      return route.fulfill({ contentType: "image/svg+xml", body: embedCjkFont(await readFile(file, "utf8"), sansBase64) });
+    }
     return route.fulfill({ path: file });
   });
   const idle = await Promise.all(Array.from({ length: workers }, async () => {

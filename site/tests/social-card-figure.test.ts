@@ -3,6 +3,7 @@ import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { describe, it } from "node:test";
 import YAML from "yaml";
 import { bodyFigures, diagramLayouts, mostLegible, pickCover, pickDiagrams } from "../scripts/lib/social-card-figure.mjs";
+import { embedCjkFont } from "../scripts/lib/social-card-page.mjs";
 
 const source = `---
 title: "A"
@@ -116,5 +117,19 @@ describe("social card figures", () => {
     // Listed after Latin system fonts, it was skipped on Linux and titles became empty boxes.
     const page = readFileSync(new URL("../scripts/lib/social-card-page.mjs", import.meta.url), "utf8");
     assert.match(page, /\.workbench\.chinese \.text \{ font-family: "Card Sans SC"/);
+  });
+
+  it("carries the bundled CJK font inside SVG covers with live Chinese text", () => {
+    // Shown through <img>, the SVG cannot see the card's fonts, so its labels became empty boxes on Linux.
+    const file = "../public/images/ai/ridge-regression-lasso/constraint-geometry";
+    const chinese = embedCjkFont(readFileSync(new URL(`${file}-zh.svg`, import.meta.url), "utf8"), "AAAA");
+    assert.match(chinese, /<svg\b[^>]*><style>@font-face \{ font-family: "Card CJK"; src: url\("data:font\/ttf;base64,AAAA"\); unicode-range: /);
+    assert.match(chinese, /<g font-family="'Card CJK', system-ui, /);
+    const styled = embedCjkFont(`<svg><style>text { font-family: Arial }</style><text style='font-family: "Arial"'>中</text></svg>`, "AAAA");
+    assert.equal(styled.match(/font-family: Card CJK, /g)?.length, 2);
+    // Figures without live Chinese text are served unchanged.
+    for (const svg of [readFileSync(new URL(`${file}-en.svg`, import.meta.url), "utf8"), "<svg><title>中</title><path d='M0 0'/></svg>"]) {
+      assert.equal(embedCjkFont(svg, "AAAA"), svg);
+    }
   });
 });
