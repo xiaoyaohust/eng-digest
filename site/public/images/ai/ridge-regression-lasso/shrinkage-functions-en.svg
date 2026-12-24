@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="362" viewBox="0 0 480 362" role="img" aria-labelledby="title" xml:lang="en">
+  <title id="title">Ridge and Lasso estimates as functions of the OLS estimate for orthonormal features, lambda 1.5</title>
+  <rect x="0" y="0" width="480" height="362" rx="12" fill="#f6f9fc"/>
+  <g font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+    <text x="25.0" y="30.0" text-anchor="start" font-size="18" fill="#142937" font-weight="700">Shrinkage with orthonormal features, λ = 1.5</text>
+    <text x="25.0" y="52.0" text-anchor="start" font-size="13" fill="#37576b">penalized estimate</text>
+    <rect x="58" y="62" width="397" height="250" fill="#ffffff" stroke="#b9cdd8"/>
+    <rect x="197.0" y="62" width="119.1" height="250" fill="#c77700" fill-opacity=".10"/>
+    <path d="M97.7 62V312M58 287.0H455" stroke="#dbe5ec" stroke-width="1"/>
+    <path d="M177.1 62V312M58 237.0H455" stroke="#dbe5ec" stroke-width="1"/>
+    <path d="M335.9 62V312M58 137.0H455" stroke="#dbe5ec" stroke-width="1"/>
+    <path d="M415.3 62V312M58 87.0H455" stroke="#dbe5ec" stroke-width="1"/>
+    <path d="M256.5 62V312M58 187.0H455" stroke="#8fa6b4" stroke-width="1.2"/>
+    <text x="97.7" y="329.0" text-anchor="middle" font-size="13" fill="#37576b">−4</text>
+    <text x="51.0" y="291.5" text-anchor="end" font-size="13" fill="#37576b">−4</text>
+    <text x="177.1" y="329.0" text-anchor="middle" font-size="13" fill="#37576b">−2</text>
+    <text x="51.0" y="241.5" text-anchor="end" font-size="13" fill="#37576b">−2</text>
+    <text x="256.5" y="329.0" text-anchor="middle" font-size="13" fill="#37576b">0</text>
+    <text x="51.0" y="191.5" text-anchor="end" font-size="13" fill="#37576b">0</text>
+    <text x="335.9" y="329.0" text-anchor="middle" font-size="13" fill="#37576b">2</text>
+    <text x="51.0" y="141.5" text-anchor="end" font-size="13" fill="#37576b">2</text>
+    <text x="415.3" y="329.0" text-anchor="middle" font-size="13" fill="#37576b">4</text>
+    <text x="51.0" y="91.5" text-anchor="end" font-size="13" fill="#37576b">4</text>
+    <path d="M58.0 312.0L455.0 62.0" stroke="#527183" stroke-width="2" stroke-dasharray="6 5"/>
+    <path d="M58.0 237.0L455.0 137.0" stroke="#2f5f9e" stroke-width="2.5"/>
+    <path d="M58.0 274.5L197.0 187.0H316.1L455.0 99.5" fill="none" stroke="#c77700" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="296.2" cy="162.0" r="4.5" fill="#527183" stroke="#ffffff" stroke-width="1.2"/>
+    <circle cx="296.2" cy="177.0" r="4.5" fill="#2f5f9e" stroke="#ffffff" stroke-width="1.2"/>
+    <circle cx="296.2" cy="187.0" r="4.5" fill="#c77700" stroke="#ffffff" stroke-width="1.2"/>
+    <circle cx="415.3" cy="87.0" r="4.5" fill="#527183" stroke="#ffffff" stroke-width="1.2"/>
+    <circle cx="415.3" cy="147.0" r="4.5" fill="#2f5f9e" stroke="#ffffff" stroke-width="1.2"/>
+    <circle cx="415.3" cy="124.5" r="4.5" fill="#c77700" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M68 77.5H92" stroke="#527183" stroke-width="2.5" stroke-dasharray="6 5"/>
+    <text x="99.0" y="82.0" text-anchor="start" font-size="14" fill="#142937">OLS: z</text>
+    <path d="M68 98.5H92" stroke="#2f5f9e" stroke-width="2.5"/>
+    <text x="99.0" y="103.0" text-anchor="start" font-size="14" fill="#142937">ridge: z / (1 + λ)</text>
+    <path d="M68 119.5H92" stroke="#c77700" stroke-width="2.5"/>
+    <text x="99.0" y="124.0" text-anchor="start" font-size="14" fill="#142937">Lasso: S(z, λ)</text>
+    <text x="256.5" y="302.0" text-anchor="middle" font-size="13" fill="#8a5200" stroke="#ffffff" stroke-width="3" paint-order="stroke">Lasso is 0 for |z| ≤ λ</text>
+    <text x="256.5" y="349.0" text-anchor="middle" font-size="13" fill="#37576b">OLS estimate z</text>
+  </g>
+</svg>

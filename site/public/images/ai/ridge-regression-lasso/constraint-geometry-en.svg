@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="316" viewBox="0 0 480 316" role="img" aria-labelledby="title" xml:lang="en">
+  <title id="title">Squared-error contours touching the L2 disk of ridge and the L1 diamond of Lasso</title>
+  <rect x="0" y="0" width="480" height="316" rx="12" fill="#f6f9fc"/>
+  <g font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+    <text x="25.0" y="30.0" text-anchor="start" font-size="18" fill="#142937" font-weight="700">Smallest error inside each constraint region</text>
+    <text x="25.0" y="66.0" text-anchor="start" font-size="15" fill="#2f5f9e" font-weight="700">Ridge: ‖w‖₂ ≤ 1</text>
+    <clipPath id="c0"><rect x="25" y="78" width="200" height="200"/></clipPath>
+    <rect x="25" y="78" width="200" height="200" fill="#ffffff" stroke="#b9cdd8"/>
+    <path d="M25 214.0H225M81.0 78V278" stroke="#8fa6b4" stroke-width="1.2"/>
+    <circle cx="81.0" cy="214.0" r="40.0" fill="#2f5f9e" fill-opacity=".18" stroke="#2f5f9e" stroke-width="2"/>
+    <g clip-path="url(#c0)" fill="none" stroke="#006d62">
+      <ellipse cx="173.0" cy="166.0" rx="18.8" ry="12.3" transform="rotate(135.0 173.0 166.0)" stroke-width="1" stroke-opacity=".6"/>
+      <ellipse cx="173.0" cy="166.0" rx="39.8" ry="26.1" transform="rotate(135.0 173.0 166.0)" stroke-width="1" stroke-opacity=".6"/>
+      <ellipse cx="173.0" cy="166.0" rx="66.4" ry="43.4" transform="rotate(135.0 173.0 166.0)" stroke-width="2.2"/>
+      <ellipse cx="173.0" cy="166.0" rx="91.5" ry="59.9" transform="rotate(135.0 173.0 166.0)" stroke-width="1" stroke-opacity=".6"/>
+    </g>
+    <circle cx="173.0" cy="166.0" r="3.5" fill="#006d62"/>
+    <text x="180.0" y="160.0" text-anchor="start" font-size="13" fill="#142937" stroke="#ffffff" stroke-width="3" paint-order="stroke">OLS</text>
+    <circle cx="118.9" cy="201.2" r="5" fill="#142937" stroke="#ffffff" stroke-width="1.5"/>
+    <text x="219.0" y="230.0" text-anchor="end" font-size="13" fill="#37576b" stroke="#ffffff" stroke-width="3" paint-order="stroke">w₁</text>
+    <text x="75.0" y="93.0" text-anchor="end" font-size="13" fill="#37576b">w₂</text>
+    <text x="125.0" y="299.0" text-anchor="middle" font-size="14" fill="#142937">touches at (0.95, 0.32)</text>
+    <text x="255.0" y="66.0" text-anchor="start" font-size="15" fill="#c77700" font-weight="700">Lasso: ‖w‖₁ ≤ 1</text>
+    <clipPath id="c1"><rect x="255" y="78" width="200" height="200"/></clipPath>
+    <rect x="255" y="78" width="200" height="200" fill="#ffffff" stroke="#b9cdd8"/>
+    <path d="M255 214.0H455M311.0 78V278" stroke="#8fa6b4" stroke-width="1.2"/>
+    <path d="M351.0 214.0L311.0 174.0L271.0 214.0L311.0 254.0Z" fill="#c77700" fill-opacity=".18" stroke="#c77700" stroke-width="2" stroke-linejoin="round"/>
+    <g clip-path="url(#c1)" fill="none" stroke="#006d62">
+      <ellipse cx="403.0" cy="166.0" rx="20.0" ry="13.1" transform="rotate(135.0 403.0 166.0)" stroke-width="1" stroke-opacity=".6"/>
+      <ellipse cx="403.0" cy="166.0" rx="42.5" ry="27.8" transform="rotate(135.0 403.0 166.0)" stroke-width="1" stroke-opacity=".6"/>
+      <ellipse cx="403.0" cy="166.0" rx="70.8" ry="46.4" transform="rotate(135.0 403.0 166.0)" stroke-width="2.2"/>
+      <ellipse cx="403.0" cy="166.0" rx="97.6" ry="63.9" transform="rotate(135.0 403.0 166.0)" stroke-width="1" stroke-opacity=".6"/>
+    </g>
+    <circle cx="403.0" cy="166.0" r="3.5" fill="#006d62"/>
+    <text x="410.0" y="160.0" text-anchor="start" font-size="13" fill="#142937" stroke="#ffffff" stroke-width="3" paint-order="stroke">OLS</text>
+    <circle cx="351.0" cy="214.0" r="5" fill="#142937" stroke="#ffffff" stroke-width="1.5"/>
+    <text x="449.0" y="230.0" text-anchor="end" font-size="13" fill="#37576b" stroke="#ffffff" stroke-width="3" paint-order="stroke">w₁</text>
+    <text x="305.0" y="93.0" text-anchor="end" font-size="13" fill="#37576b">w₂</text>
+    <text x="355.0" y="299.0" text-anchor="middle" font-size="14" fill="#142937">touches at (1, 0): w₂ = 0</text>
+  </g>
+</svg>
