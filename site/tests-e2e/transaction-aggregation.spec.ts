@@ -6,8 +6,8 @@ const title = "Aggregate Transactions by Merchant and Hour";
 
 test("transaction aggregation publishes tested solutions, a diagram, and share metadata", async ({ page, request }) => {
   await page.goto("/coding/");
-  await expect(page.locator(`a.article-card[href="${path}"]`)).toBeVisible();
-  await page.locator(`a.article-card[href="${path}"]`).click();
+  await expect(page.locator(`a.article-card[href="${path}?lang=en"]`)).toBeVisible();
+  await page.locator(`a.article-card[href="${path}?lang=en"]`).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
   await expect(page.locator('.navbar a[href="/coding/"]')).toHaveAttribute("aria-current", "page");
@@ -39,7 +39,7 @@ test("transaction aggregation publishes tested solutions, a diagram, and share m
   await expect(page.locator(".prose .mermaid-dark:visible")).toHaveCount(1);
   await page.goto("/search/");
   await page.locator(".pagefind-ui__search-input").fill(title);
-  await expect(page.locator(`.pagefind-ui__result-link[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`.pagefind-ui__result-link[href="${path}?lang=en"]`)).toBeVisible();
 });
 
 test("transaction aggregation remains readable on mobile without JavaScript", async ({ browser, baseURL }) => {
