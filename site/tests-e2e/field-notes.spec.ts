@@ -35,7 +35,7 @@ test("home links to Field Notes and tags link to the article", async ({ page }) 
 test("scalability Field Note appears in the library with a rendered diagram and share image", async ({ page, request }) => {
   const path = "/field-notes/what-scalability-really-means/";
   await page.goto("/field-notes/");
-  await page.locator(`.notes-library a[href="${path}"]`).first().click();
+  await page.locator(`.notes-library a[href="${path}?lang=en"]`).first().click();
 
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("What Scalability Really Means");
   await expect(page.locator(".prose .mermaid-diagram svg:visible")).toHaveCount(1, { timeout: 30_000 });
