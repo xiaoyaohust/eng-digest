@@ -9,7 +9,7 @@ test("crawled catalog publishes static diagrams, search results, and a LinkedIn 
   const cluster = page.locator(".topic-cluster").filter({
     has: page.getByRole("heading", { name: "Data & ML Platforms", exact: true }),
   });
-  await cluster.locator(`a[href="${path}"]`).click();
+  await cluster.locator(`a[href="${path}?lang=en"]`).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
   await expect(page.locator(".prose .mermaid-diagram svg:visible")).toHaveCount(5);
@@ -56,7 +56,7 @@ test("crawled catalog publishes static diagrams, search results, and a LinkedIn 
   });
   await page.goto("/search/");
   await page.locator(".pagefind-ui__search-input").fill("Crawl-Based Product Catalog");
-  await expect(page.locator(`.pagefind-ui__result-link[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`.pagefind-ui__result-link[href="${path}?lang=en"]`)).toBeVisible();
 });
 
 test("crawled catalog diagrams and tables remain usable on mobile", async ({ page }) => {
