@@ -10,7 +10,7 @@ test("AI capabilities lesson publishes its worked example, visual, and share met
   expect(hrefs.indexOf(path)).toBeGreaterThanOrEqual(0);
   expect(hrefs.indexOf(previous)).toBeGreaterThanOrEqual(0);
   expect(hrefs.indexOf(path)).toBeLessThan(hrefs.indexOf(previous));
-  await page.locator(`.ai-library a[href="${path}"]`).click();
+  await page.locator(`.ai-library a[href="${path}?lang=en"]`).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
   await expect(page.locator('.navbar a[href="/ai/"]')).toHaveAttribute("aria-current", "page");
@@ -48,10 +48,10 @@ test("AI capabilities lesson publishes its worked example, visual, and share met
   await page.locator(".prev-next-link.next").click();
   await expect(page).toHaveURL(new RegExp(path));
   await page.goto("/tags/ai-fundamentals/");
-  await expect(page.locator(`a[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`a[href="${path}?lang=en"]`)).toBeVisible();
   await page.goto("/search/");
   await page.locator(".pagefind-ui__search-input").fill(title);
-  await expect(page.locator(`.pagefind-ui__result-link[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`.pagefind-ui__result-link[href="${path}?lang=en"]`)).toBeVisible();
 });
 
 test("AI capabilities lesson tables, diagram, and equations fit mobile screens", async ({ page }) => {
