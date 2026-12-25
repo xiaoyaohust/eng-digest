@@ -9,7 +9,7 @@ test("leakage lesson stays discoverable in its AI topic with static teaching and
   await page.goto("/ai/");
   const group = page.locator(".ai-topic").filter({ has: page.getByRole("heading", { name: topic, exact: true }) });
   const cards = group.locator("a.article-card");
-  const lesson = group.locator(`a.article-card[href="${path}"]`);
+  const lesson = group.locator(`a.article-card[href="${path}?lang=en"]`);
   await expect(lesson).toBeVisible();
   const paths = await cards.evaluateAll(elements => elements.map(element => element.getAttribute("href")?.replace(/\?lang=en$/, "")));
   expect(paths[paths.indexOf(path) + 1]).toBe(previous);
@@ -53,10 +53,10 @@ test("leakage lesson stays discoverable in its AI topic with static teaching and
   await page.getByRole("navigation", { name: "Breadcrumb", exact: true }).getByRole("link", { name: topic, exact: true }).click();
   await expect.poll(() => page.getByRole("heading", { name: topic, exact: true }).evaluate(element => element.matches(":target"))).toBe(true);
   await page.goto("/tags/data-leakage/");
-  await expect(page.locator(`a.article-card[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`a.article-card[href="${path}?lang=en"]`)).toBeVisible();
   await page.goto("/search/");
   await page.locator(".pagefind-ui__search-input").fill(title);
-  await expect(page.locator(`.pagefind-ui__result-link[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`.pagefind-ui__result-link[href="${path}?lang=en"]`)).toBeVisible();
 });
 
 test("leakage lesson tables and formulas remain usable on mobile", async ({ page }) => {

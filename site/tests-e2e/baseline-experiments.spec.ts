@@ -10,7 +10,7 @@ test("baseline lesson joins its topic with static teaching, search, and share as
   const group = page.locator(".ai-topic").filter({ has: page.getByRole("heading", { name: topic, exact: true }) });
   const lesson = group.locator(`a.article-card[href="${path}"]`);
   await expect(lesson).toBeVisible();
-  const paths = await group.locator("a.article-card").evaluateAll(elements => elements.map(element => element.getAttribute("href")));
+  const paths = await group.locator("a.article-card").evaluateAll(elements => elements.map(element => element.getAttribute("href")?.replace(/\?lang=en$/, "")));
   expect(paths[paths.indexOf(path) + 1]).toBe(previous);
   await lesson.click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
