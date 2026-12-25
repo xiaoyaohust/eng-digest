@@ -6,7 +6,7 @@ const image = `https://systemcraftlab.com/social/auto/coding/${slug}.png`;
 
 test("monster battle guide publishes Java, Python, three stages, and a social card", async ({ page, request }) => {
   await page.goto("/coding/");
-  await page.locator(`a[href="${path}"]`).first().click();
+  await page.locator(`a[href="${path}?lang=en"]`).first().click();
 
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(
     "Monster Battle System: Turn Simulation and Smart Attacker Selection",
