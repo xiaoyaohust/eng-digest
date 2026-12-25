@@ -52,7 +52,7 @@ test("English search finds the science article and existing engineering content"
   await page.locator(".pagefind-ui__search-input").fill("Eclipse Atlas");
   await expect(page.locator(`.pagefind-ui__result-link[href="${articlePath}"]`)).toBeVisible();
   await page.locator(".pagefind-ui__search-input").fill("sandbox");
-  await expect(page.locator('.pagefind-ui__result-link[href="/system-design/cloud-sandbox-platform/"]')).toBeVisible();
+  await expect(page.locator('.pagefind-ui__result-link[href="/system-design/cloud-sandbox-platform/?lang=en"]')).toBeVisible();
 });
 
 test("science section is linked from home and historical notes remain in tags without overflow", async ({ page }) => {
