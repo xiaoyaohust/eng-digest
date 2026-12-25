@@ -6,7 +6,7 @@ const title = "AI Capabilities and Their Limits";
 
 test("AI capabilities lesson publishes its worked example, visual, and share metadata", async ({ page, request }) => {
   await page.goto("/ai/");
-  const hrefs = await page.locator(".ai-library .article-card").evaluateAll((cards) => cards.map((card) => card.getAttribute("href")));
+  const hrefs = await page.locator(".ai-library .article-card").evaluateAll((cards) => cards.map((card) => card.getAttribute("href")?.replace(/\?lang=en$/, "")));
   expect(hrefs.indexOf(path)).toBeGreaterThanOrEqual(0);
   expect(hrefs.indexOf(previous)).toBeGreaterThanOrEqual(0);
   expect(hrefs.indexOf(path)).toBeLessThan(hrefs.indexOf(previous));
