@@ -6,7 +6,7 @@ const title = "Large Language Models and Agents";
 
 test("LLM and agents lesson joins the AI sequence with rendered teaching material and a share image", async ({ page, request }) => {
   await page.goto("/ai/");
-  const hrefs = await page.locator(".ai-library .article-card").evaluateAll((links) => links.map((link) => link.getAttribute("href")));
+  const hrefs = await page.locator(".ai-library .article-card").evaluateAll((links) => links.map((link) => link.getAttribute("href")?.replace(/\?lang=en$/, "")));
   expect(hrefs.indexOf(path)).toBeGreaterThanOrEqual(0);
   expect(hrefs.indexOf(path)).toBeLessThan(hrefs.indexOf(previous));
   await page.locator(`.ai-library a[href="${path}"]`).click();
