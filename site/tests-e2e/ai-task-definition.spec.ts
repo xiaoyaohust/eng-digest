@@ -16,7 +16,7 @@ test("AI categories group existing lessons, preserve reading order, and provide 
   const names = await groups.locator(":scope > h3").allTextContents();
   expect(names.indexOf(topic)).toBeLessThan(names.indexOf("Introduction to AI"));
   const newGroup = groups.filter({ has: page.getByRole("heading", { name: topic, exact: true }) });
-  await expect(newGroup.locator(`a[href="${path}"]`)).toBeVisible();
+  await expect(newGroup.locator(`a[href="${path}?lang=en"]`)).toBeVisible();
   const oldGroup = groups.filter({ has: page.getByRole("heading", { name: "Introduction to AI", exact: true }) });
   for (const slug of ["from-rules-to-machine-learning", "ai-machine-learning-deep-learning",
     "discriminative-and-generative-models", "large-language-models-and-agents",
@@ -69,10 +69,10 @@ test("task definition publishes its worked example, static visuals, and social p
   await expect(page.locator(".mermaid-dark:visible")).toHaveCount(1);
   if (process.env.E2E_SCREENSHOTS === "1") await page.locator(".mermaid-diagram").screenshot({ path: "test-results/ai-task-flow-dark.png", style: ".navbar { visibility: hidden !important; }" });
   await page.goto("/tags/problem-framing/");
-  await expect(page.locator(`a[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`a[href="${path}?lang=en"]`)).toBeVisible();
   await page.goto("/search/");
   await page.locator(".pagefind-ui__search-input").fill(title);
-  await expect(page.locator(`.pagefind-ui__result-link[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`.pagefind-ui__result-link[href="${path}?lang=en"]`)).toBeVisible();
 });
 
 test("AI category navigation and the task lesson remain usable on mobile", async ({ page }) => {

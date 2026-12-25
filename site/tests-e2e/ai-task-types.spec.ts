@@ -8,7 +8,7 @@ const title = "Classification, Regression, Ranking, and Clustering";
 test("task types lesson joins the newest subcategory with working navigation and share metadata", async ({ page, request }) => {
   await page.goto("/ai/");
   const group = page.locator(".ai-topic").filter({ has: page.getByRole("heading", { name: topic, exact: true }) });
-  const hrefs = await group.locator(".article-card").evaluateAll((cards) => cards.map((card) => card.getAttribute("href")));
+  const hrefs = await group.locator(".article-card").evaluateAll((cards) => cards.map((card) => card.getAttribute("href")?.replace(/\?lang=en$/, "")));
   expect(hrefs.indexOf(path)).toBeGreaterThanOrEqual(0);
   expect(hrefs.indexOf(previous)).toBeGreaterThanOrEqual(0);
   expect(hrefs.indexOf(path)).toBeLessThan(hrefs.indexOf(previous));
