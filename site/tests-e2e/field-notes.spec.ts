@@ -6,9 +6,9 @@ test("Field Notes publishes its first article without a coming-soon state", asyn
   await page.goto("/field-notes/");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Engineering Field Notes");
   await expect(page.getByText("COMING SOON", { exact: true })).toHaveCount(0);
-  await page.locator(`.notes-library a[href="${articlePath}"]`).first().click();
+  await page.locator(`.notes-library a[href="${articlePath}?lang=en"]`).first().click();
 
-  await expect(page).toHaveURL(new RegExp(`${articlePath}$`));
+  await expect(page).toHaveURL(new RegExp(`${articlePath}(?:\\?lang=en)?$`));
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("The Five Constraints of System Design");
   await expect(page.locator(".prose .mermaid-diagram svg:visible")).toHaveCount(2, { timeout: 30_000 });
 
@@ -29,7 +29,7 @@ test("home links to Field Notes and tags link to the article", async ({ page }) 
   await expect(page.locator('a[href="/field-notes/"]').first()).toBeVisible();
   await expect(page.getByText("Coming soon", { exact: true })).toHaveCount(0);
   await page.goto("/tags/reliability/");
-  await expect(page.locator(`a[href="${articlePath}"]`).first()).toBeVisible();
+  await expect(page.locator(`a[href="${articlePath}?lang=en"]`).first()).toBeVisible();
 });
 
 test("scalability Field Note appears in the library with a rendered diagram and share image", async ({ page, request }) => {
