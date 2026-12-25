@@ -13,14 +13,14 @@ test("networking Field Note creates a manual category and publishes diagrams and
   const clusterId = await cluster.getAttribute("id");
   await expect(page.getByRole("navigation", { name: "Engineering Field Notes topics" })
     .getByRole("link", { name: new RegExp(topic) })).toHaveAttribute("href", `#${clusterId}`);
-  await expect(cluster.locator(`a[href="${path}"]`)).toBeVisible();
+  await expect(cluster.locator(`a[href="${path}?lang=en"]`)).toBeVisible();
   const originalCluster = page.locator(".field-topic-cluster").filter({
     has: page.getByRole("heading", { name: "System Design Fundamentals", exact: true }),
   });
   await expect(originalCluster.locator('a[href="/field-notes/stateless-vs-stateful/?lang=en"]')).toBeVisible();
-  await expect(originalCluster.locator(`a[href="${path}"]`)).toHaveCount(0);
+  await expect(originalCluster.locator(`a[href="${path}?lang=en"]`)).toHaveCount(0);
 
-  await cluster.locator(`a[href="${path}"]`).click();
+  await cluster.locator(`a[href="${path}?lang=en"]`).click();
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
   await expect(page.locator(".prose .mermaid-diagram svg:visible")).toHaveCount(3, { timeout: 30_000 });
@@ -54,10 +54,10 @@ test("networking Field Note creates a manual category and publishes diagrams and
   // The homepage rotates its latest six articles as new notes are published.
   // Historical networking notes remain discoverable through their tag archive.
   await page.goto("/tags/networking/");
-  await expect(page.locator(`a[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`a[href="${path}?lang=en"]`)).toBeVisible();
   await page.goto("/search/");
   await page.locator(".pagefind-ui__search-input").fill("How Real Networks Work");
-  await expect(page.locator(`.pagefind-ui__result-link[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`.pagefind-ui__result-link[href="${path}?lang=en"]`)).toBeVisible();
 });
 
 test("networking article and category remain usable on a small screen", async ({ page }) => {

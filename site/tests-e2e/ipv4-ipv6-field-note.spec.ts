@@ -12,7 +12,7 @@ test("IPv4 and IPv6 article joins the networking series with diagrams and sharin
   });
   await expect(cluster).toHaveCount(1);
   for (const previous of ["osi-tcp-ip-real-networks", "ip-addresses-in-production"]) {
-    await expect(cluster.locator(`a[href="/field-notes/${previous}/"]`)).toBeVisible();
+    await expect(cluster.locator(`a[href^="/field-notes/${previous}/"]`)).toBeVisible();
   }
   await cluster.locator(`a[href="${path}"]`).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);

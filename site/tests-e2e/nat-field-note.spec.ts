@@ -15,7 +15,7 @@ test("NAT note joins networking with rendered mechanisms, search, structured dat
   await page.goto("/field-notes/");
   const cluster = page.locator(".field-topic-cluster").filter({ has: page.getByRole("heading", { name: topic, exact: true }) });
   await expect(cluster).toHaveCount(1);
-  const hrefs = await cluster.locator("a.article-card").evaluateAll(cards => cards.map(card => card.getAttribute("href")));
+  const hrefs = await cluster.locator("a.article-card").evaluateAll(cards => cards.map(card => card.getAttribute("href")?.replace(/\?lang=en$/, "")));
   expect(hrefs.indexOf(path)).toBeGreaterThanOrEqual(0);
   for (const previous of ["osi-tcp-ip-real-networks", "ip-addresses-in-production", "ipv4-ipv6-production-migration"]) {
     expect(hrefs.indexOf(`/field-notes/${previous}/`)).toBeGreaterThan(hrefs.indexOf(path));

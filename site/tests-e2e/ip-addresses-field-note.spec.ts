@@ -14,7 +14,7 @@ test("IP addressing article joins the existing networking category and publishes
   const clusterId = await cluster.getAttribute("id");
   await expect(page.getByRole("navigation", { name: "Engineering Field Notes topics" })
     .getByRole("link", { name: new RegExp(topic) })).toHaveAttribute("href", `#${clusterId}`);
-  await expect(cluster.locator('a[href="/field-notes/osi-tcp-ip-real-networks/"]')).toBeVisible();
+  await expect(cluster.locator('a[href="/field-notes/osi-tcp-ip-real-networks/?lang=en"]')).toBeVisible();
   await cluster.locator(`a[href="${path}"]`).click();
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
