@@ -9,7 +9,7 @@ test("calendar design publishes five rendered diagrams and a LinkedIn share imag
   const cluster = page.locator(".topic-cluster").filter({
     has: page.getByRole("heading", { name: "Collaboration & Scheduling", exact: true }),
   });
-  await cluster.locator(`a[href="${path}"]`).click();
+  await cluster.locator(`a[href="${path}?lang=en"]`).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
   await expect(page.locator(".prose .mermaid-diagram svg:visible")).toHaveCount(5, { timeout: 30_000 });
@@ -49,7 +49,7 @@ test("calendar design publishes five rendered diagrams and a LinkedIn share imag
   expect(diagramSizes.filter((diagram) => diagram.contentWidth > diagram.width + 1)).toEqual([]);
   await page.goto("/search/");
   await page.locator(".pagefind-ui__search-input").fill("Calendar and Scheduling System");
-  await expect(page.locator(`.pagefind-ui__result-link[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`.pagefind-ui__result-link[href="${path}?lang=en"]`)).toBeVisible();
 });
 
 test("calendar diagrams and tables remain usable on a small screen", async ({ page }) => {
