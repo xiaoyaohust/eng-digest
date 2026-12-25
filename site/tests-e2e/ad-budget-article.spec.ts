@@ -9,7 +9,7 @@ test("ad accounting guide publishes five diagrams and a LinkedIn image", async (
   const cluster = page.locator(".topic-cluster").filter({
     has: page.getByRole("heading", { name: "Data & ML Platforms", exact: true }),
   });
-  await cluster.locator(`a[href="${path}"]`).click();
+  await cluster.locator(`a[href="${path}?lang=en"]`).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
   await expect(page.locator(".prose .mermaid-diagram svg:visible")).toHaveCount(5, { timeout: 30_000 });
@@ -36,10 +36,10 @@ test("ad accounting guide publishes five diagrams and a LinkedIn image", async (
   }
   // The homepage rotates its latest six articles as new guides are published.
   await page.goto("/tags/ad-tech/");
-  await expect(page.locator(`a[href="${path}"]`).first()).toBeVisible();
+  await expect(page.locator(`a[href="${path}?lang=en"]`).first()).toBeVisible();
   await page.goto("/search/");
   await page.locator(".pagefind-ui__search-input").fill("Ad Budget and Pacing");
-  await expect(page.locator(`.pagefind-ui__result-link[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`.pagefind-ui__result-link[href="${path}?lang=en"]`)).toBeVisible();
 });
 
 test("ad accounting diagrams and reference tables stay usable on mobile", async ({ page }) => {
