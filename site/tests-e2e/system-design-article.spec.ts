@@ -78,7 +78,7 @@ test("restaurant analytics architecture diagram is horizontally navigable on mob
 
 test("stock price alert article renders four diagrams and a LinkedIn preview", async ({ page, request }) => {
   await page.goto("/system-design/");
-  await page.locator('a[href="/system-design/real-time-stock-price-alerts/"]').click();
+  await page.locator('a[href="/system-design/real-time-stock-price-alerts/?lang=en"]').click();
 
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Design a Real-Time Stock Price Alert System");
   await expect(page.locator(".prose .mermaid-diagram svg:visible")).toHaveCount(4, { timeout: 30_000 });
