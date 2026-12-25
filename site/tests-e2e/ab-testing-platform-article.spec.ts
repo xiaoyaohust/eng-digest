@@ -7,7 +7,7 @@ const image = `https://systemcraftlab.com/social/auto/system-design/${slug}.png`
 
 test("experimentation article publishes five diagrams and a LinkedIn preview", async ({ page, request }) => {
   await page.goto("/system-design/");
-  await page.locator(`a[href="${path}"]`).click();
+  await page.locator(`a[href="${path}?lang=en"]`).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
   await expect(page.locator(".prose .mermaid-diagram svg:visible")).toHaveCount(5, { timeout: 30_000 });
   await expect(page.locator('.prose pre[data-language="mermaid"]')).toHaveCount(0);
@@ -37,10 +37,10 @@ test("experimentation article publishes five diagrams and a LinkedIn preview", a
   }
   // New publications rotate the homepage list; topic and tag archives retain older articles.
   await page.goto("/tags/experimentation/");
-  await expect(page.locator(`a[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`a[href="${path}?lang=en"]`)).toBeVisible();
   await page.goto("/search/");
   await page.locator(".pagefind-ui__search-input").fill("A/B Testing Platform");
-  await expect(page.locator(`.pagefind-ui__result-link[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`.pagefind-ui__result-link[href="${path}?lang=en"]`)).toBeVisible();
 });
 
 test("experimentation diagrams remain scrollable on mobile without page overflow", async ({ page }) => {
