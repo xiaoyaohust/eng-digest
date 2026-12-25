@@ -6,7 +6,7 @@ const title = "Design a Real-Time Coding Session Platform";
 test("coding session design has rendered diagrams, working discovery, and a LinkedIn card", async ({ page, request }) => {
   await page.goto("/system-design/");
   const cluster = page.locator(".topic-cluster").filter({ has: page.getByRole("heading", { name: "Real-Time Systems", exact: true }) });
-  await cluster.locator(`a.article-card[href="${path}"]`).click();
+  await cluster.locator(`a.article-card[href="${path}?lang=en"]`).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
   await expect(page.locator('.navbar a[href="/system-design/"]')).toHaveAttribute("aria-current", "page");
@@ -41,7 +41,7 @@ test("coding session design has rendered diagrams, working discovery, and a Link
   if (process.env.E2E_SCREENSHOTS === "1") await page.locator(".mermaid-diagram").first().screenshot({ path: "test-results/coding-session-architecture-dark.png", style: ".navbar { visibility: hidden !important; }" });
   await page.goto("/search/");
   await page.locator(".pagefind-ui__search-input").fill("Real-Time Coding Session");
-  await expect(page.locator(`.pagefind-ui__result-link[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`.pagefind-ui__result-link[href="${path}?lang=en"]`)).toBeVisible();
 });
 
 test("coding session figures and tables are keyboard-scrollable on a phone", async ({ page }) => {
