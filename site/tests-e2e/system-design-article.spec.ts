@@ -2,7 +2,7 @@ import { expect, test } from "@playwright/test";
 
 test("secure Copilot article publishes rendered diagrams and a LinkedIn image", async ({ page, request }) => {
   await page.goto("/system-design/");
-  await page.locator('a[href="/system-design/secure-enterprise-copilot-api/"]').click();
+  await page.locator('a[href="/system-design/secure-enterprise-copilot-api/?lang=en"]').click();
 
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Design a Secure Enterprise Copilot API");
   await expect(page.locator(".prose .mermaid-diagram svg:visible")).toHaveCount(4, { timeout: 30_000 });
