@@ -101,7 +101,7 @@ test("stock price alert article renders four diagrams and a LinkedIn preview", a
 
 test("multiplayer board game article renders architecture diagrams and a LinkedIn preview", async ({ page, request }) => {
   await page.goto("/system-design/");
-  await page.locator('a[href="/system-design/real-time-multiplayer-board-games/"]').click();
+  await page.locator('a[href="/system-design/real-time-multiplayer-board-games/?lang=en"]').click();
 
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Design a Real-Time Multiplayer Board Game Platform");
   await expect(page.locator(".prose .mermaid-diagram svg:visible")).toHaveCount(4, { timeout: 30_000 });
