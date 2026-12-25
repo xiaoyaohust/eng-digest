@@ -14,7 +14,7 @@ test("IPv4 and IPv6 article joins the networking series with diagrams and sharin
   for (const previous of ["osi-tcp-ip-real-networks", "ip-addresses-in-production"]) {
     await expect(cluster.locator(`a[href^="/field-notes/${previous}/"]`)).toBeVisible();
   }
-  await cluster.locator(`a[href="${path}"]`).click();
+  await cluster.locator(`a[href="${path}?lang=en"]`).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
   await expect(page.locator(".prose .mermaid-diagram svg:visible")).toHaveCount(3, { timeout: 30_000 });
@@ -51,7 +51,7 @@ test("IPv4 and IPv6 article joins the networking series with diagrams and sharin
   }
   await page.goto("/search/");
   await page.locator(".pagefind-ui__search-input").fill("Production Migration");
-  await expect(page.locator(`.pagefind-ui__result-link[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`.pagefind-ui__result-link[href="${path}?lang=en"]`)).toBeVisible();
 });
 
 test("IPv4 and IPv6 article stays usable on mobile", async ({ page }) => {
