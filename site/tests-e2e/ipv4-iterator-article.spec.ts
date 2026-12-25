@@ -3,7 +3,7 @@ import { expect, test } from "@playwright/test";
 test("IPv4 iterator article publishes both solutions and its social preview", async ({ page, request }) => {
   const path = "/coding/ipv4-address-iterator/";
   await page.goto("/coding/");
-  await page.locator(`a[href="${path}"]`).first().click();
+  await page.locator(`a[href="${path}?lang=en"]`).first().click();
 
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("IPv4 Address Iterator: One 32-Bit Cursor");
   await expect(page.getByRole("heading", { name: "Problem" })).toBeVisible();
