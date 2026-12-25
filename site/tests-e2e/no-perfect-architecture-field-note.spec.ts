@@ -7,7 +7,7 @@ test("no perfect architecture Field Note publishes in its topic with diagrams an
   const cluster = page.locator(".field-topic-cluster").filter({
     has: page.getByRole("heading", { name: "System Design Fundamentals", exact: true }),
   });
-  await cluster.locator(`a[href="${path}"]`).click();
+  await cluster.locator(`a[href="${path}?lang=en"]`).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Why No Architecture Is Perfect");
   await expect(page.locator(".prose .mermaid-diagram svg:visible")).toHaveCount(2, { timeout: 30_000 });
   await expect(page.locator('.prose pre[data-language="mermaid"]')).toHaveCount(0);
