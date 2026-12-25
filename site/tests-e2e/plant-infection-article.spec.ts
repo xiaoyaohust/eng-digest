@@ -3,7 +3,7 @@ import { expect, test } from "@playwright/test";
 test("plant infection article publishes both solutions and a social preview", async ({ page, request }) => {
   const path = "/coding/plant-infection-grid/";
   await page.goto("/coding/");
-  await page.locator(`a[href="${path}"]`).first().click();
+  await page.locator(`a[href="${path}?lang=en"]`).first().click();
 
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(
     "Plant Infection on a Grid: Spread, Recovery, Death, and Firebreaks",
