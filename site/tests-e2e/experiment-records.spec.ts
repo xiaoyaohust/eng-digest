@@ -12,7 +12,7 @@ test("experiment records lesson joins the latest AI topic with reading links, se
   const paths = await group.locator("a.article-card").evaluateAll(cards => cards.map(card => card.getAttribute("href")));
   const previewPath = `${path}?lang=en`;
   expect(paths.indexOf(previewPath)).toBeGreaterThanOrEqual(0);
-  expect(paths.indexOf(previous)).toBeGreaterThan(paths.indexOf(previewPath));
+  expect(paths.indexOf(`${previous}?lang=en`)).toBeGreaterThan(paths.indexOf(previewPath));
   await group.locator(`a.article-card[href="${previewPath}"]`).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
   await expect(page.locator("html")).toHaveAttribute("lang", "en");

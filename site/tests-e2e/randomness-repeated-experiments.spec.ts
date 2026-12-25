@@ -11,7 +11,7 @@ test("randomness lesson continues the AI series with working reading links, sear
   const paths = await group.locator("a.article-card").evaluateAll(cards => cards.map(card => card.getAttribute("href")?.replace(/\?lang=en$/, "")));
   expect(paths.indexOf(path)).toBeGreaterThanOrEqual(0);
   expect(paths[paths.indexOf(path) + 1]).toBe(previous);
-  await group.locator(`a.article-card[href="${path}"]`).click();
+  await group.locator(`a.article-card[href="${path}?lang=en"]`).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
   await expect(page.locator('.navbar a[href="/ai/"]')).toHaveAttribute("aria-current", "page");
@@ -54,7 +54,7 @@ test("randomness lesson continues the AI series with working reading links, sear
   await expect.poll(() => page.getByRole("heading", { name: topic, exact: true }).evaluate(element => element.matches(":target"))).toBe(true);
   await page.goto("/search/");
   await page.locator(".pagefind-ui__search-input").fill("Randomness Repeated Experiments");
-  await expect(page.locator(`.pagefind-ui__result-link[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`.pagefind-ui__result-link[href="${path}?lang=en"]`)).toBeVisible();
 });
 
 test("randomness lesson table, formulas, code, and diagram stay within the mobile page", async ({ page }) => {
