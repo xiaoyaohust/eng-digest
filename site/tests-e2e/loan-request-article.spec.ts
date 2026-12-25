@@ -6,7 +6,7 @@ const title = "Match Loan Requests Across a Company Hierarchy";
 
 test("loan matching article publishes in Coding with executable solutions and share metadata", async ({ page, request }) => {
   await page.goto("/coding/");
-  await page.locator(`a.article-card[href="${path}"]`).click();
+  await page.locator(`a.article-card[href="${path}?lang=en"]`).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
   for (const name of ["Problem", "Java solution", "Python solution", "Expected output", "Complexity"])
     await expect(page.getByRole("heading", { name, exact: true })).toBeVisible();
@@ -35,10 +35,10 @@ test("loan matching article publishes in Coding with executable solutions and sh
   await page.getByRole("button", { name: "Toggle color theme" }).click();
   await expect(page.locator(".mermaid-dark:visible")).toHaveCount(1);
   await page.goto("/tags/request-matching/");
-  await expect(page.locator(`a.article-card[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`a.article-card[href="${path}?lang=en"]`)).toBeVisible();
   await page.goto("/search/");
   await page.locator(".pagefind-ui__search-input").fill(title);
-  await expect(page.locator(`.pagefind-ui__result-link[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`.pagefind-ui__result-link[href="${path}?lang=en"]`)).toBeVisible();
 });
 
 test("loan matching explanation, code, and tables work on mobile without JavaScript", async ({ browser }) => {
