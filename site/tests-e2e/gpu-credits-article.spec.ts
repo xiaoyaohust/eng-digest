@@ -4,7 +4,7 @@ const articlePath = "/coding/gpu-credits-out-of-order-events/";
 
 test("GPU credits article publishes both solutions and a social preview", async ({ page, request }) => {
   await page.goto("/coding/");
-  await page.locator(`a[href="${articlePath}"]`).first().click();
+  await page.locator(`a[href="${articlePath}?lang=en"]`).first().click();
 
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(
     "GPU Credits: Out-of-Order Grants and Expiring Credits",
