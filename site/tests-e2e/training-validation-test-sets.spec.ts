@@ -8,13 +8,13 @@ const title = "Training, Validation, and Test Sets";
 test("split lesson opens a new AI category without moving earlier lessons and publishes share assets", async ({ page, request }) => {
   await page.goto("/ai/");
   const group = page.locator(".ai-topic").filter({ has: page.getByRole("heading", { name: topic, exact: true }) });
-  await expect(group.locator(`a.article-card[href="${path}"]`)).toBeVisible();
+  await expect(group.locator(`a.article-card[href="${path}?lang=en"]`)).toBeVisible();
   const earlier = page.locator(".ai-topic").filter({ has: page.getByRole("heading", { name: "From Real-World Problems to AI Tasks", exact: true }) });
   await expect(earlier.locator(`a[href="${previous}?lang=en"]`)).toBeVisible();
   await expect(group.locator(`a[href^="${previous}"]`)).toHaveCount(0);
   await page.getByRole("navigation", { name: "AI Foundations topics" }).getByRole("link", { name: topic, exact: false }).click();
   await expect.poll(() => group.getByRole("heading", { name: topic, exact: true }).evaluate((element) => element.matches(":target"))).toBe(true);
-  await group.locator(`a[href="${path}"]`).click();
+  await group.locator(`a[href="${path}?lang=en"]`).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
   await expect(page.locator('.navbar a[href="/ai/"]')).toHaveAttribute("aria-current", "page");
@@ -52,10 +52,10 @@ test("split lesson opens a new AI category without moving earlier lessons and pu
   await page.getByRole("navigation", { name: "Breadcrumb", exact: true }).getByRole("link", { name: topic, exact: true }).click();
   await expect.poll(() => page.getByRole("heading", { name: topic, exact: true }).evaluate((element) => element.matches(":target"))).toBe(true);
   await page.goto("/tags/experimental-practice/");
-  await expect(page.locator(`a[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`a[href="${path}?lang=en"]`)).toBeVisible();
   await page.goto("/search/");
   await page.locator(".pagefind-ui__search-input").fill(title);
-  await expect(page.locator(`.pagefind-ui__result-link[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`.pagefind-ui__result-link[href="${path}?lang=en"]`)).toBeVisible();
 });
 
 test("new experimental practice topic and lesson remain usable on mobile", async ({ page }) => {

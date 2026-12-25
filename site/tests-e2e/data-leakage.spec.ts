@@ -11,7 +11,7 @@ test("leakage lesson stays discoverable in its AI topic with static teaching and
   const cards = group.locator("a.article-card");
   const lesson = group.locator(`a.article-card[href="${path}"]`);
   await expect(lesson).toBeVisible();
-  const paths = await cards.evaluateAll(elements => elements.map(element => element.getAttribute("href")));
+  const paths = await cards.evaluateAll(elements => elements.map(element => element.getAttribute("href")?.replace(/\?lang=en$/, "")));
   expect(paths[paths.indexOf(path) + 1]).toBe(previous);
   await lesson.click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
