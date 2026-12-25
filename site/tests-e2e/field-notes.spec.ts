@@ -78,7 +78,7 @@ test("reliability Field Note publishes its recovery diagrams and share image", a
 test("vertical and horizontal scaling Field Note publishes diagrams and a social preview", async ({ page, request }) => {
   const path = "/field-notes/vertical-vs-horizontal-scaling/";
   await page.goto("/field-notes/");
-  await page.locator(`.notes-library a[href="${path}"]`).first().click();
+  await page.locator(`.notes-library a[href="${path}?lang=en"]`).first().click();
 
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Vertical vs Horizontal Scaling: Where the Bottleneck Moves");
   await expect(page.locator(".prose .mermaid-diagram svg:visible")).toHaveCount(2, { timeout: 30_000 });
