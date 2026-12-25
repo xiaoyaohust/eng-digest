@@ -17,7 +17,7 @@ test("networking Field Note creates a manual category and publishes diagrams and
   const originalCluster = page.locator(".field-topic-cluster").filter({
     has: page.getByRole("heading", { name: "System Design Fundamentals", exact: true }),
   });
-  await expect(originalCluster.locator('a[href="/field-notes/stateless-vs-stateful/"]')).toBeVisible();
+  await expect(originalCluster.locator('a[href="/field-notes/stateless-vs-stateful/?lang=en"]')).toBeVisible();
   await expect(originalCluster.locator(`a[href="${path}"]`)).toHaveCount(0);
 
   await cluster.locator(`a[href="${path}"]`).click();

@@ -112,9 +112,9 @@ test("Field Notes uses manually assigned topic clusters and publishes the state 
       "href", `#${clusterId}`,
     );
   await expect(cluster.getByRole("heading", { name: "System Design Fundamentals" })).toBeVisible();
-  await expect(cluster.locator(`a[href="${path}"]`)).toBeVisible();
+  await expect(cluster.locator(`a[href="${path}?lang=en"]`)).toBeVisible();
   await expect(cluster.locator('a[href="/field-notes/capacity-estimation-from-dau-to-infrastructure/"]')).toBeVisible();
-  await cluster.locator(`a[href="${path}"]`).click();
+  await cluster.locator(`a[href="${path}?lang=en"]`).click();
 
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Stateless vs Stateful: Where Does the State Live?");
   await expect(page.locator(".prose .mermaid-diagram svg:visible")).toHaveCount(3, { timeout: 30_000 });
