@@ -6,7 +6,7 @@ const card = `https://systemcraftlab.com/social/auto/system-design/${slug}.png`;
 
 test("content moderation article renders its diagrams and LinkedIn preview", async ({ page, request }) => {
   await page.goto("/system-design/");
-  await page.locator(`a[href="${path}"]`).click();
+  await page.locator(`a[href="${path}?lang=en"]`).click();
 
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Design a Multi-Modal Content Moderation Platform");
   await expect(page.locator(".prose .mermaid-diagram svg:visible")).toHaveCount(4, { timeout: 30_000 });
