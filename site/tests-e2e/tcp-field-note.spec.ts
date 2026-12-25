@@ -9,7 +9,7 @@ test("TCP note joins networking with rendered mechanisms, search, and a share im
   const cluster = page.locator(".field-topic-cluster").filter({
     has: page.getByRole("heading", { name: "Computer Networking Fundamentals", exact: true }),
   });
-  const hrefs = await cluster.locator("a.article-card").evaluateAll(cards => cards.map(card => card.getAttribute("href")));
+  const hrefs = await cluster.locator("a.article-card").evaluateAll(cards => cards.map(card => card.getAttribute("href")?.replace(/\?lang=en$/, "")));
   expect(hrefs.indexOf(path)).toBeGreaterThanOrEqual(0);
   expect(hrefs.indexOf("/field-notes/ports-sockets-connections-and-capacity/")).toBeGreaterThan(hrefs.indexOf(path));
   await cluster.locator(`a[href="${path}"]`).click();

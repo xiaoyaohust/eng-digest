@@ -12,7 +12,7 @@ test("ports note joins networking with rendered diagrams, math, and a LinkedIn p
   const hrefs = await cluster.locator("a.article-card").evaluateAll(cards => cards.map(card => card.getAttribute("href")?.replace(/\?lang=en$/, "")));
   expect(hrefs.indexOf(path)).toBeGreaterThanOrEqual(0);
   expect(hrefs.indexOf("/field-notes/nat-addresses-ports-and-connection-state/")).toBeGreaterThan(hrefs.indexOf(path));
-  await cluster.locator(`a[href="${path}"]`).click();
+  await cluster.locator(`a[href="${path}?lang=en"]`).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
   await expect(page.locator(".prose .mermaid-diagram svg:visible")).toHaveCount(3);
@@ -43,7 +43,7 @@ test("ports note joins networking with rendered diagrams, math, and a LinkedIn p
   await expect(page.locator(".prose .mermaid-dark:visible")).toHaveCount(3);
   await page.goto("/search/");
   await page.locator(".pagefind-ui__search-input").fill("Ports Sockets Connections Capacity");
-  await expect(page.locator(`.pagefind-ui__result-link[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`.pagefind-ui__result-link[href="${path}?lang=en"]`)).toBeVisible();
   // The same renderer now supplies math styles for existing Field Notes, too.
   await page.goto("/field-notes/nat-addresses-ports-and-connection-state/");
   await expect(page.locator('head link[rel="stylesheet"][href*="/vendor/katex/"]')).toHaveCount(1);
