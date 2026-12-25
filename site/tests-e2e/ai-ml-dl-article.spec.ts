@@ -7,7 +7,7 @@ const title = "How AI, Machine Learning, and Deep Learning Fit Together";
 test("AI relationships section follows the first lesson and publishes diagrams and share metadata", async ({ page, request }) => {
   await page.goto("/ai/");
   const articleLinks = page.locator('.ai-library .card-grid > a');
-  const hrefs = await articleLinks.evaluateAll((elements) => elements.map((element) => element.getAttribute("href")));
+  const hrefs = await articleLinks.evaluateAll((elements) => elements.map((element) => element.getAttribute("href")?.replace(/\?lang=en$/, "")));
   expect(hrefs.indexOf(previous)).toBeGreaterThanOrEqual(0);
   expect(hrefs).toContain(path);
   await articleLinks.filter({ has: page.getByRole("heading", { name: title, exact: true }) }).click();

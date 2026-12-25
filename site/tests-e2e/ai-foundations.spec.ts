@@ -46,10 +46,10 @@ test("AI Foundations is a top-level track with an English lesson, formulas, code
   await page.evaluate(() => { document.documentElement.dataset.theme = "dark"; });
   if (process.env.E2E_SCREENSHOTS === "1") await page.locator(".prose .katex-display").last().screenshot({ path: "test-results/ai-learning-equation-dark.png" });
   await page.goto("/tags/ai-fundamentals/");
-  await expect(page.locator(`a[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`a[href="${path}?lang=en"]`)).toBeVisible();
   await page.goto("/search/");
   await page.locator(".pagefind-ui__search-input").fill("Rule-Based Systems to Machine Learning");
-  await expect(page.locator(`.pagefind-ui__result-link[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`.pagefind-ui__result-link[href="${path}?lang=en"]`)).toBeVisible();
 });
 
 test("new navigation, lesson tables, and math fit tablet and mobile screens", async ({ page }) => {

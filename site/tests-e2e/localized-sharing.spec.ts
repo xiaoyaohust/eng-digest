@@ -68,7 +68,7 @@ test("a crawler without JavaScript receives separate Chinese and English metadat
   } finally { await context.close(); }
   const sitemap = await (await request.get("/sitemap-0.xml")).text();
   expect(sitemap).toContain(`${site}${chinesePath}`);
-  expect((await request.get("/zh/ai/from-rules-to-machine-learning/")).status()).toBe(404);
+  expect((await request.get("/zh/coding/aggregate-transactions-by-merchant-and-hour/")).status()).toBe(404);
 });
 
 test("switching languages changes the browser URL, share destination, copied text, and reload result", async ({ page }) => {

@@ -65,7 +65,7 @@ test("AI Start reading and previous/next links keep the teaching sequence", asyn
   await page.goto("/ai/");
   await expect(page.locator(".ai-library")).toContainText("NEWEST FIRST");
   await page.getByRole("link", { name: /Start reading/ }).click();
-  await expect(page).toHaveURL(/\/ai\/from-rules-to-machine-learning\/$/);
+  await expect(page).toHaveURL(/\/ai\/from-rules-to-machine-learning\/(?:\?lang=en)?$/);
   await page.locator(".prev-next-link.next").click();
   await expect(page).toHaveURL(/\/ai\/ai-machine-learning-deep-learning\/$/);
   await page.locator(".prev-next-link.next").click();

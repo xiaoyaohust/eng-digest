@@ -21,12 +21,12 @@ test("AI categories group existing lessons, preserve reading order, and provide 
   for (const slug of ["from-rules-to-machine-learning", "ai-machine-learning-deep-learning",
     "discriminative-and-generative-models", "large-language-models-and-agents",
     "training-inference-and-deployment", "ai-capabilities-and-limits", "cpu-gpu-memory-and-compute-costs"]) {
-    await expect(oldGroup.locator(`a[href="/ai/${slug}/"]`)).toBeVisible();
+    await expect(oldGroup.locator(`a[href^="/ai/${slug}/"]`)).toBeVisible();
   }
   await page.getByRole("navigation", { name: "AI Foundations topics" }).getByRole("link", { name: "Introduction to AI", exact: false }).click();
   await expect.poll(() => oldGroup.locator(":scope > h3").evaluate((element) => element.matches(":target"))).toBe(true);
   await page.getByRole("link", { name: /Start reading/ }).click();
-  await expect(page).toHaveURL(/\/ai\/from-rules-to-machine-learning\/$/);
+  await expect(page).toHaveURL(/\/ai\/from-rules-to-machine-learning\/(?:\?lang=en)?$/);
   await page.goto(previous);
   await page.locator(".prev-next-link.next").click();
   await expect(page).toHaveURL(new RegExp(path));
