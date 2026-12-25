@@ -4,7 +4,7 @@ const articlePath = "/coding/text-editor-undo-autocomplete-collaboration/";
 
 test("text editor article publishes both runnable solutions and a social card", async ({ page, request }) => {
   await page.goto("/coding/");
-  await page.locator(`a[href="${articlePath}"]`).first().click();
+  await page.locator(`a[href="${articlePath}?lang=en"]`).first().click();
 
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Build a Text Editor: Undo, Autocomplete, and Collaboration");
   await expect(page.locator('.prose pre[data-language="java"]')).toHaveCount(1);
