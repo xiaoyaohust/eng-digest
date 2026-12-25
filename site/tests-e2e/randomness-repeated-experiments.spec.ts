@@ -8,7 +8,7 @@ const topic = "Building Good Experimental Habits";
 test("randomness lesson continues the AI series with working reading links, search, and share assets", async ({ page, request }) => {
   await page.goto("/ai/");
   const group = page.locator(".ai-topic").filter({ has: page.getByRole("heading", { name: topic, exact: true }) });
-  const paths = await group.locator("a.article-card").evaluateAll(cards => cards.map(card => card.getAttribute("href")));
+  const paths = await group.locator("a.article-card").evaluateAll(cards => cards.map(card => card.getAttribute("href")?.replace(/\?lang=en$/, "")));
   expect(paths.indexOf(path)).toBeGreaterThanOrEqual(0);
   expect(paths[paths.indexOf(path) + 1]).toBe(previous);
   await group.locator(`a.article-card[href="${path}"]`).click();

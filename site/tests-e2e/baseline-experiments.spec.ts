@@ -8,7 +8,7 @@ const title = "Baseline Models and Controlled Experiments";
 test("baseline lesson joins its topic with static teaching, search, and share assets", async ({ page, request }) => {
   await page.goto("/ai/");
   const group = page.locator(".ai-topic").filter({ has: page.getByRole("heading", { name: topic, exact: true }) });
-  const lesson = group.locator(`a.article-card[href="${path}"]`);
+  const lesson = group.locator(`a.article-card[href="${path}?lang=en"]`);
   await expect(lesson).toBeVisible();
   const paths = await group.locator("a.article-card").evaluateAll(elements => elements.map(element => element.getAttribute("href")?.replace(/\?lang=en$/, "")));
   expect(paths[paths.indexOf(path) + 1]).toBe(previous);
@@ -53,10 +53,10 @@ test("baseline lesson joins its topic with static teaching, search, and share as
   await page.getByRole("navigation", { name: "Breadcrumb", exact: true }).getByRole("link", { name: topic, exact: true }).click();
   await expect.poll(() => page.getByRole("heading", { name: topic, exact: true }).evaluate(element => element.matches(":target"))).toBe(true);
   await page.goto("/tags/baselines/");
-  await expect(page.locator(`a.article-card[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`a.article-card[href="${path}?lang=en"]`)).toBeVisible();
   await page.goto("/search/");
   await page.locator(".pagefind-ui__search-input").fill(title);
-  await expect(page.locator(`.pagefind-ui__result-link[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`.pagefind-ui__result-link[href="${path}?lang=en"]`)).toBeVisible();
 });
 
 test("baseline lesson tables and formulas remain usable on mobile", async ({ page }) => {
