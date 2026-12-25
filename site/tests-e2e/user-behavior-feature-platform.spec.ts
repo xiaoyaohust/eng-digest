@@ -5,7 +5,7 @@ const image = "https://systemcraftlab.com/social/auto/system-design/user-behavio
 
 test("user behavior feature platform publishes four diagrams and its LinkedIn card", async ({ page, request }) => {
   await page.goto("/system-design/");
-  await page.locator(`a[href="${path}"]`).click();
+  await page.locator(`a[href="${path}?lang=en"]`).click();
 
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(
     "Design a User Behavior Data and Feature Platform",
