@@ -9,7 +9,7 @@ test("ports note joins networking with rendered diagrams, math, and a LinkedIn p
   const cluster = page.locator(".field-topic-cluster").filter({
     has: page.getByRole("heading", { name: "Computer Networking Fundamentals", exact: true }),
   });
-  const hrefs = await cluster.locator("a.article-card").evaluateAll(cards => cards.map(card => card.getAttribute("href")));
+  const hrefs = await cluster.locator("a.article-card").evaluateAll(cards => cards.map(card => card.getAttribute("href")?.replace(/\?lang=en$/, "")));
   expect(hrefs.indexOf(path)).toBeGreaterThanOrEqual(0);
   expect(hrefs.indexOf("/field-notes/nat-addresses-ports-and-connection-state/")).toBeGreaterThan(hrefs.indexOf(path));
   await cluster.locator(`a[href="${path}"]`).click();

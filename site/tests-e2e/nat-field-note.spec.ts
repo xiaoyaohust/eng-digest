@@ -20,7 +20,7 @@ test("NAT note joins networking with rendered mechanisms, search, structured dat
   for (const previous of ["osi-tcp-ip-real-networks", "ip-addresses-in-production", "ipv4-ipv6-production-migration"]) {
     expect(hrefs.indexOf(`/field-notes/${previous}/`)).toBeGreaterThan(hrefs.indexOf(path));
   }
-  await cluster.locator(`a[href="${path}"]`).click();
+  await cluster.locator(`a[href="${path}?lang=en"]`).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
   await expect(page.locator('.navbar a[href="/field-notes/"]')).toHaveAttribute("aria-current", "page");
@@ -52,10 +52,10 @@ test("NAT note joins networking with rendered mechanisms, search, structured dat
   await expect(page.locator(".prose .mermaid-dark:visible")).toHaveCount(3);
   if (process.env.E2E_SCREENSHOTS === "1") await page.locator(".mermaid-diagram").first().screenshot({ path: "test-results/nat-diagram-dark.png", style: ".navbar { visibility: hidden !important; }" });
   await page.goto("/tags/nat/");
-  await expect(page.locator(`a[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`a[href="${path}?lang=en"]`)).toBeVisible();
   await page.goto("/search/");
   await page.locator(".pagefind-ui__search-input").fill("NAT Addresses Ports");
-  await expect(page.locator(`.pagefind-ui__result-link[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`.pagefind-ui__result-link[href="${path}?lang=en"]`)).toBeVisible();
 });
 
 test("NAT diagrams, math, and tables stay contained and keyboard-scrollable on mobile", async ({ page }) => {
