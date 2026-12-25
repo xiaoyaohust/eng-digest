@@ -113,7 +113,7 @@ test("Field Notes uses manually assigned topic clusters and publishes the state 
     );
   await expect(cluster.getByRole("heading", { name: "System Design Fundamentals" })).toBeVisible();
   await expect(cluster.locator(`a[href="${path}?lang=en"]`)).toBeVisible();
-  await expect(cluster.locator('a[href="/field-notes/capacity-estimation-from-dau-to-infrastructure/"]')).toBeVisible();
+  await expect(cluster.locator('a[href="/field-notes/capacity-estimation-from-dau-to-infrastructure/?lang=en"]')).toBeVisible();
   await cluster.locator(`a[href="${path}?lang=en"]`).click();
 
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Stateless vs Stateful: Where Does the State Live?");
@@ -135,7 +135,7 @@ test("Field Notes uses manually assigned topic clusters and publishes the state 
 test("capacity estimation Field Note publishes its diagram and social preview", async ({ page, request }) => {
   const path = "/field-notes/capacity-estimation-from-dau-to-infrastructure/";
   await page.goto("/field-notes/");
-  await page.locator(`.notes-library a[href="${path}"]`).first().click();
+  await page.locator(`.notes-library a[href="${path}?lang=en"]`).first().click();
 
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(
     "Capacity Estimation: From DAU to QPS, Storage, and Bandwidth",
