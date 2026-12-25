@@ -6,7 +6,7 @@ const title = "Resumable Iterators: Checkpoints for Lists and UTF-8 Files";
 
 test("resumable iterator guide publishes both runnable solutions and a share card", async ({ page, request }) => {
   await page.goto("/coding/");
-  await page.locator(`a[href="${path}"]`).click();
+  await page.locator(`a[href="${path}?lang=en"]`).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
   for (const name of ["Problem", "Write the tests before the implementation", "Java solution", "Python solution", "Expected output", "Complexity"]) {
@@ -49,5 +49,5 @@ test("resumable iterator guide publishes both runnable solutions and a share car
   if (process.env.E2E_SCREENSHOTS === "1") await page.screenshot({ path: "test-results/resumable-iterator-mobile.png" });
   await page.goto("/search/");
   await page.locator(".pagefind-ui__search-input").fill("Resumable Iterators");
-  await expect(page.locator(`.pagefind-ui__result-link[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`.pagefind-ui__result-link[href="${path}?lang=en"]`)).toBeVisible();
 });
