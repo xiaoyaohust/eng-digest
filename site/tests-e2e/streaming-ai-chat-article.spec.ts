@@ -9,7 +9,7 @@ test("AI chat design publishes in its cluster with rendered diagrams and a Linke
   const cluster = page.locator(".topic-cluster").filter({
     has: page.getByRole("heading", { name: "AI Platforms & Security", exact: true }),
   });
-  await cluster.locator(`a[href="${path}"]`).click();
+  await cluster.locator(`a[href="${path}?lang=en"]`).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
   await expect(page.locator(".prose .mermaid-diagram svg:visible")).toHaveCount(5);
@@ -52,7 +52,7 @@ test("AI chat design publishes in its cluster with rendered diagrams and a Linke
   });
   await page.goto("/search/");
   await page.locator(".pagefind-ui__search-input").fill("Streaming AI Chat Platform");
-  await expect(page.locator(`.pagefind-ui__result-link[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`.pagefind-ui__result-link[href="${path}?lang=en"]`)).toBeVisible();
   await page.goto("/system-design/secure-enterprise-copilot-api/");
   await expect(page.locator('head link[rel="stylesheet"][href*="/vendor/katex/"]')).toHaveCount(0);
 });
