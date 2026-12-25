@@ -3,7 +3,7 @@ import { expect, test } from "@playwright/test";
 test("durable KV article publishes both solutions and its social preview", async ({ page, request }) => {
   const path = "/coding/durable-kv-store-size-limited-snapshots/";
   await page.goto("/coding/");
-  await page.locator(`a[href="${path}"]`).first().click();
+  await page.locator(`a[href="${path}?lang=en"]`).first().click();
 
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(
     "Durable In-Memory KV Store with Size-Limited Snapshot Files",
