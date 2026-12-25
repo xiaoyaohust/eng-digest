@@ -6,7 +6,7 @@ const title = "Rebalance Overlapping Shard Ranges";
 
 test("shard rebalancing article publishes its solutions, diagram, and social card", async ({ page, request }) => {
   await page.goto("/coding/");
-  await page.locator(`a[href="${path}"]`).click();
+  await page.locator(`a[href="${path}?lang=en"]`).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
   for (const name of ["Problem", "Java solution", "Python solution", "Expected output", "Complexity"]) {
     await expect(page.getByRole("heading", { name, exact: true })).toBeVisible();
@@ -41,5 +41,5 @@ test("shard rebalancing article publishes its solutions, diagram, and social car
   await expect.poll(() => table.evaluate((element) => element.scrollLeft)).toBeGreaterThan(0);
   await page.goto("/search/");
   await page.locator(".pagefind-ui__search-input").fill("Rebalance Overlapping Shard Ranges");
-  await expect(page.locator(`.pagefind-ui__result-link[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`.pagefind-ui__result-link[href="${path}?lang=en"]`)).toBeVisible();
 });
