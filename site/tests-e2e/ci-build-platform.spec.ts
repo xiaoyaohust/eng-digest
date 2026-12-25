@@ -7,8 +7,8 @@ const topic = "Infrastructure & Developer Platforms";
 test("CI design joins developer platforms with five rendered figures and a LinkedIn image", async ({ page, request }) => {
   await page.goto("/system-design/");
   const cluster = page.locator(".topic-cluster").filter({ has: page.getByRole("heading", { name: topic, exact: true }) });
-  await expect(cluster.locator(`a.article-card[href="${path}"]`)).toBeVisible();
-  await cluster.locator(`a.article-card[href="${path}"]`).click();
+  await expect(cluster.locator(`a.article-card[href="${path}?lang=en"]`)).toBeVisible();
+  await cluster.locator(`a.article-card[href="${path}?lang=en"]`).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
   await expect(page.locator('.navbar a[href="/system-design/"]')).toHaveAttribute("aria-current", "page");
@@ -46,7 +46,7 @@ test("CI design joins developer platforms with five rendered figures and a Linke
   if (process.env.E2E_SCREENSHOTS === "1") await page.locator(".mermaid-diagram").first().screenshot({ path: "test-results/ci-architecture-dark.png", style: ".navbar { visibility: hidden !important; }" });
   await page.goto("/search/");
   await page.locator(".pagefind-ui__search-input").fill("CI Build Platform");
-  await expect(page.locator(`.pagefind-ui__result-link[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`.pagefind-ui__result-link[href="${path}?lang=en"]`)).toBeVisible();
 });
 
 test("CI figures and tables stay usable on a phone without page overflow", async ({ page }) => {
