@@ -6,7 +6,7 @@ const title = "Most Frequently Co-Purchased Items";
 
 test("co-purchase article is discoverable with executable examples and social metadata", async ({ page, request }) => {
   await page.goto("/coding/");
-  await page.locator(`a.article-card[href="${path}"]`).click();
+  await page.locator(`a.article-card[href="${path}?lang=en"]`).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
   for (const name of ["Problem", "Java solution", "Python solution", "Expected output", "Complexity"]) {
     await expect(page.getByRole("heading", { name, exact: true })).toBeVisible();
@@ -39,7 +39,7 @@ test("co-purchase article is discoverable with executable examples and social me
   });
   await page.goto("/search/");
   await page.locator(".pagefind-ui__search-input").fill(title);
-  await expect(page.locator(`.pagefind-ui__result-link[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`.pagefind-ui__result-link[href="${path}?lang=en"]`)).toBeVisible();
 });
 
 test("co-purchase article stays readable on mobile without JavaScript", async ({ browser }) => {
