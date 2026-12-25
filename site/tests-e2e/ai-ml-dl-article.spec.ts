@@ -48,10 +48,10 @@ test("AI relationships section follows the first lesson and publishes diagrams a
   await page.locator('.prev-next .prev-next-link.next').click();
   await expect(page).toHaveURL(new RegExp(path));
   await page.goto("/tags/ai-fundamentals/");
-  await expect(page.locator(`a[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`a[href="${path}?lang=en"]`)).toBeVisible();
   await page.goto("/search/");
   await page.locator(".pagefind-ui__search-input").fill("Deep Learning Fit Together");
-  await expect(page.locator(`.pagefind-ui__result-link[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`.pagefind-ui__result-link[href="${path}?lang=en"]`)).toBeVisible();
 });
 
 test("AI relationships diagrams and tables remain usable on mobile", async ({ page }) => {

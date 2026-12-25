@@ -7,7 +7,7 @@ const title = "Discriminative and Generative Models";
 test("generative models section follows the AI sequence and publishes math, diagrams, and sharing metadata", async ({ page, request }) => {
   await page.goto("/ai/");
   const links = page.locator('.ai-library .card-grid > a');
-  const hrefs = await links.evaluateAll((elements) => elements.map((element) => element.getAttribute("href")));
+  const hrefs = await links.evaluateAll((elements) => elements.map((element) => element.getAttribute("href")?.replace(/\?lang=en$/, "")));
   expect(hrefs.indexOf(previous)).toBeGreaterThanOrEqual(0);
   expect(hrefs.indexOf(path)).toBeGreaterThanOrEqual(0);
   expect(hrefs.indexOf(path)).toBeLessThan(hrefs.indexOf(previous));
