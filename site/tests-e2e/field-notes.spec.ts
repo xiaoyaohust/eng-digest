@@ -156,7 +156,7 @@ test("capacity estimation Field Note publishes its diagram and social preview", 
 test("Big-O Field Note publishes its diagrams, sources, and social preview", async ({ page, request }) => {
   const path = "/field-notes/big-o-in-system-design/";
   await page.goto("/field-notes/");
-  await page.locator(`.notes-library a[href="${path}"]`).first().click();
+  await page.locator(`.notes-library a[href="${path}?lang=en"]`).first().click();
 
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("How Much Does Big-O Matter in System Design?");
   await expect(page.locator(".prose .mermaid-diagram svg:visible")).toHaveCount(2, { timeout: 30_000 });
