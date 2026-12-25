@@ -5,7 +5,7 @@ const path = `/coding/${slug}/`;
 
 test("distributed counting guide publishes runnable solutions, a diagram, and a share image", async ({ page, request }) => {
   await page.goto("/coding/");
-  await page.locator(`a[href="${path}"]`).click();
+  await page.locator(`a[href="${path}?lang=en"]`).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(
     "Counting a Distributed Tree with Async Messages",
   );
@@ -34,5 +34,5 @@ test("distributed counting guide publishes runnable solutions, a diagram, and a 
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   await page.goto("/search/");
   await page.locator(".pagefind-ui__search-input").fill("Counting a Distributed Tree");
-  await expect(page.locator(`.pagefind-ui__result-link[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`.pagefind-ui__result-link[href="${path}?lang=en"]`)).toBeVisible();
 });
