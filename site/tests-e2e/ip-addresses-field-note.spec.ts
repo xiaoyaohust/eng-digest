@@ -15,7 +15,7 @@ test("IP addressing article joins the existing networking category and publishes
   await expect(page.getByRole("navigation", { name: "Engineering Field Notes topics" })
     .getByRole("link", { name: new RegExp(topic) })).toHaveAttribute("href", `#${clusterId}`);
   await expect(cluster.locator('a[href="/field-notes/osi-tcp-ip-real-networks/?lang=en"]')).toBeVisible();
-  await cluster.locator(`a[href="${path}"]`).click();
+  await cluster.locator(`a[href="${path}?lang=en"]`).click();
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
   await expect(page.locator(".prose .mermaid-diagram svg:visible")).toHaveCount(3, { timeout: 30_000 });
@@ -53,7 +53,7 @@ test("IP addressing article joins the existing networking category and publishes
   }
   await page.goto("/search/");
   await page.locator(".pagefind-ui__search-input").fill("IP Addresses in Production");
-  await expect(page.locator(`.pagefind-ui__result-link[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`.pagefind-ui__result-link[href="${path}?lang=en"]`)).toBeVisible();
 });
 
 test("IP addressing diagrams and tables remain usable on mobile", async ({ page }) => {
