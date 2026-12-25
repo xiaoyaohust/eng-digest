@@ -8,7 +8,7 @@ const title = "Case Study: From a Vague Request to a Verifiable AI Task";
 test("case study joins the current AI topic with static teaching material, search, and share assets", async ({ page, request }) => {
   await page.goto("/ai/");
   const group = page.locator(".ai-topic").filter({ has: page.getByRole("heading", { name: topic, exact: true }) });
-  const hrefs = await group.locator("a.article-card").evaluateAll((cards) => cards.map((card) => card.getAttribute("href")));
+  const hrefs = await group.locator("a.article-card").evaluateAll((cards) => cards.map((card) => card.getAttribute("href")?.replace(/\?lang=en$/, "")));
   expect(hrefs.indexOf(path)).toBeGreaterThanOrEqual(0);
   expect(hrefs.indexOf(previous)).toBeGreaterThanOrEqual(0);
   expect(hrefs.indexOf(path)).toBeLessThan(hrefs.indexOf(previous));
