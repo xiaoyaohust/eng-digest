@@ -3,7 +3,7 @@ import { expect, test } from "@playwright/test";
 test("memory allocator article publishes both solutions and its social preview", async ({ page, request }) => {
   const path = "/coding/memory-allocator-first-fit-best-fit/";
   await page.goto("/coding/");
-  await page.locator(`a[href="${path}"]`).first().click();
+  await page.locator(`a[href="${path}?lang=en"]`).first().click();
 
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(
     "Build a Memory Allocator: First-Fit, Best-Fit, and Coalescing",
