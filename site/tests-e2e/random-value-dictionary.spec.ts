@@ -5,7 +5,7 @@ const title = "Random Values from a Dictionary: Frequency and Distinct Sampling"
 
 test("random dictionary article publishes both solutions, sampling rules, search, and a share card", async ({ page, request }) => {
   await page.goto("/coding/");
-  await page.locator(`a.article-card[href="${path}"]`).click();
+  await page.locator(`a.article-card[href="${path}?lang=en"]`).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
   await expect(page.locator('.navbar a[href="/coding/"]')).toHaveAttribute("aria-current", "page");
@@ -40,10 +40,10 @@ test("random dictionary article publishes both solutions, sampling rules, search
   await expect(page.locator(".mermaid-dark:visible")).toHaveCount(1);
   if (process.env.E2E_SCREENSHOTS === "1") await diagram.screenshot({ path: "test-results/random-dictionary-dark.png", style: ".navbar { visibility: hidden !important; }" });
   await page.goto("/tags/randomization/");
-  await expect(page.locator(`a.article-card[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`a.article-card[href="${path}?lang=en"]`)).toBeVisible();
   await page.goto("/search/");
   await page.locator(".pagefind-ui__search-input").fill("Dictionary Frequency Distinct Sampling");
-  await expect(page.locator(`.pagefind-ui__result-link[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`.pagefind-ui__result-link[href="${path}?lang=en"]`)).toBeVisible();
 });
 
 test("random dictionary teaching remains usable on mobile without browser JavaScript", async ({ browser, baseURL }) => {
