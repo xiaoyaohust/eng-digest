@@ -8,7 +8,7 @@ test("model lifecycle lesson joins AI Foundations with static diagrams, math, an
   await page.goto("/ai/");
   // New lessons can precede this one in the newest-first library while its
   // teaching sequence remains unchanged.
-  const hrefs = await page.locator(".ai-library .article-card").evaluateAll((cards) => cards.map((card) => card.getAttribute("href")));
+  const hrefs = await page.locator(".ai-library .article-card").evaluateAll((cards) => cards.map((card) => card.getAttribute("href")?.replace(/\?lang=en$/, "")));
   expect(hrefs.indexOf(path)).toBeGreaterThanOrEqual(0);
   expect(hrefs.indexOf(previous)).toBeGreaterThanOrEqual(0);
   expect(hrefs.indexOf(path)).toBeLessThan(hrefs.indexOf(previous));
