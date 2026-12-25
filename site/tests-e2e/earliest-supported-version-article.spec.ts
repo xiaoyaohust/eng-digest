@@ -6,7 +6,7 @@ const title = "Find the Earliest Supported Library Version";
 
 test("version search article publishes runnable solutions, static diagram, and a share image", async ({ page, request }) => {
   await page.goto("/coding/");
-  await page.locator(`a[href="${path}"]`).click();
+  await page.locator(`a[href="${path}?lang=en"]`).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
   for (const name of ["Problem", "Java solution", "Python solution", "Expected output", "Complexity"]) {
@@ -54,5 +54,5 @@ test("version search article publishes runnable solutions, static diagram, and a
   if (process.env.E2E_SCREENSHOTS === "1") await page.screenshot({ path: "test-results/earliest-supported-version-mobile.png" });
   await page.goto("/search/");
   await page.locator(".pagefind-ui__search-input").fill("Earliest Supported Library Version");
-  await expect(page.locator(`.pagefind-ui__result-link[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`.pagefind-ui__result-link[href="${path}?lang=en"]`)).toBeVisible();
 });
