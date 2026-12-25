@@ -9,7 +9,7 @@ test("metrics lesson publishes in the newest topic with working reading links an
   await page.goto("/ai/");
   const group = page.locator(".ai-topic").filter({ has: page.getByRole("heading", { name: topic, exact: true }) });
   await expect(group.getByRole("heading", { name: topic, exact: true })).toBeVisible();
-  const hrefs = await group.locator("a.article-card").evaluateAll((cards) => cards.map((card) => card.getAttribute("href")));
+  const hrefs = await group.locator("a.article-card").evaluateAll((cards) => cards.map((card) => card.getAttribute("href")?.replace(/\?lang=en$/, "")));
   expect(hrefs.indexOf(path)).toBeGreaterThanOrEqual(0);
   expect(hrefs.indexOf(previous)).toBeGreaterThanOrEqual(0);
   expect(hrefs.indexOf(path)).toBeLessThan(hrefs.indexOf(previous));
