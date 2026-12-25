@@ -13,7 +13,7 @@ test("case study joins the current AI topic with static teaching material, searc
   expect(hrefs.indexOf(previous)).toBeGreaterThanOrEqual(0);
   expect(hrefs.indexOf(path)).toBeLessThan(hrefs.indexOf(previous));
   await expect(group.getByRole("heading", { name: topic, exact: true })).toBeVisible();
-  await group.locator(`a[href="${path}"]`).click();
+  await group.locator(`a[href="${path}?lang=en"]`).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
   await expect(page.locator('.navbar a[href="/ai/"]')).toHaveAttribute("aria-current", "page");
@@ -51,10 +51,10 @@ test("case study joins the current AI topic with static teaching material, searc
   await page.getByRole("navigation", { name: "Breadcrumb", exact: true }).getByRole("link", { name: topic, exact: true }).click();
   await expect.poll(() => page.getByRole("heading", { name: topic, exact: true }).evaluate((element) => element.matches(":target"))).toBe(true);
   await page.goto("/tags/problem-framing/");
-  await expect(page.locator(`a[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`a[href="${path}?lang=en"]`)).toBeVisible();
   await page.goto("/search/");
   await page.locator(".pagefind-ui__search-input").fill("From a Vague Request");
-  await expect(page.locator(`.pagefind-ui__result-link[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`.pagefind-ui__result-link[href="${path}?lang=en"]`)).toBeVisible();
 });
 
 test("case study tables and math remain contained and keyboard-scrollable on mobile", async ({ page }) => {

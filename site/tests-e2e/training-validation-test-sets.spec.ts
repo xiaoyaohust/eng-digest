@@ -10,8 +10,8 @@ test("split lesson opens a new AI category without moving earlier lessons and pu
   const group = page.locator(".ai-topic").filter({ has: page.getByRole("heading", { name: topic, exact: true }) });
   await expect(group.locator(`a.article-card[href="${path}"]`)).toBeVisible();
   const earlier = page.locator(".ai-topic").filter({ has: page.getByRole("heading", { name: "From Real-World Problems to AI Tasks", exact: true }) });
-  await expect(earlier.locator(`a[href="${previous}"]`)).toBeVisible();
-  await expect(group.locator(`a[href="${previous}"]`)).toHaveCount(0);
+  await expect(earlier.locator(`a[href="${previous}?lang=en"]`)).toBeVisible();
+  await expect(group.locator(`a[href^="${previous}"]`)).toHaveCount(0);
   await page.getByRole("navigation", { name: "AI Foundations topics" }).getByRole("link", { name: topic, exact: false }).click();
   await expect.poll(() => group.getByRole("heading", { name: topic, exact: true }).evaluate((element) => element.matches(":target"))).toBe(true);
   await group.locator(`a[href="${path}"]`).click();
