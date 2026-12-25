@@ -6,7 +6,7 @@ const image = `https://systemcraftlab.com/social/auto/field-notes/${slug}.png`;
 
 test("trade-offs Field Note is published with rendered diagrams, sources, and a social card", async ({ page, request }) => {
   await page.goto("/field-notes/");
-  await page.locator(`.notes-library a[href="${path}"]`).first().click();
+  await page.locator(`.notes-library a[href="${path}?lang=en"]`).first().click();
 
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("The Trade-offs Behind Every System Design");
   await expect(page.locator(".prose .mermaid-diagram svg:visible")).toHaveCount(2, { timeout: 30_000 });
