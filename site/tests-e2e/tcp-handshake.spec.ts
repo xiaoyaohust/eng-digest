@@ -12,7 +12,7 @@ test("TCP handshake note joins networking with static figures, math, search, and
   const hrefs = await cluster.locator("a.article-card").evaluateAll(cards => cards.map(card => card.getAttribute("href")?.replace(/\?lang=en$/, "")));
   expect(hrefs.indexOf(path)).toBeGreaterThanOrEqual(0);
   expect(hrefs.indexOf("/field-notes/tcp-reliable-bytes-congestion-and-failure/")).toBeGreaterThan(hrefs.indexOf(path));
-  await cluster.locator(`a[href="${path}"]`).click();
+  await cluster.locator(`a[href="${path}?lang=en"]`).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(/TCP[’']s Three-Way Handshake: State, Latency, and Failure/);
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
   await expect(page.locator(".prose .mermaid-diagram svg:visible")).toHaveCount(4);
@@ -46,10 +46,10 @@ test("TCP handshake note joins networking with static figures, math, search, and
   await expect(page.locator(".prose .mermaid-dark:visible")).toHaveCount(4);
   if (process.env.E2E_SCREENSHOTS === "1") await page.locator(".mermaid-diagram").first().screenshot({ path: "test-results/tcp-handshake-dark.png", style: ".navbar { visibility: hidden !important; }" });
   await page.goto("/tags/tcp/");
-  await expect(page.locator(`a.article-card[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`a.article-card[href="${path}?lang=en"]`)).toBeVisible();
   await page.goto("/search/");
   await page.locator(".pagefind-ui__search-input").fill("Three-Way Handshake");
-  await expect(page.locator(`.pagefind-ui__result-link[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`.pagefind-ui__result-link[href="${path}?lang=en"]`)).toBeVisible();
 });
 
 test("TCP handshake figures, tables, and formulas stay usable on a phone", async ({ page }) => {
