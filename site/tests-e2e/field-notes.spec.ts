@@ -56,7 +56,7 @@ test("scalability Field Note appears in the library with a rendered diagram and 
 test("reliability Field Note publishes its recovery diagrams and share image", async ({ page, request }) => {
   const path = "/field-notes/reliability-fault-tolerance-recovery/";
   await page.goto("/field-notes/");
-  await page.locator(`.notes-library a[href="${path}"]`).first().click();
+  await page.locator(`.notes-library a[href="${path}?lang=en"]`).first().click();
 
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Reliability and Fault Tolerance: The Recovery Path");
   await expect(page.locator(".prose .mermaid-diagram svg:visible")).toHaveCount(3, { timeout: 30_000 });
