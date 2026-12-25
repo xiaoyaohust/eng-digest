@@ -42,7 +42,7 @@ test("Copilot architecture diagrams remain readable on mobile", async ({ page })
 
 test("restaurant analytics article renders its diagrams and LinkedIn preview", async ({ page, request }) => {
   await page.goto("/system-design/");
-  await page.locator('a[href="/system-design/real-time-restaurant-analytics/"]').click();
+  await page.locator('a[href="/system-design/real-time-restaurant-analytics/?lang=en"]').click();
 
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Design a Real-Time Restaurant Analytics Dashboard");
   await expect(page.locator(".prose .mermaid-diagram svg:visible")).toHaveCount(3, { timeout: 30_000 });
