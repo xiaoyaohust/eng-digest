@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="362" viewBox="0 0 480 362" role="img" aria-labelledby="title" xml:lang="en">
+  <title id="title">Cross-entropy loss of one example against the predicted probability</title>
+  <rect x="0" y="0" width="480" height="362" rx="12" fill="#f6f9fc"/>
+  <g font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+    <text x="25.0" y="30.0" text-anchor="start" font-size="18" fill="#142937" font-weight="700">Cross-entropy loss of one example</text>
+    <text x="25.0" y="52.0" text-anchor="start" font-size="13" fill="#37576b">loss</text>
+    <rect x="50" y="62" width="405" height="250" fill="#ffffff" stroke="#b9cdd8"/>
+    <text x="54.0" y="329.0" text-anchor="middle" font-size="13" fill="#37576b">0</text>
+    <path d="M131.0 62V312" stroke="#dbe5ec"/>
+    <text x="131.0" y="329.0" text-anchor="middle" font-size="13" fill="#37576b">0.2</text>
+    <path d="M212.0 62V312" stroke="#dbe5ec"/>
+    <text x="212.0" y="329.0" text-anchor="middle" font-size="13" fill="#37576b">0.4</text>
+    <path d="M293.0 62V312" stroke="#dbe5ec"/>
+    <text x="293.0" y="329.0" text-anchor="middle" font-size="13" fill="#37576b">0.6</text>
+    <path d="M374.0 62V312" stroke="#dbe5ec"/>
+    <text x="374.0" y="329.0" text-anchor="middle" font-size="13" fill="#37576b">0.8</text>
+    <text x="453.0" y="329.0" text-anchor="middle" font-size="13" fill="#37576b">1</text>
+    <text x="44.0" y="316.5" text-anchor="end" font-size="13" fill="#37576b">0</text>
+    <path d="M50 262.0H455" stroke="#dbe5ec"/>
+    <text x="44.0" y="266.5" text-anchor="end" font-size="13" fill="#37576b">1</text>
+    <path d="M50 212.0H455" stroke="#dbe5ec"/>
+    <text x="44.0" y="216.5" text-anchor="end" font-size="13" fill="#37576b">2</text>
+    <path d="M50 162.0H455" stroke="#dbe5ec"/>
+    <text x="44.0" y="166.5" text-anchor="end" font-size="13" fill="#37576b">3</text>
+    <path d="M50 112.0H455" stroke="#dbe5ec"/>
+    <text x="44.0" y="116.5" text-anchor="end" font-size="13" fill="#37576b">4</text>
+    <text x="44.0" y="66.5" text-anchor="end" font-size="13" fill="#37576b">5</text>
+    <polyline points="52.7,62.0 52.9,65.5 53.1,68.9 53.4,72.4 53.6,75.8 53.9,79.3 54.1,82.7 54.4,86.2 54.7,89.7 55.1,93.1 55.4,96.6 55.8,100.0 56.3,103.5 56.7,107.0 57.2,110.4 57.7,113.9 58.3,117.3 58.8,120.8 59.5,124.2 60.2,127.7 60.9,131.2 61.7,134.6 62.5,138.1 63.4,141.5 64.4,145.0 65.4,148.5 66.5,151.9 67.7,155.4 68.9,158.8 70.3,162.3 71.7,165.7 73.3,169.2 75.0,172.7 76.7,176.1 78.7,179.6 80.7,183.0 82.9,186.5 85.3,190.0 87.8,193.4 90.5,196.9 94.5,201.6 100.7,208.1 106.8,213.8 112.9,218.9 119.0,223.5 125.1,227.7 131.2,231.7 137.3,235.3 143.4,238.7 149.5,241.8 155.6,244.8 161.8,247.6 167.9,250.3 174.0,252.8 180.1,255.2 186.2,257.5 192.3,259.7 198.4,261.8 204.5,263.8 210.6,265.8 216.7,267.6 222.8,269.4 229.0,271.2 235.1,272.8 241.2,274.5 247.3,276.0 253.4,277.6 259.5,279.0 265.6,280.5 271.7,281.9 277.8,283.2 283.9,284.6 290.0,285.8 296.2,287.1 302.3,288.3 308.4,289.5 314.5,290.7 320.6,291.8 326.7,293.0 332.8,294.0 338.9,295.1 345.0,296.2 351.1,297.2 357.3,298.2 363.4,299.2 369.5,300.1 375.6,301.1 381.7,302.0 387.8,302.9 393.9,303.8 400.0,304.7 406.1,305.6 412.2,306.4 418.3,307.3 424.5,308.1 430.6,308.9 436.7,309.7 442.8,310.5 448.9,311.2 455.0,312.0" fill="none" stroke="#2f5f9e" stroke-width="2.5" stroke-linejoin="round"/>
+    <polyline points="452.3,62.0 452.1,65.5 451.9,68.9 451.6,72.4 451.4,75.8 451.1,79.3 450.9,82.7 450.6,86.2 450.3,89.7 449.9,93.1 449.6,96.6 449.2,100.0 448.7,103.5 448.3,107.0 447.8,110.4 447.3,113.9 446.7,117.3 446.2,120.8 445.5,124.2 444.8,127.7 444.1,131.2 443.3,134.6 442.5,138.1 441.6,141.5 440.6,145.0 439.6,148.5 438.5,151.9 437.3,155.4 436.1,158.8 434.7,162.3 433.3,165.7 431.7,169.2 430.0,172.7 428.3,176.1 426.3,179.6 424.3,183.0 422.1,186.5 419.7,190.0 417.2,193.4 414.5,196.9 410.4,201.6 404.3,208.1 398.2,213.8 392.1,218.9 386.0,223.5 379.9,227.7 373.8,231.7 367.7,235.3 361.6,238.7 355.5,241.8 349.4,244.8 343.2,247.6 337.1,250.3 331.0,252.8 324.9,255.2 318.8,257.5 312.7,259.7 306.6,261.8 300.5,263.8 294.4,265.8 288.3,267.6 282.2,269.4 276.0,271.2 269.9,272.8 263.8,274.5 257.7,276.0 251.6,277.6 245.5,279.0 239.4,280.5 233.3,281.9 227.2,283.2 221.1,284.6 215.0,285.8 208.8,287.1 202.7,288.3 196.6,289.5 190.5,290.7 184.4,291.8 178.3,293.0 172.2,294.0 166.1,295.1 160.0,296.2 153.9,297.2 147.7,298.2 141.6,299.2 135.5,300.1 129.4,301.1 123.3,302.0 117.2,302.9 111.1,303.8 105.0,304.7 98.9,305.6 92.8,306.4 86.7,307.3 80.5,308.1 74.4,308.9 68.3,309.7 62.2,310.5 56.1,311.2 50.0,312.0" fill="none" stroke="#c77700" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="7 4"/>
+    <circle cx="54.0" cy="81.7" r="4.5" fill="#2f5f9e" stroke="#ffffff" stroke-width="1.2"/>
+    <circle cx="252.5" cy="277.3" r="4.5" fill="#142937" stroke="#ffffff" stroke-width="1.2"/>
+    <circle cx="414.5" cy="306.7" r="4.5" fill="#2f5f9e" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="67.0" y="86.2" text-anchor="start" font-size="13" fill="#142937" stroke="#ffffff" stroke-width="3" paint-order="stroke">p</text>
+    <text x="78.5" y="86.2" text-anchor="start" font-size="13" fill="#142937" stroke="#ffffff" stroke-width="3" paint-order="stroke">= 0.01, y = 1: 4.61</text>
+    <path d="M68.5 77.6L71.1 75.0L73.7 77.6" fill="none" stroke="#142937" stroke-width="1.2" stroke-linecap="round"/>
+    <text x="212.5" y="305.5" text-anchor="start" font-size="13" fill="#142937" stroke="#ffffff" stroke-width="3" paint-order="stroke">p</text>
+    <text x="223.9" y="305.5" text-anchor="start" font-size="13" fill="#142937" stroke="#ffffff" stroke-width="3" paint-order="stroke">= 0.5: 0.69</text>
+    <path d="M213.9 296.9L216.5 294.3L219.1 296.9" fill="none" stroke="#142937" stroke-width="1.2" stroke-linecap="round"/>
+    <text x="310.5" y="282.0" text-anchor="start" font-size="13" fill="#142937" stroke="#ffffff" stroke-width="3" paint-order="stroke">p</text>
+    <text x="321.9" y="282.0" text-anchor="start" font-size="13" fill="#142937" stroke="#ffffff" stroke-width="3" paint-order="stroke">= 0.9, y = 1: 0.11</text>
+    <path d="M311.9 273.4L314.5 270.8L317.1 273.4" fill="none" stroke="#142937" stroke-width="1.2" stroke-linecap="round"/>
+    <polyline points="170.0,136.0 196.0,136.0" fill="none" stroke="#2f5f9e" stroke-width="2.5" stroke-linejoin="round"/>
+    <text x="204.0" y="140.5" text-anchor="start" font-size="14" fill="#142937">y = 1: </text>
+    <text x="289.2" y="140.5" text-anchor="end" font-size="14" fill="#142937">−log p</text>
+    <path d="M282.2 131.2L285.0 128.4L287.8 131.2" fill="none" stroke="#142937" stroke-width="1.2" stroke-linecap="round"/>
+    <polyline points="170.0,160.0 196.0,160.0" fill="none" stroke="#c77700" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="7 4"/>
+    <text x="204.0" y="164.5" text-anchor="start" font-size="14" fill="#142937">y = 0: </text>
+    <text x="316.6" y="164.5" text-anchor="end" font-size="14" fill="#142937">−log(1 − p</text>
+    <path d="M309.6 155.2L312.4 152.4L315.2 155.2" fill="none" stroke="#142937" stroke-width="1.2" stroke-linecap="round"/>
+    <text x="317.1" y="164.5" text-anchor="start" font-size="14" fill="#142937">)</text>
+    <text x="252.5" y="349.0" text-anchor="middle" font-size="13" fill="#37576b">predicted probability of class 1</text>
+  </g>
+</svg>
