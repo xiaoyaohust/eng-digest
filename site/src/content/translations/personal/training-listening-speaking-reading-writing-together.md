@@ -561,4 +561,4 @@ Una boTElla de‿Agua, por faVOR.
 
 两天以后，先不看文字，听一遍咖啡店对话的第三句并写下来，再对照原文改错。然后把第一天的录音找出来，重新录一遍，比较哪一句不再断开。
 
-选材料和录音时，继续用 1.1 里定下的[那一套发音和称谓](/zh/personal/spanish/where-spanish-is-spoken-and-regional-differences/)。标注时，把 1.2 里给自己选的[三个难点](/zh/personal/spanish/main-difficulties-for-chinese-speakers/)带进来，每次多看一眼。20 分钟的练法有了，下一节会把它放进更长的安排里，建立学习计划和个人学习档案。
+选材料和录音时，继续用 1.1 里定下的[那一套发音和称谓](/zh/personal/spanish/where-spanish-is-spoken-and-regional-differences/)。标注时，把 1.2 里给自己选的[三个难点](/zh/personal/spanish/main-difficulties-for-chinese-speakers/)带进来，每次多看一眼。20 分钟的练法有了，[下一节](/zh/personal/spanish/building-a-study-plan-and-learning-portfolio/)会把它放进更长的安排里，建立学习计划和个人学习档案。
