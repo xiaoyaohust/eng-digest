@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 813" width="420" height="813" role="img" aria-labelledby="title description" lang="en">
+  <title id="title">Playback, notice, and telemetry state flows</title>
+  <desc id="description">Playback uses an epoch and increasing checkpoint sequence. Announcements commit with an outbox and replay by sequence. Telemetry is spooled locally and removed after the ground persists and acknowledges the batch.</desc>
+  <style>
+    text { font-family: Arial, sans-serif; }
+    .title { font-size: 21px; font-weight: 700; }
+    .section { font-size: 18px; font-weight: 700; }
+    .boxTitle { font-size: 16px; font-weight: 700; }
+    .body { font-size: 16px; }
+    .small { font-size: 14px; }
+  </style>
+  <defs>
+    <marker id="teal-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#72e4d6" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="amber-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#ffc979" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="blue-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#a0c6ff" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="danger-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#f9aaae" d="M0 0L6 3 0 6Z" /></marker>
+  </defs>
+  <rect width="420" height="813" rx="13" fill="#101b2c" />
+  <text x="28" y="35" class="title" fill="#f0f6ff" text-anchor="start">Onboard control plane flows</text>
+  <rect x="28" y="46" width="48" height="3" rx="1" fill="#72e4d6" stroke="none" />
+  <rect x="14" y="60" width="392" height="226" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="88" class="section" fill="#72e4d6" text-anchor="start">Playback · Checkpoint ordering</text>
+  <rect x="27" y="103" width="366" height="78" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="39" y="126" class="boxTitle" fill="#72e4d6" text-anchor="start">Grant → New play_epoch</text>
+  <text x="39" y="148" class="body" fill="#d6e0ef" text-anchor="start">New grant: play_epoch + 1, last_seq = 0</text>
+  <text x="39" y="171" class="body" fill="#d6e0ef" text-anchor="start">Same request_id: same grant and epoch</text>
+  <path d="M42 181V195" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <rect x="27" y="197" width="366" height="78" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="39" y="220" class="boxTitle" fill="#72e4d6" text-anchor="start">PUT progress · Conditional write</text>
+  <text x="39" y="242" class="body" fill="#d6e0ef" text-anchor="start">Same play_epoch AND last_seq &lt; seq</text>
+  <text x="39" y="265" class="body" fill="#d6e0ef" text-anchor="start">Backward seek works. Stale writes lose.</text>
+  <rect x="14" y="300" width="392" height="253" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="328" class="section" fill="#ffc979" text-anchor="start">Announcements · Outbox + SSE</text>
+  <rect x="27" y="345" width="366" height="77" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="39" y="368" class="boxTitle" fill="#ffc979" text-anchor="start">Commit before ACK</text>
+  <text x="39" y="390" class="body" fill="#d6e0ef" text-anchor="start">Lock flight_counter, then assign seq.</text>
+  <text x="39" y="413" class="body" fill="#d6e0ef" text-anchor="start">Write announcement + outbox together.</text>
+  <path d="M42 422V439" stroke="#ffc979" stroke-width="2" fill="none" stroke-dasharray="5 5" marker-end="url(#amber-arrow)" />
+  <rect x="27" y="441" width="366" height="101" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="39" y="464" class="boxTitle" fill="#ffc979" text-anchor="start">Dispatch live, replay after reconnect</text>
+  <text x="39" y="486" class="body" fill="#d6e0ef" text-anchor="start">Dispatcher → SSE · Seat ACKs receipt</text>
+  <text x="39" y="509" class="body" fill="#d6e0ef" text-anchor="start">Pull after_seq, order and dedupe by seq.</text>
+  <text x="39" y="532" class="body" fill="#d6e0ef" text-anchor="start">Recover gaps before advancing the cursor.</text>
+  <rect x="14" y="567" width="392" height="231" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="596" class="section" fill="#a0c6ff" text-anchor="start">Telemetry · Bounded spool</text>
+  <rect x="27" y="613" width="366" height="77" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="39" y="636" class="boxTitle" fill="#a0c6ff" text-anchor="start">Heartbeat updates device snapshot</text>
+  <text x="39" y="658" class="body" fill="#d6e0ef" text-anchor="start">Check heartbeat_epoch and sequence.</text>
+  <text x="39" y="681" class="body" fill="#d6e0ef" text-anchor="start">Buffer diagnostic events in telemetry_spool.</text>
+  <path d="M42 690V707" stroke="#a0c6ff" stroke-width="2" fill="none" stroke-dasharray="5 5" marker-end="url(#blue-arrow)" />
+  <rect x="27" y="709" width="366" height="78" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="39" y="732" class="boxTitle" fill="#a0c6ff" text-anchor="start">Upload a batch at a ground stop</text>
+  <text x="39" y="754" class="body" fill="#d6e0ef" text-anchor="start">Ground persists data + telemetry_receipt.</text>
+  <text x="39" y="777" class="body" fill="#d6e0ef" text-anchor="start">Purge local events after durable ACK.</text>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 794" width="420" height="794" role="img" aria-labelledby="title description" lang="en">
+  <title id="title">Security domains and offline DRM</title>
+  <desc id="description">Four separated network domains, followed by device certificate authentication, local playback authorization, media token membership checks, and a separate offline DRM license.</desc>
+  <style>
+    text { font-family: Arial, sans-serif; }
+    .title { font-size: 21px; font-weight: 700; }
+    .section { font-size: 18px; font-weight: 700; }
+    .boxTitle { font-size: 16px; font-weight: 700; }
+    .body { font-size: 16px; }
+    .small { font-size: 14px; }
+  </style>
+  <defs>
+    <marker id="teal-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#72e4d6" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="amber-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#ffc979" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="blue-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#a0c6ff" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="danger-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#f9aaae" d="M0 0L6 3 0 6Z" /></marker>
+  </defs>
+  <rect width="420" height="794" rx="13" fill="#101b2c" />
+  <text x="28" y="35" class="title" fill="#f0f6ff" text-anchor="start">Security domains and offline DRM</text>
+  <rect x="28" y="46" width="48" height="3" rx="1" fill="#72e4d6" stroke="none" />
+  <rect x="14" y="60" width="392" height="273" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="87" class="section" fill="#a0c6ff" text-anchor="start">Isolate four security domains</text>
+  <rect x="26" y="103" width="179" height="78" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="38" y="126" class="boxTitle" fill="#72e4d6" text-anchor="start">Passenger IFE LAN</text>
+  <text x="38" y="148" class="body" fill="#d6e0ef" text-anchor="start">Managed seats</text>
+  <text x="38" y="171" class="body" fill="#d6e0ef" text-anchor="start">and local media</text>
+  <rect x="215" y="103" width="179" height="78" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="227" y="126" class="boxTitle" fill="#72e4d6" text-anchor="start">Crew admin</text>
+  <text x="227" y="148" class="body" fill="#d6e0ef" text-anchor="start">Separate roles</text>
+  <text x="227" y="171" class="body" fill="#d6e0ef" text-anchor="start">and admin routes</text>
+  <rect x="26" y="193" width="179" height="78" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="38" y="216" class="boxTitle" fill="#ffc979" text-anchor="start">Ground update</text>
+  <text x="38" y="238" class="body" fill="#d6e0ef" text-anchor="start">Signed manifests</text>
+  <text x="38" y="261" class="body" fill="#d6e0ef" text-anchor="start">Ground only</text>
+  <rect x="215" y="193" width="179" height="78" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="227" y="216" class="boxTitle" fill="#f9aaae" text-anchor="start">Avionics</text>
+  <text x="227" y="238" class="body" fill="#d6e0ef" text-anchor="start">Independent domain</text>
+  <text x="227" y="261" class="body" fill="#d6e0ef" text-anchor="start">One-way data out</text>
+  <path d="M304 271V292H237" stroke="#f9aaae" stroke-width="2" fill="none" marker-end="url(#danger-arrow)" />
+  <text x="28" y="298" class="boxTitle" fill="#f9aaae" text-anchor="start">Flight Data Gateway</text>
+  <text x="28" y="320" class="body" fill="#aabbd1" text-anchor="start">Read-only to IFE · no return path</text>
+  <rect x="14" y="348" width="392" height="77" rx="10" fill="#15253a" stroke="#415672" />
+  <rect x="14" y="360" width="3" height="53" rx="2" fill="#72e4d6" stroke="none" />
+  <text x="28" y="374" class="section" fill="#72e4d6" text-anchor="start">Device certificate → Session</text>
+  <text x="28" y="399" class="body" fill="#d6e0ef" text-anchor="start">Server derives flight, seat, and session.</text>
+  <path d="M42 425V441" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <rect x="14" y="443" width="392" height="100" rx="10" fill="#15253a" stroke="#415672" />
+  <rect x="14" y="455" width="3" height="76" rx="2" fill="#72e4d6" stroke="none" />
+  <text x="28" y="469" class="section" fill="#72e4d6" text-anchor="start">POST /v1/playbacks</text>
+  <text x="28" y="494" class="body" fill="#d6e0ef" text-anchor="start">Check device, rating, and rights window.</text>
+  <text x="28" y="517" class="body" fill="#d6e0ef" text-anchor="start">Issue scoped, device-bound media_token.</text>
+  <path d="M42 543V558H22V602H40" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <path d="M22 602V716H40" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <rect x="40" y="569" width="366" height="89" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="52" y="592" class="boxTitle" fill="#72e4d6" text-anchor="start">Media GET · Encrypted objects</text>
+  <text x="52" y="614" class="body" fill="#d6e0ef" text-anchor="start">Verify token and release_blob membership.</text>
+  <text x="52" y="637" class="body" fill="#d6e0ef" text-anchor="start">Deliver only authorized hashes.</text>
+  <rect x="40" y="681" width="366" height="89" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="52" y="704" class="boxTitle" fill="#a0c6ff" text-anchor="start">POST /v1/licenses · Offline DRM</text>
+  <text x="52" y="726" class="body" fill="#d6e0ef" text-anchor="start">Local challenge → device-bound license</text>
+  <text x="52" y="749" class="body" fill="#d6e0ef" text-anchor="start">Trusted player decrypts with valid rights.</text>
+</svg>

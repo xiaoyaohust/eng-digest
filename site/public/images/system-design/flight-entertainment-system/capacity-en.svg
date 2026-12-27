@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 727" width="420" height="727" role="img" aria-labelledby="title description" lang="en">
+  <title id="title">Aircraft capacity and ground update budget</title>
+  <desc id="description">Typical and full-cabin throughput with headroom, the 8 TB per-node SSD budget, and the bandwidth needed for 100 GB versus the 31.5 GB a 200 Mbps link delivers in 30 minutes.</desc>
+  <style>
+    text { font-family: Arial, sans-serif; }
+    .title { font-size: 21px; font-weight: 700; }
+    .section { font-size: 18px; font-weight: 700; }
+    .boxTitle { font-size: 16px; font-weight: 700; }
+    .body { font-size: 16px; }
+    .small { font-size: 14px; }
+  </style>
+  <defs>
+    <marker id="teal-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#72e4d6" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="amber-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#ffc979" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="blue-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#a0c6ff" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="danger-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#f9aaae" d="M0 0L6 3 0 6Z" /></marker>
+  </defs>
+  <rect width="420" height="727" rx="13" fill="#101b2c" />
+  <text x="28" y="35" class="title" fill="#f0f6ff" text-anchor="start">Cabin and turnaround capacity</text>
+  <rect x="28" y="46" width="48" height="3" rx="1" fill="#72e4d6" stroke="none" />
+  <rect x="14" y="62" width="392" height="212" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="89" class="section" fill="#72e4d6" text-anchor="start">Cabin media · N-1 network budget</text>
+  <text x="28" y="119" class="body" fill="#d6e0ef" text-anchor="start">Typical peak · 180 streams</text>
+  <rect x="28" y="132" width="109" height="21" rx="10" fill="#72e4d6" stroke="none" />
+  <rect x="137" y="132" width="33" height="21" rx="4" fill="#a0c6ff" stroke="none" />
+  <text x="183" y="148" class="boxTitle" fill="#f0f6ff" text-anchor="start">540 / 702 Mbps</text>
+  <text x="28" y="183" class="body" fill="#d6e0ef" text-anchor="start">Full cabin · 300 streams</text>
+  <rect x="28" y="195" width="276" height="21" rx="10" fill="#72e4d6" stroke="none" />
+  <rect x="304" y="195" width="84" height="21" rx="4" fill="#a0c6ff" stroke="none" />
+  <text x="28" y="241" class="body" fill="#f0f6ff" text-anchor="start">1.35 / 1.76 Gbps · traffic / with headroom</text>
+  <text x="28" y="262" class="body" fill="#aabbd1" text-anchor="start">10 GbE-class backbone · ≥250 MB/s reads</text>
+  <rect x="14" y="288" width="392" height="119" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="316" class="section" fill="#72e4d6" text-anchor="start">8 TB usable SSD on each node</text>
+  <rect x="28" y="333" width="135" height="16" rx="4" fill="#72e4d6" stroke="none" />
+  <rect x="163" y="333" width="135" height="16" rx="4" fill="#a0c6ff" stroke="none" />
+  <rect x="298" y="333" width="90" height="16" rx="4" fill="#ffc979" stroke="none" />
+  <text x="28" y="372" class="body" fill="#72e4d6" text-anchor="start">3 TB active</text>
+  <text x="163" y="372" class="body" fill="#a0c6ff" text-anchor="start">3 TB staging</text>
+  <text x="303" y="372" class="body" fill="#ffc979" text-anchor="start">Headroom</text>
+  <text x="163" y="393" class="body" fill="#a0c6ff" text-anchor="start">or rollback</text>
+  <rect x="14" y="421" width="392" height="160" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="450" class="section" fill="#ffc979" text-anchor="start">30 minutes on the ground</text>
+  <text x="28" y="481" class="boxTitle" fill="#f0f6ff" text-anchor="start">100 GB to transfer</text>
+  <text x="28" y="503" class="body" fill="#d6e0ef" text-anchor="start">≈444 Mbps effective / ≈635 Mbps nominal</text>
+  <text x="28" y="542" class="boxTitle" fill="#f0f6ff" text-anchor="start">31.5 GB delivered</text>
+  <text x="28" y="564" class="body" fill="#d6e0ef" text-anchor="start">200 Mbps airport link at 70% utilization</text>
+  <path d="M210 581V609" stroke="#ffc979" stroke-width="2" fill="none" stroke-dasharray="5 5" marker-end="url(#amber-arrow)" />
+  <rect x="14" y="614" width="392" height="98" rx="10" fill="#15253a" stroke="#415672" />
+  <rect x="14" y="626" width="3" height="74" rx="2" fill="#ffc979" stroke="none" />
+  <text x="28" y="640" class="section" fill="#ffc979" text-anchor="start">Pre-stage at the airport</text>
+  <text x="28" y="665" class="body" fill="#d6e0ef" text-anchor="start">Fetch only missing hashes.</text>
+  <text x="28" y="688" class="body" fill="#d6e0ef" text-anchor="start">Resume across ground stops.</text>
+</svg>

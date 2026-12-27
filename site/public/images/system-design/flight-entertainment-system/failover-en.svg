@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 905" width="420" height="905" role="img" aria-labelledby="title description" lang="en">
+  <title id="title">Media failover and database fencing</title>
+  <desc id="description">The seat retries the same hash with the same grant on node B. A database standby is promoted only after fencing the old primary. Degradation progresses from loss of ground connectivity through local fallback for a cabin network outage.</desc>
+  <style>
+    text { font-family: Arial, sans-serif; }
+    .title { font-size: 21px; font-weight: 700; }
+    .section { font-size: 18px; font-weight: 700; }
+    .boxTitle { font-size: 16px; font-weight: 700; }
+    .body { font-size: 16px; }
+    .small { font-size: 14px; }
+  </style>
+  <defs>
+    <marker id="teal-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#72e4d6" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="amber-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#ffc979" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="blue-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#a0c6ff" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="danger-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#f9aaae" d="M0 0L6 3 0 6Z" /></marker>
+  </defs>
+  <rect width="420" height="905" rx="13" fill="#101b2c" />
+  <text x="28" y="35" class="title" fill="#f0f6ff" text-anchor="start">Media failover and database fencing</text>
+  <rect x="28" y="46" width="48" height="3" rx="1" fill="#72e4d6" stroke="none" />
+  <rect x="14" y="60" width="392" height="201" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="87" class="section" fill="#72e4d6" text-anchor="start">Media plane · Either node serves all seats</text>
+  <rect x="27" y="103" width="169" height="62" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="39" y="126" class="boxTitle" fill="#72e4d6" text-anchor="start">Node A</text>
+  <text x="39" y="148" class="body" fill="#d6e0ef" text-anchor="start">Primary route</text>
+  <rect x="224" y="103" width="169" height="62" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="236" y="126" class="boxTitle" fill="#72e4d6" text-anchor="start">Node B</text>
+  <text x="236" y="148" class="body" fill="#d6e0ef" text-anchor="start">Healthy fallback</text>
+  <path d="M196 137H224" stroke="#ffc979" stroke-width="2" fill="none" marker-end="url(#amber-arrow)" />
+  <text x="28" y="190" class="body" fill="#d6e0ef" text-anchor="start">Local health routing switches on A failure.</text>
+  <text x="28" y="213" class="body" fill="#d6e0ef" text-anchor="start">Retry the same hash on B with the still-valid</text>
+  <text x="28" y="236" class="body" fill="#d6e0ef" text-anchor="start">grant and pinned release.</text>
+  <rect x="14" y="276" width="392" height="185" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="303" class="section" fill="#a0c6ff" text-anchor="start">SQL · One writer, fenced failover</text>
+  <rect x="27" y="319" width="169" height="62" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="39" y="342" class="boxTitle" fill="#a0c6ff" text-anchor="start">Primary</text>
+  <text x="39" y="364" class="body" fill="#d6e0ef" text-anchor="start">Writes</text>
+  <rect x="224" y="319" width="169" height="62" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="236" y="342" class="boxTitle" fill="#a0c6ff" text-anchor="start">Sync standby</text>
+  <text x="236" y="364" class="body" fill="#d6e0ef" text-anchor="start">Healthy RPO=0</text>
+  <path d="M196 350H224" stroke="#a0c6ff" stroke-width="2" fill="none" marker-end="url(#blue-arrow)" />
+  <text x="28" y="406" class="body" fill="#d6e0ef" text-anchor="start">Independent arbiter or hardware fencing</text>
+  <text x="28" y="429" class="body" fill="#d6e0ef" text-anchor="start">before promotion. If unfenced, stop writes.</text>
+  <rect x="14" y="476" width="392" height="414" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="504" class="section" fill="#ffc979" text-anchor="start">Degradation by failure</text>
+  <rect x="27" y="522" width="366" height="78" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="39" y="545" class="boxTitle" fill="#72e4d6" text-anchor="start">1 · Ground connection lost</text>
+  <text x="39" y="567" class="body" fill="#d6e0ef" text-anchor="start">Preloaded features keep running.</text>
+  <text x="39" y="590" class="body" fill="#d6e0ef" text-anchor="start">Updates and uploads wait for the next stop.</text>
+  <rect x="27" y="614" width="366" height="78" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="39" y="637" class="boxTitle" fill="#72e4d6" text-anchor="start">2 · One media node lost</text>
+  <text x="39" y="659" class="body" fill="#d6e0ef" text-anchor="start">The other node serves the full cabin.</text>
+  <text x="39" y="682" class="body" fill="#d6e0ef" text-anchor="start">Congestion: lower ABR, seat limits, jitter.</text>
+  <rect x="27" y="706" width="366" height="78" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="39" y="729" class="boxTitle" fill="#ffc979" text-anchor="start">3 · SQL writes unavailable</text>
+  <text x="39" y="751" class="body" fill="#d6e0ef" text-anchor="start">Signed read-only catalog, valid grants only.</text>
+  <text x="39" y="774" class="body" fill="#d6e0ef" text-anchor="start">Checkpoint progress on the seat.</text>
+  <rect x="27" y="798" width="366" height="78" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="39" y="821" class="boxTitle" fill="#f9aaae" text-anchor="start">4 · Both nodes or cabin LAN lost</text>
+  <text x="39" y="843" class="body" fill="#d6e0ef" text-anchor="start">Seats play preinstalled fallback only.</text>
+  <text x="39" y="866" class="body" fill="#d6e0ef" text-anchor="start">The full library is unavailable.</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 828" width="420" height="828" role="img" aria-labelledby="title description" lang="en">
+  <title id="title">Content-addressed install and activation</title>
+  <desc id="description">The update agent downloads the manifest difference, checks and persists blobs on both nodes, then swaps the active release in a ground-only SQL transaction. New flights pin the release and GC protects referenced blobs.</desc>
+  <style>
+    text { font-family: Arial, sans-serif; }
+    .title { font-size: 21px; font-weight: 700; }
+    .section { font-size: 18px; font-weight: 700; }
+    .boxTitle { font-size: 16px; font-weight: 700; }
+    .body { font-size: 16px; }
+    .small { font-size: 14px; }
+  </style>
+  <defs>
+    <marker id="teal-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#72e4d6" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="amber-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#ffc979" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="blue-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#a0c6ff" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="danger-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#f9aaae" d="M0 0L6 3 0 6Z" /></marker>
+  </defs>
+  <rect width="420" height="828" rx="13" fill="#101b2c" />
+  <text x="28" y="35" class="title" fill="#f0f6ff" text-anchor="start">Install and activate a release</text>
+  <rect x="28" y="46" width="48" height="3" rx="1" fill="#72e4d6" stroke="none" />
+  <rect x="14" y="60" width="392" height="76" rx="10" fill="#15253a" stroke="#415672" />
+  <rect x="14" y="72" width="3" height="52" rx="2" fill="#ffc979" stroke="none" />
+  <text x="28" y="86" class="section" fill="#ffc979" text-anchor="start">Signed ground manifest</text>
+  <text x="28" y="111" class="body" fill="#d6e0ef" text-anchor="start">Target · rights window · full hash set</text>
+  <path d="M40 136V152" stroke="#ffc979" stroke-width="2" fill="none" marker-end="url(#amber-arrow)" />
+  <rect x="14" y="154" width="392" height="100" rx="10" fill="#15253a" stroke="#415672" />
+  <rect x="14" y="166" width="3" height="76" rx="2" fill="#72e4d6" stroke="none" />
+  <text x="28" y="180" class="section" fill="#72e4d6" text-anchor="start">Prepare · Compute missing objects</text>
+  <text x="28" y="205" class="body" fill="#d6e0ef" text-anchor="start">Manifest hashes − node VERIFIED set</text>
+  <text x="28" y="228" class="body" fill="#d6e0ef" text-anchor="start">Range resume to temp file · install_job</text>
+  <path d="M40 254V270" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <rect x="14" y="272" width="392" height="121" rx="10" fill="#15253a" stroke="#415672" />
+  <rect x="14" y="284" width="3" height="97" rx="2" fill="#72e4d6" stroke="none" />
+  <text x="28" y="298" class="section" fill="#72e4d6" text-anchor="start">Persist and verify both replicas</text>
+  <text x="28" y="323" class="body" fill="#d6e0ef" text-anchor="start">Check SHA-256 → fsync → atomic rename</text>
+  <text x="28" y="346" class="body" fill="#d6e0ef" text-anchor="start">Persist directory entry on each node</text>
+  <text x="28" y="369" class="body" fill="#d6e0ef" text-anchor="start">A + B: device_blob=VERIFIED</text>
+  <path d="M40 393V409" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <rect x="14" y="411" width="392" height="144" rx="10" fill="#15253a" stroke="#415672" />
+  <rect x="14" y="423" width="3" height="120" rx="2" fill="#ffc979" stroke="none" />
+  <text x="28" y="437" class="section" fill="#ffc979" text-anchor="start">Activate · Ground maintenance only</text>
+  <text x="28" y="462" class="body" fill="#d6e0ef" text-anchor="start">SELECT local_config FOR UPDATE</text>
+  <text x="28" y="485" class="body" fill="#d6e0ef" text-anchor="start">Require READY, valid rights, both replicas</text>
+  <text x="28" y="508" class="body" fill="#d6e0ef" text-anchor="start">and no active flight or passenger session.</text>
+  <text x="28" y="531" class="body" fill="#d6e0ef" text-anchor="start">Commit new active_release_id.</text>
+  <path d="M40 555V571" stroke="#ffc979" stroke-width="2" fill="none" marker-end="url(#amber-arrow)" />
+  <rect x="14" y="573" width="392" height="100" rx="10" fill="#15253a" stroke="#415672" />
+  <rect x="14" y="585" width="3" height="76" rx="2" fill="#72e4d6" stroke="none" />
+  <text x="28" y="599" class="section" fill="#72e4d6" text-anchor="start">Pin new flight · Same config lock</text>
+  <text x="28" y="624" class="body" fill="#d6e0ef" text-anchor="start">Copy pointer to flight.release_id.</text>
+  <text x="28" y="647" class="body" fill="#d6e0ef" text-anchor="start">Report by attempt_id.</text>
+  <rect x="14" y="688" width="392" height="125" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="715" class="section" fill="#a0c6ff" text-anchor="start">Rollback and garbage collection</text>
+  <text x="28" y="739" class="body" fill="#d6e0ef" text-anchor="start">Protect active, staged, rollback, and</text>
+  <text x="28" y="762" class="body" fill="#d6e0ef" text-anchor="start">flight-pinned blobs, including in-use files.</text>
+  <text x="28" y="785" class="body" fill="#d6e0ef" text-anchor="start">Recheck signature and rights on rollback.</text>
+</svg>
