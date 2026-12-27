@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="440" viewBox="0 0 480 440" role="img" aria-labelledby="title" xml:lang="zh-CN">
+  <title id="title">三种训练方法的实测测试指标与紧急类平均预测概率</title>
+  <defs><pattern id="teal" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#ffffff"/><path d="M1.5 0V6" stroke="#0f7f93" stroke-width="3.4"/></pattern></defs>
+  <rect x="0" y="0" width="480" height="440" rx="12" fill="#f6f9fc"/>
+  <g font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+    <text x="20.0" y="30.0" text-anchor="start" font-size="18" fill="#142937" font-weight="700">在 4,000 位合成测试患者上的实测结果</text>
+    <text x="20.0" y="58.0" text-anchor="start" font-size="15" fill="#142937" font-weight="700">测试指标</text>
+    <text x="300.0" y="58.0" text-anchor="start" font-size="15" fill="#142937" font-weight="700">紧急类平均概率</text>
+    <text x="20.0" y="82.0" text-anchor="start" font-size="13.5" fill="#142937">准确率</text>
+    <path d="M20.0 87.0L20.0 135.0" stroke="#37576b" stroke-width="1.4" fill="none"/>
+    <rect x="20.0" y="88.0" width="185.5" height="14.0" fill="#527183" rx="2"/>
+    <text x="211.5" y="99.5" text-anchor="start" font-size="13" fill="#142937">0.905</text>
+    <rect x="20.0" y="104.0" width="167.9" height="14.0" fill="#0f7f93" rx="2"/>
+    <text x="193.9" y="115.5" text-anchor="start" font-size="13" fill="#142937">0.819</text>
+    <rect x="20.0" y="120.0" width="167.9" height="14.0" fill="url(#teal)" rx="2"/>
+    <text x="193.9" y="131.5" text-anchor="start" font-size="13" fill="#142937">0.819</text>
+    <text x="20.0" y="154.0" text-anchor="start" font-size="13.5" fill="#142937">紧急类召回率</text>
+    <path d="M20.0 159.0L20.0 207.0" stroke="#37576b" stroke-width="1.4" fill="none"/>
+    <rect x="20.0" y="160.0" width="90.5" height="14.0" fill="#527183" rx="2"/>
+    <text x="116.5" y="171.5" text-anchor="start" font-size="13" fill="#142937">0.442</text>
+    <rect x="20.0" y="176.0" width="160.6" height="14.0" fill="#0f7f93" rx="2"/>
+    <text x="186.6" y="187.5" text-anchor="start" font-size="13" fill="#142937">0.783</text>
+    <rect x="20.0" y="192.0" width="160.6" height="14.0" fill="url(#teal)" rx="2"/>
+    <text x="186.6" y="203.5" text-anchor="start" font-size="13" fill="#142937">0.783</text>
+    <text x="20.0" y="226.0" text-anchor="start" font-size="13.5" fill="#142937">紧急类精确率</text>
+    <path d="M20.0 231.0L20.0 279.0" stroke="#37576b" stroke-width="1.4" fill="none"/>
+    <rect x="20.0" y="232.0" width="141.1" height="14.0" fill="#527183" rx="2"/>
+    <text x="167.1" y="243.5" text-anchor="start" font-size="13" fill="#142937">0.688</text>
+    <rect x="20.0" y="248.0" width="84.5" height="14.0" fill="#0f7f93" rx="2"/>
+    <text x="110.5" y="259.5" text-anchor="start" font-size="13" fill="#142937">0.412</text>
+    <rect x="20.0" y="264.0" width="84.1" height="14.0" fill="url(#teal)" rx="2"/>
+    <text x="110.1" y="275.5" text-anchor="start" font-size="13" fill="#142937">0.410</text>
+    <text x="20.0" y="298.0" text-anchor="start" font-size="13.5" fill="#142937">宏平均 F1</text>
+    <path d="M20.0 303.0L20.0 351.0" stroke="#37576b" stroke-width="1.4" fill="none"/>
+    <rect x="20.0" y="304.0" width="140.4" height="14.0" fill="#527183" rx="2"/>
+    <text x="166.4" y="315.5" text-anchor="start" font-size="13" fill="#142937">0.685</text>
+    <rect x="20.0" y="320.0" width="130.9" height="14.0" fill="#0f7f93" rx="2"/>
+    <text x="156.9" y="331.5" text-anchor="start" font-size="13" fill="#142937">0.639</text>
+    <rect x="20.0" y="336.0" width="130.7" height="14.0" fill="url(#teal)" rx="2"/>
+    <text x="156.7" y="347.5" text-anchor="start" font-size="13" fill="#142937">0.638</text>
+    <path d="M332.0 334.0L462.0 334.0" stroke="#37576b" stroke-width="1.2" fill="none"/>
+    <text x="326.0" y="338.5" text-anchor="end" font-size="13" fill="#37576b">0</text>
+    <path d="M332.0 248.7L462.0 248.7" stroke="#dbe5ec" stroke-width="1" fill="none"/>
+    <text x="326.0" y="253.2" text-anchor="end" font-size="13" fill="#37576b">0.03</text>
+    <path d="M332.0 163.3L462.0 163.3" stroke="#dbe5ec" stroke-width="1" fill="none"/>
+    <text x="326.0" y="167.8" text-anchor="end" font-size="13" fill="#37576b">0.06</text>
+    <path d="M332.0 78.0L462.0 78.0" stroke="#dbe5ec" stroke-width="1" fill="none"/>
+    <text x="326.0" y="82.5" text-anchor="end" font-size="13" fill="#37576b">0.09</text>
+    <rect x="341.0" y="247.5" width="32.0" height="86.5" fill="#527183" rx="2"/>
+    <text x="357.0" y="241.5" text-anchor="middle" font-size="13" fill="#142937" stroke="#ffffff" stroke-width="3" paint-order="stroke">0.030</text>
+    <text x="357.0" y="351.0" text-anchor="middle" font-size="14" fill="#142937" font-weight="700">A</text>
+    <rect x="382.0" y="115.3" width="32.0" height="218.7" fill="#0f7f93" rx="2"/>
+    <text x="398.0" y="109.3" text-anchor="middle" font-size="13" fill="#142937" stroke="#ffffff" stroke-width="3" paint-order="stroke">0.077</text>
+    <text x="398.0" y="351.0" text-anchor="middle" font-size="14" fill="#142937" font-weight="700">B</text>
+    <rect x="423.0" y="112.6" width="32.0" height="221.4" fill="url(#teal)" rx="2"/>
+    <text x="439.0" y="106.6" text-anchor="middle" font-size="13" fill="#142937" stroke="#ffffff" stroke-width="3" paint-order="stroke">0.078</text>
+    <text x="439.0" y="351.0" text-anchor="middle" font-size="14" fill="#142937" font-weight="700">C</text>
+    <path d="M332.0 248.7L462.0 248.7" stroke="#8f2d56" stroke-width="2.2" fill="none" stroke-dasharray="6 4"/>
+    <path d="M300.0 380.0L326.0 380.0" stroke="#8f2d56" stroke-width="2.2" fill="none" stroke-dasharray="6 4"/>
+    <text x="334.0" y="384.5" text-anchor="start" font-size="13.5" fill="#142937">真实占比 0.030</text>
+    <rect x="20.0" y="370.0" width="20.0" height="13.0" fill="#527183" rx="2"/>
+    <text x="48.0" y="381.5" text-anchor="start" font-size="14" fill="#142937">A  标准 softmax</text>
+    <rect x="20.0" y="392.0" width="20.0" height="13.0" fill="#0f7f93" rx="2"/>
+    <text x="48.0" y="403.5" text-anchor="start" font-size="14" fill="#142937">B  类别加权</text>
+    <rect x="20.0" y="414.0" width="20.0" height="13.0" fill="url(#teal)" rx="2"/>
+    <text x="48.0" y="425.5" text-anchor="start" font-size="14" fill="#142937">C  训练行过采样</text>
+  </g>
+</svg>

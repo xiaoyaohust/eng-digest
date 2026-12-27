@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="502" viewBox="0 0 480 502" role="img" aria-labelledby="title" xml:lang="zh-CN">
+  <title id="title">三个类别时一对其余、一对一与 softmax 的结构和决策区域</title>
+  <defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#eef1f4"/><path d="M0 0V7" stroke="#7b919e" stroke-width="2.4"/></pattern></defs>
+  <rect x="0" y="0" width="480" height="502" rx="12" fill="#f6f9fc"/>
+  <g font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+    <text x="25.0" y="31.0" text-anchor="start" font-size="18" fill="#142937" font-weight="700">在 K = 3 个类别中选择的三种方法</text>
+    <text x="25.0" y="68.0" text-anchor="start" font-size="15" fill="#142937" font-weight="700">一对其余：每类一个是非模型</text>
+    <rect x="25.0" y="83.0" width="86.0" height="30.0" fill="#ffffff" rx="5" stroke="#37576b"/>
+    <text x="68.0" y="103.0" text-anchor="middle" font-size="14" fill="#142937">0 或其余</text>
+    <rect x="123.0" y="83.0" width="86.0" height="30.0" fill="#ffffff" rx="5" stroke="#37576b"/>
+    <text x="166.0" y="103.0" text-anchor="middle" font-size="14" fill="#142937">1 或其余</text>
+    <rect x="221.0" y="83.0" width="86.0" height="30.0" fill="#ffffff" rx="5" stroke="#37576b"/>
+    <text x="264.0" y="103.0" text-anchor="middle" font-size="14" fill="#142937">2 或其余</text>
+    <path d="M68.0 113.0L68.0 126.0" stroke="#37576b" stroke-width="1.5" fill="none"/>
+    <polygon points="64.0,125.0 72.0,125.0 68.0,131.0" fill="#37576b"/>
+    <text x="68.0" y="146.0" text-anchor="middle" font-size="14" fill="#142937" font-weight="700">0.70</text>
+    <path d="M166.0 113.0L166.0 126.0" stroke="#37576b" stroke-width="1.5" fill="none"/>
+    <polygon points="162.0,125.0 170.0,125.0 166.0,131.0" fill="#37576b"/>
+    <text x="166.0" y="146.0" text-anchor="middle" font-size="14" fill="#142937" font-weight="700">0.45</text>
+    <path d="M264.0 113.0L264.0 126.0" stroke="#37576b" stroke-width="1.5" fill="none"/>
+    <polygon points="260.0,125.0 268.0,125.0 264.0,131.0" fill="#37576b"/>
+    <text x="264.0" y="146.0" text-anchor="middle" font-size="14" fill="#142937" font-weight="700">0.30</text>
+    <text x="25.0" y="169.0" text-anchor="start" font-size="13" fill="#37576b">总和 1.45：三个互不相关的答案</text>
+    <rect x="332.0" y="78.0" width="123.0" height="104.0" fill="url(#hatch)"/>
+    <polygon points="436.2,78.0 350.8,78.0 374.4,119.0 412.6,119.0" fill="#ffffff"/>
+    <polygon points="436.2,78.0 350.8,78.0 374.4,119.0 412.6,119.0" fill="#2f5f9e" fill-opacity=".28" stroke="#142937" stroke-width="1"/>
+    <text x="393.5" y="97.0" text-anchor="middle" font-size="15" fill="#142937" font-weight="700">0</text>
+    <polygon points="332.0,182.0 376.2,182.0 393.5,152.0 374.4,119.0 332.0,119.0" fill="#ffffff"/>
+    <polygon points="332.0,182.0 376.2,182.0 393.5,152.0 374.4,119.0 332.0,119.0" fill="#c77700" fill-opacity=".28" stroke="#142937" stroke-width="1"/>
+    <text x="353.7" y="167.0" text-anchor="middle" font-size="15" fill="#142937" font-weight="700">1</text>
+    <polygon points="410.8,182.0 455.0,182.0 455.0,119.0 412.6,119.0 393.5,152.0" fill="#ffffff"/>
+    <polygon points="410.8,182.0 455.0,182.0 455.0,119.0 412.6,119.0 393.5,152.0" fill="#8f2d56" fill-opacity=".28" stroke="#142937" stroke-width="1"/>
+    <text x="433.3" y="167.0" text-anchor="middle" font-size="15" fill="#142937" font-weight="700">2</text>
+    <rect x="332.0" y="78.0" width="123.0" height="104.0" fill="none" stroke="#b9cdd8"/>
+    <path d="M25.0 189.0L455.0 189.0" stroke="#dbe5ec" stroke-width="1" fill="none"/>
+    <text x="25.0" y="210.0" text-anchor="start" font-size="15" fill="#142937" font-weight="700">一对一：每对类别一个模型</text>
+    <rect x="25.0" y="225.0" width="86.0" height="30.0" fill="#ffffff" rx="5" stroke="#37576b"/>
+    <text x="68.0" y="245.0" text-anchor="middle" font-size="14" fill="#142937">0 或 1</text>
+    <rect x="123.0" y="225.0" width="86.0" height="30.0" fill="#ffffff" rx="5" stroke="#37576b"/>
+    <text x="166.0" y="245.0" text-anchor="middle" font-size="14" fill="#142937">0 或 2</text>
+    <rect x="221.0" y="225.0" width="86.0" height="30.0" fill="#ffffff" rx="5" stroke="#37576b"/>
+    <text x="264.0" y="245.0" text-anchor="middle" font-size="14" fill="#142937">1 或 2</text>
+    <path d="M68.0 255.0L68.0 268.0" stroke="#37576b" stroke-width="1.5" fill="none"/>
+    <polygon points="64.0,267.0 72.0,267.0 68.0,273.0" fill="#37576b"/>
+    <text x="68.0" y="288.0" text-anchor="middle" font-size="14" fill="#142937" font-weight="700">投 0</text>
+    <path d="M166.0 255.0L166.0 268.0" stroke="#37576b" stroke-width="1.5" fill="none"/>
+    <polygon points="162.0,267.0 170.0,267.0 166.0,273.0" fill="#37576b"/>
+    <text x="166.0" y="288.0" text-anchor="middle" font-size="14" fill="#142937" font-weight="700">投 2</text>
+    <path d="M264.0 255.0L264.0 268.0" stroke="#37576b" stroke-width="1.5" fill="none"/>
+    <polygon points="260.0,267.0 268.0,267.0 264.0,273.0" fill="#37576b"/>
+    <text x="264.0" y="288.0" text-anchor="middle" font-size="14" fill="#142937" font-weight="700">投 1</text>
+    <text x="25.0" y="311.0" text-anchor="start" font-size="13" fill="#37576b">各得一票：平局</text>
+    <rect x="332.0" y="220.0" width="123.0" height="104.0" fill="url(#hatch)"/>
+    <polygon points="455.0,227.2 455.0,220.0 332.0,220.0 332.0,245.8 377.3,272.0" fill="#ffffff"/>
+    <polygon points="455.0,227.2 455.0,220.0 332.0,220.0 332.0,245.8 377.3,272.0" fill="#2f5f9e" fill-opacity=".28" stroke="#142937" stroke-width="1"/>
+    <text x="393.5" y="239.0" text-anchor="middle" font-size="15" fill="#142937" font-weight="700">0</text>
+    <polygon points="332.0,324.0 401.6,324.0 401.6,286.0 332.0,245.8" fill="#ffffff"/>
+    <polygon points="332.0,324.0 401.6,324.0 401.6,286.0 332.0,245.8" fill="#c77700" fill-opacity=".28" stroke="#142937" stroke-width="1"/>
+    <text x="353.7" y="309.0" text-anchor="middle" font-size="15" fill="#142937" font-weight="700">1</text>
+    <polygon points="401.6,324.0 455.0,324.0 455.0,227.2 401.6,258.0" fill="#ffffff"/>
+    <polygon points="401.6,324.0 455.0,324.0 455.0,227.2 401.6,258.0" fill="#8f2d56" fill-opacity=".28" stroke="#142937" stroke-width="1"/>
+    <text x="433.3" y="309.0" text-anchor="middle" font-size="15" fill="#142937" font-weight="700">2</text>
+    <rect x="332.0" y="220.0" width="123.0" height="104.0" fill="none" stroke="#b9cdd8"/>
+    <path d="M25.0 331.0L455.0 331.0" stroke="#dbe5ec" stroke-width="1" fill="none"/>
+    <text x="25.0" y="352.0" text-anchor="start" font-size="15" fill="#142937" font-weight="700">Softmax：一个模型，K 个联合得分</text>
+    <rect x="25.0" y="367.0" width="282.0" height="30.0" fill="#ffffff" rx="5" stroke="#37576b"/>
+    <text x="166.0" y="387.0" text-anchor="middle" font-size="14" fill="#142937">z = Wx + b，再做 softmax</text>
+    <path d="M68.0 397.0L68.0 410.0" stroke="#37576b" stroke-width="1.5" fill="none"/>
+    <polygon points="64.0,409.0 72.0,409.0 68.0,415.0" fill="#37576b"/>
+    <text x="68.0" y="430.0" text-anchor="middle" font-size="14" fill="#142937" font-weight="700">0.786</text>
+    <path d="M166.0 397.0L166.0 410.0" stroke="#37576b" stroke-width="1.5" fill="none"/>
+    <polygon points="162.0,409.0 170.0,409.0 166.0,415.0" fill="#37576b"/>
+    <text x="166.0" y="430.0" text-anchor="middle" font-size="14" fill="#142937" font-weight="700">0.175</text>
+    <path d="M264.0 397.0L264.0 410.0" stroke="#37576b" stroke-width="1.5" fill="none"/>
+    <polygon points="260.0,409.0 268.0,409.0 264.0,415.0" fill="#37576b"/>
+    <text x="264.0" y="430.0" text-anchor="middle" font-size="14" fill="#142937" font-weight="700">0.039</text>
+    <text x="25.0" y="453.0" text-anchor="start" font-size="13" fill="#37576b">总和 1：一个覆盖各类的分布</text>
+    <rect x="332.0" y="362.0" width="123.0" height="104.0" fill="#ffffff"/>
+    <polygon points="455.0,378.5 455.0,362.0 332.0,362.0 332.0,378.5 393.5,414.0" fill="#ffffff"/>
+    <polygon points="455.0,378.5 455.0,362.0 332.0,362.0 332.0,378.5 393.5,414.0" fill="#2f5f9e" fill-opacity=".28" stroke="#142937" stroke-width="1"/>
+    <text x="393.5" y="381.0" text-anchor="middle" font-size="15" fill="#142937" font-weight="700">0</text>
+    <polygon points="332.0,466.0 393.5,466.0 393.5,414.0 332.0,378.5" fill="#ffffff"/>
+    <polygon points="332.0,466.0 393.5,466.0 393.5,414.0 332.0,378.5" fill="#c77700" fill-opacity=".28" stroke="#142937" stroke-width="1"/>
+    <text x="353.7" y="451.0" text-anchor="middle" font-size="15" fill="#142937" font-weight="700">1</text>
+    <polygon points="393.5,466.0 455.0,466.0 455.0,378.5 393.5,414.0" fill="#ffffff"/>
+    <polygon points="393.5,466.0 455.0,466.0 455.0,378.5 393.5,414.0" fill="#8f2d56" fill-opacity=".28" stroke="#142937" stroke-width="1"/>
+    <text x="433.3" y="451.0" text-anchor="middle" font-size="15" fill="#142937" font-weight="700">2</text>
+    <rect x="332.0" y="362.0" width="123.0" height="104.0" fill="none" stroke="#b9cdd8"/>
+    <rect x="25.0" y="474.0" width="22.0" height="14.0" fill="url(#hatch)" stroke="#b9cdd8"/>
+    <text x="55.0" y="486.0" text-anchor="start" font-size="13" fill="#37576b">没有唯一胜者：多个类别、无类别或平局</text>
+  </g>
+</svg>
