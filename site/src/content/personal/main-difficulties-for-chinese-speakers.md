@@ -528,4 +528,4 @@ How to assess it:
 
 Three days from now, copy the sentence from Figure 1 onto paper, mark stress, gender and number, and person from memory, then compare it with the figure. Next, take out the nouns you learned on day one, cover the Spanish, and say article and noun from the Chinese. Learn again the next day any noun whose article you could not recall.
 
-As you practice, keep to the one set of sounds, forms of address, and everyday words you chose in 1.1, and when a recording or example comes from another region, say it first in your own set. The next section covers how to train listening, speaking, reading, and writing together, so that one sentence turns up once in each kind of practice.
+As you practice, keep to the one set of sounds, forms of address, and everyday words you chose in 1.1, and when a recording or example comes from another region, say it first in your own set. The [next section](/personal/spanish/training-listening-speaking-reading-writing-together/) covers how to train listening, speaking, reading, and writing together, so that one sentence turns up once in each kind of practice.
