@@ -36,3 +36,12 @@ export function inReadingOrder<T extends { data: { title: string } }>(entries: r
     .sort((a, b) => Number(a.number![1]) - Number(b.number![1]) || Number(a.number![2]) - Number(b.number![2]))
     .map(({ entry }) => entry);
 }
+
+/** Chapter 5 sections use unnumbered titles and were published in book order. */
+export function personalTopicReadingOrder<T extends DatedEntry & { data: { title: string } }>(
+  category: string, topic: string, articles: readonly T[],
+): T[] {
+  return category === "china-history" && topic === "Chapter 5: The Origins of Neolithic Agriculture in China"
+    ? newestFirst(articles).reverse()
+    : inReadingOrder(articles);
+}

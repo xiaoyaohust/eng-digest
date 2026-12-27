@@ -4,7 +4,7 @@ import ArticleCard from "@/components/ArticleCard.astro";
 import BookCover from "@/components/BookCover.astro";
 import "@/styles/heritage.css";
 import { published } from "@/lib/content";
-import { groupByLatestArticle, inReadingOrder } from "@/lib/contentOrdering";
+import { groupByLatestArticle, personalTopicReadingOrder } from "@/lib/contentOrdering";
 import { withBase } from "@/lib/url";
 import { personalArticleHref, personalCategories, personalCategoryIds, personalTopicId, PERSONAL_SECTION_NAME } from "@/data/personal";
 
@@ -14,10 +14,10 @@ export async function getStaticPaths() {
   const articles = await published("personal");
   return personalCategoryIds.map((id) => ({
     params: { category: id },
-    props: { category: personalCategories[id], entries: articles.filter((entry) => entry.data.category === id) },
+    props: { categoryId: id, category: personalCategories[id], entries: articles.filter((entry) => entry.data.category === id) },
   }));
 }
-const { category, entries } = Astro.props;
+const { categoryId, category, entries } = Astro.props;
 const hasTopics = entries.some((entry) => entry.data.topic);
 const topics = groupByLatestArticle(entries, (entry) => entry.data.topic ?? "Other articles");
 ---
@@ -40,7 +40,7 @@ const topics = groupByLatestArticle(entries, (entry) => entry.data.topic ?? "Oth
       <section class="personal-topic" id={personalTopicId(topic)}>
         <h2>{topic}</h2>
         <div class="card-grid">
-          {inReadingOrder(articles).map((entry) => <ArticleCard href={personalArticleHref(entry)} kicker={category.name} title={entry.data.title} description={entry.data.description} date={entry.data.date} tags={entry.data.tags} />)}
+          {personalTopicReadingOrder(categoryId, topic, articles).map((entry) => <ArticleCard href={personalArticleHref(entry)} kicker={category.name} title={entry.data.title} description={entry.data.description} date={entry.data.date} tags={entry.data.tags} />)}
         </div>
       </section>
     )) : entries.length > 0 ? (
