@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 890" width="420" height="890" role="img" aria-labelledby="title description" lang="en">
+  <title id="title">Three paths, one sync boundary</title>
+  <desc id="description">Three paths. Map viewing goes from the client to the CDN and object storage. Routing and search go through the API Gateway to the Routing Service with its in-memory graph and Redis session, or to the Search Service and OpenSearch. GPS uploads go through Location Ingest, cross the asynchronous boundary into Kafka, Flink, and a traffic file in object storage that the Routing Service loads. A weekly Map Build Pipeline reads PostgreSQL and writes new tiles and graphs.</desc>
+  <style>
+    text { font-family: Arial, sans-serif; }
+    .title { font-size: 21px; font-weight: 700; }
+    .section { font-size: 18px; font-weight: 700; }
+    .boxTitle { font-size: 16px; font-weight: 700; }
+    .body { font-size: 16px; }
+    .small { font-size: 14px; }
+    .chipTitle { font-size: 14px; font-weight: 700; }
+    .columnTitle { font-size: 16px; font-weight: 700; }
+  </style>
+  <defs>
+    <marker id="teal-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#72e4d6" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="amber-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#ffc979" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="blue-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#a0c6ff" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="danger-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#f9aaae" d="M0 0L6 3 0 6Z" /></marker>
+  </defs>
+  <rect width="420" height="890" rx="13" fill="#101b2c" />
+  <text x="28" y="35" class="title" fill="#f0f6ff" text-anchor="start">Three paths, one sync boundary</text>
+  <rect x="28" y="46" width="48" height="3" rx="1" fill="#72e4d6" stroke="none" />
+  <rect x="14" y="60" width="392" height="104" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="86" class="section" fill="#72e4d6" text-anchor="start">View the map · sync</text>
+  <rect x="26" y="98" width="94" height="52" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="34" y="118" class="chipTitle" fill="#f0f6ff" text-anchor="start">Client</text>
+  <text x="34" y="137" class="small" fill="#d6e0ef" text-anchor="start">App / Web</text>
+  <path d="M120 124H148" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <rect x="149" y="98" width="94" height="52" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="157" y="118" class="chipTitle" fill="#72e4d6" text-anchor="start">CDN</text>
+  <text x="157" y="137" class="small" fill="#d6e0ef" text-anchor="start">99% hits</text>
+  <path d="M243 124H271" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <rect x="272" y="98" width="122" height="52" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="280" y="118" class="chipTitle" fill="#72e4d6" text-anchor="start">Object Storage</text>
+  <text x="280" y="137" class="small" fill="#d6e0ef" text-anchor="start">tiles/</text>
+  <rect x="14" y="178" width="392" height="276" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="204" class="section" fill="#72e4d6" text-anchor="start">Routes, search, uploads · sync</text>
+  <rect x="26" y="216" width="94" height="34" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="34" y="236" class="chipTitle" fill="#f0f6ff" text-anchor="start">Client</text>
+  <path d="M120 233H148" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <rect x="149" y="216" width="245" height="34" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="157" y="236" class="chipTitle" fill="#72e4d6" text-anchor="start">API Gateway</text>
+  <path d="M184 250V262H100V275" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <path d="M210 250V275" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <path d="M339 250V275" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <rect x="20" y="277" width="126" height="76" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="28" y="297" class="chipTitle" fill="#72e4d6" text-anchor="start">Routing Service</text>
+  <text x="28" y="316" class="small" fill="#d6e0ef" text-anchor="start">Road graph</text>
+  <text x="28" y="334" class="small" fill="#d6e0ef" text-anchor="start">in memory</text>
+  <rect x="150" y="277" width="120" height="76" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="158" y="297" class="chipTitle" fill="#72e4d6" text-anchor="start">Search Service</text>
+  <text x="158" y="316" class="small" fill="#d6e0ef" text-anchor="start">Places and</text>
+  <text x="158" y="334" class="small" fill="#d6e0ef" text-anchor="start">addresses</text>
+  <rect x="274" y="277" width="126" height="76" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="282" y="297" class="chipTitle" fill="#72e4d6" text-anchor="start">Location Ingest</text>
+  <text x="282" y="316" class="small" fill="#d6e0ef" text-anchor="start">202 once Kafka</text>
+  <text x="282" y="334" class="small" fill="#d6e0ef" text-anchor="start">accepts it</text>
+  <path d="M100 353V385" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <path d="M210 353V385" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <rect x="54" y="387" width="92" height="56" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="62" y="407" class="chipTitle" fill="#72e4d6" text-anchor="start">Redis</text>
+  <text x="62" y="426" class="small" fill="#d6e0ef" text-anchor="start">nav session</text>
+  <rect x="150" y="387" width="120" height="56" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="158" y="407" class="chipTitle" fill="#72e4d6" text-anchor="start">OpenSearch</text>
+  <text x="158" y="426" class="small" fill="#d6e0ef" text-anchor="start">places</text>
+  <path d="M14 482H406" stroke="#f9aaae" stroke-width="2" stroke-dasharray="3 5" fill="none" />
+  <text x="62" y="474" class="small" fill="#72e4d6" text-anchor="start">sync</text>
+  <text x="62" y="500" class="small" fill="#ffc979" text-anchor="start">async</text>
+  <rect x="14" y="512" width="392" height="210" rx="10" fill="#15253a" stroke="#415672" />
+  <path d="M337 353V545" stroke="#ffc979" stroke-width="2" fill="none" stroke-dasharray="5 5" marker-end="url(#amber-arrow)" />
+  <text x="62" y="536" class="section" fill="#ffc979" text-anchor="start">Collect traffic</text>
+  <rect x="214" y="547" width="180" height="56" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="222" y="567" class="chipTitle" fill="#ffc979" text-anchor="start">Kafka</text>
+  <text x="222" y="586" class="small" fill="#d6e0ef" text-anchor="start">location-points, 24 h</text>
+  <path d="M304 603V633" stroke="#ffc979" stroke-width="2" fill="none" stroke-dasharray="5 5" marker-end="url(#amber-arrow)" />
+  <rect x="214" y="635" width="180" height="74" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="222" y="655" class="chipTitle" fill="#ffc979" text-anchor="start">Flink Traffic Pipeline</text>
+  <text x="222" y="674" class="small" fill="#d6e0ef" text-anchor="start">Match and aggregate</text>
+  <text x="222" y="692" class="small" fill="#d6e0ef" text-anchor="start">every minute</text>
+  <path d="M214 672H188" stroke="#ffc979" stroke-width="2" fill="none" stroke-dasharray="5 5" marker-end="url(#amber-arrow)" />
+  <rect x="26" y="635" width="160" height="74" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="34" y="655" class="chipTitle" fill="#ffc979" text-anchor="start">Object Storage</text>
+  <text x="34" y="674" class="small" fill="#d6e0ef" text-anchor="start">traffic/*.bin</text>
+  <text x="34" y="692" class="small" fill="#d6e0ef" text-anchor="start">tiles/ and graph/</text>
+  <path d="M37 635V355" stroke="#ffc979" stroke-width="2" fill="none" stroke-dasharray="5 5" marker-end="url(#amber-arrow)" />
+  <text x="62" y="598" class="small" fill="#ffc979" text-anchor="start">load every minute</text>
+  <rect x="14" y="736" width="392" height="112" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="128" y="762" class="section" fill="#a0c6ff" text-anchor="start">Map build · weekly</text>
+  <path d="M100 774V711" stroke="#a0c6ff" stroke-width="2" fill="none" stroke-dasharray="5 5" marker-end="url(#blue-arrow)" />
+  <rect x="26" y="776" width="160" height="58" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="34" y="796" class="chipTitle" fill="#a0c6ff" text-anchor="start">Map Build Pipeline</text>
+  <text x="34" y="815" class="small" fill="#d6e0ef" text-anchor="start">New tiles and graph</text>
+  <path d="M214 805H188" stroke="#a0c6ff" stroke-width="2" fill="none" stroke-dasharray="5 5" marker-end="url(#blue-arrow)" />
+  <rect x="214" y="776" width="180" height="58" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="222" y="796" class="chipTitle" fill="#a0c6ff" text-anchor="start">PostgreSQL</text>
+  <text x="222" y="815" class="small" fill="#d6e0ef" text-anchor="start">Source of truth</text>
+  <path d="M14 868H40" stroke="#72e4d6" stroke-width="2" fill="none" />
+  <text x="48" y="873" class="small" fill="#72e4d6" text-anchor="start">Synchronous</text>
+  <path d="M214 868H240" stroke="#ffc979" stroke-width="2" fill="none" stroke-dasharray="5 5" />
+  <text x="248" y="873" class="small" fill="#ffc979" text-anchor="start">Asynchronous</text>
+</svg>

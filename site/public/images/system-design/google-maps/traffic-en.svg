@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 1004" width="420" height="1004" role="img" aria-labelledby="title description" lang="en">
+  <title id="title">GPS points to road speeds</title>
+  <desc id="description">Phones upload a batch every 15 seconds and receive 202. Kafka holds points by trip across 512 partitions. Flink matches tracks to roads with an HMM and Viterbi, aggregates one-minute event-time windows with 30 seconds of lateness, smooths and applies privacy filters, and writes a 25 MB file each minute. The delay budget adds 15, 5, 60, 30, 15, and 30 seconds for a maximum of about 2.6 minutes.</desc>
+  <style>
+    text { font-family: Arial, sans-serif; }
+    .title { font-size: 21px; font-weight: 700; }
+    .section { font-size: 18px; font-weight: 700; }
+    .boxTitle { font-size: 16px; font-weight: 700; }
+    .body { font-size: 16px; }
+    .small { font-size: 14px; }
+    .chipTitle { font-size: 14px; font-weight: 700; }
+    .columnTitle { font-size: 16px; font-weight: 700; }
+  </style>
+  <defs>
+    <marker id="teal-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#72e4d6" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="amber-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#ffc979" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="blue-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#a0c6ff" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="danger-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#f9aaae" d="M0 0L6 3 0 6Z" /></marker>
+  </defs>
+  <rect width="420" height="1004" rx="13" fill="#101b2c" />
+  <text x="28" y="35" class="title" fill="#f0f6ff" text-anchor="start">GPS points to road speeds</text>
+  <rect x="28" y="46" width="48" height="3" rx="1" fill="#72e4d6" stroke="none" />
+  <rect x="14" y="60" width="392" height="76" rx="10" fill="#15253a" stroke="#415672" />
+  <rect x="14" y="72" width="3" height="52" rx="2" fill="#72e4d6" stroke="none" />
+  <text x="28" y="86" class="section" fill="#72e4d6" text-anchor="start">Phone · 1 point per second</text>
+  <text x="28" y="111" class="body" fill="#d6e0ef" text-anchor="start">Upload every 15 s, get 202</text>
+  <path d="M40 136V152" stroke="#ffc979" stroke-width="2" fill="none" stroke-dasharray="5 5" marker-end="url(#amber-arrow)" />
+  <rect x="14" y="154" width="392" height="99" rx="10" fill="#15253a" stroke="#415672" />
+  <rect x="14" y="166" width="3" height="75" rx="2" fill="#ffc979" stroke="none" />
+  <text x="28" y="180" class="section" fill="#ffc979" text-anchor="start">Kafka · location-points</text>
+  <text x="28" y="205" class="body" fill="#d6e0ef" text-anchor="start">key=trip_id · acks=1 · 512 partitions</text>
+  <text x="28" y="228" class="body" fill="#d6e0ef" text-anchor="start">Raw points kept for 24 hours</text>
+  <path d="M40 253V269" stroke="#ffc979" stroke-width="2" fill="none" stroke-dasharray="5 5" marker-end="url(#amber-arrow)" />
+  <rect x="14" y="271" width="392" height="176" rx="10" fill="#15253a" stroke="#415672" />
+  <rect x="14" y="283" width="3" height="152" rx="2" fill="#ffc979" stroke="none" />
+  <text x="28" y="297" class="section" fill="#ffc979" text-anchor="start">Flink · Match with HMM + Viterbi</text>
+  <path d="M30 330H390" stroke="#a0c6ff" stroke-width="7" stroke-linecap="round" fill="none" />
+  <path d="M30 372H390" stroke="#526881" stroke-width="5" stroke-linecap="round" fill="none" />
+  <circle cx="52" cy="338" r="4.5" fill="#ffc979" stroke="#101b2c" stroke-width="1.5" />
+  <circle cx="104" cy="326" r="4.5" fill="#ffc979" stroke="#101b2c" stroke-width="1.5" />
+  <circle cx="156" cy="346" r="4.5" fill="#ffc979" stroke="#101b2c" stroke-width="1.5" />
+  <circle cx="208" cy="334" r="4.5" fill="#ffc979" stroke="#101b2c" stroke-width="1.5" />
+  <circle cx="260" cy="349" r="4.5" fill="#ffc979" stroke="#101b2c" stroke-width="1.5" />
+  <circle cx="312" cy="327" r="4.5" fill="#ffc979" stroke="#101b2c" stroke-width="1.5" />
+  <circle cx="364" cy="337" r="4.5" fill="#ffc979" stroke="#101b2c" stroke-width="1.5" />
+  <text x="390" y="318" class="small" fill="#a0c6ff" text-anchor="end">Highway</text>
+  <text x="390" y="392" class="small" fill="#aabbd1" text-anchor="end">Frontage road, 15 m away</text>
+  <text x="28" y="414" class="small" fill="#d6e0ef" text-anchor="start">Changing roads needs a 2 km detour, so the</text>
+  <text x="28" y="433" class="small" fill="#d6e0ef" text-anchor="start">whole track settles on the highway.</text>
+  <path d="M40 447V463" stroke="#ffc979" stroke-width="2" fill="none" stroke-dasharray="5 5" marker-end="url(#amber-arrow)" />
+  <rect x="14" y="465" width="392" height="168" rx="10" fill="#15253a" stroke="#415672" />
+  <rect x="14" y="477" width="3" height="144" rx="2" fill="#ffc979" stroke="none" />
+  <text x="28" y="491" class="section" fill="#ffc979" text-anchor="start">Flink · Aggregate and filter</text>
+  <text x="28" y="516" class="body" fill="#d6e0ef" text-anchor="start">1-minute event-time window</text>
+  <text x="28" y="539" class="body" fill="#d6e0ef" text-anchor="start">Wait 30 s for late data</text>
+  <text x="28" y="562" class="body" fill="#d6e0ef" text-anchor="start">Smooth: (n × obs + 5 × typ) / (n + 5)</text>
+  <text x="28" y="585" class="body" fill="#d6e0ef" text-anchor="start">Privacy: n ≥ 3 distinct trips,</text>
+  <text x="28" y="608" class="body" fill="#d6e0ef" text-anchor="start">first and last 200 m removed</text>
+  <path d="M40 633V649" stroke="#ffc979" stroke-width="2" fill="none" stroke-dasharray="5 5" marker-end="url(#amber-arrow)" />
+  <rect x="14" y="651" width="392" height="99" rx="10" fill="#15253a" stroke="#415672" />
+  <rect x="14" y="663" width="3" height="75" rx="2" fill="#72e4d6" stroke="none" />
+  <text x="28" y="677" class="section" fill="#72e4d6" text-anchor="start">Traffic file · 25 MB per minute</text>
+  <text x="28" y="702" class="body" fill="#d6e0ef" text-anchor="start">traffic/{region}/{minute}.bin</text>
+  <text x="28" y="725" class="body" fill="#d6e0ef" text-anchor="start">Loaded by every Routing Service</text>
+  <rect x="14" y="766" width="392" height="222" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="793" class="section" fill="#a0c6ff" text-anchor="start">Freshness budget · max ~2.6 min</text>
+  <rect x="28.0" y="806" width="33.7" height="26" rx="2" fill="#72e4d6" stroke="none" />
+  <rect x="28" y="848" width="12" height="12" rx="2" fill="#72e4d6" stroke="none" />
+  <text x="47" y="859" class="small" fill="#d6e0ef" text-anchor="start">Fill a batch 15 s</text>
+  <rect x="63.2" y="806" width="10.2" height="26" rx="2" fill="#f9aaae" stroke="none" />
+  <rect x="216" y="848" width="12" height="12" rx="2" fill="#f9aaae" stroke="none" />
+  <text x="235" y="859" class="small" fill="#d6e0ef" text-anchor="start">Kafka, match 5 s</text>
+  <rect x="75.0" y="806" width="139.4" height="26" rx="2" fill="#ffc979" stroke="none" />
+  <rect x="28" y="875" width="12" height="12" rx="2" fill="#ffc979" stroke="none" />
+  <text x="47" y="886" class="small" fill="#d6e0ef" text-anchor="start">Window 60 s</text>
+  <rect x="215.9" y="806" width="69.0" height="26" rx="2" fill="#a0c6ff" stroke="none" />
+  <rect x="216" y="875" width="12" height="12" rx="2" fill="#a0c6ff" stroke="none" />
+  <text x="235" y="886" class="small" fill="#d6e0ef" text-anchor="start">Late data 30 s</text>
+  <rect x="286.3" y="806" width="33.7" height="26" rx="2" fill="#f0f6ff" stroke="none" />
+  <rect x="28" y="902" width="12" height="12" rx="2" fill="#f0f6ff" stroke="none" />
+  <text x="47" y="913" class="small" fill="#d6e0ef" text-anchor="start">Write, fetch 15 s</text>
+  <rect x="321.5" y="806" width="69.0" height="26" rx="2" fill="#526881" stroke="none" />
+  <rect x="216" y="902" width="12" height="12" rx="2" fill="#526881" stroke="none" />
+  <text x="235" y="913" class="small" fill="#d6e0ef" text-anchor="start">Clique, swap 30 s</text>
+  <text x="28" y="945" class="body" fill="#f0f6ff" text-anchor="start">15 + 5 + 60 + 30 + 15 + 30 = 155 s</text>
+  <text x="28" y="970" class="small" fill="#aabbd1" text-anchor="start">Target: P95 within 3 minutes</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 746" width="420" height="746" role="img" aria-labelledby="title description" lang="en">
+  <title id="title">Load at one billion daily users</title>
+  <desc id="description">Peak load at one billion daily users. 3.5M tile requests per second at 88 GB/s fall to 35K at the origin after a 99% CDN hit rate. 10.5M GPS points per second become 700K uploads in 15-second batches. 175K ETA refreshes per second are five times the 35K route requests. Vector tiles take 1 TB against 100 PB of images, the 123 GB road graph fits in a 256 GB machine, and a 1 GB weight set changes by 25 MB per minute.</desc>
+  <style>
+    text { font-family: Arial, sans-serif; }
+    .title { font-size: 21px; font-weight: 700; }
+    .section { font-size: 18px; font-weight: 700; }
+    .boxTitle { font-size: 16px; font-weight: 700; }
+    .body { font-size: 16px; }
+    .small { font-size: 14px; }
+    .chipTitle { font-size: 14px; font-weight: 700; }
+    .columnTitle { font-size: 16px; font-weight: 700; }
+  </style>
+  <defs>
+    <marker id="teal-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#72e4d6" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="amber-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#ffc979" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="blue-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#a0c6ff" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="danger-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#f9aaae" d="M0 0L6 3 0 6Z" /></marker>
+  </defs>
+  <rect width="420" height="746" rx="13" fill="#101b2c" />
+  <text x="28" y="35" class="title" fill="#f0f6ff" text-anchor="start">Load at one billion daily users</text>
+  <rect x="28" y="46" width="48" height="3" rx="1" fill="#72e4d6" stroke="none" />
+  <rect x="14" y="60" width="392" height="122" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="87" class="section" fill="#72e4d6" text-anchor="start">Map tiles · peak</text>
+  <rect x="28" y="100" width="364" height="18" rx="4" fill="#72e4d6" stroke="none" />
+  <text x="28" y="137" class="body" fill="#f0f6ff" text-anchor="start">3.5M req/s · 88 GB/s (~700 Gbps)</text>
+  <rect x="28" y="150" width="4" height="18" rx="1" fill="#ffc979" stroke="none" />
+  <text x="42" y="165" class="body" fill="#ffc979" text-anchor="start">35K/s at the origin, 99% CDN hits</text>
+  <rect x="14" y="196" width="392" height="122" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="223" class="section" fill="#72e4d6" text-anchor="start">GPS uploads · peak</text>
+  <rect x="28" y="236" width="364" height="18" rx="4" fill="#72e4d6" stroke="none" />
+  <text x="28" y="273" class="body" fill="#f0f6ff" text-anchor="start">10.5M points/s sampled</text>
+  <rect x="28" y="286" width="24" height="18" rx="3" fill="#ffc979" stroke="none" />
+  <text x="62" y="301" class="body" fill="#ffc979" text-anchor="start">700K req/s in 15-second batches</text>
+  <rect x="14" y="332" width="392" height="122" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="359" class="section" fill="#a0c6ff" text-anchor="start">ETA refresh vs. routing · peak</text>
+  <rect x="28" y="372" width="364" height="18" rx="4" fill="#a0c6ff" stroke="none" />
+  <text x="28" y="409" class="body" fill="#f0f6ff" text-anchor="start">175K/s ETA refreshes</text>
+  <rect x="28" y="422" width="73" height="18" rx="4" fill="#ffc979" stroke="none" />
+  <text x="111" y="437" class="body" fill="#ffc979" text-anchor="start">35K/s routes, one fifth</text>
+  <rect x="14" y="468" width="392" height="262" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="495" class="section" fill="#72e4d6" text-anchor="start">Storage and memory</text>
+  <rect x="26" y="508" width="178" height="58" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="38" y="531" class="boxTitle" fill="#72e4d6" text-anchor="start">1 TB vector</text>
+  <text x="38" y="553" class="body" fill="#d6e0ef" text-anchor="start">all styles share it</text>
+  <rect x="216" y="508" width="178" height="58" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="228" y="531" class="boxTitle" fill="#f9aaae" text-anchor="start">100 PB images</text>
+  <text x="228" y="553" class="body" fill="#d6e0ef" text-anchor="start">one copy per style</text>
+  <text x="28" y="592" class="body" fill="#f0f6ff" text-anchor="start">Road graph in one 256 GB machine</text>
+  <rect x="28" y="602" width="364" height="18" rx="4" fill="#2b405c" stroke="#415672" />
+  <rect x="28" y="602" width="175" height="18" rx="4" fill="#72e4d6" stroke="none" />
+  <text x="213" y="616" class="small" fill="#d6e0ef" text-anchor="start">~123 GB used</text>
+  <text x="28" y="652" class="body" fill="#f0f6ff" text-anchor="start">Weights: 1 GB full, 25 MB per minute</text>
+  <rect x="28" y="662" width="364" height="18" rx="4" fill="#2b405c" stroke="#415672" />
+  <rect x="28" y="662" width="9" height="18" rx="2" fill="#ffc979" stroke="none" />
+  <text x="47" y="676" class="small" fill="#ffc979" text-anchor="start">2.5% changes each minute</text>
+  <text x="28" y="711" class="small" fill="#aabbd1" text-anchor="start">Bars share a scale within each group.</text>
+</svg>

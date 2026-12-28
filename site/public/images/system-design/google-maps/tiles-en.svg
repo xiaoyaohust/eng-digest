@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 864" width="420" height="864" role="img" aria-labelledby="title description" lang="en">
+  <title id="title">Tiles, layers, and rollout</title>
+  <desc id="description">Tile 11/328/715 splits into four children, including Seattle tile 12/656/1430, and is scaled up as a placeholder until they load. Lookups go from memory to disk, CDN, and object storage. The base map caches for one year and the traffic layer for 60 seconds. A new version rolls out at 1, 5, 20, and 100 percent with cache warming and ETag 304 responses.</desc>
+  <style>
+    text { font-family: Arial, sans-serif; }
+    .title { font-size: 21px; font-weight: 700; }
+    .section { font-size: 18px; font-weight: 700; }
+    .boxTitle { font-size: 16px; font-weight: 700; }
+    .body { font-size: 16px; }
+    .small { font-size: 14px; }
+    .chipTitle { font-size: 14px; font-weight: 700; }
+    .columnTitle { font-size: 16px; font-weight: 700; }
+  </style>
+  <defs>
+    <marker id="teal-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#72e4d6" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="amber-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#ffc979" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="blue-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#a0c6ff" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="danger-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#f9aaae" d="M0 0L6 3 0 6Z" /></marker>
+  </defs>
+  <rect width="420" height="864" rx="13" fill="#101b2c" />
+  <text x="28" y="35" class="title" fill="#f0f6ff" text-anchor="start">Tiles, layers, and rollout</text>
+  <rect x="28" y="46" width="48" height="3" rx="1" fill="#72e4d6" stroke="none" />
+  <rect x="14" y="60" width="392" height="258" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="87" class="section" fill="#72e4d6" text-anchor="start">Slippy grid · (z, x, y)</text>
+  <rect x="28" y="102" width="130" height="130" rx="2" fill="#2b405c" stroke="#415672" />
+  <g transform="translate(33 107) scale(1)" fill="none" stroke-linecap="round" opacity="0.45"><path d="M0 34C30 30 44 52 60 60S96 84 120 78" stroke="#ffc979" stroke-width="9" /><path d="M78 0C74 28 62 44 60 60S40 100 44 120M0 92H48M78 20H120" stroke="#a0c6ff" stroke-width="5.3999999999999995" /></g>
+  <text x="28" y="252" class="small" fill="#d6e0ef" text-anchor="start">z-1 · 11/328/715</text>
+  <path d="M170 167H226" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <text x="175" y="157" class="small" fill="#72e4d6" text-anchor="start">× 4</text>
+  <rect x="236" y="102" width="64" height="64" rx="2" fill="#101b2c" stroke="#415672" />
+  <rect x="302" y="102" width="64" height="64" rx="2" fill="#101b2c" stroke="#415672" />
+  <rect x="236" y="168" width="64" height="64" rx="2" fill="#101b2c" stroke="#415672" />
+  <rect x="302" y="168" width="64" height="64" rx="2" fill="#101b2c" stroke="#415672" />
+  <g transform="translate(241 107) scale(1)" fill="none" stroke-linecap="round" opacity="1"><path d="M0 34C30 30 44 52 60 60S96 84 120 78" stroke="#ffc979" stroke-width="4" /><path d="M78 0C74 28 62 44 60 60S40 100 44 120M0 92H48M78 20H120" stroke="#a0c6ff" stroke-width="2.4" /></g>
+  <rect x="236" y="102" width="64" height="64" fill="none" stroke="#72e4d6" stroke-width="2.5" />
+  <text x="236" y="252" class="small" fill="#72e4d6" text-anchor="start">z · 12/656/1430</text>
+  <text x="28" y="280" class="body" fill="#d6e0ef" text-anchor="start">The parent, scaled 2×, fills the screen</text>
+  <text x="28" y="303" class="body" fill="#d6e0ef" text-anchor="start">until its children arrive. No blank map.</text>
+  <rect x="14" y="332" width="392" height="134" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="359" class="section" fill="#72e4d6" text-anchor="start">Lookup order</text>
+  <rect x="24" y="372" width="78" height="34" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="32" y="392" class="chipTitle" fill="#72e4d6" text-anchor="start">Memory</text>
+  <path d="M102 389H115" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <rect x="117" y="372" width="58" height="34" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="125" y="392" class="chipTitle" fill="#72e4d6" text-anchor="start">Disk</text>
+  <path d="M175 389H188" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <rect x="190" y="372" width="56" height="34" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="198" y="392" class="chipTitle" fill="#72e4d6" text-anchor="start">CDN</text>
+  <path d="M246 389H259" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <rect x="261" y="372" width="135" height="34" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="269" y="392" class="chipTitle" fill="#72e4d6" text-anchor="start">Object Storage</text>
+  <text x="28" y="430" class="body" fill="#d6e0ef" text-anchor="start">Each step runs only on a miss. The CDN</text>
+  <text x="28" y="453" class="body" fill="#d6e0ef" text-anchor="start">merges identical misses into one fetch.</text>
+  <rect x="14" y="480" width="392" height="116" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="507" class="section" fill="#72e4d6" text-anchor="start">Two layers, two lifetimes</text>
+  <rect x="28" y="520" width="364" height="28" rx="6" fill="#2b405c" stroke="#72e4d6" />
+  <text x="38" y="539" class="small" fill="#72e4d6" text-anchor="start">Base map · versioned URL · 1 year</text>
+  <rect x="28" y="556" width="364" height="28" rx="6" fill="#2b405c" stroke="#ffc979" />
+  <text x="38" y="575" class="small" fill="#ffc979" text-anchor="start">Traffic · separate tiles · 60 s TTL</text>
+  <rect x="14" y="610" width="392" height="238" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="637" class="section" fill="#ffc979" text-anchor="start">Switch without a stampede</text>
+  <rect x="28" y="741" width="82" height="1" rx="2" fill="#ffc979" stroke="none" />
+  <text x="69" y="760" class="small" fill="#d6e0ef" text-anchor="middle">1%</text>
+  <rect x="122" y="738.4" width="82" height="3.6" rx="2" fill="#ffc979" stroke="none" />
+  <text x="163" y="760" class="small" fill="#d6e0ef" text-anchor="middle">5%</text>
+  <rect x="216" y="727.6" width="82" height="14.4" rx="2" fill="#ffc979" stroke="none" />
+  <text x="257" y="760" class="small" fill="#d6e0ef" text-anchor="middle">20%</text>
+  <rect x="310" y="670" width="82" height="72" rx="2" fill="#ffc979" stroke="none" />
+  <text x="351" y="760" class="small" fill="#d6e0ef" text-anchor="middle">100%</text>
+  <text x="28" y="787" class="body" fill="#d6e0ef" text-anchor="start">1. Staged rollout over 1 to 2 days</text>
+  <text x="28" y="810" class="body" fill="#d6e0ef" text-anchor="start">2. Hot tiles pushed to the CDN first</text>
+  <text x="28" y="833" class="body" fill="#d6e0ef" text-anchor="start">3. ETag match returns 304, saving data</text>
+</svg>
