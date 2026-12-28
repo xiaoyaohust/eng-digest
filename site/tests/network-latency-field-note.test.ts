@@ -66,6 +66,12 @@ describe("Network latency field note", () => {
         assert.match(svg, /<title>[^<]+<\/title><desc>[^<]+<\/desc>/);
         assert.match(svg, /<use href="#g/);
         assert.doesNotMatch(svg, /<text\b/);
+        if (src.includes("/fanout-")) {
+          const bars = [...svg.matchAll(/<rect x="126" y="\d+" width="([\d.]+)" height="27"/g)].map(([, size]) => Number(size));
+          const shares = [1, 10, 50, 100].map(n => 1 - 0.99 ** n);
+          assert.equal(bars.length, 2 * shares.length);
+          shares.forEach((share, i) => assert.ok(Math.abs(bars[2 * i + 1] / bars[2 * i] - share) < 0.001));
+        }
       }
       const social = frontmatter(source).socialImage;
       assert.equal(social.src, `/social/${card}`);

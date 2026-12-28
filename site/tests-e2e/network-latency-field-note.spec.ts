@@ -64,13 +64,22 @@ test("outlined SVG labels stay inside the canvas and clear of each other", async
         const svg = (groups[0] as SVGGraphicsElement).ownerSVGElement!;
         const { width, height } = svg.viewBox.baseVal;
         const boxes = (groups as SVGGraphicsElement[]).map(group => group.getBBox());
+        // Straight gridlines and arrows, padded by their stroke, must not run through a label.
+        const rules = [...svg.querySelectorAll<SVGPathElement>(":scope > path[stroke]")]
+          .map(path => path.getBBox())
+          .filter(line => Math.min(line.width, line.height) <= 10)
+          .map(line => ({ x: line.x - 1, y: line.y + (line.height === 10 ? 4 : -1),
+            width: line.width + 2, height: line.height === 10 ? 2 : line.height + 2 }));
         return boxes.flatMap((box, index) => {
           const outside = box.x < 0 || box.y < 0 ||
             box.x + box.width > width || box.y + box.height > height;
           const overlaps = boxes.slice(index + 1).some(other =>
             box.x < other.x + other.width && other.x < box.x + box.width &&
             box.y < other.y + other.height && other.y < box.y + box.height);
-          return outside || overlaps ? [index] : [];
+          const struck = rules.some(rule =>
+            box.x < rule.x + rule.width && rule.x < box.x + box.width &&
+            box.y < rule.y + rule.height && rule.y < box.y + box.height);
+          return outside || overlaps || struck ? [index] : [];
         });
       });
       expect(problems, path).toEqual([]);
