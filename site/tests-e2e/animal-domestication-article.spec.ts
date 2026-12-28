@@ -8,17 +8,16 @@ const chapter = "Chapter 5: The Origins of Neolithic Agriculture in China";
 const enTitle = "Dogs in Pits, Pigs at the Village Edge: How Domestic Animals Entered Early Chinese Life";
 const zhTitle = "坑里的狗，村边的猪：中国最早的家畜怎样走进村庄";
 
-test("Chapter 5 lists all three sections in reading order and links Sections 2 and 3", async ({ page }) => {
+test("Chapter 5 lists its first three sections in reading order and links Sections 2 and 3", async ({ page }) => {
   await page.goto(column);
   const section = page.locator(".personal-topic").filter({ has: page.getByRole("heading", { name: chapter, exact: true }) });
   await expect(section).toHaveCount(1);
   const links = section.locator(".card-grid a");
-  await expect(links).toHaveCount(3);
-  expect(await links.evaluateAll(anchors => anchors.map(a => new URL((a as HTMLAnchorElement).href).pathname)))
+  expect(await links.evaluateAll(anchors => anchors.slice(0, 3).map(a => new URL((a as HTMLAnchorElement).href).pathname)))
     .toEqual([first, previous, path]);
-  await expect(links.last()).toContainText(enTitle);
-  await expect(links.last()).toContainText("Starting with eleven buried dogs at Jiahu in Henan");
-  await expect(links.last()).not.toContainText(zhTitle);
+  await expect(links.nth(2)).toContainText(enTitle);
+  await expect(links.nth(2)).toContainText("Starting with eleven buried dogs at Jiahu in Henan");
+  await expect(links.nth(2)).not.toContainText(zhTitle);
 
   await page.goto(previous);
   await expect(page.getByRole("navigation", { name: "Article navigation" }).locator(`a[href="${path}"]`)).toBeVisible();
