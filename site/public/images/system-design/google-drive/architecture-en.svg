@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 1093" width="400" height="1093" role="img" aria-labelledby="title description" xml:lang="en">
+  <title id="title">Two planes, one commit</title>
+  <desc id="description">Synchronous control transactions end at the sharded SQL datastore. The outbox feeds asynchronous notifications and workers. The client transfers bytes directly to object storage using signed requests.</desc>
+  <style>
+    text { font-family: Arial, sans-serif; }
+    .title { font-size: 25px; font-weight: 700; fill: #f4f8ff; }
+    .heading { font-size: 19px; font-weight: 700; }
+    .band { font-size: 18px; font-weight: 700; }
+    .body { font-size: 17px; fill: #ecf4ff; }
+    .small { font-size: 16px; fill: #c6d6ec; }
+  </style>
+  <defs>
+    <marker id="blue" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path fill="#9ac6ff" d="M0 0L8 4 0 8Z" /></marker>
+    <marker id="teal" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path fill="#80ead8" d="M0 0L8 4 0 8Z" /></marker>
+    <marker id="gold" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path fill="#ffd18e" d="M0 0L8 4 0 8Z" /></marker>
+    <marker id="violet" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path fill="#d6c4ff" d="M0 0L8 4 0 8Z" /></marker>
+  </defs>
+  <rect width="400" height="1093" rx="17" fill="#101b2d" />
+  <text x="20" y="40" class="title">Two planes, one commit</text>
+  <path d="M20 55h55" stroke="#80ead8" stroke-width="3" stroke-linecap="round" />
+  <text x="20" y="82" class="band" fill="#80ead8">Control plane · synchronous</text>
+  <rect x="18" y="93" width="364" height="65" rx="12" fill="#172b48" stroke="#385a80" />
+  <text x="33" y="121" class="heading" fill="#9ac6ff">Client</text>
+  <text x="33" y="146" class="body">Web / desktop sync / mobile</text>
+  <path d="M200 158V178" fill="none" stroke="#9ac6ff" stroke-width="2" marker-end="url(#blue)" />
+  <rect x="18" y="178" width="364" height="65" rx="12" fill="#172b48" stroke="#385a80" />
+  <text x="33" y="206" class="heading" fill="#9ac6ff">API Gateway / Auth</text>
+  <text x="33" y="231" class="body">Authenticate, rate limit, route</text>
+  <path d="M200 243V263" fill="none" stroke="#9ac6ff" stroke-width="2" marker-end="url(#blue)" />
+  <rect x="18" y="263" width="364" height="65" rx="12" fill="#172b48" stroke="#385a80" />
+  <text x="33" y="291" class="heading" fill="#9ac6ff">Metadata / Sync / Upload</text>
+  <text x="33" y="316" class="body">Non-authoritative read cache</text>
+  <path d="M200 328V348" fill="none" stroke="#9ac6ff" stroke-width="2" marker-end="url(#blue)" />
+  <rect x="18" y="348" width="364" height="65" rx="12" fill="#172b48" stroke="#385a80" />
+  <text x="33" y="376" class="heading" fill="#9ac6ff">Sharded SQL metadata</text>
+  <text x="33" y="401" class="body">Directory, versions, ACL, log, outbox</text>
+  <path d="M18 433h364" stroke="#775c42" stroke-dasharray="6 5" />
+  <text x="20" y="462" class="band" fill="#ffd18e">Control plane · async derivation</text>
+  <path d="M363 413V476" fill="none" stroke="#ffd18e" stroke-width="2" stroke-dasharray="4 4" marker-end="url(#gold)" />
+  <rect x="18" y="476" width="364" height="43" rx="12" fill="#342b2b" stroke="#775c42" />
+  <text x="33" y="504" class="heading" fill="#ffd18e">Outbox Relay</text>
+  <path d="M200 519V539" fill="none" stroke="#ffd18e" stroke-width="2" marker-end="url(#gold)" />
+  <rect x="18" y="539" width="364" height="43" rx="12" fill="#342b2b" stroke="#775c42" />
+  <text x="33" y="567" class="heading" fill="#ffd18e">Durable MQ</text>
+  <path d="M200 582V593H106V605" fill="none" stroke="#ffd18e" stroke-width="2" marker-end="url(#gold)" />
+  <path d="M200 582V593H294V605" fill="none" stroke="#ffd18e" stroke-width="2" marker-end="url(#gold)" />
+  <rect x="18" y="605" width="177" height="92" rx="12" fill="#342b2b" stroke="#775c42" />
+  <text x="33" y="633" class="heading" fill="#ffd18e">Notify Gateway</text>
+  <text x="33" y="658" class="body">SSE / mobile push</text>
+  <text x="33" y="680" class="body">Wake the client</text>
+  <rect x="205" y="605" width="177" height="92" rx="12" fill="#342b2b" stroke="#775c42" />
+  <text x="220" y="633" class="heading" fill="#ffd18e">Workers</text>
+  <text x="220" y="658" class="body">Verify / GC / index</text>
+  <text x="220" y="680" class="body">Tier / reconcile</text>
+  <text x="20" y="734" class="band" fill="#80ead8">Data plane · direct transfer</text>
+  <rect x="18" y="746" width="364" height="43" rx="12" fill="#122f35" stroke="#356563" />
+  <text x="33" y="774" class="heading" fill="#80ead8">Same client</text>
+  <path d="M200 794V817" fill="none" stroke="#80ead8" stroke-width="2" marker-start="url(#teal)" marker-end="url(#teal)" />
+  <rect x="18" y="822" width="364" height="65" rx="12" fill="#122f35" stroke="#356563" />
+  <text x="33" y="850" class="heading" fill="#80ead8">Scoped signed PUT / GET</text>
+  <text x="33" y="875" class="body">Parallel transfer and resume</text>
+  <path d="M200 892V915" fill="none" stroke="#80ead8" stroke-width="2" marker-start="url(#teal)" marker-end="url(#teal)" />
+  <rect x="18" y="920" width="364" height="65" rx="12" fill="#122f35" stroke="#356563" />
+  <text x="33" y="948" class="heading" fill="#80ead8">Multi-AZ object store</text>
+  <text x="33" y="973" class="body">Immutable chunks</text>
+  <path d="M200 985V1010" fill="none" stroke="#ffd18e" stroke-width="2" stroke-dasharray="4 4" marker-end="url(#gold)" />
+  <rect x="18" y="1010" width="364" height="65" rx="12" fill="#342b2b" stroke="#775c42" />
+  <text x="33" y="1038" class="heading" fill="#ffd18e">Regional replica / cold tier</text>
+  <text x="33" y="1063" class="body">Asynchronous</text>
+</svg>

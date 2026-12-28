@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 808" width="400" height="808" role="img" aria-labelledby="title description" xml:lang="en">
+  <title id="title">Reachability and tiering</title>
+  <desc id="description">The collector checks references and pins under a lock, waits through in-flight GET lifetimes, then deletes an exact generation key. Cold tiering checks live latest references and supports asynchronous restore.</desc>
+  <style>
+    text { font-family: Arial, sans-serif; }
+    .title { font-size: 25px; font-weight: 700; fill: #f4f8ff; }
+    .heading { font-size: 19px; font-weight: 700; }
+    .band { font-size: 18px; font-weight: 700; }
+    .body { font-size: 17px; fill: #ecf4ff; }
+    .small { font-size: 16px; fill: #c6d6ec; }
+  </style>
+  <defs>
+    <marker id="blue" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path fill="#9ac6ff" d="M0 0L8 4 0 8Z" /></marker>
+    <marker id="teal" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path fill="#80ead8" d="M0 0L8 4 0 8Z" /></marker>
+    <marker id="gold" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path fill="#ffd18e" d="M0 0L8 4 0 8Z" /></marker>
+    <marker id="violet" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path fill="#d6c4ff" d="M0 0L8 4 0 8Z" /></marker>
+  </defs>
+  <rect width="400" height="808" rx="17" fill="#101b2d" />
+  <text x="20" y="40" class="title">Reachability and tiering</text>
+  <path d="M20 55h55" stroke="#80ead8" stroke-width="3" stroke-linecap="round" />
+  <rect x="18" y="74" width="364" height="112" rx="12" fill="#122f35" stroke="#356563" />
+  <text x="33" y="102" class="heading" fill="#80ead8">GC roots</text>
+  <text x="33" y="127" class="body">READY current / history / Trash</text>
+  <text x="33" y="149" class="body">CONFLICT and restore pins</text>
+  <text x="33" y="171" class="body">OPEN / SEALED staged refs</text>
+  <path d="M200 186V207" fill="none" stroke="#80ead8" stroke-width="2" marker-end="url(#teal)" />
+  <rect x="18" y="207" width="364" height="67" rx="12" fill="#172b48" stroke="#385a80" />
+  <text x="33" y="235" class="heading" fill="#9ac6ff">Scan for candidates</text>
+  <text x="33" y="260" class="body">NOT EXISTS on reverse references</text>
+  <path d="M200 274V295" fill="none" stroke="#9ac6ff" stroke-width="2" marker-end="url(#blue)" />
+  <rect x="18" y="295" width="364" height="112" rx="12" fill="#172b48" stroke="#385a80" />
+  <text x="33" y="323" class="heading" fill="#9ac6ff">Lock rows and recheck</text>
+  <text x="33" y="348" class="body">Chunk lock serializes new pins</text>
+  <text x="33" y="370" class="body">Session lock serializes expiry / commit</text>
+  <text x="33" y="392" class="body">Staged root ends after EXPIRED</text>
+  <path d="M200 407V428" fill="none" stroke="#ffd18e" stroke-width="2" marker-end="url(#gold)" />
+  <rect x="18" y="428" width="364" height="90" rx="12" fill="#342b2b" stroke="#775c42" />
+  <text x="33" y="456" class="heading" fill="#ffd18e">STORED → DELETING</text>
+  <text x="33" y="481" class="body">Block new pins and wait through grace</text>
+  <text x="33" y="503" class="body">Cover signed GET TTL and downloads</text>
+  <path d="M200 518V539" fill="none" stroke="#ffd18e" stroke-width="2" marker-end="url(#gold)" />
+  <rect x="18" y="539" width="364" height="90" rx="12" fill="#342b2b" stroke="#775c42" />
+  <text x="33" y="567" class="heading" fill="#ffd18e">Delete exact key → DELETED</text>
+  <text x="33" y="592" class="body">Concurrent reupload gets a new</text>
+  <text x="33" y="614" class="body">generation and object_key</text>
+  <text x="20" y="665" class="band" fill="#80ead8">Cold tier and restore</text>
+  <rect x="18" y="678" width="364" height="112" rx="12" fill="#122f35" stroke="#356563" />
+  <text x="33" y="706" class="heading" fill="#80ead8">Keep live latest chunks hot</text>
+  <text x="33" y="731" class="body">Recheck refs and pins before tiering</text>
+  <text x="33" y="753" class="body">202 :request-restore for cold history</text>
+  <text x="33" y="775" class="body">Restore and verify, then sign a GET</text>
+</svg>

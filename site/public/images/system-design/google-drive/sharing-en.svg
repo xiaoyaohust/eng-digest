@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 702" width="400" height="702" role="img" aria-labelledby="title description" xml:lang="en">
+  <title id="title">Authorization by scope</title>
+  <desc id="description">Compare workspace and file scopes, the authoritative ACL and derived discovery projection, and revocation of tokens and cursors.</desc>
+  <style>
+    text { font-family: Arial, sans-serif; }
+    .title { font-size: 25px; font-weight: 700; fill: #f4f8ff; }
+    .heading { font-size: 19px; font-weight: 700; }
+    .band { font-size: 18px; font-weight: 700; }
+    .body { font-size: 17px; fill: #ecf4ff; }
+    .small { font-size: 16px; fill: #c6d6ec; }
+  </style>
+  <defs>
+    <marker id="blue" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path fill="#9ac6ff" d="M0 0L8 4 0 8Z" /></marker>
+    <marker id="teal" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path fill="#80ead8" d="M0 0L8 4 0 8Z" /></marker>
+    <marker id="gold" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path fill="#ffd18e" d="M0 0L8 4 0 8Z" /></marker>
+    <marker id="violet" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path fill="#d6c4ff" d="M0 0L8 4 0 8Z" /></marker>
+  </defs>
+  <rect width="400" height="702" rx="17" fill="#101b2d" />
+  <text x="20" y="40" class="title">Authorization by scope</text>
+  <path d="M20 55h55" stroke="#80ead8" stroke-width="3" stroke-linecap="round" />
+  <rect x="18" y="74" width="364" height="112" rx="12" fill="#172b48" stroke="#385a80" />
+  <text x="33" y="102" class="heading" fill="#9ac6ff">Shared workspace · ns_member</text>
+  <text x="33" y="127" class="body">Whole-namespace feed for members</text>
+  <text x="33" y="149" class="body">Namespace-wide dedupe for readers</text>
+  <text x="33" y="171" class="body">Role gates workspace operations</text>
+  <rect x="18" y="200" width="364" height="112" rx="12" fill="#272641" stroke="#595481" />
+  <text x="33" y="228" class="heading" fill="#d6c4ff">Single file · file_grant</text>
+  <text x="33" y="253" class="body">File-scope feed for viewer or editor</text>
+  <text x="33" y="275" class="body">Hide parent and path</text>
+  <text x="33" y="297" class="body">Limit dedupe to authorized versions</text>
+  <path d="M200 312V334" fill="none" stroke="#80ead8" stroke-width="2" marker-end="url(#teal)" />
+  <rect x="18" y="334" width="364" height="90" rx="12" fill="#122f35" stroke="#356563" />
+  <text x="33" y="362" class="heading" fill="#80ead8">Authoritative ACL shard</text>
+  <text x="33" y="387" class="body">Check file, ancestors, version, ordinal</text>
+  <text x="33" y="409" class="body">Authorize requests and signed URLs</text>
+  <path d="M200 424V446" fill="none" stroke="#ffd18e" stroke-width="2" stroke-dasharray="4 4" marker-end="url(#gold)" />
+  <rect x="18" y="446" width="364" height="90" rx="12" fill="#342b2b" stroke="#775c42" />
+  <text x="33" y="474" class="heading" fill="#ffd18e">Shared with me · access_index</text>
+  <text x="33" y="499" class="body">Eventually consistent discovery</text>
+  <text x="33" y="521" class="body">Monotonic grant_epoch rejects old events</text>
+  <rect x="18" y="550" width="364" height="134" rx="12" fill="#272641" stroke="#595481" />
+  <text x="33" y="578" class="heading" fill="#d6c4ff">Revoke on the authority shard</text>
+  <text x="33" y="603" class="body">REVOKED + grant_epoch++</text>
+  <text x="33" y="625" class="body">Block new grants and old cursors</text>
+  <text x="33" y="647" class="body">Issued URLs expire at short TTL</text>
+  <text x="33" y="669" class="body">Then converge the discovery index</text>
+</svg>

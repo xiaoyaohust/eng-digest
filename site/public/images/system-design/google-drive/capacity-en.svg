@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 654" width="400" height="654" role="img" aria-labelledby="title description" xml:lang="en">
+  <title id="title">Sizing the service</title>
+  <desc id="description">Request-rate comparison, logical and delta traffic, heavy-tail scenario, live storage and growth, and notification fan-out.</desc>
+  <style>
+    text { font-family: Arial, sans-serif; }
+    .title { font-size: 25px; font-weight: 700; fill: #f4f8ff; }
+    .heading { font-size: 19px; font-weight: 700; }
+    .band { font-size: 18px; font-weight: 700; }
+    .body { font-size: 17px; fill: #ecf4ff; }
+    .small { font-size: 16px; fill: #c6d6ec; }
+  </style>
+  <defs>
+    <marker id="blue" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path fill="#9ac6ff" d="M0 0L8 4 0 8Z" /></marker>
+    <marker id="teal" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path fill="#80ead8" d="M0 0L8 4 0 8Z" /></marker>
+    <marker id="gold" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path fill="#ffd18e" d="M0 0L8 4 0 8Z" /></marker>
+    <marker id="violet" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path fill="#d6c4ff" d="M0 0L8 4 0 8Z" /></marker>
+  </defs>
+  <rect width="400" height="654" rx="17" fill="#101b2d" />
+  <text x="20" y="40" class="title">Sizing the service</text>
+  <path d="M20 55h55" stroke="#80ead8" stroke-width="3" stroke-linecap="round" />
+  <rect x="18" y="74" width="364" height="106" rx="12" fill="#172b48" stroke="#385a80" />
+  <text x="33" y="102" class="heading" fill="#9ac6ff">Request rates</text>
+  <text x="33" y="127" class="body">Upload: 231 avg / 1,160 peak per s</text>
+  <text x="33" y="149" class="body">Metadata: 5.8K avg / 29K peak QPS</text>
+  <rect x="18" y="194" width="364" height="168" rx="12" fill="#122f35" stroke="#356563" />
+  <text x="33" y="222" class="heading" fill="#80ead8">Upload bandwidth per day</text>
+  <text x="35" y="249" class="body">10 TB logical • 0.93 Gbps avg</text>
+  <text x="35" y="286" class="body">3 TB with 30% delta transfer</text>
+  <text x="35" y="323" class="body">20 TB from just 1% at 100 MB</text>
+  <rect x="35" y="257" width="328" height="5" rx="2.5" fill="#263e59" />
+  <rect x="35" y="257" width="164" height="5" rx="2.5" fill="#9ac6ff" />
+  <rect x="35" y="294" width="328" height="5" rx="2.5" fill="#263e59" />
+  <rect x="35" y="294" width="49" height="5" rx="2.5" fill="#80ead8" />
+  <rect x="35" y="331" width="328" height="5" rx="2.5" fill="#263e59" />
+  <rect x="35" y="331" width="328" height="5" rx="2.5" fill="#ffd18e" />
+  <rect x="18" y="376" width="364" height="123" rx="12" fill="#272641" stroke="#595481" />
+  <text x="33" y="404" class="heading" fill="#d6c4ff">Live storage and growth</text>
+  <text x="33" y="429" class="body">≈10 PB live</text>
+  <text x="33" y="451" class="body">≈2.56 PB/yr unique bytes</text>
+  <text x="33" y="473" class="body">≈5.12 PB/yr with 2 geographic copies</text>
+  <rect x="18" y="513" width="364" height="123" rx="12" fill="#342b2b" stroke="#775c42" />
+  <text x="33" y="541" class="heading" fill="#ffd18e">Notification connections</text>
+  <text x="33" y="566" class="body">4M long-lived connections</text>
+  <text x="33" y="588" class="body">≈240 gateways with headroom</text>
+  <text x="33" y="610" class="body">Coalesce wakeups by scope</text>
+</svg>

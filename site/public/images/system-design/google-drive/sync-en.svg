@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 800" width="400" height="800" role="img" aria-labelledby="title description" xml:lang="en">
+  <title id="title">Replay after any wakeup</title>
+  <desc id="description">The namespace transaction orders changes before asynchronous wakeups. Clients pull to a consistent high-water mark and journal applications. Bootstrap scans and replays past W0. Offline edits reconcile against their original base.</desc>
+  <style>
+    text { font-family: Arial, sans-serif; }
+    .title { font-size: 25px; font-weight: 700; fill: #f4f8ff; }
+    .heading { font-size: 19px; font-weight: 700; }
+    .band { font-size: 18px; font-weight: 700; }
+    .body { font-size: 17px; fill: #ecf4ff; }
+    .small { font-size: 16px; fill: #c6d6ec; }
+  </style>
+  <defs>
+    <marker id="blue" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path fill="#9ac6ff" d="M0 0L8 4 0 8Z" /></marker>
+    <marker id="teal" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path fill="#80ead8" d="M0 0L8 4 0 8Z" /></marker>
+    <marker id="gold" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path fill="#ffd18e" d="M0 0L8 4 0 8Z" /></marker>
+    <marker id="violet" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path fill="#d6c4ff" d="M0 0L8 4 0 8Z" /></marker>
+  </defs>
+  <rect width="400" height="800" rx="17" fill="#101b2d" />
+  <text x="20" y="40" class="title">Replay after any wakeup</text>
+  <path d="M20 55h55" stroke="#80ead8" stroke-width="3" stroke-linecap="round" />
+  <rect x="18" y="74" width="364" height="67" rx="12" fill="#172b48" stroke="#385a80" />
+  <text x="33" y="102" class="heading" fill="#9ac6ff">Order at commit</text>
+  <text x="33" y="127" class="body">namespace.last_seq + change_log</text>
+  <path d="M200 141V162" fill="none" stroke="#ffd18e" stroke-width="2" stroke-dasharray="4 4" marker-end="url(#gold)" />
+  <rect x="18" y="162" width="364" height="90" rx="12" fill="#342b2b" stroke="#775c42" />
+  <text x="33" y="190" class="heading" fill="#ffd18e">Async wakeup</text>
+  <text x="33" y="215" class="body">Outbox → MQ → Notify Gateway</text>
+  <text x="33" y="237" class="body">Hint: {scope, hint_seq}</text>
+  <path d="M200 252V273" fill="none" stroke="#ffd18e" stroke-width="2" stroke-dasharray="4 4" marker-end="url(#gold)" />
+  <rect x="18" y="273" width="364" height="67" rx="12" fill="#172b48" stroke="#385a80" />
+  <text x="33" y="301" class="heading" fill="#9ac6ff">Client GET /changes</text>
+  <text x="33" y="326" class="body">Page through high-water mark H</text>
+  <path d="M200 340V361" fill="none" stroke="#9ac6ff" stroke-width="2" marker-end="url(#blue)" />
+  <rect x="18" y="361" width="364" height="67" rx="12" fill="#122f35" stroke="#356563" />
+  <text x="33" y="389" class="heading" fill="#80ead8">One SQLite transaction</text>
+  <text x="33" y="414" class="body">Persist next_cursor + apply_journal</text>
+  <path d="M200 428V449" fill="none" stroke="#80ead8" stroke-width="2" marker-end="url(#teal)" />
+  <rect x="18" y="449" width="364" height="67" rx="12" fill="#122f35" stroke="#356563" />
+  <text x="33" y="477" class="heading" fill="#80ead8">Apply to filesystem</text>
+  <text x="33" y="502" class="body">Verify temp file and rename atomically</text>
+  <text x="20" y="553" class="band" fill="#80ead8">Bootstrap and offline reconciliation</text>
+  <rect x="18" y="566" width="364" height="90" rx="12" fill="#122f35" stroke="#356563" />
+  <text x="33" y="594" class="heading" fill="#80ead8">Bootstrap</text>
+  <text x="33" y="619" class="body">Capture W0, keyset scan live entries</text>
+  <text x="33" y="641" class="body">Replay seq &gt; W0 and reconcile IDs</text>
+  <rect x="18" y="670" width="364" height="112" rx="12" fill="#272641" stroke="#595481" />
+  <text x="33" y="698" class="heading" fill="#d6c4ff">Offline pending_op</text>
+  <text x="33" y="723" class="body">Reconnect: pull, then submit</text>
+  <text x="33" y="745" class="body">OCC checks the original base</text>
+  <text x="33" y="767" class="body">409 {V2, V3} preserves both edits</text>
+</svg>
