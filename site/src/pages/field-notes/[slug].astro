@@ -4,6 +4,8 @@ import ArticleLayout from "@/layouts/ArticleLayout.astro";
 import { loadTranslation } from "@/lib/translations";
 import { published, findRelated, allCandidates } from "@/lib/content";
 import { readingTime } from "@/lib/url";
+import { articleRouteLanguage } from "@/lib/articleLanguages";
+import { fieldNoteTopicId, fieldNoteTopicName } from "@/data/fieldNotes";
 
 export async function getStaticPaths() {
   const entries = await published("field-notes");
@@ -20,6 +22,7 @@ export async function getStaticPaths() {
 const { entry, prevEntry, nextEntry } = Astro.props;
 const { Content, headings, remarkPluginFrontmatter } = await render(entry);
 const translation = await loadTranslation("field-notes", entry.id);
+const routeLang = articleRouteLanguage(Astro.url.pathname, "en", import.meta.env.BASE_URL);
 const related = findRelated(entry.data.tags, await allCandidates(), `/field-notes/${entry.id}/`);
 const socialImage = entry.data.socialImage ?? {
   src: `/social/auto/field-notes/${entry.id}.png`,
@@ -44,6 +47,10 @@ const socialImage = entry.data.socialImage ?? {
   socialImage={socialImage}
   hasMath={remarkPluginFrontmatter.hasMath === true}
   sectionHref="/field-notes/"
+  breadcrumbParents={[
+    { title: "Engineering Field Notes", href: "/field-notes/" },
+    { title: fieldNoteTopicName(entry.data.topic, routeLang), href: `/field-notes/#${fieldNoteTopicId(entry.data.topic)}` },
+  ]}
   translation={translation}
 >
   <Content />

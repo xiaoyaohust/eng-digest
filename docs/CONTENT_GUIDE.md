@@ -106,7 +106,9 @@ The Field Notes index groups articles by the exact `topic` string. It does not i
 category from title or tags. Use the same spelling and capitalization to join an existing
 group, or enter a new topic to create one. `npm run check` rejects a missing or blank topic.
 
-Current series include `System Design Fundamentals` and `Computer Networking Fundamentals`.
+Current series include `System Design Fundamentals`, `Computer Networking Fundamentals`, and
+`What Happens During a Web Request` (一个 Web 请求究竟经历了什么). Add the Chinese name of a new
+topic to `site/src/data/fieldNotes.ts`; the index and the Chinese article breadcrumbs show it.
 For the networking series, set `topic: "Computer Networking Fundamentals"`; this creates
 or joins its own group without changing the existing system-design articles.
 

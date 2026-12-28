@@ -1,5 +1,6 @@
 ---
 import { sectionCode } from "@/data/contentSections";
+import { fieldNoteTopicId, fieldNoteTopicName } from "@/data/fieldNotes";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import ArticleCard from "@/components/ArticleCard.astro";
 import { published } from "@/lib/content";
@@ -9,8 +10,6 @@ import { withBase } from "@/lib/url";
 const articles = await published("field-notes");
 const latest = articles[0];
 const clusters = groupByLatestArticle(articles, (entry) => entry.data.topic);
-const clusterId = (topic: string, index: number) =>
-  `field-topic-${topic.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "")}-${index + 1}`;
 ---
 
 <BaseLayout
@@ -55,13 +54,16 @@ const clusterId = (topic: string, index: number) =>
     </div>
     <nav class="field-cluster-nav" aria-label="Engineering Field Notes topics">
       <span>TOPIC CLUSTERS</span>
-      {clusters.map(([topic, entries], index) => <a href={`#${clusterId(topic, index)}`}>{topic} <small>{entries.length}</small></a>)}
+      {clusters.map(([topic, entries]) => <a href={`#${fieldNoteTopicId(topic)}`}>{topic} <small>{entries.length}</small></a>)}
     </nav>
     {clusters.map(([topic, entries], index) => (
-      <section class="field-topic-cluster" id={clusterId(topic, index)}>
+      <section class="field-topic-cluster" id={fieldNoteTopicId(topic)}>
         <header>
           <span>CLUSTER {String(index + 1).padStart(2, "0")}</span>
-          <h3>{topic}</h3>
+          <div class="topic-names">
+            <h3>{topic}</h3>
+            {fieldNoteTopicName(topic, "zh-CN") !== topic && <p lang="zh-CN">{fieldNoteTopicName(topic, "zh-CN")}</p>}
+          </div>
           <small>{entries.length} {entries.length === 1 ? "note" : "notes"}</small>
         </header>
         <div class="card-grid">
@@ -228,6 +230,7 @@ const clusterId = (topic: string, index: number) =>
   .field-topic-cluster > header { display: grid; grid-template-columns: 105px 1fr auto; align-items: end; gap: 16px; margin-bottom: 18px; padding-bottom: 11px; border-bottom: 1px solid var(--color-border); }
   .field-topic-cluster header span, .field-topic-cluster header small { color: var(--color-text-muted); font-family: var(--font-mono); font-size: .59rem; }
   .field-topic-cluster h3 { margin: 0; font-family: var(--font-display); font-size: 1.7rem; letter-spacing: -.035em; }
+  .topic-names p { margin: 4px 0 0; color: var(--color-text-muted); font-size: .95rem; }
 
   @media (max-width: 850px) {
     .field-notes-grid { grid-template-columns: 1fr; padding-block: 52px 70px; }
