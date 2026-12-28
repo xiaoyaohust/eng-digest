@@ -6,23 +6,31 @@
     <description>Daily digest of engineering blog posts from top tech companies</description>
     <language>en-us</language>
     <atom:link href="https://systemcraftlab.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 24 Dec 2026 16:07:21 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 19:44:07 GMT</lastBuildDate>
     <generator>Eng Digest</generator>
     <item>
-      <title>Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation</title>
-      <link>https://blog.cloudflare.com/tepd-disaggregation/</link>
-      <description>Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.</description>
-      <pubDate>Wed, 23 Dec 2026 20:11:04 GMT</pubDate>
-      <guid isPermaLink="true">https://blog.cloudflare.com/tepd-disaggregation/</guid>
-      <source>Cloudflare Engineering</source>
+      <title>Astryx: Building a Design System With the Community</title>
+      <link>https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/</link>
+      <description>In June 2026, we open-sourced Astryx, a design system built from eight years of lessons learned from our own internal usage at Meta In the months since Astryx went public, the project has grown with new features, community [...] Read More The post Astryx: Building a Design System With the Community appeared first on Engineering at Meta.</description>
+      <pubDate>Mon, 28 Dec 2026 17:00:17 GMT</pubDate>
+      <guid isPermaLink="true">https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/</guid>
+      <source>Meta Engineering</source>
     </item>
     <item>
-      <title>Shaping how AI tools save files: Building the MCP upload standard with Claude</title>
-      <link>https://dropbox.tech/machine-learning/enabling-direct-saves-from-claude-to-dropbox-with-mcp</link>
-      <description>How Dropbox helped shape a draft standard for saving files from AI apps, put it to work with Claude, and proposed a way to make large uploads more reliable.</description>
-      <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://dropbox.tech/machine-learning/enabling-direct-saves-from-claude-to-dropbox-with-mcp</guid>
-      <source>Dropbox Engineering</source>
+      <title>From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog</title>
+      <link>https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4</link>
+      <description>It skips work that’s already been done, doesn’t queue for a GPU it won’t use, and gives every pull request its own isolated copy of the platform to test on.Figure 1 Before we did any of that, we wanted to answer a question nobody on the team could answer: of those nine hours, how many were spent computing?So we started measuring two things for every run:Wall-clock is what the caller experiences: from the episode’s video file being delivered to results landing where downstream tools read them.Compute time is the time our algorithms were actually running.The gap between the two is platform overhead: getting the delivered video into the ML platform, waiting for each model’s job to start after the previous one finished, and scheduling work onto machines Every pipeline gets its own typed route, and all of them share the same building blocks and guarantees.Beyond artwork, the platform runs over a dozen other pipelines</description>
+      <pubDate>Mon, 28 Dec 2026 16:47:45 GMT</pubDate>
+      <guid isPermaLink="true">https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4</guid>
+      <source>Netflix TechBlog</source>
+    </item>
+    <item>
+      <title>Re-architecting GitHub’s DNS: Building a simpler, more resilient stack</title>
+      <link>https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/</link>
+      <description>When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on The GitHub Blog.</description>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/</guid>
+      <source>GitHub Blog</source>
     </item>
   </channel>
 </rss>
