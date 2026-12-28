@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 822" width="420" height="822" role="img" aria-labelledby="title description" lang="en">
+  <title id="title">Corrections and shards</title>
+  <desc id="description">On the left, a late event for 10:01 that arrives at 10:15, after the 5-minute watermark, is appended as a delta of 3, so 100 becomes 103. A larger repair goes from S3 raw events through a batch job, a staging table, and validation to REPLACE PARTITION, then raises dataset_version. On the right, US-West, EU, and Asia each run their own ingestion, Kafka, and Flink. Aggregates go to a shard chosen by H3 parent r4 and a virtual shard salt. Dense Manhattan is spread over several virtual shards, and a Seattle query contacts only the shards of its own region.</desc>
+  <style>
+    text { font-family: Arial, sans-serif; }
+    .title { font-size: 22px; font-weight: 700; }
+    .section { font-size: 18px; font-weight: 700; }
+    .columnTitle { font-size: 16px; font-weight: 700; }
+    .body { font-size: 16px; }
+    .small { font-size: 14px; }
+    .chipTitle { font-size: 14px; font-weight: 700; }
+  </style>
+  <defs>
+    <marker id="teal-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#72e4d6" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="amber-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#ffc979" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="blue-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#a0c6ff" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="danger-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#f9aaae" d="M0 0L6 3 0 6Z" /></marker>
+  </defs>
+  <rect width="420" height="822" rx="13" fill="#101b2c" />
+  <text x="28" y="35" class="title" fill="#f0f6ff" text-anchor="start">Corrections and shards</text>
+  <rect x="28" y="46" width="48" height="3" rx="1" fill="#72e4d6" stroke="none" />
+  <rect x="14" y="60" width="190" height="310" rx="10" fill="#15253a" stroke="#415672" />
+  <rect x="14" y="382" width="190" height="424" rx="10" fill="#15253a" stroke="#415672" />
+  <rect x="216" y="60" width="190" height="746" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="26" y="86" class="columnTitle" fill="#ffc979" text-anchor="start">Late events</text>
+  <text x="26" y="408" class="columnTitle" fill="#a0c6ff" text-anchor="start">Large repairs</text>
+  <text x="228" y="86" class="columnTitle" fill="#72e4d6" text-anchor="start">Regions and shards</text>
+  <path d="M28 124H192" stroke="#526881" stroke-width="2" fill="none" />
+  <circle cx="44" cy="124" r="5" fill="#ffc979" /><path d="M104 112V136" stroke="#f9aaae" stroke-width="2" /><circle cx="174" cy="124" r="5" fill="#ffc979" />
+  <path d="M46 117C80 98 140 98 171 116" stroke="#ffc979" stroke-width="1.5" stroke-dasharray="3 3" fill="none" />
+  <text x="28" y="154" class="small" fill="#ffc979" text-anchor="start">10:01</text>
+  <text x="192" y="154" class="small" fill="#ffc979" text-anchor="end">10:15</text>
+  <text x="106" y="154" class="small" fill="#f9aaae" text-anchor="middle">+5 min</text>
+  <text x="26" y="176" class="small" fill="#d6e0ef" text-anchor="start">Past the watermark,</text>
+  <text x="26" y="195" class="small" fill="#d6e0ef" text-anchor="start">so state is gone.</text>
+  <path d="M109 202V218" stroke="#ffc979" stroke-width="2" fill="none" marker-end="url(#amber-arrow)" />
+  <rect x="22" y="220" width="174" height="62" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="32" y="241" class="chipTitle" fill="#ffc979" text-anchor="start">Append a delta</text>
+  <text x="32" y="261" class="small" fill="#d6e0ef" text-anchor="start">cell A, 10:01, +3</text>
+  <path d="M109 282V298" stroke="#ffc979" stroke-width="2" fill="none" marker-end="url(#amber-arrow)" />
+  <rect x="22" y="300" width="174" height="62" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="32" y="321" class="chipTitle" fill="#72e4d6" text-anchor="start">SUM(count)</text>
+  <text x="32" y="341" class="small" fill="#d6e0ef" text-anchor="start">100 + 3 = 103</text>
+  <rect x="22" y="420" width="174" height="60" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="32" y="441" class="chipTitle" fill="#a0c6ff" text-anchor="start">S3 raw events</text>
+  <text x="32" y="461" class="small" fill="#d6e0ef" text-anchor="start">Parquet</text>
+  <rect x="22" y="496" width="174" height="60" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="32" y="517" class="chipTitle" fill="#a0c6ff" text-anchor="start">Spark / Flink batch</text>
+  <text x="32" y="537" class="small" fill="#d6e0ef" text-anchor="start">Recompute rollups</text>
+  <path d="M109 480V494" stroke="#a0c6ff" stroke-width="2" fill="none" stroke-dasharray="5 5" marker-end="url(#blue-arrow)" />
+  <rect x="22" y="572" width="174" height="60" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="32" y="593" class="chipTitle" fill="#a0c6ff" text-anchor="start">Staging table</text>
+  <text x="32" y="613" class="small" fill="#d6e0ef" text-anchor="start">Validate counts</text>
+  <path d="M109 556V570" stroke="#a0c6ff" stroke-width="2" fill="none" stroke-dasharray="5 5" marker-end="url(#blue-arrow)" />
+  <rect x="22" y="648" width="174" height="60" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="32" y="669" class="chipTitle" fill="#72e4d6" text-anchor="start">REPLACE PARTITION</text>
+  <text x="32" y="689" class="small" fill="#d6e0ef" text-anchor="start">Atomic per shard</text>
+  <path d="M109 632V646" stroke="#a0c6ff" stroke-width="2" fill="none" stroke-dasharray="5 5" marker-end="url(#blue-arrow)" />
+  <rect x="22" y="724" width="174" height="60" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="32" y="745" class="chipTitle" fill="#72e4d6" text-anchor="start">dataset_version++</text>
+  <text x="32" y="765" class="small" fill="#d6e0ef" text-anchor="start">Old keys expire</text>
+  <path d="M109 708V722" stroke="#a0c6ff" stroke-width="2" fill="none" stroke-dasharray="5 5" marker-end="url(#blue-arrow)" />
+  <rect x="224" y="100" width="174" height="50" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="234" y="120" class="chipTitle" fill="#72e4d6" text-anchor="start">US-West</text>
+  <text x="234" y="139" class="small" fill="#d6e0ef" text-anchor="start">API, Kafka, Flink</text>
+  <rect x="224" y="158" width="174" height="50" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="234" y="178" class="chipTitle" fill="#72e4d6" text-anchor="start">EU</text>
+  <text x="234" y="197" class="small" fill="#d6e0ef" text-anchor="start">API, Kafka, Flink</text>
+  <rect x="224" y="216" width="174" height="50" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="234" y="236" class="chipTitle" fill="#72e4d6" text-anchor="start">Asia</text>
+  <text x="234" y="255" class="small" fill="#d6e0ef" text-anchor="start">API, Kafka, Flink</text>
+  <path d="M311 266V284" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <rect x="224" y="286" width="174" height="80" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="234" y="307" class="chipTitle" fill="#ffc979" text-anchor="start">Shard key</text>
+  <text x="234" y="327" class="small" fill="#d6e0ef" text-anchor="start">H3 parent r4</text>
+  <text x="234" y="345" class="small" fill="#d6e0ef" text-anchor="start">+ virtual shard salt</text>
+  <path d="M311 366V384" stroke="#ffc979" stroke-width="2" fill="none" marker-end="url(#amber-arrow)" />
+  <rect x="224" y="386" width="174" height="150" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="234" y="407" class="chipTitle" fill="#f9aaae" text-anchor="start">Manhattan</text>
+  <path d="M262.0 421.0L288.0 436.0L288.0 466.0L262.0 481.0L236.0 466.0L236.0 436.0Z" fill="#f9aaae" fill-opacity=".45" stroke="#f9aaae" stroke-width="2" />
+  <text x="262" y="456" class="small" fill="#f0f6ff" text-anchor="middle">r4</text>
+  <path d="M292 451C308 451 304 426 318 426" stroke="#f9aaae" stroke-width="1.5" fill="none" />
+  <rect x="320" y="420" width="66" height="12" rx="2" fill="#f9aaae" stroke="none" />
+  <path d="M292 451C308 451 304 443 318 443" stroke="#f9aaae" stroke-width="1.5" fill="none" />
+  <rect x="320" y="437" width="66" height="12" rx="2" fill="#f9aaae" stroke="none" />
+  <path d="M292 451C308 451 304 460 318 460" stroke="#f9aaae" stroke-width="1.5" fill="none" />
+  <rect x="320" y="454" width="66" height="12" rx="2" fill="#f9aaae" stroke="none" />
+  <path d="M292 451C308 451 304 477 318 477" stroke="#f9aaae" stroke-width="1.5" fill="none" />
+  <rect x="320" y="471" width="66" height="12" rx="2" fill="#f9aaae" stroke="none" />
+  <text x="234" y="506" class="small" fill="#d6e0ef" text-anchor="start">Load spread over</text>
+  <text x="234" y="524" class="small" fill="#d6e0ef" text-anchor="start">virtual shards</text>
+  <rect x="224" y="546" width="174" height="150" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="234" y="567" class="chipTitle" fill="#a0c6ff" text-anchor="start">Seattle</text>
+  <path d="M262.0 581.0L288.0 596.0L288.0 626.0L262.0 641.0L236.0 626.0L236.0 596.0Z" fill="#a0c6ff" fill-opacity=".18" stroke="#a0c6ff" stroke-width="2" />
+  <text x="262" y="616" class="small" fill="#f0f6ff" text-anchor="middle">r4</text>
+  <path d="M292 611C308 611 304 586 318 586" stroke="#a0c6ff" stroke-width="1.5" fill="none" />
+  <rect x="320" y="580" width="66" height="12" rx="2" fill="#a0c6ff" stroke="none" />
+  <path d="M292 611C308 611 304 603 318 603" stroke="#a0c6ff" stroke-width="1.5" fill="none" />
+  <rect x="320" y="597" width="66" height="12" rx="2" fill="#a0c6ff" stroke="none" />
+  <path d="M292 611C308 611 304 620 318 620" stroke="#a0c6ff" stroke-width="1.5" fill="none" />
+  <rect x="320" y="614" width="66" height="12" rx="2" fill="#a0c6ff" stroke="none" />
+  <path d="M292 611C308 611 304 637 318 637" stroke="#a0c6ff" stroke-width="1.5" fill="none" />
+  <rect x="320" y="631" width="66" height="12" rx="2" fill="#a0c6ff" stroke="none" />
+  <text x="234" y="666" class="small" fill="#d6e0ef" text-anchor="start">A query contacts</text>
+  <text x="234" y="684" class="small" fill="#d6e0ef" text-anchor="start">only these shards</text>
+  <text x="226" y="722" class="small" fill="#aabbd1" text-anchor="start">Geography keeps</text>
+  <text x="226" y="742" class="small" fill="#aabbd1" text-anchor="start">queries local. The salt</text>
+  <text x="226" y="762" class="small" fill="#aabbd1" text-anchor="start">keeps one dense city</text>
+  <text x="226" y="782" class="small" fill="#aabbd1" text-anchor="start">off a single shard.</text>
+</svg>

@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 852" width="420" height="852" role="img" aria-labelledby="title description" lang="en">
+  <title id="title">Bounded queries</title>
+  <desc id="description">The planner allows at most 2,000 cells and 20,000 estimated rows. One hour at zoom 12 needs 3,600 rows and runs on L1. Twenty-four hours needs 86,400 rows and is lowered to L2. If nothing fits, the API returns 422 and points to an export. The exact range 10:07 to 12:43 is stitched from 1-minute, 5-minute, and 1-hour buckets, 25 in total. For 500 cells, Cassandra needs 500 partition reads merged in the application, while ClickHouse runs one query with partial GROUP BY and SUM on each shard.</desc>
+  <style>
+    text { font-family: Arial, sans-serif; }
+    .title { font-size: 22px; font-weight: 700; }
+    .section { font-size: 18px; font-weight: 700; }
+    .columnTitle { font-size: 16px; font-weight: 700; }
+    .body { font-size: 16px; }
+    .small { font-size: 14px; }
+    .chipTitle { font-size: 14px; font-weight: 700; }
+  </style>
+  <defs>
+    <marker id="teal-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#72e4d6" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="amber-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#ffc979" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="blue-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#a0c6ff" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="danger-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#f9aaae" d="M0 0L6 3 0 6Z" /></marker>
+  </defs>
+  <rect width="420" height="852" rx="13" fill="#101b2c" />
+  <text x="28" y="35" class="title" fill="#f0f6ff" text-anchor="start">Bounded queries</text>
+  <rect x="28" y="46" width="48" height="3" rx="1" fill="#72e4d6" stroke="none" />
+  <rect x="14" y="60" width="392" height="252" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="87" class="section" fill="#72e4d6" text-anchor="start">Estimate before querying</text>
+  <rect x="28" y="100" width="364" height="28" rx="6" fill="#2b405c" stroke="#72e4d6" />
+  <text x="38" y="119" class="small" fill="#72e4d6" text-anchor="start">max_cells &lt;= 2,000 · est. rows &lt;= 20,000</text>
+  <text x="28" y="154" class="small" fill="#f0f6ff" text-anchor="start">Zoom 12, last 1 hour</text>
+  <rect x="28" y="163" width="196" height="12" rx="3" fill="#101b2c" stroke="#415672" />
+  <rect x="28" y="163" width="35" height="12" rx="3" fill="#72e4d6" stroke="none" />
+  <text x="28" y="192" class="small" fill="#d6e0ef" text-anchor="start">300 × 12 = 3,600 rows</text>
+  <path d="M232 169H256" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <rect x="258" y="142" width="136" height="52" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="267" y="162" class="chipTitle" fill="#72e4d6" text-anchor="start">Within budget</text>
+  <text x="267" y="181" class="small" fill="#d6e0ef" text-anchor="start">Run on L1</text>
+  <text x="28" y="218" class="small" fill="#f0f6ff" text-anchor="start">Zoom 12, last 24 hours</text>
+  <rect x="28" y="227" width="196" height="12" rx="3" fill="#101b2c" stroke="#415672" />
+  <rect x="28" y="227" width="196" height="12" rx="3" fill="#ffc979" stroke="none" />
+  <text x="28" y="256" class="small" fill="#d6e0ef" text-anchor="start">300 × 288 = 86,400 rows</text>
+  <path d="M232 233H256" stroke="#ffc979" stroke-width="2" fill="none" marker-end="url(#amber-arrow)" />
+  <rect x="258" y="206" width="136" height="52" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="267" y="226" class="chipTitle" fill="#ffc979" text-anchor="start">Over budget</text>
+  <text x="267" y="245" class="small" fill="#d6e0ef" text-anchor="start">Lower to L2</text>
+  <path d="M28 270H392" stroke="#415672" fill="none" />
+  <text x="28" y="294" class="body" fill="#f9aaae" text-anchor="start">Nothing fits: 422, then offline export</text>
+  <rect x="14" y="326" width="392" height="228" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="353" class="section" fill="#ffc979" text-anchor="start">Exact 10:07 to 12:43</text>
+  <path d="M28.0 380V432" stroke="#526881" stroke-dasharray="3 4" fill="none" />
+  <text x="28" y="374" class="small" fill="#aabbd1" text-anchor="start">10:00</text>
+  <path d="M149.3 380V432" stroke="#526881" stroke-dasharray="3 4" fill="none" />
+  <text x="149.33333333333331" y="374" class="small" fill="#aabbd1" text-anchor="middle">11:00</text>
+  <path d="M270.7 380V432" stroke="#526881" stroke-dasharray="3 4" fill="none" />
+  <text x="270.66666666666663" y="374" class="small" fill="#aabbd1" text-anchor="middle">12:00</text>
+  <path d="M392.0 380V432" stroke="#526881" stroke-dasharray="3 4" fill="none" />
+  <text x="392" y="374" class="small" fill="#aabbd1" text-anchor="end">13:00</text>
+  <rect x="28" y="390" width="364" height="32" rx="3" fill="#101b2c" stroke="#415672" />
+  <rect x="42.2" y="390" width="5.1" height="32" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="48.2" y="390" width="100.1" height="32" rx="1" fill="#ffc979" stroke="none" />
+  <rect x="149.3" y="390" width="120.3" height="32" rx="1" fill="#72e4d6" stroke="none" />
+  <rect x="270.7" y="390" width="79.9" height="32" rx="1" fill="#ffc979" stroke="none" />
+  <rect x="351.6" y="390" width="5.1" height="32" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="28" y="442" width="12" height="12" rx="2" fill="#f9aaae" stroke="none" />
+  <text x="48" y="453" class="small" fill="#d6e0ef" text-anchor="start">L0: 3 + 3 one-minute buckets</text>
+  <rect x="28" y="464" width="12" height="12" rx="2" fill="#ffc979" stroke="none" />
+  <text x="48" y="475" class="small" fill="#d6e0ef" text-anchor="start">L1: 10 + 8 five-minute buckets</text>
+  <rect x="28" y="486" width="12" height="12" rx="2" fill="#72e4d6" stroke="none" />
+  <text x="48" y="497" class="small" fill="#d6e0ef" text-anchor="start">L2: 1 one-hour bucket</text>
+  <text x="28" y="521" class="small" fill="#d6e0ef" text-anchor="start">25 buckets in place of 156. Raise all levels to</text>
+  <text x="28" y="539" class="small" fill="#d6e0ef" text-anchor="start">r7 before adding. Unfilled ends are left out.</text>
+  <rect x="14" y="568" width="190" height="268" rx="10" fill="#15253a" stroke="#415672" />
+  <rect x="216" y="568" width="190" height="268" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="26" y="594" class="columnTitle" fill="#f9aaae" text-anchor="start">Cassandra</text>
+  <text x="228" y="594" class="columnTitle" fill="#72e4d6" text-anchor="start">ClickHouse</text>
+  <text x="26" y="616" class="small" fill="#d6e0ef" text-anchor="start">500 partition reads</text>
+  <text x="228" y="616" class="small" fill="#d6e0ef" text-anchor="start">1 distributed query</text>
+  <rect x="30" y="630" width="13" height="30" rx="2" fill="#101b2c" stroke="#f9aaae" />
+  <path d="M36.5 662L109 722" stroke="#f9aaae" stroke-width="1.2" fill="none" />
+  <rect x="48" y="630" width="13" height="30" rx="2" fill="#101b2c" stroke="#f9aaae" />
+  <path d="M54.5 662L109 722" stroke="#f9aaae" stroke-width="1.2" fill="none" />
+  <rect x="66" y="630" width="13" height="30" rx="2" fill="#101b2c" stroke="#f9aaae" />
+  <path d="M72.5 662L109 722" stroke="#f9aaae" stroke-width="1.2" fill="none" />
+  <rect x="84" y="630" width="13" height="30" rx="2" fill="#101b2c" stroke="#f9aaae" />
+  <path d="M90.5 662L109 722" stroke="#f9aaae" stroke-width="1.2" fill="none" />
+  <rect x="102" y="630" width="13" height="30" rx="2" fill="#101b2c" stroke="#f9aaae" />
+  <path d="M108.5 662L109 722" stroke="#f9aaae" stroke-width="1.2" fill="none" />
+  <rect x="120" y="630" width="13" height="30" rx="2" fill="#101b2c" stroke="#f9aaae" />
+  <path d="M126.5 662L109 722" stroke="#f9aaae" stroke-width="1.2" fill="none" />
+  <rect x="138" y="630" width="13" height="30" rx="2" fill="#101b2c" stroke="#f9aaae" />
+  <path d="M144.5 662L109 722" stroke="#f9aaae" stroke-width="1.2" fill="none" />
+  <rect x="156" y="630" width="13" height="30" rx="2" fill="#101b2c" stroke="#f9aaae" />
+  <path d="M162.5 662L109 722" stroke="#f9aaae" stroke-width="1.2" fill="none" />
+  <rect x="174" y="630" width="13" height="30" rx="2" fill="#101b2c" stroke="#f9aaae" />
+  <path d="M180.5 662L109 722" stroke="#f9aaae" stroke-width="1.2" fill="none" />
+  <rect x="28" y="724" width="162" height="30" rx="6" fill="#8e3b45" stroke="#f9aaae" />
+  <text x="109" y="744" class="small" fill="#f0f6ff" text-anchor="middle">App merges all rows</text>
+  <text x="26" y="778" class="small" fill="#d6e0ef" text-anchor="start">Up to 30,000 rows</text>
+  <text x="26" y="797" class="small" fill="#d6e0ef" text-anchor="start">cross the network</text>
+  <text x="26" y="816" class="small" fill="#d6e0ef" text-anchor="start">for 60 buckets.</text>
+  <rect x="226" y="630" width="52" height="58" rx="5" fill="#101b2c" stroke="#72e4d6" />
+  <text x="252" y="648" class="small" fill="#72e4d6" text-anchor="middle">shard</text>
+  <text x="252" y="665" class="small" fill="#d6e0ef" text-anchor="middle">group</text>
+  <text x="252" y="681" class="small" fill="#d6e0ef" text-anchor="middle">+ sum</text>
+  <path d="M252 690L311 722" stroke="#72e4d6" stroke-width="2" fill="none" />
+  <rect x="284" y="630" width="52" height="58" rx="5" fill="#101b2c" stroke="#72e4d6" />
+  <text x="310" y="648" class="small" fill="#72e4d6" text-anchor="middle">shard</text>
+  <text x="310" y="665" class="small" fill="#d6e0ef" text-anchor="middle">group</text>
+  <text x="310" y="681" class="small" fill="#d6e0ef" text-anchor="middle">+ sum</text>
+  <path d="M310 690L311 722" stroke="#72e4d6" stroke-width="2" fill="none" />
+  <rect x="342" y="630" width="52" height="58" rx="5" fill="#101b2c" stroke="#72e4d6" />
+  <text x="368" y="648" class="small" fill="#72e4d6" text-anchor="middle">shard</text>
+  <text x="368" y="665" class="small" fill="#d6e0ef" text-anchor="middle">group</text>
+  <text x="368" y="681" class="small" fill="#d6e0ef" text-anchor="middle">+ sum</text>
+  <path d="M368 690L311 722" stroke="#72e4d6" stroke-width="2" fill="none" />
+  <rect x="230" y="724" width="162" height="30" rx="6" fill="#2b405c" stroke="#72e4d6" />
+  <text x="311" y="744" class="small" fill="#f0f6ff" text-anchor="middle">Merge partial sums</text>
+  <text x="228" y="778" class="small" fill="#d6e0ef" text-anchor="start">Reads 3 columns and</text>
+  <text x="228" y="797" class="small" fill="#d6e0ef" text-anchor="start">returns only compact</text>
+  <text x="228" y="816" class="small" fill="#d6e0ef" text-anchor="start">aggregates.</text>
+</svg>

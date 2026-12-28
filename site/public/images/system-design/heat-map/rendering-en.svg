@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 866" width="420" height="866" role="img" aria-labelledby="title description" lang="en">
+  <title id="title">From tile response to pixels</title>
+  <desc id="description">A tile response lists cell A with 120, cell B with 800, and cell C with 3,000. The client GPU can fill H3 hexagons from cool to warm, or draw a blurred circle at each cell center, add overlaps, and apply a color ramp. Both use the same data. The alternative renders PNG or WebP on the server and caches it on the CDN, which makes the client very simple but hovering and restyling hard.</desc>
+  <style>
+    text { font-family: Arial, sans-serif; }
+    .title { font-size: 22px; font-weight: 700; }
+    .section { font-size: 18px; font-weight: 700; }
+    .columnTitle { font-size: 16px; font-weight: 700; }
+    .body { font-size: 16px; }
+    .small { font-size: 14px; }
+    .chipTitle { font-size: 14px; font-weight: 700; }
+  </style>
+  <defs>
+    <marker id="teal-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#72e4d6" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="amber-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#ffc979" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="blue-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#a0c6ff" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="danger-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#f9aaae" d="M0 0L6 3 0 6Z" /></marker>
+  </defs>
+  <rect width="420" height="866" rx="13" fill="#101b2c" />
+  <text x="28" y="35" class="title" fill="#f0f6ff" text-anchor="start">From tile response to pixels</text>
+  <rect x="28" y="46" width="48" height="3" rx="1" fill="#72e4d6" stroke="none" />
+  <rect x="14" y="60" width="392" height="128" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="87" class="section" fill="#72e4d6" text-anchor="start">The backend returns numbers</text>
+  <rect x="24" y="100" width="154" height="72" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="33" y="120" class="chipTitle" fill="#72e4d6" text-anchor="start">ClickHouse</text>
+  <text x="33" y="139" class="small" fill="#d6e0ef" text-anchor="start">Query Service,</text>
+  <text x="33" y="157" class="small" fill="#d6e0ef" text-anchor="start">Redis, CDN</text>
+  <path d="M178 136H202" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <rect x="204" y="100" width="192" height="72" rx="8" fill="#101b2c" stroke="#72e4d6" />
+  <text x="214" y="120" class="chipTitle" fill="#72e4d6" text-anchor="start">/tiles/12/656/1583</text>
+  <text x="214" y="142" class="small" fill="#aabbd1" text-anchor="start">cell A</text>
+  <text x="214" y="161" class="small" fill="#f0f6ff" text-anchor="start">120</text>
+  <text x="272" y="142" class="small" fill="#aabbd1" text-anchor="start">cell B</text>
+  <text x="272" y="161" class="small" fill="#f0f6ff" text-anchor="start">800</text>
+  <text x="330" y="142" class="small" fill="#aabbd1" text-anchor="start">cell C</text>
+  <text x="330" y="161" class="small" fill="#f0f6ff" text-anchor="start">3,000</text>
+  <path d="M300 188V204" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <rect x="14" y="206" width="392" height="330" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="233" class="section" fill="#ffc979" text-anchor="start">Client GPU draws them</text>
+  <rect x="22" y="246" width="182" height="180" rx="8" fill="#101b2c" stroke="#415672" />
+  <rect x="216" y="246" width="182" height="180" rx="8" fill="#101b2c" stroke="#415672" />
+  <path d="M41.2 256.8L52.8 263.5L52.8 276.9L41.2 283.6L29.6 276.9L29.6 263.5Z" fill="#2f5fa8" fill-opacity="0.38" />
+  <path d="M65.8 256.8L77.4 263.5L77.4 276.9L65.8 283.6L54.2 276.9L54.2 263.5Z" fill="#2f5fa8" fill-opacity="0.38" />
+  <path d="M90.4 256.8L102.0 263.5L102.0 276.9L90.4 283.6L78.8 276.9L78.8 263.5Z" fill="#2f5fa8" fill-opacity="0.38" />
+  <path d="M115.0 256.8L126.6 263.5L126.6 276.9L115.0 283.6L103.4 276.9L103.4 263.5Z" fill="#2f5fa8" fill-opacity="0.38" />
+  <path d="M139.6 256.8L151.2 263.5L151.2 276.9L139.6 283.6L128.0 276.9L128.0 263.5Z" fill="#2f5fa8" fill-opacity="0.45" />
+  <path d="M164.2 256.8L175.8 263.5L175.8 276.9L164.2 283.6L152.6 276.9L152.6 263.5Z" fill="#3fa7a0" fill-opacity="0.50" />
+  <path d="M188.8 256.8L200.4 263.5L200.4 276.9L188.8 283.6L177.2 276.9L177.2 263.5Z" fill="#2f5fa8" fill-opacity="0.40" />
+  <path d="M53.5 278.1L65.1 284.8L65.1 298.2L53.5 304.9L41.9 298.2L41.9 284.8Z" fill="#2f5fa8" fill-opacity="0.38" />
+  <path d="M78.1 278.1L89.7 284.8L89.7 298.2L78.1 304.9L66.5 298.2L66.5 284.8Z" fill="#2f5fa8" fill-opacity="0.39" />
+  <path d="M102.7 278.1L114.3 284.8L114.3 298.2L102.7 304.9L91.1 298.2L91.1 284.8Z" fill="#2f5fa8" fill-opacity="0.40" />
+  <path d="M127.3 278.1L138.9 284.8L138.9 298.2L127.3 304.9L115.7 298.2L115.7 284.8Z" fill="#3fa7a0" fill-opacity="0.46" />
+  <path d="M151.9 278.1L163.5 284.8L163.5 298.2L151.9 304.9L140.3 298.2L140.3 284.8Z" fill="#f2d250" fill-opacity="0.75" />
+  <path d="M176.5 278.1L188.1 284.8L188.1 298.2L176.5 304.9L164.9 298.2L164.9 284.8Z" fill="#8ccf6b" fill-opacity="0.60" />
+  <path d="M41.2 299.4L52.8 306.1L52.8 319.5L41.2 326.2L29.6 319.5L29.6 306.1Z" fill="#2f5fa8" fill-opacity="0.39" />
+  <path d="M65.8 299.4L77.4 306.1L77.4 319.5L65.8 326.2L54.2 319.5L54.2 306.1Z" fill="#3fa7a0" fill-opacity="0.46" />
+  <path d="M90.4 299.4L102.0 306.1L102.0 319.5L90.4 326.2L78.8 319.5L78.8 306.1Z" fill="#3fa7a0" fill-opacity="0.55" />
+  <path d="M115.0 299.4L126.6 306.1L126.6 319.5L115.0 326.2L103.4 319.5L103.4 306.1Z" fill="#3fa7a0" fill-opacity="0.49" />
+  <path d="M139.6 299.4L151.2 306.1L151.2 319.5L139.6 326.2L128.0 319.5L128.0 306.1Z" fill="#3fa7a0" fill-opacity="0.50" />
+  <path d="M164.2 299.4L175.8 306.1L175.8 319.5L164.2 326.2L152.6 319.5L152.6 306.1Z" fill="#3fa7a0" fill-opacity="0.55" />
+  <path d="M188.8 299.4L200.4 306.1L200.4 319.5L188.8 326.2L177.2 319.5L177.2 306.1Z" fill="#2f5fa8" fill-opacity="0.41" />
+  <path d="M53.5 320.7L65.1 327.4L65.1 340.8L53.5 347.5L41.9 340.8L41.9 327.4Z" fill="#3fa7a0" fill-opacity="0.50" />
+  <path d="M78.1 320.7L89.7 327.4L89.7 340.8L78.1 347.5L66.5 340.8L66.5 327.4Z" fill="#f39a3d" fill-opacity="0.82" />
+  <path d="M102.7 320.7L114.3 327.4L114.3 340.8L102.7 347.5L91.1 340.8L91.1 327.4Z" fill="#f39a3d" fill-opacity="0.87" />
+  <path d="M127.3 320.7L138.9 327.4L138.9 340.8L127.3 347.5L115.7 340.8L115.7 327.4Z" fill="#3fa7a0" fill-opacity="0.55" />
+  <path d="M151.9 320.7L163.5 327.4L163.5 340.8L151.9 347.5L140.3 340.8L140.3 327.4Z" fill="#2f5fa8" fill-opacity="0.41" />
+  <path d="M176.5 320.7L188.1 327.4L188.1 340.8L176.5 347.5L164.9 340.8L164.9 327.4Z" fill="#2f5fa8" fill-opacity="0.38" />
+  <path d="M41.2 342.0L52.8 348.7L52.8 362.1L41.2 368.8L29.6 362.1L29.6 348.7Z" fill="#2f5fa8" fill-opacity="0.42" />
+  <path d="M65.8 342.0L77.4 348.7L77.4 362.1L65.8 368.8L54.2 362.1L54.2 348.7Z" fill="#f2d250" fill-opacity="0.68" />
+  <path d="M90.4 342.0L102.0 348.7L102.0 362.1L90.4 368.8L78.8 362.1L78.8 348.7Z" fill="#e8503f" fill-opacity="0.97" />
+  <path d="M115.0 342.0L126.6 348.7L126.6 362.1L115.0 368.8L103.4 362.1L103.4 348.7Z" fill="#f2d250" fill-opacity="0.74" />
+  <path d="M139.6 342.0L151.2 348.7L151.2 362.1L139.6 368.8L128.0 362.1L128.0 348.7Z" fill="#2f5fa8" fill-opacity="0.45" />
+  <path d="M164.2 342.0L175.8 348.7L175.8 362.1L164.2 368.8L152.6 362.1L152.6 348.7Z" fill="#2f5fa8" fill-opacity="0.38" />
+  <path d="M188.8 342.0L200.4 348.7L200.4 362.1L188.8 368.8L177.2 362.1L177.2 348.7Z" fill="#2f5fa8" fill-opacity="0.38" />
+  <path d="M53.5 363.3L65.1 370.0L65.1 383.4L53.5 390.1L41.9 383.4L41.9 370.0Z" fill="#2f5fa8" fill-opacity="0.43" />
+  <path d="M78.1 363.3L89.7 370.0L89.7 383.4L78.1 390.1L66.5 383.4L66.5 370.0Z" fill="#3fa7a0" fill-opacity="0.56" />
+  <path d="M102.7 363.3L114.3 370.0L114.3 383.4L102.7 390.1L91.1 383.4L91.1 370.0Z" fill="#8ccf6b" fill-opacity="0.58" />
+  <path d="M127.3 363.3L138.9 370.0L138.9 383.4L127.3 390.1L115.7 383.4L115.7 370.0Z" fill="#2f5fa8" fill-opacity="0.45" />
+  <path d="M151.9 363.3L163.5 370.0L163.5 383.4L151.9 390.1L140.3 383.4L140.3 370.0Z" fill="#2f5fa8" fill-opacity="0.38" />
+  <path d="M176.5 363.3L188.1 370.0L188.1 383.4L176.5 390.1L164.9 383.4L164.9 370.0Z" fill="#2f5fa8" fill-opacity="0.38" />
+  <path d="M41.2 384.6L52.8 391.3L52.8 404.7L41.2 411.4L29.6 404.7L29.6 391.3Z" fill="#2f5fa8" fill-opacity="0.38" />
+  <path d="M65.8 384.6L77.4 391.3L77.4 404.7L65.8 411.4L54.2 404.7L54.2 391.3Z" fill="#2f5fa8" fill-opacity="0.39" />
+  <path d="M90.4 384.6L102.0 391.3L102.0 404.7L90.4 411.4L78.8 404.7L78.8 391.3Z" fill="#2f5fa8" fill-opacity="0.41" />
+  <path d="M115.0 384.6L126.6 391.3L126.6 404.7L115.0 411.4L103.4 404.7L103.4 391.3Z" fill="#2f5fa8" fill-opacity="0.39" />
+  <path d="M139.6 384.6L151.2 391.3L151.2 404.7L139.6 411.4L128.0 404.7L128.0 391.3Z" fill="#2f5fa8" fill-opacity="0.38" />
+  <path d="M164.2 384.6L175.8 391.3L175.8 404.7L164.2 411.4L152.6 404.7L152.6 391.3Z" fill="#2f5fa8" fill-opacity="0.38" />
+  <path d="M188.8 384.6L200.4 391.3L200.4 404.7L188.8 411.4L177.2 404.7L177.2 391.3Z" fill="#2f5fa8" fill-opacity="0.38" />
+  <defs><filter id="blur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="7" /></filter><clipPath id="surface"><rect x="217" y="247" width="180" height="178" rx="7" /></clipPath></defs>
+  <g clip-path="url(#surface)"><g filter="url(#blur)"><ellipse cx="351" cy="293" rx="42.0" ry="40.0" fill="#2f5fa8" fill-opacity="0.55" /><ellipse cx="351" cy="293" rx="35.5" ry="33.8" fill="#3fa7a0" fill-opacity="0.62" /><ellipse cx="351" cy="293" rx="29.0" ry="27.6" fill="#8ccf6b" fill-opacity="0.69" /><ellipse cx="351" cy="293" rx="22.5" ry="21.4" fill="#f2d250" fill-opacity="0.76" /><ellipse cx="289" cy="346" rx="73.5" ry="70.0" fill="#2f5fa8" fill-opacity="0.55" /><ellipse cx="289" cy="346" rx="62.1" ry="59.1" fill="#3fa7a0" fill-opacity="0.62" /><ellipse cx="289" cy="346" rx="50.7" ry="48.3" fill="#8ccf6b" fill-opacity="0.69" /><ellipse cx="289" cy="346" rx="39.3" ry="37.5" fill="#f2d250" fill-opacity="0.76" /><ellipse cx="289" cy="346" rx="27.9" ry="26.6" fill="#f39a3d" fill-opacity="0.83" /><ellipse cx="289" cy="346" rx="16.5" ry="15.7" fill="#e8503f" fill-opacity="0.90" /></g></g>
+  <text x="28" y="446" class="chipTitle" fill="#72e4d6" text-anchor="start">H3 hexagons</text>
+  <text x="222" y="446" class="chipTitle" fill="#72e4d6" text-anchor="start">Density surface</text>
+  <text x="28" y="465" class="small" fill="#d6e0ef" text-anchor="start">cell_id to polygon,</text>
+  <text x="28" y="483" class="small" fill="#d6e0ef" text-anchor="start">fill by value</text>
+  <text x="222" y="465" class="small" fill="#d6e0ef" text-anchor="start">Blur each center,</text>
+  <text x="222" y="483" class="small" fill="#d6e0ef" text-anchor="start">add, apply ramp</text>
+  <rect x="92" y="502" width="40" height="12" rx="0" fill="#2f5fa8" stroke="none" />
+  <rect x="132" y="502" width="40" height="12" rx="0" fill="#3fa7a0" stroke="none" />
+  <rect x="172" y="502" width="40" height="12" rx="0" fill="#8ccf6b" stroke="none" />
+  <rect x="212" y="502" width="40" height="12" rx="0" fill="#f2d250" stroke="none" />
+  <rect x="252" y="502" width="40" height="12" rx="0" fill="#f39a3d" stroke="none" />
+  <rect x="292" y="502" width="40" height="12" rx="0" fill="#e8503f" stroke="none" />
+  <text x="84" y="513" class="small" fill="#aabbd1" text-anchor="end">Low</text>
+  <text x="340" y="513" class="small" fill="#aabbd1" text-anchor="start">High</text>
+  <rect x="14" y="550" width="392" height="128" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="577" class="section" fill="#a0c6ff" text-anchor="start">Alternative: server images</text>
+  <rect x="24" y="592" width="104" height="70" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="33" y="612" class="chipTitle" fill="#a0c6ff" text-anchor="start">Aggregates</text>
+  <text x="33" y="631" class="small" fill="#d6e0ef" text-anchor="start">H3 cells</text>
+  <text x="33" y="649" class="small" fill="#d6e0ef" text-anchor="start">and values</text>
+  <path d="M128 627H148" stroke="#a0c6ff" stroke-width="2" fill="none" marker-end="url(#blue-arrow)" />
+  <rect x="150" y="592" width="108" height="70" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="159" y="612" class="chipTitle" fill="#a0c6ff" text-anchor="start">Renderer</text>
+  <text x="159" y="631" class="small" fill="#d6e0ef" text-anchor="start">Draws PNG</text>
+  <text x="159" y="649" class="small" fill="#d6e0ef" text-anchor="start">or WebP</text>
+  <path d="M258 627H278" stroke="#a0c6ff" stroke-width="2" fill="none" marker-end="url(#blue-arrow)" />
+  <rect x="280" y="592" width="116" height="70" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="289" y="612" class="chipTitle" fill="#a0c6ff" text-anchor="start">CDN</text>
+  <text x="289" y="631" class="small" fill="#d6e0ef" text-anchor="start">1583.png</text>
+  <text x="289" y="649" class="small" fill="#d6e0ef" text-anchor="start">to browser</text>
+  <rect x="14" y="692" width="190" height="158" rx="10" fill="#15253a" stroke="#415672" />
+  <rect x="216" y="692" width="190" height="158" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="26" y="718" class="columnTitle" fill="#ffc979" text-anchor="start">Vector (chosen)</text>
+  <text x="228" y="718" class="columnTitle" fill="#a0c6ff" text-anchor="start">PNG / WebP</text>
+  <path d="M28 740l4 4 7-8" stroke="#72e4d6" stroke-width="2.2" fill="none" />
+  <text x="46" y="745" class="small" fill="#d6e0ef" text-anchor="start">Hover for counts</text>
+  <path d="M28 766l4 4 7-8" stroke="#72e4d6" stroke-width="2.2" fill="none" />
+  <text x="46" y="771" class="small" fill="#d6e0ef" text-anchor="start">Restyle instantly</text>
+  <path d="M28 792l4 4 7-8" stroke="#72e4d6" stroke-width="2.2" fill="none" />
+  <text x="46" y="797" class="small" fill="#d6e0ef" text-anchor="start">Small cached tiles</text>
+  <path d="M29 814l8 8m0-8l-8 8" stroke="#f9aaae" stroke-width="2.2" fill="none" />
+  <text x="46" y="823" class="small" fill="#d6e0ef" text-anchor="start">Needs client GPU</text>
+  <path d="M230 740l4 4 7-8" stroke="#72e4d6" stroke-width="2.2" fill="none" />
+  <text x="248" y="745" class="small" fill="#d6e0ef" text-anchor="start">Simplest client</text>
+  <path d="M230 766l4 4 7-8" stroke="#72e4d6" stroke-width="2.2" fill="none" />
+  <text x="248" y="771" class="small" fill="#d6e0ef" text-anchor="start">Best CDN caching</text>
+  <path d="M231 788l8 8m0-8l-8 8" stroke="#f9aaae" stroke-width="2.2" fill="none" />
+  <text x="248" y="797" class="small" fill="#d6e0ef" text-anchor="start">Hover is difficult</text>
+  <path d="M231 814l8 8m0-8l-8 8" stroke="#f9aaae" stroke-width="2.2" fill="none" />
+  <text x="248" y="823" class="small" fill="#d6e0ef" text-anchor="start">New style, new image</text>
+</svg>

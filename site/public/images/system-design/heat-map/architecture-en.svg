@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 888" width="420" height="888" role="img" aria-labelledby="title description" lang="en">
+  <title id="title">Write path, read path, replay</title>
+  <desc id="description">The write path runs from Clients and SDK in 100-event batches to the Ingestion API and Kafka, where the synchronous part ends. Flink then writes rollups to ClickHouse, and a Raw Writer stores Parquet in S3. Spark or Trino reads S3 for exact exports and rebuilds ClickHouse partitions. The read path runs from web and mobile clients through the CDN and API Gateway to the Query Service, the Redis tile cache, and on a miss the Query Planner and ClickHouse.</desc>
+  <style>
+    text { font-family: Arial, sans-serif; }
+    .title { font-size: 22px; font-weight: 700; }
+    .section { font-size: 18px; font-weight: 700; }
+    .columnTitle { font-size: 16px; font-weight: 700; }
+    .body { font-size: 16px; }
+    .small { font-size: 14px; }
+    .chipTitle { font-size: 14px; font-weight: 700; }
+  </style>
+  <defs>
+    <marker id="teal-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#72e4d6" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="amber-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#ffc979" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="blue-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#a0c6ff" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="danger-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#f9aaae" d="M0 0L6 3 0 6Z" /></marker>
+  </defs>
+  <rect width="420" height="888" rx="13" fill="#101b2c" />
+  <text x="28" y="35" class="title" fill="#f0f6ff" text-anchor="start">Write path, read path, replay</text>
+  <rect x="28" y="46" width="48" height="3" rx="1" fill="#72e4d6" stroke="none" />
+  <rect x="14" y="60" width="392" height="118" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="86" class="section" fill="#72e4d6" text-anchor="start">Write path · sync</text>
+  <rect x="22" y="100" width="112" height="66" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="31" y="120" class="chipTitle" fill="#f0f6ff" text-anchor="start">Clients / SDK</text>
+  <text x="31" y="139" class="small" fill="#d6e0ef" text-anchor="start">100 events</text>
+  <text x="31" y="157" class="small" fill="#d6e0ef" text-anchor="start">per batch</text>
+  <path d="M134 133H150" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <rect x="152" y="100" width="116" height="66" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="161" y="120" class="chipTitle" fill="#72e4d6" text-anchor="start">Ingestion API</text>
+  <text x="161" y="139" class="small" fill="#d6e0ef" text-anchor="start">Validate and</text>
+  <text x="161" y="157" class="small" fill="#d6e0ef" text-anchor="start">rate limit</text>
+  <path d="M268 133H284" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <rect x="286" y="100" width="112" height="66" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="295" y="120" class="chipTitle" fill="#72e4d6" text-anchor="start">Kafka</text>
+  <text x="295" y="139" class="small" fill="#d6e0ef" text-anchor="start">Replicate,</text>
+  <text x="295" y="157" class="small" fill="#d6e0ef" text-anchor="start">then ACK</text>
+  <path d="M14 197H406" stroke="#f9aaae" stroke-width="2" stroke-dasharray="3 5" fill="none" />
+  <text x="24" y="191" class="small" fill="#72e4d6" text-anchor="start">sync</text>
+  <text x="24" y="214" class="small" fill="#ffc979" text-anchor="start">async</text>
+  <rect x="14" y="226" width="392" height="236" rx="10" fill="#15253a" stroke="#415672" />
+  <path d="M310 166V244H190V268" stroke="#ffc979" stroke-width="2" fill="none" stroke-dasharray="5 5" marker-end="url(#amber-arrow)" />
+  <path d="M368 166V268" stroke="#ffc979" stroke-width="2" fill="none" stroke-dasharray="5 5" marker-end="url(#amber-arrow)" />
+  <text x="28" y="252" class="section" fill="#ffc979" text-anchor="start">Aggregate</text>
+  <rect x="22" y="270" width="180" height="66" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="31" y="290" class="chipTitle" fill="#ffc979" text-anchor="start">Flink Aggregator</text>
+  <text x="31" y="309" class="small" fill="#d6e0ef" text-anchor="start">H3 cells, time buckets,</text>
+  <text x="31" y="327" class="small" fill="#d6e0ef" text-anchor="start">four rollup levels</text>
+  <rect x="250" y="270" width="148" height="66" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="259" y="290" class="chipTitle" fill="#ffc979" text-anchor="start">Raw Writer</text>
+  <text x="259" y="309" class="small" fill="#d6e0ef" text-anchor="start">Every raw event,</text>
+  <text x="259" y="327" class="small" fill="#d6e0ef" text-anchor="start">unchanged</text>
+  <path d="M112 336V370" stroke="#ffc979" stroke-width="2" fill="none" stroke-dasharray="5 5" marker-end="url(#amber-arrow)" />
+  <path d="M324 336V370" stroke="#ffc979" stroke-width="2" fill="none" stroke-dasharray="5 5" marker-end="url(#amber-arrow)" />
+  <text x="122" y="358" class="small" fill="#ffc979" text-anchor="start">10K to 100K rows</text>
+  <rect x="22" y="372" width="180" height="78" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="31" y="392" class="chipTitle" fill="#72e4d6" text-anchor="start">ClickHouse</text>
+  <text x="31" y="411" class="small" fill="#d6e0ef" text-anchor="start">Rollup Store</text>
+  <text x="31" y="429" class="small" fill="#d6e0ef" text-anchor="start">heatmap_l0 to l3</text>
+  <rect x="250" y="372" width="148" height="78" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="259" y="392" class="chipTitle" fill="#ffc979" text-anchor="start">S3 / Parquet</text>
+  <text x="259" y="411" class="small" fill="#d6e0ef" text-anchor="start">Raw source</text>
+  <text x="259" y="429" class="small" fill="#d6e0ef" text-anchor="start">of truth</text>
+  <rect x="14" y="476" width="392" height="118" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="62" y="502" class="section" fill="#a0c6ff" text-anchor="start">Offline</text>
+  <path d="M324 450V512" stroke="#a0c6ff" stroke-width="2" fill="none" stroke-dasharray="5 5" marker-end="url(#blue-arrow)" />
+  <rect x="250" y="514" width="148" height="66" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="259" y="534" class="chipTitle" fill="#a0c6ff" text-anchor="start">Spark / Trino</text>
+  <text x="259" y="553" class="small" fill="#d6e0ef" text-anchor="start">Exact export,</text>
+  <text x="259" y="571" class="small" fill="#d6e0ef" text-anchor="start">batch rebuild</text>
+  <path d="M250 547H170V452" stroke="#a0c6ff" stroke-width="2" fill="none" stroke-dasharray="5 5" marker-end="url(#blue-arrow)" />
+  <text x="62" y="530" class="small" fill="#a0c6ff" text-anchor="start">REPLACE</text>
+  <text x="62" y="549" class="small" fill="#a0c6ff" text-anchor="start">PARTITION</text>
+  <text x="62" y="568" class="small" fill="#a0c6ff" text-anchor="start">for backfill</text>
+  <rect x="14" y="608" width="392" height="236" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="62" y="634" class="section" fill="#72e4d6" text-anchor="start">Read path · sync</text>
+  <rect x="22" y="650" width="180" height="66" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="31" y="670" class="chipTitle" fill="#72e4d6" text-anchor="start">Query Planner</text>
+  <text x="31" y="689" class="small" fill="#d6e0ef" text-anchor="start">Pick a level, cap</text>
+  <text x="31" y="707" class="small" fill="#d6e0ef" text-anchor="start">cells and rows</text>
+  <path d="M44 650V452" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <rect x="250" y="650" width="148" height="66" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="259" y="670" class="chipTitle" fill="#72e4d6" text-anchor="start">Redis Tile Cache</text>
+  <text x="259" y="689" class="small" fill="#d6e0ef" text-anchor="start">Fixed z/x/y keys,</text>
+  <text x="259" y="707" class="small" fill="#d6e0ef" text-anchor="start">80 to 95% hits</text>
+  <path d="M250 683H204" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <text x="226" y="675" class="small" fill="#aabbd1" text-anchor="middle">miss</text>
+  <path d="M342 766V718" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <rect x="22" y="768" width="112" height="66" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="31" y="788" class="chipTitle" fill="#f0f6ff" text-anchor="start">Web / Mobile</text>
+  <text x="31" y="807" class="small" fill="#d6e0ef" text-anchor="start">10 to 20 tiles</text>
+  <text x="31" y="825" class="small" fill="#d6e0ef" text-anchor="start">per view</text>
+  <path d="M134 801H150" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <rect x="152" y="768" width="116" height="66" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="161" y="788" class="chipTitle" fill="#72e4d6" text-anchor="start">CDN / API GW</text>
+  <text x="161" y="807" class="small" fill="#d6e0ef" text-anchor="start">Edge tile</text>
+  <text x="161" y="825" class="small" fill="#d6e0ef" text-anchor="start">cache</text>
+  <path d="M268 801H284" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <rect x="286" y="768" width="112" height="66" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="295" y="788" class="chipTitle" fill="#72e4d6" text-anchor="start">Query Service</text>
+  <text x="295" y="807" class="small" fill="#d6e0ef" text-anchor="start">Viewport</text>
+  <text x="295" y="825" class="small" fill="#d6e0ef" text-anchor="start">to tiles</text>
+  <path d="M14 866H40" stroke="#72e4d6" stroke-width="2" fill="none" />
+  <text x="48" y="871" class="small" fill="#72e4d6" text-anchor="start">Synchronous</text>
+  <path d="M160 866H186" stroke="#ffc979" stroke-width="2" fill="none" stroke-dasharray="5 5" />
+  <text x="194" y="871" class="small" fill="#ffc979" text-anchor="start">Asynchronous</text>
+  <path d="M306 866H332" stroke="#a0c6ff" stroke-width="2" fill="none" stroke-dasharray="5 5" />
+  <text x="340" y="871" class="small" fill="#a0c6ff" text-anchor="start">Offline</text>
+</svg>

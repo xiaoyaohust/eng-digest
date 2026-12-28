@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 836" width="420" height="836" role="img" aria-labelledby="title description" lang="en">
+  <title id="title">Splitting a hot cell</title>
+  <desc id="description">With keyBy(cell_id), one Flink task receives all 100K events per second from Times Square while other tasks idle. With two stages, 64 salts give each stage 1 task about 1.6K events per second, with event_id deduplication under a 1-hour or 24-hour TTL, and stage 2 adds 64 partial counts by cell_id. The sink then inserts 10K to 100K aggregate rows at a time into SummingMergeTree, avoiding thousands of small parts.</desc>
+  <style>
+    text { font-family: Arial, sans-serif; }
+    .title { font-size: 22px; font-weight: 700; }
+    .section { font-size: 18px; font-weight: 700; }
+    .columnTitle { font-size: 16px; font-weight: 700; }
+    .body { font-size: 16px; }
+    .small { font-size: 14px; }
+    .chipTitle { font-size: 14px; font-weight: 700; }
+  </style>
+  <defs>
+    <marker id="teal-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#72e4d6" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="amber-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#ffc979" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="blue-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#a0c6ff" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="danger-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#f9aaae" d="M0 0L6 3 0 6Z" /></marker>
+  </defs>
+  <rect width="420" height="836" rx="13" fill="#101b2c" />
+  <text x="28" y="35" class="title" fill="#f0f6ff" text-anchor="start">Splitting a hot cell</text>
+  <rect x="28" y="46" width="48" height="3" rx="1" fill="#72e4d6" stroke="none" />
+  <rect x="14" y="60" width="392" height="178" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="87" class="section" fill="#f9aaae" text-anchor="start">One key: keyBy(cell_id)</text>
+  <rect x="24" y="110" width="118" height="66" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="33" y="130" class="chipTitle" fill="#f9aaae" text-anchor="start">Times Square</text>
+  <text x="33" y="149" class="small" fill="#d6e0ef" text-anchor="start">one H3 cell</text>
+  <text x="33" y="167" class="small" fill="#d6e0ef" text-anchor="start">100K events/s</text>
+  <rect x="232" y="100" width="160" height="21" rx="4" fill="#101b2c" stroke="#415672" />
+  <text x="242" y="115" class="small" fill="#aabbd1" text-anchor="start">Task 1: idle</text>
+  <rect x="232" y="127" width="160" height="21" rx="4" fill="#101b2c" stroke="#f9aaae" />
+  <rect x="232" y="127" width="160" height="21" rx="4" fill="#8e3b45" stroke="#f9aaae" />
+  <text x="242" y="142" class="small" fill="#f0f6ff" text-anchor="start">Task 2: 100K/s</text>
+  <rect x="232" y="154" width="160" height="21" rx="4" fill="#101b2c" stroke="#415672" />
+  <text x="242" y="169" class="small" fill="#aabbd1" text-anchor="start">Task 3: idle</text>
+  <rect x="232" y="181" width="160" height="21" rx="4" fill="#101b2c" stroke="#415672" />
+  <text x="242" y="196" class="small" fill="#aabbd1" text-anchor="start">Task 4: idle</text>
+  <path d="M142 143H190V137H230" stroke="#f9aaae" stroke-width="2" fill="none" marker-end="url(#danger-arrow)" />
+  <text x="28" y="224" class="body" fill="#f0f6ff" text-anchor="start">More machines cannot split one key.</text>
+  <rect x="14" y="252" width="392" height="318" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="279" class="section" fill="#72e4d6" text-anchor="start">Two-stage salted aggregation</text>
+  <rect x="20" y="380" width="112" height="66" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="29" y="400" class="chipTitle" fill="#f9aaae" text-anchor="start">Times Square</text>
+  <text x="29" y="419" class="small" fill="#d6e0ef" text-anchor="start">one H3 cell</text>
+  <text x="29" y="437" class="small" fill="#d6e0ef" text-anchor="start">100K/s</text>
+  <text x="158" y="304" class="small" fill="#ffc979" text-anchor="start">Stage 1: cell_id + salt</text>
+  <path d="M132 413C144 413 142 331 155 331" stroke="#ffc979" stroke-width="2" fill="none" marker-end="url(#amber-arrow)" />
+  <rect x="158" y="316" width="112" height="30" rx="6" fill="#101b2c" stroke="#ffc979" />
+  <text x="167" y="336" class="small" fill="#ffc979" text-anchor="start">:0</text>
+  <text x="262" y="336" class="small" fill="#d6e0ef" text-anchor="end">~1.6K/s</text>
+  <path d="M270 331C284 331 278 413 292 413" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <path d="M132 413C144 413 142 369 155 369" stroke="#ffc979" stroke-width="2" fill="none" marker-end="url(#amber-arrow)" />
+  <rect x="158" y="354" width="112" height="30" rx="6" fill="#101b2c" stroke="#ffc979" />
+  <text x="167" y="374" class="small" fill="#ffc979" text-anchor="start">:1</text>
+  <text x="262" y="374" class="small" fill="#d6e0ef" text-anchor="end">~1.6K/s</text>
+  <path d="M270 369C284 369 278 413 292 413" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <path d="M132 413C144 413 142 407 155 407" stroke="#ffc979" stroke-width="2" fill="none" marker-end="url(#amber-arrow)" />
+  <rect x="158" y="392" width="112" height="30" rx="6" fill="#101b2c" stroke="#ffc979" />
+  <text x="167" y="412" class="small" fill="#ffc979" text-anchor="start">:2</text>
+  <text x="262" y="412" class="small" fill="#d6e0ef" text-anchor="end">~1.6K/s</text>
+  <path d="M270 407C284 407 278 413 292 413" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <path d="M132 413C144 413 142 469 155 469" stroke="#ffc979" stroke-width="2" fill="none" marker-end="url(#amber-arrow)" />
+  <rect x="158" y="454" width="112" height="30" rx="6" fill="#101b2c" stroke="#ffc979" />
+  <text x="167" y="474" class="small" fill="#ffc979" text-anchor="start">:63</text>
+  <text x="262" y="474" class="small" fill="#d6e0ef" text-anchor="end">~1.6K/s</text>
+  <path d="M270 469C284 469 278 413 292 413" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <text x="214" y="443" class="small" fill="#aabbd1" text-anchor="middle">· · ·</text>
+  <rect x="295" y="380" width="102" height="66" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="304" y="400" class="chipTitle" fill="#72e4d6" text-anchor="start">Stage 2</text>
+  <text x="304" y="419" class="small" fill="#d6e0ef" text-anchor="start">by cell_id:</text>
+  <text x="304" y="437" class="small" fill="#d6e0ef" text-anchor="start">add 64 rows</text>
+  <text x="28" y="510" class="small" fill="#d6e0ef" text-anchor="start">salt = hash(event_id) in 0..63, so a retry meets</text>
+  <text x="28" y="529" class="small" fill="#d6e0ef" text-anchor="start">its original. Dedup by event_id with a TTL of</text>
+  <text x="28" y="548" class="small" fill="#d6e0ef" text-anchor="start">1 h or 24 h. Parent cells use stage 1 output.</text>
+  <rect x="14" y="584" width="392" height="236" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="611" class="section" fill="#a0c6ff" text-anchor="start">Batch sink to ClickHouse</text>
+  <rect x="24" y="626" width="180" height="108" rx="8" fill="#101b2c" stroke="#415672" />
+  <rect x="216" y="626" width="180" height="108" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="34" y="647" class="chipTitle" fill="#f9aaae" text-anchor="start">1 row per insert</text>
+  <rect x="35" y="658" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="48" y="658" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="61" y="658" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="74" y="658" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="87" y="658" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="100" y="658" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="113" y="658" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="126" y="658" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="139" y="658" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="152" y="658" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="165" y="658" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="178" y="658" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="35" y="670" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="48" y="670" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="61" y="670" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="74" y="670" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="87" y="670" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="100" y="670" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="113" y="670" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="126" y="670" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="139" y="670" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="152" y="670" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="165" y="670" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="178" y="670" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="35" y="682" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="48" y="682" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="61" y="682" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="74" y="682" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="87" y="682" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="100" y="682" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="113" y="682" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="126" y="682" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="139" y="682" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="152" y="682" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="165" y="682" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="178" y="682" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="35" y="694" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="48" y="694" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="61" y="694" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="74" y="694" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="87" y="694" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="100" y="694" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="113" y="694" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="126" y="694" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="139" y="694" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="152" y="694" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="165" y="694" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <rect x="178" y="694" width="8" height="8" rx="1" fill="#f9aaae" stroke="none" />
+  <text x="34" y="724" class="small" fill="#d6e0ef" text-anchor="start">Small parts pile up</text>
+  <text x="226" y="647" class="chipTitle" fill="#72e4d6" text-anchor="start">10K to 100K rows</text>
+  <rect x="227" y="658" width="74" height="44" rx="3" fill="#72e4d6" stroke="none" />
+  <rect x="309" y="658" width="74" height="44" rx="3" fill="#72e4d6" stroke="none" />
+  <text x="226" y="724" class="small" fill="#d6e0ef" text-anchor="start">Few large parts</text>
+  <text x="28" y="758" class="small" fill="#d6e0ef" text-anchor="start">Each row is a delta since the last flush.</text>
+  <text x="28" y="777" class="small" fill="#d6e0ef" text-anchor="start">SummingMergeTree adds rows that share a key,</text>
+  <text x="28" y="796" class="small" fill="#d6e0ef" text-anchor="start">and queries use sum(count) with GROUP BY.</text>
+</svg>
