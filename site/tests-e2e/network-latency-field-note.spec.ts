@@ -53,6 +53,31 @@ test("the latency note appears in the networking topic and switches between edit
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(editions[1].title);
 });
 
+test("outlined SVG labels stay inside the canvas and clear of each other", async ({ page }) => {
+  for (const { suffix } of editions) {
+    for (const figure of ["waterfall", "queues", "host", "fanout"]) {
+      const path = `/images/field-notes/network-latency/${figure}-${suffix}.svg`;
+      expect((await page.goto(path))?.status()).toBe(200);
+      const labels = page.locator('svg > g[aria-hidden="true"]');
+      expect(await labels.count()).toBeGreaterThan(0);
+      const problems = await labels.evaluateAll(groups => {
+        const svg = (groups[0] as SVGGraphicsElement).ownerSVGElement!;
+        const { width, height } = svg.viewBox.baseVal;
+        const boxes = (groups as SVGGraphicsElement[]).map(group => group.getBBox());
+        return boxes.flatMap((box, index) => {
+          const outside = box.x < 0 || box.y < 0 ||
+            box.x + box.width > width || box.y + box.height > height;
+          const overlaps = boxes.slice(index + 1).some(other =>
+            box.x < other.x + other.width && other.x < box.x + box.width &&
+            box.y < other.y + other.height && other.y < box.y + box.height);
+          return outside || overlaps ? [index] : [];
+        });
+      });
+      expect(problems, path).toEqual([]);
+    }
+  }
+});
+
 for (const width of [360, 390, 1280, 1440]) {
   test(`latency diagrams and tables fit both editions at ${width}px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 900 });
