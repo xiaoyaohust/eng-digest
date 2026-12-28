@@ -37,11 +37,16 @@ export function inReadingOrder<T extends { data: { title: string } }>(entries: r
     .map(({ entry }) => entry);
 }
 
-/** Chapter 5 sections use unnumbered titles and were published in book order. */
+/** Sections of these chapters use unnumbered titles and are published in book order. */
+const chaptersPublishedInOrder = new Set([
+  "Chapter 5: The Origins of Neolithic Agriculture in China",
+  "Chapter 6: Regional Cultures of the Early and Middle Neolithic",
+]);
+
 export function personalTopicReadingOrder<T extends DatedEntry & { data: { title: string } }>(
   category: string, topic: string, articles: readonly T[],
 ): T[] {
-  return category === "china-history" && topic === "Chapter 5: The Origins of Neolithic Agriculture in China"
+  return category === "china-history" && chaptersPublishedInOrder.has(topic)
     ? newestFirst(articles).reverse()
     : inReadingOrder(articles);
 }
