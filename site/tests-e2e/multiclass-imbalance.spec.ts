@@ -13,8 +13,8 @@ const equationCount = 11;
 
 test("multiclass classification lesson joins the regression topic with math, figures, code, and share metadata", async ({ page, request }) => {
   await page.goto("/ai/");
-  await expect(page.locator(".ai-topic-nav a").first()).toContainText(topic);
-  const group = page.locator(".ai-topic").first();
+  await expect(page.locator(".ai-topic-nav a", { hasText: topic })).toHaveCount(1);
+  const group = page.locator(".ai-topic").filter({ has: page.getByRole("heading", { level: 3, name: topic, exact: true }) });
   await expect(group.locator("> h3")).toHaveText(topic);
   await expect(page.locator(".ai-topic > h3").filter({ hasText: topic })).toHaveCount(1);
   await expect(group.locator(`a.article-card[href^="${previous}"]`)).toHaveCount(1);
@@ -81,9 +81,9 @@ test("multiclass classification Chinese version mirrors the English structure an
   await expect(page).toHaveTitle(new RegExp(`^${chineseTitle}`));
   await expect(page.locator('meta[property="og:title"]')).toHaveAttribute("content", new RegExp(`^${chineseTitle}`));
   await page.goto("/zh/ai/");
-  await expect(page.locator(".ai-topic-nav a").first()).toContainText(chineseTopic);
-  await expect(page.locator(".ai-topic > h3").first()).toHaveText(chineseTopic);
-  await expect(page.locator(".ai-topic").first().locator(`a.article-card[href^="${chinesePath}"]`)).toHaveCount(1);
+  await expect(page.locator(".ai-topic-nav a", { hasText: chineseTopic })).toHaveCount(1);
+  const chineseGroup = page.locator(".ai-topic").filter({ has: page.getByRole("heading", { level: 3, name: chineseTopic, exact: true }) });
+  await expect(chineseGroup.locator(`a.article-card[href^="${chinesePath}"]`)).toHaveCount(1);
 });
 
 test("both multiclass classification versions fit a phone without page overflow", async ({ page }) => {

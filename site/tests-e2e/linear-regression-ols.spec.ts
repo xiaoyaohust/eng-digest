@@ -11,10 +11,10 @@ const chineseTopic = "回归与分类模型";
 const figureNames = ["projection-geometry", "collinearity-contours", "solver-precision"];
 const equationCount = 12;
 
-test("linear regression lesson opens the newest AI topic with math, figures, code, and share metadata", async ({ page, request }) => {
+test("linear regression lesson opens its AI topic with math, figures, code, and share metadata", async ({ page, request }) => {
   await page.goto("/ai/");
-  await expect(page.locator(".ai-topic-nav a").first()).toContainText(topic);
-  const group = page.locator(".ai-topic").first();
+  await expect(page.locator(".ai-topic-nav a", { hasText: topic })).toHaveCount(1);
+  const group = page.locator(".ai-topic").filter({ has: page.getByRole("heading", { level: 3, name: topic, exact: true }) });
   await expect(group.locator("> h3")).toHaveText(topic);
   await group.locator(`a.article-card[href="${path}?lang=en"]`).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
@@ -79,9 +79,9 @@ test("linear regression Chinese version mirrors the English structure and figure
   await expect(page).toHaveTitle(new RegExp(`^${chineseTitle}`));
   await expect(page.locator('meta[property="og:title"]')).toHaveAttribute("content", new RegExp(`^${chineseTitle}`));
   await page.goto("/zh/ai/");
-  await expect(page.locator(".ai-topic-nav a").first()).toContainText(chineseTopic);
-  await expect(page.locator(".ai-topic > h3").first()).toHaveText(chineseTopic);
-  await expect(page.locator(".ai-topic").first().locator(`a.article-card[href^="${chinesePath}"]`)).toHaveCount(1);
+  await expect(page.locator(".ai-topic-nav a", { hasText: chineseTopic })).toHaveCount(1);
+  const chineseGroup = page.locator(".ai-topic").filter({ has: page.getByRole("heading", { level: 3, name: chineseTopic, exact: true }) });
+  await expect(chineseGroup.locator(`a.article-card[href^="${chinesePath}"]`)).toHaveCount(1);
 });
 
 test("both linear regression versions fit a phone without page overflow", async ({ page }) => {

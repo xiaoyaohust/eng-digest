@@ -44,6 +44,7 @@ describe("AI Foundations topic assignments", () => {
     assert.deepEqual([...new Set(entries.map(item => item.data.topic))].sort(), [
       "A Unified Framework for Machine Learning",
       "Building Good Experimental Habits",
+      "Decision Trees and Ensemble Learning",
       "From Real-World Problems to AI Tasks",
       "Introduction to AI",
       "Regression and Classification Models",
