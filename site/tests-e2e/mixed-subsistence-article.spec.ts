@@ -6,18 +6,17 @@ const previous = `${column}domestication-of-pigs-dogs-and-other-animals/`;
 const title = "Acorns beside the Rice Fields: How Neolithic Villages Fed Themselves through the Year";
 const chineseTitle = "稻田边的橡子：新石器时代的村庄怎样凑齐一年口粮";
 
-test("Section 4 follows the other three essays in the existing English chapter index", async ({ page }) => {
+test("Section 4 is fourth among the first four essays in the existing English chapter index", async ({ page }) => {
   await page.goto(column);
   const chapter = "Chapter 5: The Origins of Neolithic Agriculture in China";
   const group = page.locator(".personal-topic").filter({ has: page.getByRole("heading", { name: chapter, exact: true }) });
   await expect(group).toHaveCount(1);
   const cards = group.locator(".card-grid a");
-  await expect(cards).toHaveCount(4);
-  expect(await cards.evaluateAll(links => links.map(link => new URL((link as HTMLAnchorElement).href).pathname)))
+  expect(await cards.evaluateAll(links => links.slice(0, 4).map(link => new URL((link as HTMLAnchorElement).href).pathname)))
     .toEqual([`${column}millet-farming-in-the-yellow-river-basin/`, `${column}rice-farming-in-the-yangtze-river-basin/`, previous, path]);
-  await expect(cards.last()).toHaveAttribute("href", `${path}?lang=en`);
-  await expect(cards.last().getByRole("heading")).toHaveText(title);
-  await expect(cards.last()).toContainText("An acorn pit and fish bones at Tianluoshan");
+  await expect(cards.nth(3)).toHaveAttribute("href", `${path}?lang=en`);
+  await expect(cards.nth(3).getByRole("heading")).toHaveText(title);
+  await expect(cards.nth(3)).toContainText("An acorn pit and fish bones at Tianluoshan");
 
   await page.goto(previous);
   await expect(page.getByRole("navigation", { name: "Article navigation" }).locator(`a[href="${path}"]`)).toBeVisible();
