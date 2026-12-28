@@ -34,7 +34,8 @@ socialImage:
 
 ```math
 \begin{gathered}
-T_{\text{cold}} = 260 + 80 + 80 + 80 + (80 + 40) = 620\ \text{ms} \\
+T_{\text{cold}} = 260 + 80 + 80 + 80 \\
+{} + (80 + 40) = 620\ \text{ms} \\
 T_{\text{warm}} = 80 + 40 = 120\ \text{ms}
 \end{gathered}
 ```
@@ -62,7 +63,7 @@ T_{\text{warm}} = 80 + 40 = 120\ \text{ms}
 
 ### 优先级决定头几次往返传什么
 
-页面在头几千字节里就可能发现几十个资源，此时连接的速度还没有提上来。浏览器根据类型和位置给每个资源分配优先级。在 Chrome 里，头部的样式表从最高级开始，图片通常从低优先级开始，布局之后如果发现它在视口内，才会提高。等到那时，最重要的图片可能已经白等了一整轮布局。页面可以用 `fetchpriority` 属性在标记里直接说明重要程度。[Fetch Priority 文档](https://web.dev/articles/fetch-priority)
+页面在头几千字节里就可能发现几十个资源，此时连接的速度还没有提上来。浏览器根据类型和位置给每个资源分配优先级。在 Chrome 里，头部的样式表从最高级开始，图片通常从低优先级开始，布局之后如果发现它在视口内，才会提高。等到那时，最重要的图片可能已经白等了一整轮布局。页面可以用 [`fetchpriority` 属性](https://web.dev/articles/fetch-priority)在标记里直接说明重要程度。
 
 这个提示还要在传输途中保留下来。HTTP/2 和 HTTP/3 在一条连接上传送许多响应，怎样交错由服务器决定。HTTP/2 最初的优先级树很复杂，各家实现也参差不齐，现行规范已经弃用。[RFC 9218](https://www.rfc-editor.org/rfc/rfc9218.html) 用两个值取代了它：一个是 0 到 7 的紧急程度，另一个标志说明响应能不能边收边用。如果服务器或内容分发网络（CDN）忽略这些值，连接就可能被图片占满，样式表只能等着，浏览器对此无能为力。
 
@@ -74,7 +75,7 @@ T_{\text{warm}} = 80 + 40 = 120\ \text{ms}
 
 在实践中，一条 HTTP/1.1 连接同一时间只能承载一次请求和响应，浏览器于是同时打开多条。Chromium 的源码设定了[每个主机 6 条连接，每个连接池的软上限是 256 条](https://chromium.googlesource.com/chromium/src/+/main/net/socket/client_socket_pool_manager.cc)。假设页面需要 30 个小文件，每个 80 ms。每次 6 个，要走五轮，共 400 ms。如果 30 个请求在一条 HTTP/2 连接上多路复用，它们可以一起发出，总时间只比一次往返加传输时间多一点。
 
-这个上限催生了一种变通办法，叫域名分片。网站把资源分散到 `img1`、`img2` 这样的域名下，每个域名各得 6 条连接。到了 HTTP/2，这种做法反而成了负担。每多一个域名，就可能多一次 DNS 查询和握手，而且优先级无法跨连接生效。HTTP/2 允许连接合并，只要证书覆盖另一个主机名，客户端就可以用同一条连接访问它。浏览器通常还要求两个域名解析到同一个地址。服务器如果无法在这条连接上处理某个请求，会返回 `421 Misdirected Request`。[RFC 9113，连接复用](https://www.rfc-editor.org/rfc/rfc9113.html#section-9.1.1)
+这个上限催生了一种变通办法，叫域名分片。网站把资源分散到 `img1`、`img2` 这样的域名下，每个域名各得 6 条连接。到了 HTTP/2，这种做法反而成了负担。每多一个域名，就可能多一次 DNS 查询和握手，而且优先级无法跨连接生效。HTTP/2 允许连接合并，只要证书覆盖另一个主机名，客户端就可以[用同一条连接访问它](https://www.rfc-editor.org/rfc/rfc9113.html#section-9.1.1)。浏览器通常还要求两个域名解析到同一个地址。服务器如果无法在这条连接上处理某个请求，会返回 `421 Misdirected Request`。
 
 HTTP/3 运行在 QUIC 之上，QUIC 是建立在用户数据报协议（UDP）上的传输协议。它把传输层建连和 TLS 握手合并成一次往返，丢了一个包也不会拖住不相关的流。以前连接过的客户端可以在第一批数据包里就带上数据，这叫 0-RTT。攻击者截获后可以重放这些数据，所以它适合安全的读取。服务器不愿冒险时，可以返回 [`425 Too Early`](https://www.rfc-editor.org/rfc/rfc8470.html)。浏览器通常通过响应头或 DNS 记录得知服务器支持 HTTP/3，因此首次访问可能仍走 HTTP/2。[HTTP 如何工作：从 HTTP/1.1 到 HTTP/3](/zh/field-notes/http-versions-https-and-tls/)讲解了这些协议，[连接池的生产实践](/zh/field-notes/connection-pools/)讲解了一般意义上的连接池。
 
@@ -82,7 +83,7 @@ HTTP/3 运行在 QUIC 之上，QUIC 是建立在用户数据报协议（UDP）�
 
 浏览器会用同一个用户的凭证运行来自许多网站的代码，因此必须执行同源策略。来自 `console.example` 的脚本不能读取 `api.example` 的响应，除非 API 通过跨源资源共享（CORS）放行。旧式 HTML 表单发不出的请求，例如带 `Authorization` 头或 JSON 请求体的请求，浏览器会先发送一个 `OPTIONS` 请求，称为预检，得到许可后才继续。
 
-RTT 是 80 ms 时，每次没有缓存的预检都会让实际请求晚出发 80 ms。服务器可以用 `Access-Control-Max-Age` 让浏览器记住答案。没有这个头时，默认只记五秒。Chromium 的上限是两小时，Firefox 是 24 小时。[MDN 对 Access-Control-Max-Age 的说明](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Access-Control-Max-Age) 许可按 URL 保存，如果 API 把标识符放在路径里，每个标识符都要重新预检。让 API 与页面同源，就能省掉这次交互。原生应用没有同源策略，也从不发送预检，所以移动端和网页端的工程师访问同一个接口，测出的延迟可能不同。
+RTT 是 80 ms 时，每次没有缓存的预检都会让实际请求晚出发 80 ms。服务器可以用 `Access-Control-Max-Age` 让浏览器记住答案。没有这个头时，默认只记五秒。[Chromium 的上限是两小时，Firefox 是 24 小时](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Access-Control-Max-Age)。许可按 URL 保存，如果 API 把标识符放在路径里，每个标识符都要重新预检。让 API 与页面同源，就能省掉这次交互。原生应用没有同源策略，也从不发送预检，所以移动端和网页端的工程师访问同一个接口，测出的延迟可能不同。
 
 CORS 保护的是用户，防的是其他网站。对于无视它的程序，它不能给服务器任何保护，`curl` 发请求时根本不会先问。
 
@@ -117,13 +118,13 @@ Cache-Control: public, max-age=60, stale-while-revalidate=600
 | 页面或应用进程的内存 | 当前界面用到的已解码对象和图片。读取远低于 1 ms。 | 页面关闭、进程终止或内存紧张。要假设它随时会消失。 |
 | 磁盘上的 HTTP 缓存 | 服务器能用响应头描述新鲜度的响应。 | 过期、重新验证失败、为腾空间被淘汰，或用户清除数据。 |
 | Service worker 的 Cache API | 网站希望离线提供的完整响应。 | 由网站自己的代码删除。它不会自动让条目过期。 |
-| IndexedDB，或原生应用里的 SQLite | 结构化记录、同步游标和排队的写入。 | 应用代码删除，浏览器里可能被淘汰，原生应用卸载时清除。 |
-| `localStorage` | 少量简单设置。它是同步接口，会阻塞主线程。 | 应用代码删除或被淘汰。凭证和队列不要放在这里。 |
+| 本地数据库 | 结构化记录、同步游标和排队的写入。浏览器提供 IndexedDB，原生应用使用 SQLite。 | 应用代码删除，浏览器里可能被淘汰，原生应用卸载时清除。 |
+| 网页键值存储 | 少量简单设置，放在 `localStorage` 里。它是同步接口，会阻塞主线程。 | 应用代码删除或被淘汰。凭证和队列不要放在这里。 |
 | Cookie | 服务器每次请求都要读取的会话标识。 | 由 `Max-Age`、`Expires` 或浏览器自身的限制决定。 |
 
 </div>
 
-浏览器存储是借来的。默认情况下它只提供尽力而为的保证，磁盘紧张时，浏览器会先淘汰最久没有使用的源的数据。[MDN 对存储配额与淘汰的说明](https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria) 如果用户[使用 Safari 满七天都没有与某个网站互动](https://webkit.org/blog/10218/full-third-party-cookie-blocking-and-more/)，Safari 还会删除该网站由脚本写入的存储。调度员休假回来，可能面对一个空数据库。只存在于浏览器存储里的写入都有期限，而这个期限不由网站控制。
+浏览器存储是借来的。默认情况下它只提供尽力而为的保证，磁盘紧张时，浏览器会[先淘汰最久没有使用的源的数据](https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria)。如果用户[使用 Safari 满七天都没有与某个网站互动](https://webkit.org/blog/10218/full-third-party-cookie-blocking-and-more/)，Safari 还会删除该网站由脚本写入的存储。调度员休假回来，可能面对一个空数据库。只存在于浏览器存储里的写入都有期限，而这个期限不由网站控制。
 
 ### Service worker 是另一套发布流程
 
@@ -280,7 +281,7 @@ async function drain() {
 | 每隔 N 秒轮询 | 每个间隔一次请求，在蜂窝网络上每次还有一段无线电尾部时间。平均延迟是间隔的一半。 | 数据晚一分钟也可以，或界面只打开很短时间。 |
 | 长轮询 | 同一时间挂着一个请求，每次答复后重新发起。 | 只能使用普通 HTTP 的环境。 |
 | 服务器发送事件（SSE） | 一个保持打开的响应，浏览器会自动重连。数据从服务器流向客户端。 | 实时看板、信息流和逐步生成的文本。 |
-| WebSocket | 一条带心跳的长连接，可能让无线电一直醒着。应用要自己处理重连和漏掉的消息。 | 应用可见时，双向频繁通信。 |
+| 双向套接字 | 一条带心跳的 WebSocket 长连接，可能让无线电一直醒着。应用要自己处理重连和漏掉的消息。 | 应用可见时，双向频繁通信。 |
 | APNs 或 FCM 推送 | 整台设备共用一条连接，由操作系统管理。投递是尽力而为的。 | 给应用已被挂起的手机发送提醒和提示。 |
 
 </div>

@@ -37,7 +37,8 @@ Network time and frame time differ by an order of magnitude, and adding them up 
 
 ```math
 \begin{gathered}
-T_{\text{cold}} = 260 + 80 + 80 + 80 + (80 + 40) = 620\ \text{ms} \\
+T_{\text{cold}} = 260 + 80 + 80 + 80 \\
+{} + (80 + 40) = 620\ \text{ms} \\
 T_{\text{warm}} = 80 + 40 = 120\ \text{ms}
 \end{gathered}
 ```
@@ -65,7 +66,7 @@ Two dependencies hold up the first paint. The browser holds back content until t
 
 ### Priorities decide what the first round trips carry
 
-A page can discover dozens of resources in its first kilobytes while the connection is still slow. The browser assigns each one a priority based on its type and position. In Chrome, style sheets in the head start at the highest level and images usually start low, then rise if layout shows them inside the viewport. By then the most important image may have waited for a full layout pass. The `fetchpriority` attribute lets the page state the importance in its markup. [Fetch Priority documentation](https://web.dev/articles/fetch-priority)
+A page can discover dozens of resources in its first kilobytes while the connection is still slow. The browser assigns each one a priority based on its type and position. In Chrome, style sheets in the head start at the highest level and images usually start low, then rise if layout shows them inside the viewport. By then the most important image may have waited for a full layout pass. The [`fetchpriority` attribute](https://web.dev/articles/fetch-priority) lets the page state the importance in its markup.
 
 The hint also has to survive the trip. HTTP/2 and HTTP/3 carry many responses on one connection, and the server decides how to interleave them. HTTP/2's original priority tree was complicated and unevenly implemented, and the current specification deprecates it. [RFC 9218](https://www.rfc-editor.org/rfc/rfc9218.html) replaces it with two values, an urgency from 0 to 7 and a flag for responses that are useful in pieces. A server or content delivery network (CDN) that ignores those values can fill the connection with images while a style sheet waits, and the browser has no way to correct it.
 
@@ -77,7 +78,7 @@ Page code calls `fetch` and never sees a socket. The browser decides whether to 
 
 HTTP/1.1 can carry one exchange at a time on a connection in practice. Browsers respond by opening several. Chromium's source sets [six connections per host and a soft limit of 256 per pool](https://chromium.googlesource.com/chromium/src/+/main/net/socket/client_socket_pool_manager.cc). Suppose a page needs 30 small files at 80 ms each. Six at a time gives five rounds, or 400 ms. With all 30 multiplexed on one HTTP/2 connection, the requests can leave together and finish in little more than one round trip plus transfer time.
 
-The limit led to a workaround called domain sharding. Sites spread assets across names such as `img1` and `img2` to get six connections for each. Under HTTP/2 this became a cost. Every extra name can require its own DNS lookup and handshakes, and priorities no longer apply across the separate connections. HTTP/2 permits coalescing, in which a client reuses a connection for another hostname when the certificate covers it. Browsers usually also require the names to resolve to the same address. A server that receives a request it cannot answer on that connection returns `421 Misdirected Request`. [RFC 9113, connection reuse](https://www.rfc-editor.org/rfc/rfc9113.html#section-9.1.1)
+The limit led to a workaround called domain sharding. Sites spread assets across names such as `img1` and `img2` to get six connections for each. Under HTTP/2 this became a cost. Every extra name can require its own DNS lookup and handshakes, and priorities no longer apply across the separate connections. HTTP/2 permits coalescing, in which a client [reuses a connection for another hostname](https://www.rfc-editor.org/rfc/rfc9113.html#section-9.1.1) when the certificate covers it. Browsers usually also require the names to resolve to the same address. A server that receives a request it cannot answer on that connection returns `421 Misdirected Request`.
 
 HTTP/3 runs over QUIC, a transport built on the User Datagram Protocol (UDP). It combines transport and TLS setup in one round trip and keeps a lost packet from stalling unrelated streams. A client that has connected before can send data in its first flight, called 0-RTT. An attacker who captures that data can replay it, so it suits safe reads. A server that will not take the risk can answer [`425 Too Early`](https://www.rfc-editor.org/rfc/rfc8470.html). Browsers often discover HTTP/3 through a response header or a DNS record, which means a first visit may still use HTTP/2. [How HTTP Works Across HTTP/1.1, HTTP/2, and HTTP/3](/field-notes/http-versions-https-and-tls/) covers the protocols, and [Connection Pools in Production](/field-notes/connection-pools/) covers pooling in general.
 
@@ -85,7 +86,7 @@ HTTP/3 runs over QUIC, a transport built on the User Datagram Protocol (UDP). It
 
 A browser runs code from many sites under one user's credentials, so it enforces the same origin policy. A script from `console.example` cannot read a response from `api.example` unless the API allows it through Cross-Origin Resource Sharing (CORS). For requests that an old HTML form could not have sent, such as one with an `Authorization` header or a JSON body, the browser first sends an `OPTIONS` request called a preflight and waits for permission.
 
-At 80 ms RTT, every uncached preflight adds 80 ms before the real request leaves. The server can let the browser remember the answer with `Access-Control-Max-Age`. Without that header the default is five seconds. Chromium caps the value at two hours and Firefox at 24 hours. [MDN on Access-Control-Max-Age](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Access-Control-Max-Age) The permission is stored per URL, so an API that puts identifiers in the path sends a new preflight for each one. Serving the API from the same origin as the page removes the exchange. A native app has no same origin policy and never sends a preflight, which is why a mobile engineer and a web engineer can measure different latency from the same endpoint.
+At 80 ms RTT, every uncached preflight adds 80 ms before the real request leaves. The server can let the browser remember the answer with `Access-Control-Max-Age`. Without that header the default is five seconds. [Chromium caps the value at two hours and Firefox at 24 hours](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Access-Control-Max-Age). The permission is stored per URL, so an API that puts identifiers in the path sends a new preflight for each one. Serving the API from the same origin as the page removes the exchange. A native app has no same origin policy and never sends a preflight, which is why a mobile engineer and a web engineer can measure different latency from the same endpoint.
 
 CORS protects users from other websites. It gives the server no protection from a program that ignores it, and `curl` sends the request without asking.
 
@@ -120,13 +121,13 @@ Caches are also divided for privacy. If two sites load the same library from one
 | Memory in the page or app process | Decoded objects and images for the current screen. Reads take well under 1 ms. | Page close, process death, or memory pressure. Assume it can vanish at any time. |
 | HTTP cache on disk | Responses whose freshness the server can describe in headers. | Expiry, failed revalidation, eviction for space, or the user clearing data. |
 | Service worker Cache API | Complete responses the site wants to serve offline. | The site's own code. It never expires entries by itself. |
-| IndexedDB, or SQLite in a native app | Structured records, sync cursors, and queued writes. | Application code, eviction in browsers, or uninstall in native apps. |
-| `localStorage` | A few small settings. It is synchronous and blocks the main thread. | Application code or eviction. Keep credentials and queues out of it. |
+| Local database | Structured records, sync cursors, and queued writes. Browsers offer IndexedDB and native apps use SQLite. | Application code, eviction in browsers, or uninstall in native apps. |
+| Web key value store | A few small settings in `localStorage`. It is synchronous and blocks the main thread. | Application code or eviction. Keep credentials and queues out of it. |
 | Cookies | Session identifiers that the server must read on every request. | `Max-Age`, `Expires`, or the browser's own limits. |
 
 </div>
 
-Browser storage is a loan. By default it is held on a best effort basis, and under disk pressure browsers evict data from the origin that was used least recently. [MDN on storage quotas and eviction](https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria) Safari also deletes a site's script written storage after [seven days of browser use without interaction with that site](https://webkit.org/blog/10218/full-third-party-cookie-blocking-and-more/). A dispatcher returning from vacation may find an empty database. Any write that exists only in browser storage has a deadline that the site does not control.
+Browser storage is a loan. By default it is held on a best effort basis, and under disk pressure browsers [evict data from the origin that was used least recently](https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria). Safari also deletes a site's script written storage after [seven days of browser use without interaction with that site](https://webkit.org/blog/10218/full-third-party-cookie-blocking-and-more/). A dispatcher returning from vacation may find an empty database. Any write that exists only in browser storage has a deadline that the site does not control.
 
 ### A service worker is a deployment of its own
 
@@ -153,7 +154,7 @@ The network stack is part of the app's design. On iOS, `URLSession` manages conn
 | Cross origin rules | The same origin policy applies. A JSON or authorized call to another origin needs a preflight. | No same origin policy and no preflight. The server alone decides who may call. |
 | HTTP cache | On by default and partitioned by top level site. | Shared `URLCache` on iOS. OkHttp has no response cache until the app supplies one. |
 | Durable local data | IndexedDB and Cache API, subject to quota and eviction. Safari applies a cap of seven days of use without interaction. | SQLite and files in the app's sandbox. They last until uninstall or until the user clears them. |
-| Background work | Timers in a hidden Chrome tab can drop to one check per minute after five minutes. Pages can be frozen or discarded. | iOS suspends soon after the app leaves the screen. Android defers work in Doze and can kill cached processes. |
+| Work off screen | Timers in a hidden Chrome tab can drop to one check per minute after five minutes. Pages can be frozen or discarded. | iOS suspends soon after the app leaves the screen. Android defers work in Doze and can kill cached processes. |
 | Release and rollback | The next page load gets new code. Open tabs and service workers can lag for days. | Store review, staged rollout, and user choice. An installed version cannot be recalled. |
 | Secrets | `HttpOnly` cookies hide a session from scripts. There is no safe place for a long lived token that scripts can read. | Keychain or Android Keystore, with hardware protection on many devices. |
 | Identity of the client | Any program can imitate a browser. | App Attest and Play Integrity provide evidence about the app and device. |
@@ -283,7 +284,7 @@ The other half of the problem is timing. The channel that announces a change can
 | Polling every N seconds | A request per interval, and a radio tail each time on cellular. Average delay is half the interval. | Data that may be a minute old, and screens open for a short time. |
 | Long polling | One held request at a time and a reconnect after each answer. | Environments where only plain HTTP works. |
 | Server-Sent Events (SSE) | One open response, with automatic reconnect in browsers. Traffic flows from server to client. | Live dashboards, feeds, and generated text. |
-| WebSocket | An open connection with heartbeats that can keep the radio active. The app must handle reconnects and missed messages. | Frequent traffic in both directions while the app is visible. |
+| Two way socket | An open WebSocket with heartbeats that can keep the radio active. The app must handle reconnects and missed messages. | Frequent traffic in both directions while the app is visible. |
 | APNs or FCM push | One connection for the whole device, managed by the operating system. Delivery is best effort. | Alerts and hints to a phone whose app is suspended. |
 
 </div>
@@ -335,11 +336,11 @@ Client failures are hard to see from the server because many of them end before 
 
 | Failure | How it appears | What limits the damage |
 | --- | --- | --- |
-| Response lost after commit | The app shows an error and the server has the write. A second tap creates a duplicate. | An operation ID created at the tap, stored on the device, and honored by the server. |
+| Reply lost after commit | The app shows an error and the server has the write. A second tap creates a duplicate. | An operation ID created at the tap, stored on the device, and honored by the server. |
 | Process killed during a request | The user's action vanishes with no error anywhere. | Commit to the outbox before sending. Test by killing the app at each step. |
-| Network connected but unusable | Requests hang and spinners never end. | A deadline for each request, cached content, and a visible offline state. |
+| Online, but nothing gets through | Requests hang and spinners never end. | A deadline for each request, cached content, and a visible offline state. |
 | Fleet wakes in unison | A traffic spike after an outage, a push, or the top of an hour. | Jitter in every timer, `Retry-After`, and load shedding at the edge. |
-| Cache outlives a deployment | Old HTML asks for deleted scripts, or an old service worker serves old pages. | Hashed file names, `no-cache` on HTML, retained assets, and a worker removal path. |
+| Cache outlives a release | Old HTML asks for deleted scripts, or an old service worker serves old pages. | Hashed file names, `no-cache` on HTML, retained assets, and a worker removal path. |
 | Expired session on many calls | Ten parallel requests get `401` and start ten token refreshes. With rotating tokens, most of them fail. | One shared refresh that the other requests wait for. |
 | Poison item in the outbox | One invalid operation blocks every later one. | Classify permanent rejections, move them aside, and show them to the user. |
 | Wrong device clock | Valid certificates and tokens look expired, and edits sort incorrectly. | Server time for ordering and expiry, with an estimated offset on the client. |
