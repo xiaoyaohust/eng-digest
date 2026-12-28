@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 1064" width="420" height="1064" role="img" aria-labelledby="title description" lang="en">
+  <title id="title">Admit by tokens and KV blocks</title>
+  <desc id="description">Two requests count as one each, but one costs 20 tokens and the other 24,000. Admission has three layers: tenant token quota at the edge, estimated KV blocks and time at the router, and an exact check at the replica. A replica admits a request only if its KV reservation stays below the watermark and it can meet the deadline, and otherwise returns 429 or 503. Under pressure, best-effort work is shed first and critical work last. Beside the core path are the P1 rollout with canary and drain, the P2 prefix KV cache, and the P2 durable async path with its own queue.</desc>
+  <style>
+    text { font-family: Arial, sans-serif; }
+    .title { font-size: 21px; font-weight: 700; }
+    .section { font-size: 18px; font-weight: 700; }
+    .boxTitle { font-size: 16px; font-weight: 700; }
+    .body { font-size: 16px; }
+    .small { font-size: 14px; }
+    .chipTitle { font-size: 14px; font-weight: 700; }
+    .columnTitle { font-size: 16px; font-weight: 700; }
+  </style>
+  <defs>
+    <marker id="teal-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#72e4d6" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="amber-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#ffc979" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="blue-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#a0c6ff" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="danger-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#f9aaae" d="M0 0L6 3 0 6Z" /></marker>
+  </defs>
+  <rect width="420" height="1064" rx="13" fill="#101b2c" />
+  <text x="28" y="35" class="title" fill="#f0f6ff" text-anchor="start">Admit by tokens and KV blocks</text>
+  <rect x="28" y="46" width="48" height="3" rx="1" fill="#72e4d6" stroke="none" />
+  <rect x="14" y="60" width="392" height="162" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="87" class="section" fill="#f9aaae" text-anchor="start">Same count, different cost</text>
+  <rect x="28" y="100" width="3" height="22" rx="1" fill="#72e4d6" stroke="none" />
+  <text x="40" y="116" class="small" fill="#72e4d6" text-anchor="start">10 in + 10 out = 20 tokens</text>
+  <rect x="28" y="130" width="364" height="22" rx="4" fill="#f9aaae" stroke="none" />
+  <text x="38" y="146" class="chipTitle" fill="#101b2c" text-anchor="start">20,000 in + 4,000 out = 24,000 tokens</text>
+  <text x="28" y="180" class="body" fill="#d6e0ef" text-anchor="start">GPU utilization misleads too: a busy</text>
+  <text x="28" y="203" class="body" fill="#d6e0ef" text-anchor="start">GPU may already be out of KV memory.</text>
+  <rect x="14" y="236" width="392" height="366" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="263" class="section" fill="#72e4d6" text-anchor="start">Three layers of admission</text>
+  <rect x="26" y="276" width="368" height="62" rx="8" fill="#101b2c" stroke="#415672" />
+  <circle cx="46" cy="296" r="12" fill="#72e4d6" />
+  <text x="46" y="301" class="chipTitle" fill="#101b2c" text-anchor="middle">1</text>
+  <text x="66" y="301" class="boxTitle" fill="#72e4d6" text-anchor="start">Edge</text>
+  <text x="66" y="321" class="small" fill="#d6e0ef" text-anchor="start">Tenant token rate and output cap</text>
+  <path d="M180 338V354" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <rect x="26" y="356" width="368" height="62" rx="8" fill="#101b2c" stroke="#415672" />
+  <circle cx="46" cy="376" r="12" fill="#72e4d6" />
+  <text x="46" y="381" class="chipTitle" fill="#101b2c" text-anchor="middle">2</text>
+  <text x="66" y="381" class="boxTitle" fill="#72e4d6" text-anchor="start">Router</text>
+  <text x="66" y="401" class="small" fill="#d6e0ef" text-anchor="start">Estimated KV blocks and queue time</text>
+  <path d="M180 418V434" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <rect x="26" y="436" width="368" height="98" rx="8" fill="#101b2c" stroke="#415672" />
+  <rect x="26" y="436" width="368" height="62" rx="8" fill="#101b2c" stroke="#415672" />
+  <circle cx="46" cy="456" r="12" fill="#72e4d6" />
+  <text x="46" y="461" class="chipTitle" fill="#101b2c" text-anchor="middle">3</text>
+  <text x="66" y="461" class="boxTitle" fill="#72e4d6" text-anchor="start">Replica</text>
+  <text x="66" y="481" class="small" fill="#d6e0ef" text-anchor="start">Exact KV reservation and deadline</text>
+  <rect x="66" y="494" width="308" height="14" rx="3" fill="#2b405c" stroke="#415672" />
+  <rect x="66" y="494" width="200" height="14" rx="3" fill="#72e4d6" stroke="none" />
+  <rect x="266" y="494" width="44" height="14" rx="0" fill="#ffc979" stroke="none" />
+  <path d="M330 489V513" stroke="#f9aaae" stroke-width="3" />
+  <text x="66" y="526" class="small" fill="#72e4d6" text-anchor="start">KV in use</text>
+  <text x="212" y="526" class="small" fill="#ffc979" text-anchor="start">+ this one</text>
+  <text x="318" y="526" class="small" fill="#f9aaae" text-anchor="start">watermark</text>
+  <path d="M110 534V552" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <path d="M300 534V552" stroke="#f9aaae" stroke-width="2" fill="none" marker-end="url(#danger-arrow)" />
+  <rect x="26" y="554" width="178" height="34" rx="8" fill="#2b405c" stroke="#72e4d6" />
+  <text x="115" y="576" class="chipTitle" fill="#72e4d6" text-anchor="middle">Fits: admit</text>
+  <rect x="216" y="554" width="178" height="34" rx="8" fill="#2b405c" stroke="#f9aaae" />
+  <text x="305" y="576" class="chipTitle" fill="#f9aaae" text-anchor="middle">No: 429 or 503, fast</text>
+  <rect x="14" y="616" width="392" height="126" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="643" class="section" fill="#a0c6ff" text-anchor="start">Fair shares, in tokens</text>
+  <rect x="26" y="656" width="88" height="34" rx="6" fill="#101b2c" stroke="#72e4d6" />
+  <text x="70" y="678" class="small" fill="#72e4d6" text-anchor="middle">critical</text>
+  <rect x="118" y="656" width="88" height="34" rx="6" fill="#101b2c" stroke="#a0c6ff" />
+  <text x="162" y="678" class="small" fill="#a0c6ff" text-anchor="middle">premium</text>
+  <rect x="210" y="656" width="88" height="34" rx="6" fill="#101b2c" stroke="#ffc979" />
+  <text x="254" y="678" class="small" fill="#ffc979" text-anchor="middle">standard</text>
+  <rect x="302" y="656" width="88" height="34" rx="6" fill="#101b2c" stroke="#f9aaae" />
+  <text x="346" y="678" class="small" fill="#f9aaae" text-anchor="middle">best-effort</text>
+  <path d="M390 706H236" stroke="#f9aaae" stroke-width="2" fill="none" marker-end="url(#danger-arrow)" />
+  <text x="28" y="726" class="small" fill="#d6e0ef" text-anchor="start">Shed from the right. Weighted, never starved.</text>
+  <text x="28" y="710" class="small" fill="#f9aaae" text-anchor="start">shed first</text>
+  <rect x="14" y="756" width="392" height="292" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="783" class="section" fill="#ffc979" text-anchor="start">Beside the core path</text>
+  <rect x="26" y="796" width="368" height="72" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="38" y="819" class="boxTitle" fill="#a0c6ff" text-anchor="start">P1 · Rollout</text>
+  <text x="38" y="841" class="body" fill="#d6e0ef" text-anchor="start">Warm, ready, canary, grow, drain</text>
+  <rect x="26" y="878" width="368" height="72" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="38" y="901" class="boxTitle" fill="#72e4d6" text-anchor="start">P2 · Prefix KV Cache</text>
+  <text x="38" y="923" class="body" fill="#d6e0ef" text-anchor="start">Share a prefix within its tenant scope</text>
+  <rect x="26" y="960" width="368" height="76" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="38" y="983" class="boxTitle" fill="#ffc979" text-anchor="start">P2 · Durable Async Inference</text>
+  <text x="38" y="1005" class="body" fill="#d6e0ef" text-anchor="start">Job, queue, worker, committed result</text>
+</svg>

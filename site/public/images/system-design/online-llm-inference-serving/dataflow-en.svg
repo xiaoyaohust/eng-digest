@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 1028" width="420" height="1028" role="img" aria-labelledby="title description" lang="en">
+  <title id="title">One request in eight steps</title>
+  <desc id="description">Eight steps. 1, the client sends an idempotency_key and a deadline. 2, the gateway creates request_id and attempt_id and runs checks. 3, the router picks a replica by cost and KV blocks. 4, the worker CPU tokenizes, admits, and creates a RequestContext with slot 27 and epoch 11. Across the CPU and GPU boundary, 5, prefill, and 6, continuous decode run as asynchronous CUDA kernels on token tensors, a KV block table, and slot indexes. 7, the CPU maps slot 27 to the request and streams the token to the client. 8, the worker waits for GPU completion, frees KV blocks, and releases the slot.</desc>
+  <style>
+    text { font-family: Arial, sans-serif; }
+    .title { font-size: 21px; font-weight: 700; }
+    .section { font-size: 18px; font-weight: 700; }
+    .boxTitle { font-size: 16px; font-weight: 700; }
+    .body { font-size: 16px; }
+    .small { font-size: 14px; }
+    .chipTitle { font-size: 14px; font-weight: 700; }
+    .columnTitle { font-size: 16px; font-weight: 700; }
+  </style>
+  <defs>
+    <marker id="teal-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#72e4d6" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="amber-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#ffc979" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="blue-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#a0c6ff" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="danger-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#f9aaae" d="M0 0L6 3 0 6Z" /></marker>
+  </defs>
+  <rect width="420" height="1028" rx="13" fill="#101b2c" />
+  <text x="28" y="35" class="title" fill="#f0f6ff" text-anchor="start">One request in eight steps</text>
+  <rect x="28" y="46" width="48" height="3" rx="1" fill="#72e4d6" stroke="none" />
+  <rect x="14" y="60" width="392" height="262" rx="10" fill="#15253a" stroke="#415672" />
+  <rect x="26" y="72" width="330" height="68" rx="8" fill="#101b2c" stroke="#415672" />
+  <circle cx="46" cy="92" r="12" fill="#f0f6ff" />
+  <text x="46" y="97" class="chipTitle" fill="#101b2c" text-anchor="middle">1</text>
+  <text x="66" y="97" class="boxTitle" fill="#f0f6ff" text-anchor="start">Client · Generate</text>
+  <text x="66" y="117" class="small" fill="#d6e0ef" text-anchor="start">idempotency_key, deadline</text>
+  <path d="M180 140V158" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <rect x="26" y="160" width="330" height="68" rx="8" fill="#101b2c" stroke="#415672" />
+  <circle cx="46" cy="180" r="12" fill="#72e4d6" />
+  <text x="46" y="185" class="chipTitle" fill="#101b2c" text-anchor="middle">2</text>
+  <text x="66" y="185" class="boxTitle" fill="#72e4d6" text-anchor="start">Inference Gateway</text>
+  <text x="66" y="205" class="small" fill="#d6e0ef" text-anchor="start">Creates request_id, attempt_id</text>
+  <path d="M180 228V246" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <rect x="26" y="248" width="330" height="62" rx="8" fill="#101b2c" stroke="#415672" />
+  <circle cx="46" cy="268" r="12" fill="#72e4d6" />
+  <text x="46" y="273" class="chipTitle" fill="#101b2c" text-anchor="middle">3</text>
+  <text x="66" y="273" class="boxTitle" fill="#72e4d6" text-anchor="start">Model-Aware Router</text>
+  <text x="66" y="293" class="small" fill="#d6e0ef" text-anchor="start">Cost, KV blocks, queue, deadline</text>
+  <rect x="14" y="334" width="392" height="116" rx="10" fill="#15253a" stroke="#415672" />
+  <path d="M180 310V354" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <rect x="26" y="356" width="330" height="84" rx="8" fill="#101b2c" stroke="#415672" />
+  <circle cx="46" cy="376" r="12" fill="#72e4d6" />
+  <text x="46" y="381" class="chipTitle" fill="#101b2c" text-anchor="middle">4</text>
+  <text x="66" y="381" class="boxTitle" fill="#72e4d6" text-anchor="start">Worker CPU · admit</text>
+  <text x="66" y="401" class="small" fill="#d6e0ef" text-anchor="start">Tokenize, reserve KV blocks</text>
+  <text x="66" y="420" class="small" fill="#d6e0ef" text-anchor="start">RequestContext: slot 27, epoch 11</text>
+  <path d="M14 474H406" stroke="#f9aaae" stroke-width="2" stroke-dasharray="3 5" fill="none" />
+  <path d="M180 440V514" stroke="#ffc979" stroke-width="2" fill="none" stroke-dasharray="5 5" marker-end="url(#amber-arrow)" />
+  <text x="192" y="467" class="small" fill="#72e4d6" text-anchor="start">CPU: IDs and streams</text>
+  <text x="192" y="491" class="small" fill="#ffc979" text-anchor="start">GPU: tensors and slots</text>
+  <rect x="14" y="502" width="392" height="232" rx="10" fill="#15253a" stroke="#ffc979" />
+  <rect x="26" y="516" width="330" height="68" rx="8" fill="#101b2c" stroke="#415672" />
+  <circle cx="46" cy="536" r="12" fill="#ffc979" />
+  <text x="46" y="541" class="chipTitle" fill="#101b2c" text-anchor="middle">5</text>
+  <text x="66" y="541" class="boxTitle" fill="#ffc979" text-anchor="start">Prefill</text>
+  <text x="66" y="561" class="small" fill="#d6e0ef" text-anchor="start">Whole prompt, writes K and V</text>
+  <path d="M180 584V602" stroke="#ffc979" stroke-width="2" fill="none" marker-end="url(#amber-arrow)" />
+  <rect x="26" y="604" width="330" height="68" rx="8" fill="#101b2c" stroke="#415672" />
+  <circle cx="46" cy="624" r="12" fill="#ffc979" />
+  <text x="46" y="629" class="chipTitle" fill="#101b2c" text-anchor="middle">6</text>
+  <text x="66" y="629" class="boxTitle" fill="#ffc979" text-anchor="start">Continuous Decode</text>
+  <text x="66" y="649" class="small" fill="#d6e0ef" text-anchor="start">One token per sequence each step</text>
+  <text x="28" y="694" class="small" fill="#aabbd1" text-anchor="start">Input: token tensor, KV block table,</text>
+  <text x="28" y="713" class="small" fill="#aabbd1" text-anchor="start">slot index. Runs as async CUDA kernels.</text>
+  <path d="M14 758H406" stroke="#f9aaae" stroke-width="2" stroke-dasharray="3 5" fill="none" />
+  <path d="M180 734V794" stroke="#ffc979" stroke-width="2" fill="none" stroke-dasharray="5 5" marker-end="url(#amber-arrow)" />
+  <text x="192" y="751" class="small" fill="#ffc979" text-anchor="start">slot 27 → token 1024</text>
+  <rect x="14" y="782" width="392" height="208" rx="10" fill="#15253a" stroke="#415672" />
+  <rect x="26" y="796" width="330" height="84" rx="8" fill="#101b2c" stroke="#415672" />
+  <circle cx="46" cy="816" r="12" fill="#72e4d6" />
+  <text x="46" y="821" class="chipTitle" fill="#101b2c" text-anchor="middle">7</text>
+  <text x="66" y="821" class="boxTitle" fill="#72e4d6" text-anchor="start">Worker CPU · map back</text>
+  <text x="66" y="841" class="small" fill="#d6e0ef" text-anchor="start">Check slot 27, epoch 11, attempt 3</text>
+  <text x="66" y="860" class="small" fill="#d6e0ef" text-anchor="start">Send output_offset 17</text>
+  <path d="M356 838H384V194H358" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <path d="M356 176H384V106H358" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <path d="M180 880V898" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <rect x="26" y="900" width="330" height="80" rx="8" fill="#101b2c" stroke="#415672" />
+  <circle cx="46" cy="920" r="12" fill="#72e4d6" />
+  <text x="46" y="925" class="chipTitle" fill="#101b2c" text-anchor="middle">8</text>
+  <text x="66" y="925" class="boxTitle" fill="#72e4d6" text-anchor="start">Finish and clean up</text>
+  <text x="66" y="945" class="small" fill="#d6e0ef" text-anchor="start">Wait for the CUDA completion event,</text>
+  <text x="66" y="964" class="small" fill="#d6e0ef" text-anchor="start">free KV blocks, then free the slot</text>
+  <text x="28" y="1012" class="small" fill="#72e4d6" text-anchor="start">The line on the right is the token stream.</text>
+</svg>

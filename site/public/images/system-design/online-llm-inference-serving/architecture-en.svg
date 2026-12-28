@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 854" width="420" height="854" role="img" aria-labelledby="title description" lang="en">
+  <title id="title">Hot path and what stays off it</title>
+  <desc id="description">The hot path runs from the client to the Inference Gateway, the Model Router and admission, and a GPU Serving Replica that contains a tokenizer, a local scheduler, continuous batching, and a paged KV cache. Tokens stream back through the gateway to the client. The hot path has no Kafka and no database write per request. Below the boundary, the Control Plane publishes models and readiness, and an optional Idempotency KV and Result Store serves only endpoints that need it.</desc>
+  <style>
+    text { font-family: Arial, sans-serif; }
+    .title { font-size: 21px; font-weight: 700; }
+    .section { font-size: 18px; font-weight: 700; }
+    .boxTitle { font-size: 16px; font-weight: 700; }
+    .body { font-size: 16px; }
+    .small { font-size: 14px; }
+    .chipTitle { font-size: 14px; font-weight: 700; }
+    .columnTitle { font-size: 16px; font-weight: 700; }
+  </style>
+  <defs>
+    <marker id="teal-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#72e4d6" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="amber-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#ffc979" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="blue-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#a0c6ff" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="danger-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#f9aaae" d="M0 0L6 3 0 6Z" /></marker>
+  </defs>
+  <rect width="420" height="854" rx="13" fill="#101b2c" />
+  <text x="28" y="35" class="title" fill="#f0f6ff" text-anchor="start">Hot path and what stays off it</text>
+  <rect x="28" y="46" width="48" height="3" rx="1" fill="#72e4d6" stroke="none" />
+  <rect x="14" y="60" width="392" height="512" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="87" class="section" fill="#72e4d6" text-anchor="start">Hot path · synchronous</text>
+  <text x="28" y="108" class="small" fill="#ffc979" text-anchor="start">No Kafka. No database write per request.</text>
+  <rect x="68" y="124" width="262" height="36" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="76" y="144" class="chipTitle" fill="#f0f6ff" text-anchor="start">Client</text>
+  <path d="M180 160V188" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <rect x="68" y="190" width="262" height="74" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="76" y="210" class="chipTitle" fill="#72e4d6" text-anchor="start">Inference Gateway</text>
+  <text x="76" y="229" class="small" fill="#d6e0ef" text-anchor="start">Auth, limits, deadline, quota</text>
+  <text x="76" y="247" class="small" fill="#d6e0ef" text-anchor="start">Owns the stream and the attempt</text>
+  <path d="M180 264V292" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <rect x="68" y="294" width="262" height="74" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="76" y="314" class="chipTitle" fill="#72e4d6" text-anchor="start">Model Router / Admission</text>
+  <text x="76" y="333" class="small" fill="#d6e0ef" text-anchor="start">Revision, KV blocks, backlog</text>
+  <text x="76" y="351" class="small" fill="#d6e0ef" text-anchor="start">Coarse choice of a replica</text>
+  <path d="M180 368V396" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <rect x="68" y="398" width="262" height="158" rx="8" fill="#101b2c" stroke="#72e4d6" />
+  <text x="76" y="419" class="chipTitle" fill="#72e4d6" text-anchor="start">GPU Serving Replica</text>
+  <rect x="76" y="430" width="121" height="54" rx="6" fill="#15253a" stroke="#415672" />
+  <text x="82" y="452" class="chipTitle" fill="#d6e0ef" text-anchor="start">Tokenizer</text>
+  <text x="82" y="472" class="small" fill="#aabbd1" text-anchor="start">exact length</text>
+  <rect x="201" y="430" width="121" height="54" rx="6" fill="#15253a" stroke="#415672" />
+  <text x="207" y="452" class="chipTitle" fill="#d6e0ef" text-anchor="start">Local Scheduler</text>
+  <text x="207" y="472" class="small" fill="#aabbd1" text-anchor="start">slot, epoch</text>
+  <rect x="76" y="492" width="121" height="54" rx="6" fill="#15253a" stroke="#415672" />
+  <text x="82" y="514" class="chipTitle" fill="#d6e0ef" text-anchor="start">Batching</text>
+  <text x="82" y="534" class="small" fill="#aabbd1" text-anchor="start">continuous</text>
+  <rect x="201" y="492" width="121" height="54" rx="6" fill="#15253a" stroke="#415672" />
+  <text x="207" y="514" class="chipTitle" fill="#d6e0ef" text-anchor="start">Paged KV Cache</text>
+  <text x="207" y="534" class="small" fill="#aabbd1" text-anchor="start">in GPU memory</text>
+  <path d="M330 470H390V240H332" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <path d="M330 212H390V142H332" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <text x="340" y="388" class="small" fill="#72e4d6" text-anchor="start">tokens</text>
+  <path d="M14 588H406" stroke="#f9aaae" stroke-width="2" stroke-dasharray="3 5" fill="none" />
+  <text x="68" y="606" class="small" fill="#f9aaae" text-anchor="start">Below: not on the default request path</text>
+  <rect x="14" y="618" width="392" height="194" rx="10" fill="#15253a" stroke="#415672" />
+  <rect x="68" y="630" width="324" height="76" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="76" y="650" class="chipTitle" fill="#a0c6ff" text-anchor="start">Control Plane</text>
+  <text x="76" y="669" class="small" fill="#d6e0ef" text-anchor="start">Registry, weights, warm-up, canary,</text>
+  <text x="76" y="687" class="small" fill="#d6e0ef" text-anchor="start">readiness, drain, autoscaling</text>
+  <path d="M68 668H50V331H66" stroke="#a0c6ff" stroke-width="2" fill="none" stroke-dasharray="5 5" marker-end="url(#blue-arrow)" />
+  <path d="M50 520H66" stroke="#a0c6ff" stroke-width="2" fill="none" stroke-dasharray="5 5" marker-end="url(#blue-arrow)" />
+  <rect x="68" y="722" width="324" height="76" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="76" y="742" class="chipTitle" fill="#ffc979" text-anchor="start">Optional: Idempotency KV / Result Store</text>
+  <text x="76" y="761" class="small" fill="#d6e0ef" text-anchor="start">Only for paid, durable, resumable,</text>
+  <text x="76" y="779" class="small" fill="#d6e0ef" text-anchor="start">or audited requests</text>
+  <path d="M68 227H32V760H66" stroke="#ffc979" stroke-width="2" fill="none" stroke-dasharray="5 5" marker-end="url(#amber-arrow)" />
+  <path d="M28 832H54" stroke="#72e4d6" stroke-width="2" fill="none" />
+  <text x="62" y="837" class="small" fill="#72e4d6" text-anchor="start">Every request</text>
+  <path d="M214 832H240" stroke="#ffc979" stroke-width="2" fill="none" stroke-dasharray="5 5" />
+  <text x="248" y="837" class="small" fill="#aabbd1" text-anchor="start">Optional or background</text>
+</svg>

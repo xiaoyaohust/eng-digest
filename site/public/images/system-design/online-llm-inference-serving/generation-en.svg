@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 1014" width="420" height="1014" role="img" aria-labelledby="title description" lang="en">
+  <title id="title">Prefill, decode, and batching</title>
+  <desc id="description">Prefill processes many prompt tokens in parallel and is compute-bound. Decode produces one token after another and is memory-bandwidth-bound. The KV cache keeps K and V for earlier tokens, while the current token's Q is used once and dropped. For a 500-token prompt and a 100-token answer, the model processes 54,950 tokens without a cache and 599 with one. Static batching leaves slots idle until the longest request ends. Continuous batching fills freed slots at the next iteration and splits a long prefill into chunks.</desc>
+  <style>
+    text { font-family: Arial, sans-serif; }
+    .title { font-size: 21px; font-weight: 700; }
+    .section { font-size: 18px; font-weight: 700; }
+    .boxTitle { font-size: 16px; font-weight: 700; }
+    .body { font-size: 16px; }
+    .small { font-size: 14px; }
+    .chipTitle { font-size: 14px; font-weight: 700; }
+    .columnTitle { font-size: 16px; font-weight: 700; }
+  </style>
+  <defs>
+    <marker id="teal-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#72e4d6" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="amber-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#ffc979" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="blue-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#a0c6ff" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="danger-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#f9aaae" d="M0 0L6 3 0 6Z" /></marker>
+  </defs>
+  <rect width="420" height="1014" rx="13" fill="#101b2c" />
+  <text x="28" y="35" class="title" fill="#f0f6ff" text-anchor="start">Prefill, decode, and batching</text>
+  <rect x="28" y="46" width="48" height="3" rx="1" fill="#72e4d6" stroke="none" />
+  <rect x="14" y="60" width="392" height="104" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="87" class="section" fill="#72e4d6" text-anchor="start">Prefill · all at once</text>
+  <rect x="28" y="100" width="22" height="22" rx="3" fill="#72e4d6" stroke="none" />
+  <rect x="54" y="100" width="22" height="22" rx="3" fill="#72e4d6" stroke="none" />
+  <rect x="80" y="100" width="22" height="22" rx="3" fill="#72e4d6" stroke="none" />
+  <rect x="106" y="100" width="22" height="22" rx="3" fill="#72e4d6" stroke="none" />
+  <rect x="132" y="100" width="22" height="22" rx="3" fill="#72e4d6" stroke="none" />
+  <rect x="158" y="100" width="22" height="22" rx="3" fill="#72e4d6" stroke="none" />
+  <rect x="184" y="100" width="22" height="22" rx="3" fill="#72e4d6" stroke="none" />
+  <rect x="210" y="100" width="22" height="22" rx="3" fill="#72e4d6" stroke="none" />
+  <rect x="236" y="100" width="22" height="22" rx="3" fill="#72e4d6" stroke="none" />
+  <rect x="262" y="100" width="22" height="22" rx="3" fill="#72e4d6" stroke="none" />
+  <rect x="288" y="100" width="22" height="22" rx="3" fill="#72e4d6" stroke="none" />
+  <rect x="314" y="100" width="22" height="22" rx="3" fill="#72e4d6" stroke="none" />
+  <rect x="340" y="100" width="22" height="22" rx="3" fill="#72e4d6" stroke="none" />
+  <rect x="366" y="100" width="22" height="22" rx="3" fill="#72e4d6" stroke="none" />
+  <text x="28" y="148" class="body" fill="#d6e0ef" text-anchor="start">Compute-bound. Drives TTFT.</text>
+  <rect x="14" y="178" width="392" height="104" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="205" class="section" fill="#ffc979" text-anchor="start">Decode · one by one</text>
+  <rect x="28" y="218" width="22" height="22" rx="3" fill="#ffc979" stroke="none" />
+  <path d="M51 229H79" stroke="#ffc979" stroke-width="2" fill="none" marker-end="url(#amber-arrow)" />
+  <rect x="81" y="218" width="22" height="22" rx="3" fill="#ffc979" stroke="none" />
+  <path d="M104 229H132" stroke="#ffc979" stroke-width="2" fill="none" marker-end="url(#amber-arrow)" />
+  <rect x="134" y="218" width="22" height="22" rx="3" fill="#ffc979" stroke="none" />
+  <path d="M157 229H185" stroke="#ffc979" stroke-width="2" fill="none" marker-end="url(#amber-arrow)" />
+  <rect x="187" y="218" width="22" height="22" rx="3" fill="#ffc979" stroke="none" />
+  <path d="M210 229H238" stroke="#ffc979" stroke-width="2" fill="none" marker-end="url(#amber-arrow)" />
+  <rect x="240" y="218" width="22" height="22" rx="3" fill="#ffc979" stroke="none" />
+  <path d="M263 229H291" stroke="#ffc979" stroke-width="2" fill="none" marker-end="url(#amber-arrow)" />
+  <rect x="293" y="218" width="22" height="22" rx="3" fill="#ffc979" stroke="none" />
+  <path d="M316 229H344" stroke="#ffc979" stroke-width="2" fill="none" marker-end="url(#amber-arrow)" />
+  <rect x="346" y="218" width="22" height="22" rx="3" fill="#ffc979" stroke="none" />
+  <text x="28" y="266" class="body" fill="#d6e0ef" text-anchor="start">Memory-bandwidth-bound. Drives ITL.</text>
+  <rect x="14" y="296" width="392" height="250" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="323" class="section" fill="#a0c6ff" text-anchor="start">KV cache</text>
+  <rect x="28" y="336" width="60" height="30" rx="5" fill="#2b405c" stroke="#a0c6ff" />
+  <text x="58" y="356" class="small" fill="#a0c6ff" text-anchor="middle">K1 V1</text>
+  <rect x="94" y="336" width="60" height="30" rx="5" fill="#2b405c" stroke="#a0c6ff" />
+  <text x="124" y="356" class="small" fill="#a0c6ff" text-anchor="middle">K2 V2</text>
+  <rect x="160" y="336" width="60" height="30" rx="5" fill="#2b405c" stroke="#a0c6ff" />
+  <text x="190" y="356" class="small" fill="#a0c6ff" text-anchor="middle">K3 V3</text>
+  <rect x="226" y="336" width="30" height="30" rx="5" fill="#2b405c" stroke="#a0c6ff" />
+  <text x="241" y="356" class="small" fill="#a0c6ff" text-anchor="middle">…</text>
+  <rect x="262" y="336" width="72" height="30" rx="5" fill="#2b405c" stroke="#a0c6ff" />
+  <text x="298" y="356" class="small" fill="#a0c6ff" text-anchor="middle">K99 V99</text>
+  <rect x="344" y="336" width="48" height="30" rx="5" fill="#ffc979" stroke="none" />
+  <text x="368" y="356" class="chipTitle" fill="#101b2c" text-anchor="middle">Q100</text>
+  <path d="M368 368V382H64V369" stroke="#ffc979" stroke-width="2" fill="none" marker-end="url(#amber-arrow)" />
+  <text x="28" y="406" class="body" fill="#d6e0ef" text-anchor="start">K and V are read again at every step.</text>
+  <text x="28" y="429" class="body" fill="#d6e0ef" text-anchor="start">Q is used once, so it is not cached.</text>
+  <text x="28" y="456" class="small" fill="#aabbd1" text-anchor="start">500-token prompt, 100-token answer</text>
+  <rect x="28" y="466" width="364" height="24" rx="4" fill="#f9aaae" stroke="none" />
+  <text x="38" y="483" class="chipTitle" fill="#101b2c" text-anchor="start">No cache: 54,950 tokens processed</text>
+  <rect x="28" y="500" width="4" height="24" rx="1" fill="#72e4d6" stroke="none" />
+  <text x="42" y="517" class="chipTitle" fill="#72e4d6" text-anchor="start">With cache: 599 tokens processed</text>
+  <rect x="14" y="560" width="392" height="188" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="587" class="section" fill="#f9aaae" text-anchor="start">Static batching</text>
+  <text x="28" y="617" class="small" fill="#aabbd1" text-anchor="start">slot 0</text>
+  <rect x="76" y="600" width="312" height="24" rx="3" fill="#72e4d6" stroke="#101b2c" />
+  <text x="232" y="617" class="chipTitle" fill="#101b2c" text-anchor="middle">A</text>
+  <text x="28" y="645" class="small" fill="#aabbd1" text-anchor="start">slot 1</text>
+  <rect x="76" y="628" width="104" height="24" rx="3" fill="#72e4d6" stroke="#101b2c" />
+  <text x="128" y="645" class="chipTitle" fill="#101b2c" text-anchor="middle">B</text>
+  <rect x="180" y="628" width="208" height="24" rx="3" fill="#2b405c" stroke="#101b2c" />
+  <text x="284" y="645" class="chipTitle" fill="#aabbd1" text-anchor="middle">idle</text>
+  <text x="28" y="673" class="small" fill="#aabbd1" text-anchor="start">slot 2</text>
+  <rect x="76" y="656" width="156" height="24" rx="3" fill="#72e4d6" stroke="#101b2c" />
+  <text x="154" y="673" class="chipTitle" fill="#101b2c" text-anchor="middle">C</text>
+  <rect x="232" y="656" width="156" height="24" rx="3" fill="#2b405c" stroke="#101b2c" />
+  <text x="310" y="673" class="chipTitle" fill="#aabbd1" text-anchor="middle">idle</text>
+  <text x="28" y="701" class="small" fill="#aabbd1" text-anchor="start">slot 3</text>
+  <rect x="76" y="684" width="78" height="24" rx="3" fill="#72e4d6" stroke="#101b2c" />
+  <text x="115" y="701" class="chipTitle" fill="#101b2c" text-anchor="middle">D</text>
+  <rect x="154" y="684" width="234" height="24" rx="3" fill="#2b405c" stroke="#101b2c" />
+  <text x="271" y="701" class="chipTitle" fill="#aabbd1" text-anchor="middle">idle</text>
+  <text x="28" y="734" class="body" fill="#d6e0ef" text-anchor="start">New requests wait until A finishes.</text>
+  <rect x="14" y="762" width="392" height="236" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="789" class="section" fill="#72e4d6" text-anchor="start">Continuous batching</text>
+  <text x="28" y="819" class="small" fill="#aabbd1" text-anchor="start">slot 0</text>
+  <rect x="76" y="802" width="312" height="24" rx="3" fill="#72e4d6" stroke="#101b2c" />
+  <text x="232" y="819" class="chipTitle" fill="#101b2c" text-anchor="middle">A</text>
+  <text x="28" y="847" class="small" fill="#aabbd1" text-anchor="start">slot 1</text>
+  <rect x="76" y="830" width="104" height="24" rx="3" fill="#72e4d6" stroke="#101b2c" />
+  <text x="128" y="847" class="chipTitle" fill="#101b2c" text-anchor="middle">B</text>
+  <rect x="180" y="830" width="208" height="24" rx="3" fill="#a0c6ff" stroke="#101b2c" />
+  <text x="284" y="847" class="chipTitle" fill="#101b2c" text-anchor="middle">E</text>
+  <text x="28" y="875" class="small" fill="#aabbd1" text-anchor="start">slot 2</text>
+  <rect x="76" y="858" width="156" height="24" rx="3" fill="#72e4d6" stroke="#101b2c" />
+  <text x="154" y="875" class="chipTitle" fill="#101b2c" text-anchor="middle">C</text>
+  <rect x="232" y="858" width="156" height="24" rx="3" fill="#a0c6ff" stroke="#101b2c" />
+  <text x="310" y="875" class="chipTitle" fill="#101b2c" text-anchor="middle">F</text>
+  <text x="28" y="903" class="small" fill="#aabbd1" text-anchor="start">slot 3</text>
+  <rect x="76" y="886" width="78" height="24" rx="3" fill="#72e4d6" stroke="#101b2c" />
+  <text x="115" y="903" class="chipTitle" fill="#101b2c" text-anchor="middle">D</text>
+  <rect x="154" y="886" width="39" height="24" rx="3" fill="#ffc979" stroke="#101b2c" />
+  <text x="173.5" y="903" class="chipTitle" fill="#101b2c" text-anchor="middle">P1</text>
+  <rect x="193" y="886" width="39" height="24" rx="3" fill="#ffc979" stroke="#101b2c" />
+  <text x="212.5" y="903" class="chipTitle" fill="#101b2c" text-anchor="middle">P2</text>
+  <rect x="232" y="886" width="39" height="24" rx="3" fill="#ffc979" stroke="#101b2c" />
+  <text x="251.5" y="903" class="chipTitle" fill="#101b2c" text-anchor="middle">P3</text>
+  <rect x="271" y="886" width="117" height="24" rx="3" fill="#a0c6ff" stroke="#101b2c" />
+  <text x="329.5" y="903" class="chipTitle" fill="#101b2c" text-anchor="middle">G</text>
+  <path d="M76 926H388" stroke="#a0c6ff" stroke-width="2" fill="none" marker-end="url(#blue-arrow)" />
+  <text x="76" y="945" class="small" fill="#aabbd1" text-anchor="start">iterations</text>
+  <text x="28" y="966" class="small" fill="#d6e0ef" text-anchor="start">Freed slots fill at the next iteration.</text>
+  <text x="28" y="985" class="small" fill="#d6e0ef" text-anchor="start">P1 to P3: a long prefill, cut into chunks.</text>
+</svg>

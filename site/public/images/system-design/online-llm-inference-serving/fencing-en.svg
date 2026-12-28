@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 846" width="420" height="846" role="img" aria-labelledby="title description" lang="en">
+  <title id="title">Slot reuse without mix-ups</title>
+  <desc id="description">Without protection, slot 27 passes from canceled request A to request B while A's kernel is still running, so A's late token reaches B's user and A's kernel can overwrite B's KV blocks. With protection, the slot waits for A's kernel to finish, its epoch goes from 11 to 12, and a late callback carrying epoch 11 is dropped. On the client, an event at the expected offset 17 is rendered, offset 16 is dropped as a duplicate, offset 20 triggers a resume, and any event from the older attempt 2 is dropped.</desc>
+  <style>
+    text { font-family: Arial, sans-serif; }
+    .title { font-size: 21px; font-weight: 700; }
+    .section { font-size: 18px; font-weight: 700; }
+    .boxTitle { font-size: 16px; font-weight: 700; }
+    .body { font-size: 16px; }
+    .small { font-size: 14px; }
+    .chipTitle { font-size: 14px; font-weight: 700; }
+    .columnTitle { font-size: 16px; font-weight: 700; }
+  </style>
+  <defs>
+    <marker id="teal-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#72e4d6" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="amber-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#ffc979" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="blue-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#a0c6ff" d="M0 0L6 3 0 6Z" /></marker>
+    <marker id="danger-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path fill="#f9aaae" d="M0 0L6 3 0 6Z" /></marker>
+  </defs>
+  <rect width="420" height="846" rx="13" fill="#101b2c" />
+  <text x="28" y="35" class="title" fill="#f0f6ff" text-anchor="start">Slot reuse without mix-ups</text>
+  <rect x="28" y="46" width="48" height="3" rx="1" fill="#72e4d6" stroke="none" />
+  <rect x="14" y="60" width="392" height="212" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="87" class="section" fill="#f9aaae" text-anchor="start">Unsafe: reuse right after cancel</text>
+  <text x="28" y="122" class="small" fill="#aabbd1" text-anchor="start">Slot 27</text>
+  <text x="28" y="158" class="small" fill="#aabbd1" text-anchor="start">GPU</text>
+  <rect x="92" y="104" width="92" height="28" rx="3" fill="#a0c6ff" stroke="#101b2c" />
+  <text x="138" y="123" class="chipTitle" fill="#101b2c" text-anchor="middle">A</text>
+  <rect x="186" y="104" width="206" height="28" rx="3" fill="#ffc979" stroke="#101b2c" />
+  <text x="289" y="123" class="chipTitle" fill="#101b2c" text-anchor="middle">B</text>
+  <rect x="92" y="140" width="188" height="28" rx="3" fill="#a0c6ff" stroke="#101b2c" />
+  <text x="186" y="159" class="chipTitle" fill="#101b2c" text-anchor="middle">A's kernel</text>
+  <path d="M280 154H310V134" stroke="#f9aaae" stroke-width="2" fill="none" marker-end="url(#danger-arrow)" />
+  <text x="318" y="159" class="small" fill="#f9aaae" text-anchor="start">late token</text>
+  <text x="28" y="194" class="body" fill="#d6e0ef" text-anchor="start">B's user sees A's token.</text>
+  <text x="28" y="217" class="body" fill="#d6e0ef" text-anchor="start">A's kernel can also overwrite the KV</text>
+  <text x="28" y="240" class="body" fill="#d6e0ef" text-anchor="start">blocks that now belong to B.</text>
+  <rect x="14" y="286" width="392" height="262" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="313" class="section" fill="#72e4d6" text-anchor="start">Safe: wait, then a new epoch</text>
+  <text x="28" y="348" class="small" fill="#aabbd1" text-anchor="start">Slot 27</text>
+  <text x="28" y="384" class="small" fill="#aabbd1" text-anchor="start">GPU</text>
+  <rect x="92" y="330" width="92" height="28" rx="3" fill="#a0c6ff" stroke="#101b2c" />
+  <text x="138" y="349" class="chipTitle" fill="#101b2c" text-anchor="middle">A · 11</text>
+  <rect x="186" y="330" width="96" height="28" rx="3" fill="#2b405c" stroke="#101b2c" />
+  <text x="234" y="349" class="chipTitle" fill="#aabbd1" text-anchor="middle">wait</text>
+  <rect x="284" y="330" width="108" height="28" rx="3" fill="#ffc979" stroke="#101b2c" />
+  <text x="338" y="349" class="chipTitle" fill="#101b2c" text-anchor="middle">B · 12</text>
+  <rect x="92" y="366" width="188" height="28" rx="3" fill="#a0c6ff" stroke="#101b2c" />
+  <text x="186" y="385" class="chipTitle" fill="#101b2c" text-anchor="middle">A's kernel</text>
+  <path d="M282 390V360" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <text x="290" y="385" class="small" fill="#72e4d6" text-anchor="start">completed</text>
+  <rect x="26" y="410" width="178" height="62" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="38" y="433" class="boxTitle" fill="#a0c6ff" text-anchor="start">Late callback</text>
+  <text x="38" y="455" class="body" fill="#d6e0ef" text-anchor="start">epoch 11</text>
+  <path d="M204 441H226" stroke="#f9aaae" stroke-width="2" fill="none" marker-end="url(#danger-arrow)" />
+  <rect x="228" y="410" width="166" height="62" rx="8" fill="#101b2c" stroke="#415672" />
+  <text x="240" y="433" class="boxTitle" fill="#f9aaae" text-anchor="start">Slot is at 12</text>
+  <text x="240" y="455" class="body" fill="#d6e0ef" text-anchor="start">11 ≠ 12, drop</text>
+  <text x="28" y="498" class="body" fill="#d6e0ef" text-anchor="start">Waiting protects the memory.</text>
+  <text x="28" y="521" class="body" fill="#d6e0ef" text-anchor="start">The epoch protects the output.</text>
+  <rect x="14" y="562" width="392" height="268" rx="10" fill="#15253a" stroke="#415672" />
+  <text x="28" y="589" class="section" fill="#a0c6ff" text-anchor="start">Client: attempt 3, expects 17</text>
+  <rect x="28" y="602" width="42" height="28" rx="4" fill="#72e4d6" stroke="#415672" />
+  <text x="49" y="621" class="chipTitle" fill="#101b2c" text-anchor="middle">14</text>
+  <rect x="74" y="602" width="42" height="28" rx="4" fill="#72e4d6" stroke="#415672" />
+  <text x="95" y="621" class="chipTitle" fill="#101b2c" text-anchor="middle">15</text>
+  <rect x="120" y="602" width="42" height="28" rx="4" fill="#72e4d6" stroke="#415672" />
+  <text x="141" y="621" class="chipTitle" fill="#101b2c" text-anchor="middle">16</text>
+  <rect x="166" y="602" width="42" height="28" rx="4" fill="#2b405c" stroke="#ffc979" />
+  <text x="187" y="621" class="chipTitle" fill="#ffc979" text-anchor="middle">17</text>
+  <rect x="212" y="602" width="42" height="28" rx="4" fill="#2b405c" stroke="#415672" />
+  <text x="233" y="621" class="chipTitle" fill="#aabbd1" text-anchor="middle">18</text>
+  <rect x="258" y="602" width="42" height="28" rx="4" fill="#2b405c" stroke="#415672" />
+  <text x="279" y="621" class="chipTitle" fill="#aabbd1" text-anchor="middle">19</text>
+  <rect x="304" y="602" width="42" height="28" rx="4" fill="#2b405c" stroke="#415672" />
+  <text x="325" y="621" class="chipTitle" fill="#aabbd1" text-anchor="middle">20</text>
+  <rect x="350" y="602" width="42" height="28" rx="4" fill="#2b405c" stroke="#415672" />
+  <text x="371" y="621" class="chipTitle" fill="#aabbd1" text-anchor="middle">21</text>
+  <rect x="28" y="642" width="364" height="30" rx="6" fill="#101b2c" stroke="#415672" />
+  <text x="40" y="662" class="chipTitle" fill="#f0f6ff" text-anchor="start">offset 17</text>
+  <path d="M124 657H148" stroke="#72e4d6" stroke-width="2" fill="none" marker-end="url(#teal-arrow)" />
+  <text x="160" y="662" class="small" fill="#72e4d6" text-anchor="start">render, move forward</text>
+  <rect x="28" y="678" width="364" height="30" rx="6" fill="#101b2c" stroke="#415672" />
+  <text x="40" y="698" class="chipTitle" fill="#f0f6ff" text-anchor="start">offset 16</text>
+  <path d="M124 693H148" stroke="#f9aaae" stroke-width="2" fill="none" marker-end="url(#danger-arrow)" />
+  <text x="160" y="698" class="small" fill="#f9aaae" text-anchor="start">already shown, drop</text>
+  <rect x="28" y="714" width="364" height="30" rx="6" fill="#101b2c" stroke="#415672" />
+  <text x="40" y="734" class="chipTitle" fill="#f0f6ff" text-anchor="start">offset 20</text>
+  <path d="M124 729H148" stroke="#ffc979" stroke-width="2" fill="none" marker-end="url(#amber-arrow)" />
+  <text x="160" y="734" class="small" fill="#ffc979" text-anchor="start">gap, resume from 17</text>
+  <rect x="28" y="750" width="364" height="30" rx="6" fill="#101b2c" stroke="#415672" />
+  <text x="40" y="770" class="chipTitle" fill="#f0f6ff" text-anchor="start">attempt 2</text>
+  <path d="M124 765H148" stroke="#f9aaae" stroke-width="2" fill="none" marker-end="url(#danger-arrow)" />
+  <text x="160" y="770" class="small" fill="#f9aaae" text-anchor="start">old attempt, drop</text>
+  <text x="28" y="812" class="small" fill="#aabbd1" text-anchor="start">Identity: request_id, attempt_id, offset</text>
+</svg>
