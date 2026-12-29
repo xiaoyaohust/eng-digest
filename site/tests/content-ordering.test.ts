@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 import { contentSections, sectionCode } from "../src/data/contentSections.ts";
-import { newestFirst, groupByLatestArticle, inReadingOrder } from "../src/lib/contentOrdering.ts";
+import { chaptersInReadingOrder, newestFirst, groupByLatestArticle, inReadingOrder } from "../src/lib/contentOrdering.ts";
 import { orderAIArticles } from "../src/data/ai.ts";
 
 const entry = (id: string, topic: string, date: string, order = 1) =>
@@ -44,6 +44,14 @@ describe("content listing order", () => {
     const titles = (entries: { data: { title: string } }[]) => inReadingOrder(entries).map((item) => item.data.title);
     assert.deepEqual(titles(titled("2.1 D", "1.10 C", "1.2 B", "1.1 A")), ["1.1 A", "1.2 B", "1.10 C", "2.1 D"]);
     assert.deepEqual(titles(titled("1.2 B", "Essay", "1.1 A")), ["1.2 B", "Essay", "1.1 A"]);
+  });
+
+  it("lists textbook chapters in book order and leaves columns with unnumbered titles alone", () => {
+    const group = (name: string, ...titles: string[]): [string, { data: { title: string } }[]] =>
+      [name, titles.map((title) => ({ data: { title } }))];
+    const names = (groups: [string, { data: { title: string } }[]][]) => chaptersInReadingOrder(groups).map(([name]) => name);
+    assert.deepEqual(names([group("Ten", "10.1 A"), group("Two", "2.1 B"), group("One", "1.2 D", "1.1 C")]), ["One", "Two", "Ten"]);
+    assert.deepEqual(names([group("Two", "2.1 B"), group("Essays", "Essay"), group("One", "1.1 C")]), ["Two", "Essays", "One"]);
   });
 
   it("supports science project IDs and manually named topics without predefined categories", () => {

@@ -316,4 +316,4 @@ draft: false
 
 到下一个复盘日，打开本周第一条记录。沿用 [1.1 选定的输出变体](/zh/personal/spanish/where-spanish-is-spoken-and-regional-differences/)，从 [1.2 的难点](/zh/personal/spanish/main-difficulties-for-chinese-speakers/) 中挑出自己反复遇到的一项记进卡点本，把 [1.3 的 20 分钟四技能微循环](/zh/personal/spanish/training-listening-speaking-reading-writing-together/) 放进标准档的一个时间块。做完保留一份产出，写好下一次复查的日期。
 
-带着这份计划进入第 2 章《字母与基本发音》，在 2.1《字母表与字母名称》用新学的字母做第一条练习记录。
+带着这份计划进入第 2 章《字母与基本发音》，在 [2.1《字母表与字母名称》](/zh/personal/spanish/the-spanish-alphabet-and-letter-names/) 用新学的字母做第一条练习记录。

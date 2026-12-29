@@ -37,6 +37,14 @@ export function inReadingOrder<T extends { data: { title: string } }>(entries: r
     .map(({ entry }) => entry);
 }
 
+/** Chapters of a numbered textbook are listed in book order. A column with any
+ * unnumbered title keeps the order its groups came in. */
+export function chaptersInReadingOrder<K, T extends { data: { title: string } }>(groups: readonly [K, T[]][]): [K, T[]][] {
+  const chapter = ({ data }: T) => Number(data.title.match(/^(\d+)\.\d+ /)?.[1] ?? NaN);
+  if (groups.some(([, articles]) => articles.some((entry) => Number.isNaN(chapter(entry))))) return [...groups];
+  return [...groups].sort(([, a], [, b]) => chapter(a[0]) - chapter(b[0]));
+}
+
 /** Sections of these chapters use unnumbered titles and are published in book order. */
 const chaptersPublishedInOrder = new Set([
   "Chapter 5: The Origins of Neolithic Agriculture in China",

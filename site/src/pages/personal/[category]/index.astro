@@ -4,7 +4,7 @@ import ArticleCard from "@/components/ArticleCard.astro";
 import BookCover from "@/components/BookCover.astro";
 import "@/styles/heritage.css";
 import { published } from "@/lib/content";
-import { groupByLatestArticle, personalTopicReadingOrder } from "@/lib/contentOrdering";
+import { chaptersInReadingOrder, groupByLatestArticle, personalTopicReadingOrder } from "@/lib/contentOrdering";
 import { withBase } from "@/lib/url";
 import { personalArticleHref, personalCategories, personalCategoryIds, personalTopicId, PERSONAL_SECTION_NAME } from "@/data/personal";
 
@@ -19,7 +19,7 @@ export async function getStaticPaths() {
 }
 const { categoryId, category, entries } = Astro.props;
 const hasTopics = entries.some((entry) => entry.data.topic);
-const topics = groupByLatestArticle(entries, (entry) => entry.data.topic ?? "Other articles");
+const topics = chaptersInReadingOrder(groupByLatestArticle(entries, (entry) => entry.data.topic ?? "Other articles"));
 ---
 
 <BaseLayout title={`${category.name} · ${PERSONAL_SECTION_NAME}`} description={category.description} skin="heritage">

@@ -321,4 +321,4 @@ The following are examples of possible answers.
 
 On your next review day, open the first entry from this week. Keep the [variety you chose to speak in 1.1](/personal/spanish/where-spanish-is-spoken-and-regional-differences/). Choose a difficulty you keep meeting from [Section 1.2](/personal/spanish/main-difficulties-for-chinese-speakers/) and put it in your error log. Put [the 20 minute practice cycle for the four skills from 1.3](/personal/spanish/training-listening-speaking-reading-writing-together/) into one standard session. Keep one piece of work and write down when to check it again.
 
-Take this plan into Chapter 2, *Letters and Basic Pronunciation*, and use the letters you learn in 2.1, *The Alphabet and Letter Names*, to make your first practice entry.
+Take this plan into Chapter 2, *Letters and Basic Pronunciation*, and use the letters you learn in [2.1, *The Alphabet and Letter Names*](/personal/spanish/the-spanish-alphabet-and-letter-names/), to make your first practice entry.
