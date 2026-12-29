@@ -146,8 +146,8 @@ def tree_growth(lang):
         label(ax, x + 68, 234, note[0], 12.5, INK, "center")
         label(ax, x + 68, 254, note[1], 12.5, MUTED, "center")
     box(ax, 18, 289, 424, 35, PALE_BLUE)
-    label(ax, 230, 306, "对称树示例：a = 1，b = 0 → 10₂ → 叶节点 2" if zh else
-          "Symmetric example: a = 1, b = 0 → 10₂ → leaf 2", 14, BLUE, "center")
+    label(ax, 230, 306, "a = 1，b = 0 → 10₂ → 叶节点 2" if zh else
+          "a = 1, b = 0 → 10₂ → leaf 2", 14, BLUE, "center")
     save_svg(fig, "tree-growth", lang, title)
 
 

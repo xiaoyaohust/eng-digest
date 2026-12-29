@@ -3617,167 +3617,9 @@ z
     </g>
    </g>
    <g id="text_17">
-    <!-- 对称树示例：a = 1，b = 0 → 10₂ → 叶节点 2 -->
-    <g style="fill: #006981" transform="translate(95.884375 311.32) scale(0.14 -0.14)">
+    <!-- a = 1，b = 0 → 10₂ → 叶节点 2 -->
+    <g style="fill: #006981" transform="translate(137.884375 311.32) scale(0.14 -0.14)">
      <defs>
-      <path id="NotoSansSCThin-Regular-1289" d="M 2950 3098
-L 3469 3098
-L 3469 115
-Q 3469 -115 3401 -236
-Q 3334 -358 3162 -422
-Q 2989 -480 2704 -493
-Q 2419 -506 1990 -506
-Q 1978 -397 1926 -253
-Q 1875 -109 1818 0
-Q 2035 -6 2236 -12
-Q 2438 -19 2588 -16
-Q 2739 -13 2797 -13
-Q 2886 -6 2918 19
-Q 2950 45 2950 122
-L 2950 3098
-z
-M 1498 2246
-L 1990 2112
-Q 1837 1722 1622 1344
-Q 1408 966 1161 640
-Q 915 314 666 70
-Q 621 115 537 169
-Q 454 224 368 278
-Q 282 333 224 358
-Q 614 698 950 1200
-Q 1286 1702 1498 2246
-z
-M 4378 2048
-L 4819 2234
-Q 5056 1939 5283 1587
-Q 5510 1235 5696 896
-Q 5882 557 5978 282
-L 5498 64
-Q 5414 333 5235 678
-Q 5056 1024 4832 1385
-Q 4608 1747 4378 2048
-z
-M 954 4902
-L 5459 4902
-L 5459 4429
-L 954 4429
-L 954 4902
-z
-M 384 3347
-L 6022 3347
-L 6022 2874
-L 384 2874
-L 384 3347
-z
-" transform="scale(0.015625)"/>
-      <path id="NotoSansSCThin-Regular-2cd" d="M 1901 5024
-L 4128 5024
-L 4128 4570
-L 1901 4570
-L 1901 5024
-z
-M 2630 4845
-L 3085 4774
-Q 2976 4160 2813 3590
-Q 2650 3021 2442 2528
-Q 2234 2035 1971 1664
-Q 1933 1702 1865 1756
-Q 1798 1811 1728 1868
-Q 1658 1926 1600 1958
-Q 1862 2304 2057 2761
-Q 2253 3219 2397 3753
-Q 2541 4288 2630 4845
-z
-M 2598 3603
-L 3706 3603
-L 3706 3162
-L 2464 3162
-L 2598 3603
-z
-M 3552 3603
-L 3635 3603
-L 3718 3616
-L 4000 3546
-Q 3834 2010 3350 1005
-Q 2867 0 2131 -518
-Q 2080 -429 1993 -320
-Q 1907 -211 1824 -147
-Q 2272 134 2627 652
-Q 2982 1171 3222 1894
-Q 3462 2618 3552 3501
-L 3552 3603
-z
-M 2291 1856
-L 2554 2182
-Q 2701 2086 2864 1958
-Q 3027 1830 3171 1705
-Q 3315 1581 3405 1485
-L 3130 1107
-Q 3046 1216 2902 1344
-Q 2758 1472 2601 1609
-Q 2445 1747 2291 1856
-z
-M 4416 4634
-L 4838 4634
-L 4838 1056
-L 4416 1056
-L 4416 4634
-z
-M 5459 5344
-L 5914 5344
-L 5914 141
-Q 5914 -83 5853 -198
-Q 5792 -314 5651 -371
-Q 5510 -429 5264 -448
-Q 5018 -467 4653 -461
-Q 4634 -365 4586 -227
-Q 4538 -90 4486 13
-Q 4774 0 5008 0
-Q 5242 0 5318 0
-Q 5395 6 5427 35
-Q 5459 64 5459 141
-L 5459 5344
-z
-M 1357 5370
-L 1792 5248
-Q 1638 4723 1433 4204
-Q 1229 3686 982 3222
-Q 736 2758 454 2406
-Q 435 2458 390 2554
-Q 346 2650 301 2742
-Q 256 2835 211 2899
-Q 576 3354 873 4010
-Q 1171 4666 1357 5370
-z
-M 909 3725
-L 1350 4166
-L 1357 4160
-L 1357 -499
-L 909 -499
-L 909 3725
-z
-" transform="scale(0.015625)"/>
-      <path id="NotoSansSCThin-Regular-1f45" d="M 1600 3110
-Q 1408 3110 1261 3238
-Q 1114 3366 1114 3584
-Q 1114 3808 1261 3939
-Q 1408 4070 1600 4070
-Q 1792 4070 1939 3939
-Q 2086 3808 2086 3584
-Q 2086 3366 1939 3238
-Q 1792 3110 1600 3110
-z
-M 1600 -26
-Q 1408 -26 1261 105
-Q 1114 237 1114 454
-Q 1114 672 1261 803
-Q 1408 934 1600 934
-Q 1792 934 1939 803
-Q 2086 672 2086 454
-Q 2086 237 1939 105
-Q 1792 -26 1600 -26
-z
-" transform="scale(0.015625)"/>
       <path id="NotoSansSCThin-Regular-1" transform="scale(0.015625)"/>
       <path id="NotoSansSCThin-Regular-1e" d="M 243 2912
 L 243 3347
@@ -3896,37 +3738,31 @@ L 282 0
 z
 " transform="scale(0.015625)"/>
      </defs>
-     <use xlink:href="#NotoSansSCThin-Regular-804"/>
-     <use xlink:href="#NotoSansSCThin-Regular-12ca" transform="translate(100 0)"/>
-     <use xlink:href="#NotoSansSCThin-Regular-cde" transform="translate(200 0)"/>
-     <use xlink:href="#NotoSansSCThin-Regular-1289" transform="translate(300 0)"/>
-     <use xlink:href="#NotoSansSCThin-Regular-2cd" transform="translate(400 0)"/>
-     <use xlink:href="#NotoSansSCThin-Regular-1f45" transform="translate(500 0)"/>
-     <use xlink:href="#NotoSansSCThin-Regular-42" transform="translate(600 0)"/>
-     <use xlink:href="#NotoSansSCThin-Regular-1" transform="translate(656.296875 0)"/>
-     <use xlink:href="#NotoSansSCThin-Regular-1e" transform="translate(678.703125 0)"/>
-     <use xlink:href="#NotoSansSCThin-Regular-1" transform="translate(734.203125 0)"/>
-     <use xlink:href="#NotoSansSCThin-Regular-1f49" transform="translate(756.609375 0)"/>
-     <use xlink:href="#NotoSansSCThin-Regular-1e92" transform="translate(812.109375 0)"/>
-     <use xlink:href="#NotoSansSCThin-Regular-43" transform="translate(912.109375 0)"/>
-     <use xlink:href="#NotoSansSCThin-Regular-1" transform="translate(973.90625 0)"/>
-     <use xlink:href="#NotoSansSCThin-Regular-1e" transform="translate(996.3125 0)"/>
-     <use xlink:href="#NotoSansSCThin-Regular-1" transform="translate(1051.8125 0)"/>
-     <use xlink:href="#NotoSansSCThin-Regular-1f48" transform="translate(1074.21875 0)"/>
-     <use xlink:href="#NotoSansSCThin-Regular-1" transform="translate(1129.71875 0)"/>
-     <use xlink:href="#DejaVuSans-c1c" transform="translate(1152.125 0)"/>
-     <use xlink:href="#NotoSansSCThin-Regular-1" transform="translate(1235.921875 0)"/>
-     <use xlink:href="#NotoSansSCThin-Regular-1f49" transform="translate(1258.328125 0)"/>
-     <use xlink:href="#NotoSansSCThin-Regular-1f48" transform="translate(1313.828125 0)"/>
-     <use xlink:href="#DejaVuSans-b5d" transform="translate(1369.328125 0)"/>
-     <use xlink:href="#NotoSansSCThin-Regular-1" transform="translate(1409.421875 0)"/>
-     <use xlink:href="#DejaVuSans-c1c" transform="translate(1431.828125 0)"/>
-     <use xlink:href="#NotoSansSCThin-Regular-1" transform="translate(1515.625 0)"/>
-     <use xlink:href="#NotoSansSCThin-Regular-4c0" transform="translate(1538.03125 0)"/>
-     <use xlink:href="#NotoSansSCThin-Regular-15b1" transform="translate(1638.03125 0)"/>
-     <use xlink:href="#NotoSansSCThin-Regular-fdf" transform="translate(1738.03125 0)"/>
-     <use xlink:href="#NotoSansSCThin-Regular-1" transform="translate(1838.03125 0)"/>
-     <use xlink:href="#NotoSansSCThin-Regular-13" transform="translate(1860.4375 0)"/>
+     <use xlink:href="#NotoSansSCThin-Regular-42"/>
+     <use xlink:href="#NotoSansSCThin-Regular-1" transform="translate(56.296875 0)"/>
+     <use xlink:href="#NotoSansSCThin-Regular-1e" transform="translate(78.703125 0)"/>
+     <use xlink:href="#NotoSansSCThin-Regular-1" transform="translate(134.203125 0)"/>
+     <use xlink:href="#NotoSansSCThin-Regular-1f49" transform="translate(156.609375 0)"/>
+     <use xlink:href="#NotoSansSCThin-Regular-1e92" transform="translate(212.109375 0)"/>
+     <use xlink:href="#NotoSansSCThin-Regular-43" transform="translate(312.109375 0)"/>
+     <use xlink:href="#NotoSansSCThin-Regular-1" transform="translate(373.90625 0)"/>
+     <use xlink:href="#NotoSansSCThin-Regular-1e" transform="translate(396.3125 0)"/>
+     <use xlink:href="#NotoSansSCThin-Regular-1" transform="translate(451.8125 0)"/>
+     <use xlink:href="#NotoSansSCThin-Regular-1f48" transform="translate(474.21875 0)"/>
+     <use xlink:href="#NotoSansSCThin-Regular-1" transform="translate(529.71875 0)"/>
+     <use xlink:href="#DejaVuSans-c1c" transform="translate(552.125 0)"/>
+     <use xlink:href="#NotoSansSCThin-Regular-1" transform="translate(635.921875 0)"/>
+     <use xlink:href="#NotoSansSCThin-Regular-1f49" transform="translate(658.328125 0)"/>
+     <use xlink:href="#NotoSansSCThin-Regular-1f48" transform="translate(713.828125 0)"/>
+     <use xlink:href="#DejaVuSans-b5d" transform="translate(769.328125 0)"/>
+     <use xlink:href="#NotoSansSCThin-Regular-1" transform="translate(809.421875 0)"/>
+     <use xlink:href="#DejaVuSans-c1c" transform="translate(831.828125 0)"/>
+     <use xlink:href="#NotoSansSCThin-Regular-1" transform="translate(915.625 0)"/>
+     <use xlink:href="#NotoSansSCThin-Regular-4c0" transform="translate(938.03125 0)"/>
+     <use xlink:href="#NotoSansSCThin-Regular-15b1" transform="translate(1038.03125 0)"/>
+     <use xlink:href="#NotoSansSCThin-Regular-fdf" transform="translate(1138.03125 0)"/>
+     <use xlink:href="#NotoSansSCThin-Regular-1" transform="translate(1238.03125 0)"/>
+     <use xlink:href="#NotoSansSCThin-Regular-13" transform="translate(1260.4375 0)"/>
     </g>
    </g>
    <g id="PathCollection_1">
