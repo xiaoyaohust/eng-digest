@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 520" width="440" height="520" role="img" aria-labelledby="title" xml:lang="en">
+  <title id="title">Quantity semantics and pending debit</title>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 7 7" refX="6" refY="3.5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path class="tip" d="M0 0 7 3.5 0 7Z"/></marker>
+  </defs>
+  <style>
+
+    svg{--bg:#f4f8f3;--panel:#fff;--outline:#a5baac;--ink:#152e28;--muted:#34544b;--wir:#4a7061;--read:#dceee6;--write:#ffefcb;--alert:#f6e3e0;--async:#e9eaf8}
+    @media(prefers-color-scheme:dark){svg{--bg:#12251f;--panel:#1d352c;--outline:#5c8274;--ink:#f2faf3;--muted:#c0d8cd;--wir:#9ec0b1;--read:#254439;--write:#453820;--alert:#472e2e;--async:#2d3851}}
+    .bg{fill:var(--bg);stroke:var(--outline)}
+    .panel,.read,.write,.alert,.bus{stroke:var(--outline);stroke-width:1.15;fill:var(--panel)}
+    .read{fill:var(--read)} .write{fill:var(--write)} .alert{fill:var(--alert)} .bus{fill:var(--async)}
+    .wire{fill:none;stroke:var(--wir);stroke-width:1.7;stroke-linejoin:round}
+    .async{stroke-dasharray:5 4} .tip{fill:var(--wir)}
+    text{font-family:DiagramSC,system-ui,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;fill:var(--ink)}
+    .heading{font-size:23px;font-weight:720} .strong{font-size:17.5px;font-weight:690}
+    .detail{font-size:16px;fill:var(--muted)} .lane{font-size:16px;font-weight:710;fill:var(--muted)}
+    .mono{font-family:ui-monospace,monospace;font-size:16px;fill:var(--ink)}
+    .stat{font-size:23px;font-weight:740}
+  </style>
+  <rect class="bg" x=".5" y=".5" width="439" height="519" rx="16"/>
+  <text class="heading" x="220" y="38" text-anchor="middle">Quantity semantics</text>
+  <rect class="panel" x="23" y="58" width="394" height="99" rx="10"/>
+  <text class="mono" x="220" y="84" text-anchor="middle">on_hand_est = source_qty</text>
+  <text class="mono" x="220" y="106" text-anchor="middle">− unreflected_qty</text>
+  <text class="mono" x="220" y="128" text-anchor="middle">ATP = max(0, on_hand_est</text>
+  <text class="mono" x="220" y="150" text-anchor="middle">− reserved_qty − safety_buffer_qty)</text>
+  <text class="strong" x="120" y="194" text-anchor="middle">Before POS coverage</text>
+  <text class="strong" x="320" y="194" text-anchor="middle">After POS coverage</text>
+  <rect class="write" x="23" y="208" width="194" height="218" rx="10"/>
+  <rect class="read" x="223" y="208" width="194" height="218" rx="10"/>
+  <text class="mono" x="120" y="239" text-anchor="middle">source_qty = 10</text>
+  <text class="mono" x="120" y="270" text-anchor="middle">unreflected_qty = 2</text>
+  <text class="mono" x="120" y="301" text-anchor="middle">reserved_qty = 3</text>
+  <text class="mono" x="120" y="332" text-anchor="middle">safety_buffer_qty=1</text>
+  <text class="mono" x="120" y="363" text-anchor="middle">on_hand_est = 8</text>
+  <text class="stat" x="120" y="402" text-anchor="middle">ATP = 4</text>
+  <text class="mono" x="320" y="239" text-anchor="middle">source_qty = 8</text>
+  <text class="mono" x="320" y="270" text-anchor="middle">unreflected_qty = 0</text>
+  <text class="mono" x="320" y="301" text-anchor="middle">reserved_qty = 3</text>
+  <text class="mono" x="320" y="332" text-anchor="middle">safety_buffer_qty=1</text>
+  <text class="mono" x="320" y="363" text-anchor="middle">on_hand_est = 8</text>
+  <text class="stat" x="320" y="402" text-anchor="middle">ATP = 4</text>
+  <rect class="panel" x="23" y="446" width="394" height="55" rx="10"/>
+  <text class="strong" x="220.0" y="468.5" text-anchor="middle">Verified POS coverage clears 2 units</text>
+  <text class="detail" x="220.0" y="490.5" text-anchor="middle">Source and debit update in one transaction</text>
+</svg>

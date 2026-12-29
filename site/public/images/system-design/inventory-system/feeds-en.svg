@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 622" width="440" height="622" role="img" aria-labelledby="title" xml:lang="en">
+  <title id="title">Authority, ordering, and feed coverage</title>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 7 7" refX="6" refY="3.5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path class="tip" d="M0 0 7 3.5 0 7Z"/></marker>
+  </defs>
+  <style>
+
+    svg{--bg:#f4f8f3;--panel:#fff;--outline:#a5baac;--ink:#152e28;--muted:#34544b;--wir:#4a7061;--read:#dceee6;--write:#ffefcb;--alert:#f6e3e0;--async:#e9eaf8}
+    @media(prefers-color-scheme:dark){svg{--bg:#12251f;--panel:#1d352c;--outline:#5c8274;--ink:#f2faf3;--muted:#c0d8cd;--wir:#9ec0b1;--read:#254439;--write:#453820;--alert:#472e2e;--async:#2d3851}}
+    .bg{fill:var(--bg);stroke:var(--outline)}
+    .panel,.read,.write,.alert,.bus{stroke:var(--outline);stroke-width:1.15;fill:var(--panel)}
+    .read{fill:var(--read)} .write{fill:var(--write)} .alert{fill:var(--alert)} .bus{fill:var(--async)}
+    .wire{fill:none;stroke:var(--wir);stroke-width:1.7;stroke-linejoin:round}
+    .async{stroke-dasharray:5 4} .tip{fill:var(--wir)}
+    text{font-family:DiagramSC,system-ui,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;fill:var(--ink)}
+    .heading{font-size:23px;font-weight:720} .strong{font-size:17.5px;font-weight:690}
+    .detail{font-size:16px;fill:var(--muted)} .lane{font-size:16px;font-weight:710;fill:var(--muted)}
+    .mono{font-family:ui-monospace,monospace;font-size:16px;fill:var(--ink)}
+    .stat{font-size:23px;font-weight:740}
+  </style>
+  <rect class="bg" x=".5" y=".5" width="439" height="621" rx="16"/>
+  <text class="heading" x="220" y="38" text-anchor="middle">Validate before applying</text>
+  <path class="wire async" d="M220 109V128" marker-end="url(#arrow)"/>
+  <path class="wire async" d="M220 176V193" marker-end="url(#arrow)"/>
+  <path class="wire async" d="M220 287V306H116V324" marker-end="url(#arrow)"/>
+  <path class="wire async" d="M220 306H324V324" marker-end="url(#arrow)"/>
+  <path class="wire" d="M116 438V450H220V464" marker-end="url(#arrow)"/>
+  <path class="wire" d="M324 438V450H220V464" marker-end="url(#arrow)"/>
+  <rect class="bus" x="25" y="58" width="390" height="51" rx="10"/>
+  <text class="strong" x="220.0" y="78.5" text-anchor="middle">Retailer snapshots, deltas, restocks</text>
+  <text class="detail" x="220.0" y="100.5" text-anchor="middle">Stage durably in Raw MQ</text>
+  <rect class="bus" x="25" y="128" width="390" height="48" rx="10"/>
+  <text class="strong" x="220.0" y="158.0" text-anchor="middle">Normalize, validate, and sequence</text>
+  <rect class="write" x="25" y="193" width="390" height="94" rx="10"/>
+  <text class="strong" x="220.0" y="224.0" text-anchor="middle">feed_profile · source_epoch</text>
+  <text class="detail" x="220.0" y="246.0" text-anchor="middle">INCLUSIVE / EXCLUSIVE / UNVERIFIED</text>
+  <text class="detail" x="220.0" y="268.0" text-anchor="middle">Verify source authority and coverage</text>
+  <rect class="panel" x="25" y="324" width="183" height="114" rx="10"/>
+  <text class="strong" x="116.5" y="354.0" text-anchor="middle">Snapshot</text>
+  <text class="detail" x="116.5" y="376.0" text-anchor="middle">snapshot_batch</text>
+  <text class="detail" x="116.5" y="398.0" text-anchor="middle">Verify coverage cut</text>
+  <text class="detail" x="116.5" y="420.0" text-anchor="middle">Reject late overwrite</text>
+  <rect class="panel" x="232" y="324" width="183" height="114" rx="10"/>
+  <text class="strong" x="323.5" y="354.0" text-anchor="middle">Delta</text>
+  <text class="detail" x="323.5" y="376.0" text-anchor="middle">source_cursor</text>
+  <text class="detail" x="323.5" y="398.0" text-anchor="middle">Check predecessor</text>
+  <text class="detail" x="323.5" y="420.0" text-anchor="middle">Buffer gaps</text>
+  <rect class="write" x="25" y="464" width="390" height="62" rx="10"/>
+  <text class="strong" x="220.0" y="490.0" text-anchor="middle">Inventory Write Service</text>
+  <text class="detail" x="220.0" y="512.0" text-anchor="middle">Apply ordered source changes in SQL</text>
+  <rect class="read" x="25" y="545" width="390" height="58" rx="10"/>
+  <text class="strong" x="220.0" y="569.0" text-anchor="middle">Advance position.version on commit</text>
+  <text class="detail" x="220.0" y="591.0" text-anchor="middle">Internal version ≠ external source_cursor</text>
+</svg>

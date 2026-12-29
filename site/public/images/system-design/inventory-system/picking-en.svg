@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 658" width="440" height="658" role="img" aria-labelledby="title" xml:lang="en">
+  <title id="title">Picking and out-of-order POS settlement</title>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 7 7" refX="6" refY="3.5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path class="tip" d="M0 0 7 3.5 0 7Z"/></marker>
+  </defs>
+  <style>
+
+    svg{--bg:#f4f8f3;--panel:#fff;--outline:#a5baac;--ink:#152e28;--muted:#34544b;--wir:#4a7061;--read:#dceee6;--write:#ffefcb;--alert:#f6e3e0;--async:#e9eaf8}
+    @media(prefers-color-scheme:dark){svg{--bg:#12251f;--panel:#1d352c;--outline:#5c8274;--ink:#f2faf3;--muted:#c0d8cd;--wir:#9ec0b1;--read:#254439;--write:#453820;--alert:#472e2e;--async:#2d3851}}
+    .bg{fill:var(--bg);stroke:var(--outline)}
+    .panel,.read,.write,.alert,.bus{stroke:var(--outline);stroke-width:1.15;fill:var(--panel)}
+    .read{fill:var(--read)} .write{fill:var(--write)} .alert{fill:var(--alert)} .bus{fill:var(--async)}
+    .wire{fill:none;stroke:var(--wir);stroke-width:1.7;stroke-linejoin:round}
+    .async{stroke-dasharray:5 4} .tip{fill:var(--wir)}
+    text{font-family:DiagramSC,system-ui,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;fill:var(--ink)}
+    .heading{font-size:23px;font-weight:720} .strong{font-size:17.5px;font-weight:690}
+    .detail{font-size:16px;fill:var(--muted)} .lane{font-size:16px;font-weight:710;fill:var(--muted)}
+    .mono{font-family:ui-monospace,monospace;font-size:16px;fill:var(--ink)}
+    .stat{font-size:23px;font-weight:740}
+  </style>
+  <rect class="bg" x=".5" y=".5" width="439" height="657" rx="16"/>
+  <text class="heading" x="220" y="38" text-anchor="middle">Picking and POS settlement</text>
+  <path class="wire" d="M220 120V136" marker-end="url(#arrow)"/>
+  <path class="wire" d="M220 211V228" marker-end="url(#arrow)"/>
+  <path class="wire" d="M220 295V315H118V339" marker-end="url(#arrow)"/>
+  <path class="wire" d="M220 315H321V339" marker-end="url(#arrow)"/>
+  <path class="wire" d="M118 429V448" marker-end="url(#arrow)"/>
+  <path class="wire" d="M321 429V448" marker-end="url(#arrow)"/>
+  <path class="wire" d="M118 541V557H220V572" marker-end="url(#arrow)"/>
+  <path class="wire" d="M321 541V557H220V572" marker-end="url(#arrow)"/>
+  <rect class="read" x="23" y="58" width="394" height="62" rx="10"/>
+  <text class="strong" x="220.0" y="84.0" text-anchor="middle">Shopper observations</text>
+  <text class="detail" x="220.0" y="106.0" text-anchor="middle">FOUND / PARTIAL_FOUND / NOT_FOUND</text>
+  <rect class="panel" x="23" y="136" width="394" height="75" rx="10"/>
+  <text class="strong" x="220.0" y="168.5" text-anchor="middle">Confidence and suppression_until</text>
+  <text class="detail" x="220.0" y="190.5" text-anchor="middle">One miss does not set source_qty to zero</text>
+  <rect class="write" x="23" y="228" width="394" height="67" rx="10"/>
+  <text class="strong" x="220.0" y="256.5" text-anchor="middle">Finalize with stable sale_ref</text>
+  <text class="detail" x="220.0" y="278.5" text-anchor="middle">Set actual quantity and clear line hold</text>
+  <rect class="write" x="23" y="339" width="191" height="90" rx="10"/>
+  <text class="strong" x="118.5" y="368.0" text-anchor="middle">Pick arrives first</text>
+  <text class="detail" x="118.5" y="390.0" text-anchor="middle">Write consumption</text>
+  <text class="detail" x="118.5" y="412.0" text-anchor="middle">Add uncovered debit</text>
+  <rect class="bus" x="226" y="339" width="191" height="90" rx="10"/>
+  <text class="strong" x="321.5" y="368.0" text-anchor="middle">POS arrives first</text>
+  <text class="detail" x="321.5" y="390.0" text-anchor="middle">Apply source sale</text>
+  <text class="detail" x="321.5" y="412.0" text-anchor="middle">Record verified coverage</text>
+  <rect class="bus" x="23" y="448" width="191" height="93" rx="10"/>
+  <text class="strong" x="118.5" y="478.5" text-anchor="middle">POS settles later</text>
+  <text class="detail" x="118.5" y="500.5" text-anchor="middle">Apply source sale</text>
+  <text class="detail" x="118.5" y="522.5" text-anchor="middle">Clear covered debit</text>
+  <rect class="write" x="226" y="448" width="191" height="93" rx="10"/>
+  <text class="strong" x="321.5" y="478.5" text-anchor="middle">Pick finalizes later</text>
+  <text class="detail" x="321.5" y="500.5" text-anchor="middle">Record physical_qty</text>
+  <text class="detail" x="321.5" y="522.5" text-anchor="middle">Add uncovered debit</text>
+  <rect class="read" x="23" y="572" width="394" height="67" rx="10"/>
+  <text class="strong" x="220.0" y="600.5" text-anchor="middle">Same sale_ref, same final state</text>
+  <text class="detail" x="220.0" y="622.5" text-anchor="middle">Debit = max(0, physical − covered)</text>
+</svg>
