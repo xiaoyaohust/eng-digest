@@ -28,9 +28,33 @@ test("home, desktop navigation, footer, and mobile navigation share the fixed se
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });
 
+test("System Design lists all articles in one newest-first grid on desktop and mobile", async ({ page }) => {
+  await page.goto("/system-design/");
+  await expect(page.locator("main .cluster-nav, main .topic-cluster")).toHaveCount(0);
+  await expect(page.getByRole("main").getByRole("heading", { level: 2 })).toHaveCount(0);
+  await expect(page.getByRole("link", { name: /Architecture Decision Lab/ })).toBeVisible();
+
+  const grid = page.locator("main .card-grid");
+  await expect(grid).toHaveCount(1);
+  const cards = grid.locator("> .article-card");
+  await expect(cards).toHaveCount(await page.locator("main .article-card").count());
+  const dates = await expectNewestFirst(cards);
+  const ids = await cards.evaluateAll((elements: HTMLAnchorElement[]) =>
+    elements.map((element) => new URL(element.href).pathname.replace(/^\/system-design\/|\/$/g, "")));
+  const entries = ids.map((id, index) => ({ id, date: dates[index] }));
+  expect(entries).toEqual([...entries].sort((a, b) => b.date - a.date || a.id.localeCompare(b.id)));
+  expect(new Set(ids).size).toBe(ids.length);
+
+  const columns = () => grid.evaluate((element) => getComputedStyle(element).gridTemplateColumns.split(" ").length);
+  expect(await columns()).toBeGreaterThan(1);
+  await page.setViewportSize({ width: 390, height: 844 });
+  expect(await columns()).toBe(1);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  await expect(cards.first()).toBeVisible();
+});
+
 test("topics and the articles inside them are newest first in every grouped library", async ({ page }) => {
   for (const [path, selector, nav] of [
-    ["/system-design/", ".topic-cluster", ".cluster-nav"],
     ["/field-notes/", ".field-topic-cluster", ".field-cluster-nav"],
     ["/ai/", ".ai-topic", null],
   ] as const) {

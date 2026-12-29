@@ -6,10 +6,7 @@ const title = "Design a Calendar and Scheduling System";
 
 test("calendar design publishes five rendered diagrams and a LinkedIn share image", async ({ page, request }) => {
   await page.goto("/system-design/");
-  const cluster = page.locator(".topic-cluster").filter({
-    has: page.getByRole("heading", { name: "Collaboration & Scheduling", exact: true }),
-  });
-  await cluster.locator(`a[href="${path}?lang=en"]`).click();
+  await page.locator(`main a.article-card[href="${path}?lang=en"]`).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
   await expect(page.locator(".prose .mermaid-diagram svg:visible")).toHaveCount(5, { timeout: 30_000 });

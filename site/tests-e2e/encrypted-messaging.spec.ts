@@ -4,13 +4,9 @@ const path = "/system-design/end-to-end-encrypted-messaging/";
 const title = "Design an End-to-End Encrypted Messaging Platform";
 const chineseTitle = "设计端到端加密聊天平台";
 
-test("encrypted messaging publishes in Real-Time Systems with a LinkedIn image and both languages", async ({ page, request }) => {
+test("encrypted messaging is discoverable from System Design with a LinkedIn image and both languages", async ({ page, request }) => {
   await page.goto("/system-design/");
-  const cluster = page.locator(".topic-cluster").filter({
-    has: page.getByRole("heading", { level: 2, name: "Real-Time Systems", exact: true }),
-  });
-  await expect(cluster).toHaveCount(1);
-  const article = cluster.locator(`a.article-card[href="${path}?lang=en"]`);
+  const article = page.locator(`main a.article-card[href="${path}?lang=en"]`);
   await expect(article).toBeVisible();
   await article.click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);

@@ -2,13 +2,11 @@ import { expect, test } from "@playwright/test";
 
 const path = "/system-design/ci-build-platform/";
 const title = "Design a CI Build Platform";
-const topic = "Infrastructure & Developer Platforms";
 
-test("CI design joins developer platforms with five rendered figures and a LinkedIn image", async ({ page, request }) => {
+test("CI design is discoverable from System Design with five rendered figures and a LinkedIn image", async ({ page, request }) => {
   await page.goto("/system-design/");
-  const cluster = page.locator(".topic-cluster").filter({ has: page.getByRole("heading", { name: topic, exact: true }) });
-  await expect(cluster.locator(`a.article-card[href="${path}?lang=en"]`)).toBeVisible();
-  await cluster.locator(`a.article-card[href="${path}?lang=en"]`).click();
+  await expect(page.locator(`main a.article-card[href="${path}?lang=en"]`)).toBeVisible();
+  await page.locator(`main a.article-card[href="${path}?lang=en"]`).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
   await expect(page.locator('.navbar a[href="/system-design/"]')).toHaveAttribute("aria-current", "page");

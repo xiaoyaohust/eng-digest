@@ -5,8 +5,7 @@ const title = "Design a Real-Time Coding Session Platform";
 
 test("coding session design has rendered diagrams, working discovery, and a LinkedIn card", async ({ page, request }) => {
   await page.goto("/system-design/");
-  const cluster = page.locator(".topic-cluster").filter({ has: page.getByRole("heading", { name: "Real-Time Systems", exact: true }) });
-  await cluster.locator(`a.article-card[href="${path}?lang=en"]`).click();
+  await page.locator(`main a.article-card[href="${path}?lang=en"]`).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
   await expect(page.locator('.navbar a[href="/system-design/"]')).toHaveAttribute("aria-current", "page");

@@ -62,14 +62,15 @@ describe("content listing order", () => {
   });
 
   it("resolves equal dates deterministically and respects timestamps within a day", () => {
-    const entries = [entry("z", "Beta", "2026-10-25"), entry("b", "Alpha", "2026-10-25"), entry("a", "Alpha", "2026-10-25")];
-    const expected = [["Alpha", ["a", "b"]], ["Beta", ["z"]]];
+    const entries = [entry("z", "Alpha", "2026-10-25"), entry("b", "Beta", "2026-10-25"), entry("a", "Alpha", "2026-10-25")];
+    const expected = [["Alpha", ["a", "z"]], ["Beta", ["b"]]];
     for (const input of [entries, [...entries].reverse()]) {
+      assert.deepEqual(newestFirst(input).map((item) => item.id), ["a", "b", "z"]);
       assert.deepEqual(groupByLatestArticle(input, (item) => item.data.topic).map(([key, items]) =>
         [key, items.map((item) => item.id)]), expected);
     }
     const timed = [entry("early", "A", "2026-10-25T09:00:00Z"), entry("late", "B", "2026-10-25T17:00:00Z")];
-    assert.equal(newestFirst(timed)[0].id, "late");
+    assert.deepEqual(newestFirst(timed).map((item) => item.id), ["late", "early"]);
     assert.equal(groupByLatestArticle(timed, (item) => item.data.topic)[0][0], "B");
   });
 

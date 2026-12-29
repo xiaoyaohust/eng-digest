@@ -4,12 +4,9 @@ const slug = "streaming-ai-chat-platform";
 const path = `/system-design/${slug}/`;
 const title = "Design a Streaming AI Chat Platform";
 
-test("AI chat design publishes in its cluster with rendered diagrams and a LinkedIn preview", async ({ page, request }) => {
+test("AI chat design is discoverable from System Design with rendered diagrams and a LinkedIn preview", async ({ page, request }) => {
   await page.goto("/system-design/");
-  const cluster = page.locator(".topic-cluster").filter({
-    has: page.getByRole("heading", { name: "AI Platforms & Security", exact: true }),
-  });
-  await cluster.locator(`a[href="${path}?lang=en"]`).click();
+  await page.locator(`main a.article-card[href="${path}?lang=en"]`).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
   await expect(page.locator(".prose .mermaid-diagram svg:visible")).toHaveCount(5);

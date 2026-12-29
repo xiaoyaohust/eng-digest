@@ -4,12 +4,9 @@ const slug = "search-autocomplete-system";
 const path = `/system-design/${slug}/`;
 const title = "Design a Search Autocomplete System";
 
-test("autocomplete design publishes in its search cluster with five diagrams and a LinkedIn card", async ({ page, request }) => {
+test("autocomplete design is discoverable from System Design with five diagrams and a LinkedIn card", async ({ page, request }) => {
   await page.goto("/system-design/");
-  const cluster = page.locator(".topic-cluster").filter({
-    has: page.getByRole("heading", { name: "Search & Retrieval", exact: true }),
-  });
-  await cluster.locator(`a[href="${path}?lang=en"]`).click();
+  await page.locator(`main a.article-card[href="${path}?lang=en"]`).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
   await expect(page.locator(".prose .mermaid-diagram svg:visible")).toHaveCount(5, { timeout: 30_000 });
