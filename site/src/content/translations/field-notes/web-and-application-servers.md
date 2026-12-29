@@ -52,7 +52,7 @@ HTTP 跑在传输控制协议（TCP）上时，内核先完成[三次握手](/zh
 
 accept 队列满时，客户端可能遇到建连延迟、重试或连接错误，具体表现取决于网络栈和配置。连接得先走到有 HTTP 组件能作答的阶段，才可能收到 503。调大 backlog 可以多容纳一小段突发流量，持续接收连接的速率仍由处理能力决定。在 Linux 上，监听队列溢出计数、每秒接受的连接数以及描述符用量，有助于区分这些问题和应用队列饱和。
 
-多个工作单元等待同一个监听套接字时，一条连接把它们全部唤醒会浪费调度和加锁成本，这就是惊群。Linux 的 `EPOLLEXCLUSIVE` 可以减少多个 epoll 实例监听同一套接字时的重复唤醒。启用 `SO_REUSEPORT` 后，工作单元可以各自使用绑定到相同地址和端口的监听套接字，由内核分配新连接。队列也随套接字分开。一名工作单元卡住时，它的队列里可能积着连接，其他工作单元却还有空间。[Linux 就绪事件注册](https://man7.org/linux/man-pages/man2/epoll_ctl.2.html)和[套接字选项](https://man7.org/linux/man-pages/man7/socket.7.html)。
+多个工作单元等待同一个监听套接字时，一条连接把它们全部唤醒会浪费调度和加锁成本，这就是惊群。Linux 的 `EPOLLEXCLUSIVE` 可以减少多个 epoll 实例监听同一套接字时的重复唤醒。启用 `SO_REUSEPORT` 后，工作单元可以各自使用绑定到相同地址和端口的监听套接字，由内核分配新连接。队列也随套接字分开。一个工作单元卡住时，它的队列里可能积着连接，其他工作单元却还有空间。[Linux 就绪事件注册](https://man7.org/linux/man-pages/man2/epoll_ctl.2.html)和[套接字选项](https://man7.org/linux/man-pages/man7/socket.7.html)。
 
 静态文件可以走更短的数据路径。常规的 `read()` 加 `write()` 会把字节从页缓存复制到用户态缓冲区，再复制回内核的套接字发送路径。两个调用各进出内核一次，合计四次特权级切换。调度器切换执行任务是另一回事。没有缓存的文件还可能触发存储 I/O，最后仍要由网卡发出字节。Linux 的 `sendfile()` 在描述符间传输，省去这两次经过用户态缓冲区的复制。普通用户态 TLS 或即时压缩通常要求进程读取明文。内核 TLS（kTLS）可在用户态完成握手后，把支持的 TLS 记录处理移入内核，在兼容的配置下保留文件到套接字的路径。冷文件仍可能卡住工作单元，因此要关注页缓存和磁盘延迟。[Linux sendfile 手册](https://man7.org/linux/man-pages/man2/sendfile.2.html)和[内核 TLS 文档](https://docs.kernel.org/networking/tls.html)。
 
@@ -79,7 +79,7 @@ Tokio 可以在单线程或线程池上调度 Rust future，取决于运行时�
 
 <div class="table-scroll" role="region" aria-label="一万条连接的并发模型" tabindex="0">
 
-| 模型 | 10,000 条套接字的估算开销 | 等待会占用的资源 |
+| 模型 | 10,000 条套接字的估算开销 | 等待与执行相互影响的方式 |
 | --- | --- | --- |
 | 独立进程 | 39 MiB 连接状态，另加 9.77 GiB，每个子进程按 1 MiB 私有常驻内存估算 | 睡眠期间占用进程槽。唤醒时可能多出一个可运行的内核调度任务。 |
 | 独立阻塞线程 | 39 MiB，另加 4.88 GiB 虚拟栈预留，每线程按 512 KiB 估算 | 睡眠期间占用线程槽。上限为 200 的池无法同时处理 10,000 条阻塞连接。 |
@@ -110,7 +110,7 @@ Tokio 可以在单线程或线程池上调度 Rust future，取决于运行时�
 
 ## 池中的连接可能在借出时关闭
 
-HTTP/1.1 持久连接让代理可以复用上游连接，节省建连成本。上游需要支持持久连接，例如 Gunicorn 的 `sync` 工作进程会在每个响应后关闭连接。请求间隔里，空闲连接留在池中。假设代理池的空闲超时是 60 秒，应用却在空闲 5 秒后关闭套接字。到第 5 秒时，应用开始关闭连接，代理可能还没看到关闭通知，就把新请求分给了它。代理的本地写入可能先显示成功，随后收到连接重置，也可能在读到响应头之前遇到文件结束。如果代理无法通过一次安全的重试取得响应，可能返回 502 Bad Gateway。代理已经看到对端关闭的连接应从池中移除。[NGINX 上游连接池设置](https://nginx.org/en/docs/http/ngx_http_upstream_module.html#keepalive_timeout)和 [Gunicorn 持久连接设置](https://gunicorn.org/reference/settings/#keepalive)。
+HTTP/1.1 持久连接让代理可以复用上游连接，节省建连成本。上游也要支持持久连接。Gunicorn 的 `sync` 工作进程没有这项支持，会在每个响应后关闭连接。请求间隔里，空闲连接留在池中。假设代理池的空闲超时是 60 秒，应用却在空闲 5 秒后关闭套接字。到第 5 秒时，应用开始关闭连接，代理可能还没看到关闭通知，就把新请求分给了它。代理的本地写入可能先显示成功，随后收到连接重置，也可能在读到响应头之前遇到文件结束。如果代理无法通过一次安全的重试取得响应，可能返回 502 Bad Gateway。代理已经看到对端关闭的连接应从池中移除。[NGINX 上游连接池设置](https://nginx.org/en/docs/http/ngx_http_upstream_module.html#keepalive_timeout)和 [Gunicorn 持久连接设置](https://gunicorn.org/reference/settings/#keepalive)。
 
 <figure>
   <a href="/images/field-notes/web-and-application-servers/upstream-zh.svg"><img src="/images/field-notes/web-and-application-servers/upstream-zh.svg" width="640" height="772" loading="lazy" alt="缓冲响应能提前释放工作单元，流式透传保持两侧连接。上游第 5 秒关闭时，仍在 60 秒复用窗口内的代理可能碰巧借出连接。" /></a>

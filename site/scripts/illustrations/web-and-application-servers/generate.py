@@ -76,8 +76,8 @@ def concurrency(fonts, zh):
          t("Waiting holds a process slot", "等待时占用一个进程槽"), AMBER, AMBER_BG),
         (t("Blocking threads", "阻塞线程"), t("+4.88 GiB virtual stacks", "另预留 4.88 GiB 虚拟栈"),
          t("Waiting holds a thread slot", "等待时占用一个线程槽"), BLUE, BLUE_BG),
-        (t("Event loops", "事件循环"), t("Example: 8 loop stacks", "示例：8 个循环线程栈"),
-         t("epoll or kqueue reports readiness", "epoll 或 kqueue 报告就绪"), TEAL, TEAL_BG),
+        (t("Event loops on epoll or kqueue", "基于 epoll 或 kqueue 的事件循环"), t("Example: 8 loop stacks", "示例：8 个循环线程栈"),
+         t("Blocking code stalls its loop", "阻塞代码会卡住整个循环"), TEAL, TEAL_BG),
         (t("M:N runtime tasks", "M:N 运行时任务"), t("+78 MiB of task state", "另加 78 MiB 任务状态"),
          t("Suspended tasks can free a carrier", "任务可挂起并释放载体线程"), TEAL, TEAL_BG),
     ]
