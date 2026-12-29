@@ -472,4 +472,4 @@ The front desk asks for the surname, given name, and email in turn and takes the
 
 Do this once tomorrow and once three days from now. Using your card, record yourself spelling your surname, given name, and email. Save the recording in [the sample collection you set up in 1.4](/personal/spanish/building-a-study-plan-and-learning-portfolio/), with the date and 2.1 in the file name. Put any letter you misheard or misnamed in your error and difficulty log. Then, following [the variety you chose to speak in 1.1](/personal/spanish/where-spanish-is-spoken-and-regional-differences/), decide which names you will use for *v*, *w*, and *y*, write them on the card, and keep to them.
 
-The vowels *a, e, i, o, u*, which keep coming back in the letter names, are the subject of the next lesson, 2.2, *Five Vowels and Clear Pronunciation*.
+The vowels *a, e, i, o, u*, which keep coming back in the letter names, are the subject of the next lesson, 2.2, [*Five Vowels and Clear Pronunciation*](/personal/spanish/the-five-spanish-vowels-and-clear-pronunciation/).

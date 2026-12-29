@@ -467,4 +467,4 @@ draft: false
 
 明天和三天后各做一次。看着个人卡片录下姓、名和邮箱的拼读，存进 [1.4 建立的录音样本库](/zh/personal/spanish/building-a-study-plan-and-learning-portfolio/)，文件名写上日期和 2.1。把听错或报错的字母记进卡点本。再按 [1.1 选定的输出变体](/zh/personal/spanish/where-spanish-is-spoken-and-regional-differences/)，在卡片上写定 *v*、*w*、*y* 用哪一个名称，以后保持一致。
 
-字母名称里反复出现的 *a, e, i, o, u*，正好是下一节 2.2《五个元音与清晰发音》要练的内容。
+字母名称里反复出现的 *a, e, i, o, u*，正好是下一节 [2.2《五个元音与清晰发音》](/zh/personal/spanish/the-five-spanish-vowels-and-clear-pronunciation/)要练的内容。
