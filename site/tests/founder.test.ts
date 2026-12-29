@@ -8,7 +8,7 @@ describe("founder introduction", () => {
     assert.equal(founder.name, "Yao Xiao");
     assert.equal(founder.jobTitle, "Staff Software Engineer");
     assert.equal(founder.employer, "Uber");
-    assert.equal(founder.publicationRole, "Founder & Technical Writer");
+    assert.equal(founder.publicationRole, "Founder & Tech Influencer");
     assert.deepEqual(founder.previousCompanies, ["Coupang", "DoorDash", "eBay", "Microsoft", "Amazon"]);
     assert.equal(founder.linkedIn, "https://www.linkedin.com/in/yaoxiaoduke/");
     assert.doesNotMatch(JSON.stringify(founder), /\d{4}|billions?|millions?/i);

@@ -2,7 +2,7 @@
  * homepage copy and structured data share the same source. */
 export const founder = {
   name: "Yao Xiao",
-  publicationRole: "Founder & Technical Writer",
+  publicationRole: "Founder & Tech Influencer",
   jobTitle: "Staff Software Engineer",
   employer: "Uber",
   previousCompanies: ["Coupang", "DoorDash", "eBay", "Microsoft", "Amazon"],
