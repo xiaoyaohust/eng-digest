@@ -5,6 +5,7 @@ import { fromMarkdown } from "mdast-util-from-markdown";
 import sharp from "sharp";
 import { visit } from "unist-util-visit";
 import { parse } from "yaml";
+import { personalArticleHref } from "../src/data/personal.ts";
 
 const slug = "the-many-ages-of-the-three-kingdoms";
 const content = new URL("../src/content/", import.meta.url);
@@ -35,9 +36,10 @@ const en = readArticle("");
 const zh = readArticle("translations");
 
 describe("the Three Kingdoms essay", () => {
-  it("uses the English article for the existing China history listing", () => {
-    assert.equal(en.data.category, "china-history");
+  it("uses the English article for the existing History Talks listing", () => {
+    assert.equal(en.data.category, "history-talks");
     assert.equal(en.data.topic, undefined);
+    assert.equal(personalArticleHref({ id: slug, data: en.data }), `/personal/history-talks/${slug}/`);
     assert.equal(en.data.lang, "en");
     assert.equal(zh.data.lang, "zh-CN");
     assert.equal(en.data.draft, false);

@@ -2,7 +2,7 @@
 title: "The Many Ages of Romance of the Three Kingdoms"
 description: "Why does a novel set at the end of the Han put provinces under commanderies and give Guan Yu a blade known from a Song manual? Fifty two cases trace the older records, later place names, and readings that changed as the story passed from one edition to the next."
 date: 2026-12-29T05:34:41Z
-category: china-history
+category: history-talks
 lang: en
 tags: [history, chinese-history, three-kingdoms, historical-geography]
 socialImage:

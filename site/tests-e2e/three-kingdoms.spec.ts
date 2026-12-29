@@ -1,17 +1,21 @@
 import { expect, test } from "@playwright/test";
 
-const article = "/personal/china-history/the-many-ages-of-the-three-kingdoms/";
+const article = "/personal/history-talks/the-many-ages-of-the-three-kingdoms/";
 const assets = "/images/personal/three-kingdoms-text-and-history";
 const englishTitle = "The Many Ages of Romance of the Three Kingdoms";
 const chineseTitle = "一部《三国演义》，几朝人的地图";
 
-test("the China history listing and default article have English metadata and navigation", async ({ page }) => {
+test("the History Talks listing and default article have English metadata and navigation", async ({ page }) => {
   await page.goto("/personal/china-history/");
-  const other = page.locator("section.personal-topic").filter({ has: page.getByRole("heading", { name: "Other articles", exact: true }) });
-  await expect(other.getByRole("link", { name: englishTitle })).toHaveAttribute("href", `${article}?lang=en`);
-  await expect(other.getByText(/Fifty two cases trace the older records/)).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Other articles", exact: true })).toHaveCount(0);
+  await expect(page.getByRole("link", { name: englishTitle })).toHaveCount(0);
 
-  await other.getByRole("link", { name: englishTitle }).click();
+  await page.goto("/personal/history-talks/");
+  const card = page.locator("a.article-card").filter({ has: page.getByRole("heading", { name: englishTitle, exact: true }) });
+  await expect(card).toHaveAttribute("href", `${article}?lang=en`);
+  await expect(card).toContainText(/Fifty two cases trace the older records/);
+
+  await card.click();
   const languages = page.locator(".lang-toggle-top");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(englishTitle);
   await expect(page.locator(".article-description")).toContainText("Fifty two cases");
