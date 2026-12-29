@@ -137,7 +137,9 @@ def bar_panel(ax, y, title, rows, max_tick, color):
         active = LIMIT if highlighted else color
         text(ax, 29, row_y, name, 13)
         ax.add_patch(Rectangle((origin, row_y - 5), width, 10, facecolor=active, edgecolor="none", zorder=3))
-        text(ax, origin + width + 8, row_y, value, 13, active)
+        label = text(ax, origin + width + 8, row_y, value, 13, active)
+        # Mask the gridline behind the value.
+        label.set_bbox({"facecolor": WHITE, "edgecolor": "none", "pad": 1.5})
 
 
 def experiment(lang, result):

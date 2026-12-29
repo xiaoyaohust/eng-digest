@@ -57,7 +57,7 @@ A continuous noise column offers many chances to separate training outcomes by a
 
 ## Prediction loss after shuffling
 
-Freeze the predictor f̂. Score it on validation rows, then shuffle one column and score against the same labels. Shuffling preserves the column's values and breaks their pairing with labels and other columns. Repetition averages over rearrangements. Breiman's mean decrease in accuracy (MDA) uses out-of-bag rows and an accuracy drop. Here we measure a loss increase.
+Freeze the predictor `f̂`. Score it on validation rows, then shuffle one column and score against the same labels. Shuffling preserves the column's values and breaks their pairing with labels and other columns. Repetition averages over rearrangements. Breiman's mean decrease in accuracy (MDA) uses out-of-bag rows and an accuracy drop. Here we measure a loss increase.
 
 ~~~math
 \begin{aligned}
