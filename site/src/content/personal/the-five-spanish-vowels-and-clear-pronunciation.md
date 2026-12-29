@@ -89,7 +89,7 @@ When you play back minimal pairs, start with a pair that differs in just one mov
 
 ### Keep unstressed vowels recognizable
 
-The stressed syllable stands out, and an unstressed syllable can be shorter. Keep the five vowels distinct as you practice. A short vowel should keep its sound instead of turning into a vague central vowel [ə]. In *tomate*, /ma/ is prominent, the first /o/ is still rounded, and the last /e/ is still front. Once you have practiced the separate sounds, say the word in one breath and listen for the two unstressed vowels at a natural pace.
+The stressed syllable stands out, and an unstressed syllable can be shorter. Keep the five vowels distinct as you practice. A short vowel should keep its sound instead of turning into a vague central vowel [ə]. See [the Open University's teaching materials on Spanish pronunciation](https://www.open.edu/openlearn/mod/oucontent/view.php?id=106240&printable=1). In *tomate*, /ma/ is prominent, the first /o/ is still rounded, and the last /e/ is still front. Once you have practiced the separate sounds, say the word in one breath and listen for the two unstressed vowels at a natural pace.
 
 <div class="table-scroll" role="region" aria-label="Vowels in stressed and unstressed syllables" tabindex="0">
 
@@ -103,7 +103,7 @@ The stressed syllable stands out, and an unstressed syllable can be shorter. Kee
 
 </div>
 
-Practice clarity and a steady pace together. Tap the syllables lightly on a table, a little harder for the stressed one. Put your hand down and say the whole word on the same breath. Shorter unstressed vowels and smooth movement between sounds are both normal. On playback, listen for a change in vowel quality, an extra glide, or a vowel you cannot hear at all. Vowels can weaken in particular regions and contexts. This lesson gives beginners a clear pronunciation they can reproduce. See [the Open University's teaching materials on Spanish pronunciation](https://www.open.edu/openlearn/mod/oucontent/view.php?id=106240&printable=1).
+Practice clarity and a steady pace together. Tap the syllables lightly on a table, a little harder for the stressed one. Put your hand down and say the whole word on the same breath. Shorter unstressed vowels and smooth movement between sounds are both normal. On playback, listen for a change in vowel quality, an extra glide, or a vowel you cannot hear at all. Some speakers in places such as Mexico and Peru weaken unstressed vowels, which is a regional pronunciation. This lesson gives beginners a clear pronunciation they can reproduce. See [de Crignis's dissertation on vowel weakening in Peruvian Spanish](https://edoc.ub.uni-muenchen.de/23244/).
 
 For another playback check, compare a vowel in two positions. In *café*, /e/ is stressed. In *chocolate*, /e/ is unstressed at the end. Say both words at about the same volume and check whether the last vowel in the second word still has the sound of a front vowel. If it is hard to hear, give it a full beat, then shorten it gradually. Once you can still hear /e/ in the shorter version, you can control stress and vowel clarity separately.
 
@@ -120,7 +120,7 @@ You can skip the English comparison. The /eɪ/ of English *say* glides toward a 
 
 ### Watch for *y* and *u* when reading
 
-The conjunction *y* (and) is /i/ on its own, as in *café y chocolate* (coffee and chocolate). At the end of *hoy* /oi/ (today) and *muy* /mui/ (very), *y* also represents /i/. It often sounds like a short [i̯] in the same syllable as the vowel before it. For now, recognize this brief sound and keep it in the same syllable. See [the spelling of /i/ in RAE and ASALE's Ortografía de la lengua española](https://www.rae.es/ortograf%C3%ADa/representaci%C3%B3n-gr%C3%A1fica-del-fonema-i).
+The conjunction *y* (and) is /i/ on its own, as in *café y chocolate* (coffee and chocolate). At the end of *hoy* /oi/ (today) and *muy* /mui/ (very), *y* also represents /i/, in the same syllable as the vowel before it. In *hoy*, it often sounds like a short [i̯]. *muy* has two common pronunciations. One gives more weight to /u/, [mui̯], and the other gives more weight to /i/, [mwi]. You can use either one, and both take a single syllable. See [the spelling of /i/ in RAE and ASALE's Ortografía de la lengua española](https://www.rae.es/ortograf%C3%ADa/representaci%C3%B3n-gr%C3%A1fica-del-fonema-i).
 
 In *que*, *qui*, *gue*, and *gui*, a plain *u* is silent. When you read *queso* /ˈkeso/ (cheese), *aquí* /aˈki/ (here), *juguete* /xuˈɡete/ (toy), or *guiso* /ˈɡiso/ (stew), go straight to /e/ or /i/ in that spelling. *juguete* has two instances of *u*. Say the first one as /u/ and skip the second one in *gue*. In *güe* or *güi*, pronounce the *ü* with two dots. For now, recognize the difference. Section 2.3 explains how it relates to the consonant spelling. See [the entry for *u* in RAE and ASALE's Diccionario panhispánico de dudas](https://www.rae.es/dpd/u).
 
@@ -228,7 +228,7 @@ Do the exercises before opening the answers. For Question 4, ask a partner to re
 
 **Question 6.** In a recording, the first vowel in *mesa* sounds like [ɤ], *todo* starts with [uo], and *casa* ends with [ə]. Write one movement to correct each problem, then record the corrected versions using script E.
 
-**Question 7.** Compare *y*, *hoy*, *muy*, and *yo*. Which *y* is /i/ on its own? Which two instances of *y* represent a brief sound in the same syllable as the preceding vowel? Which *y* is a consonant here?
+**Question 7.** Compare *y*, *hoy*, *muy*, and *yo*. Which *y* is /i/ on its own? Which two instances of *y* represent /i/ in the same syllable as the preceding vowel? Which *y* is a consonant here?
 
 **Question 8.** Find the silent *u* in *queso*, *aquí*, *juguete*, and *guiso*. Which word has another *u* that you pronounce?
 
@@ -291,7 +291,7 @@ The length of an unstressed vowel can change with your pace. Aim to make each of
 
 **Question 6.** In *mesa*, move the body of your tongue forward and hold it at a mid height for /e/. For *todo*, set the back of your tongue and lips for /o/ before voicing. In *casa*, open your mouth again for the last /a/. Any description that identifies these targets for the front of the tongue, the starting position, and the final opening is acceptable.
 
-**Question 7.** The conjunction *y* is /i/ when said on its own. Final *y* represents /i/ in *hoy* and *muy*, where it is often a brief [i̯]. In *yo* it is a consonant. For this exercise, you only need to distinguish it from the other three.
+**Question 7.** The conjunction *y* is /i/ when said on its own. Final *y* represents /i/ in *hoy* and *muy*, in the same syllable as the vowel before it. The /i/ in *hoy* is often a brief [i̯], and the /i/ in *muy* can also be the more prominent sound. In *yo* it is a consonant. For this exercise, you only need to distinguish it from the other three.
 
 **Question 8.** The *u* of *qu* in *queso* and *aquí* and of *gu* in *juguete* and *guiso* is silent. The first *u* in *juguete* is /u/ because it is part of *ju*.
 
