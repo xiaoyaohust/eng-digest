@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 670" width="540" height="670" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Versioned supply ingestion</title>
+<desc id="desc">Webhook, pull, and SFTP feeds publish to Kafka after normalization. Guards handle late versions, and snapshots and dead-letter queues support recovery.</desc>
+<style>
+  svg {font-family:system-ui,-apple-system,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;color-scheme:light dark}
+  .canvas {fill:#f6f9f9;stroke:#bacbcd}
+  .panel {fill:#fff;stroke:#c4d2d6}
+  .node {fill:#eef4f6;stroke:#a6bbc4}
+  .teal {fill:#d9f2ec;stroke:#6da99d}
+  .gold {fill:#fff0d8;stroke:#c69c5f}
+  .violet {fill:#efeaf7;stroke:#aa99bc}
+  .title,.subhead,.node-title {font-weight:730;fill:#142834}
+  .title {font-size:28px}
+  .subhead {font-size:22px}
+  .node-title {font-size:21px}
+  .body,.kicker {font-size:19px;fill:#324f5c}
+  .kicker {font-weight:720;fill:#225d51}
+  .arrow,.async {fill:none;stroke:#4e6d78;stroke-width:2}
+  .async {stroke-dasharray:6 5}
+  .tip {fill:#4e6d78}
+  @media (prefers-color-scheme:dark) {
+    .canvas {fill:#12232d;stroke:#496874}
+    .panel {fill:#192f3a;stroke:#43616d}
+    .node {fill:#233d49;stroke:#587583}
+    .teal {fill:#17473f;stroke:#599a8c}
+    .gold {fill:#4b3622;stroke:#a68b5e}
+    .violet {fill:#3b304c;stroke:#8f7da4}
+    .title,.subhead,.node-title {fill:#f1f8f7}
+    .body {fill:#c8dce2}
+    .kicker {fill:#a5dbce}
+    .arrow,.async {stroke:#acc7ce}
+    .tip {fill:#acc7ce}
+  }
+</style>
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path class="tip" d="M0 0 8 4 0 8Z"/></marker></defs>
+<rect class="canvas" x="1" y="1" width="538" height="668" rx="18"/>
+<text x="24" y="43" class="title" text-anchor="start">Versioned supply ingestion</text>
+<rect class="node" x="25" y="65" width="157" height="48" rx="12"/><text x="103.5" y="96.0" class="node-title" text-anchor="middle">Webhook</text>
+<rect class="node" x="191" y="65" width="157" height="48" rx="12"/><text x="269.5" y="96.0" class="node-title" text-anchor="middle">Pull API</text>
+<rect class="node" x="357" y="65" width="158" height="48" rx="12"/><text x="436.0" y="96.0" class="node-title" text-anchor="middle">SFTP CSV/XML</text>
+<path d="M104 113V126H436V113" class="arrow"/>
+<path d="M270 113V145" class="arrow" marker-end="url(#tip)"/>
+<rect class="teal" x="36" y="145" width="468" height="70" rx="12"/><text x="270.0" y="173" class="node-title" text-anchor="middle">Supplier Adapters</text><text x="270.0" y="197" class="body" text-anchor="middle">Normalize and validate</text>
+<path d="M270 215V232" class="arrow" marker-end="url(#tip)"/>
+<rect class="violet" x="36" y="232" width="468" height="71" rx="12"/><text x="270.0" y="260" class="node-title" text-anchor="middle">Kafka partition key</text><text x="270.0" y="284" class="body" text-anchor="middle">supplier_id + supplier_hotel_id</text>
+<path d="M270 303V321" class="async" marker-end="url(#tip)"/>
+<rect class="gold" x="36" y="321" width="468" height="73" rx="12"/><text x="270.0" y="349" class="node-title" text-anchor="middle">Apply only a newer version</text><text x="270.0" y="373" class="body" text-anchor="middle">incoming_version &gt; current_version</text>
+<path d="M270 394V412" class="arrow" marker-end="url(#tip)"/>
+<rect class="node" x="36" y="412" width="468" height="99" rx="12"/><text x="270.0" y="440" class="node-title" text-anchor="middle">Snapshot and delta guard</text><text x="270.0" y="464" class="body" text-anchor="middle">snapshot_version / watermark</text><text x="270.0" y="487" class="body" text-anchor="middle">Preserve deltas newer than the snapshot</text>
+<path d="M270 511V530" class="arrow" marker-end="url(#tip)"/>
+<rect class="node" x="36" y="530" width="468" height="48" rx="12"/><text x="270.0" y="561.0" class="node-title" text-anchor="middle">Catalog / Inventory / Search Index</text>
+<path d="M270 578V590H143 M270 590H397" class="async"/>
+<path d="M143 590V605" class="async" marker-end="url(#tip)"/>
+<path d="M397 590V605" class="async" marker-end="url(#tip)"/>
+<rect class="teal" x="26" y="605" width="234" height="47" rx="12"/><text x="143.0" y="635.5" class="node-title" text-anchor="middle">Reconcile snapshots</text>
+<rect class="violet" x="280" y="605" width="234" height="47" rx="12"/><text x="397.0" y="635.5" class="node-title" text-anchor="middle">Index retry → DLQ</text>
+</svg>

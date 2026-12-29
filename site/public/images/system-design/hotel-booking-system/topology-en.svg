@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 696" width="540" height="696" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Hotel shards and region ownership</title>
+<desc id="desc">The hotel shard serializes hot inventory writes. Search runs active-active, while each hotel has one booking writer.</desc>
+<style>
+  svg {font-family:system-ui,-apple-system,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;color-scheme:light dark}
+  .canvas {fill:#f6f9f9;stroke:#bacbcd}
+  .panel {fill:#fff;stroke:#c4d2d6}
+  .node {fill:#eef4f6;stroke:#a6bbc4}
+  .teal {fill:#d9f2ec;stroke:#6da99d}
+  .gold {fill:#fff0d8;stroke:#c69c5f}
+  .violet {fill:#efeaf7;stroke:#aa99bc}
+  .title,.subhead,.node-title {font-weight:730;fill:#142834}
+  .title {font-size:28px}
+  .subhead {font-size:22px}
+  .node-title {font-size:21px}
+  .body,.kicker {font-size:19px;fill:#324f5c}
+  .kicker {font-weight:720;fill:#225d51}
+  .arrow,.async {fill:none;stroke:#4e6d78;stroke-width:2}
+  .async {stroke-dasharray:6 5}
+  .tip {fill:#4e6d78}
+  @media (prefers-color-scheme:dark) {
+    .canvas {fill:#12232d;stroke:#496874}
+    .panel {fill:#192f3a;stroke:#43616d}
+    .node {fill:#233d49;stroke:#587583}
+    .teal {fill:#17473f;stroke:#599a8c}
+    .gold {fill:#4b3622;stroke:#a68b5e}
+    .violet {fill:#3b304c;stroke:#8f7da4}
+    .title,.subhead,.node-title {fill:#f1f8f7}
+    .body {fill:#c8dce2}
+    .kicker {fill:#a5dbce}
+    .arrow,.async {stroke:#acc7ce}
+    .tip {fill:#acc7ce}
+  }
+</style>
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path class="tip" d="M0 0 8 4 0 8Z"/></marker></defs>
+<rect class="canvas" x="1" y="1" width="538" height="694" rx="18"/>
+<text x="24" y="43" class="title" text-anchor="start">Hotel shards and region ownership</text>
+<rect class="panel" x="20" y="65" width="244" height="608" rx="12"/>
+<rect class="panel" x="276" y="65" width="244" height="608" rx="12"/>
+<text x="34" y="100" class="subhead" text-anchor="start">One hotel shard</text>
+<text x="290" y="100" class="subhead" text-anchor="start">Regional routing</text>
+<rect class="teal" x="32" y="119" width="220" height="68" rx="12"/><text x="142.0" y="147" class="node-title" text-anchor="middle">Hotel H123</text><text x="142.0" y="171" class="body" text-anchor="middle">shard key: hotel_id</text>
+<path d="M142 187V203" class="arrow" marker-end="url(#tip)"/>
+<rect class="node" x="32" y="203" width="220" height="96" rx="12"/><text x="142.0" y="231" class="node-title" text-anchor="middle">Shard 37 · Local ACID</text><text x="142.0" y="255" class="body" text-anchor="middle">Sep 10, 11, 12</text><text x="142.0" y="278" class="body" text-anchor="middle">Hold + order + outbox</text>
+<path d="M142 299V314" class="arrow" marker-end="url(#tip)"/>
+<rect class="gold" x="32" y="314" width="220" height="77" rx="12"/><text x="142.0" y="342" class="node-title" text-anchor="middle">Hot hotel</text><text x="142.0" y="366" class="body" text-anchor="middle">Concert: last room</text>
+<path d="M142 391V409" class="arrow" marker-end="url(#tip)"/>
+<rect class="node" x="32" y="409" width="220" height="70" rx="12"/><text x="142.0" y="437" class="node-title" text-anchor="middle">Admission control</text><text x="142.0" y="461" class="body" text-anchor="middle">Per-key queue</text>
+<path d="M142 479V497" class="arrow" marker-end="url(#tip)"/>
+<rect class="node" x="32" y="497" width="220" height="70" rx="12"/><text x="142.0" y="525" class="node-title" text-anchor="middle">Atomic decrement</text><text x="142.0" y="549" class="body" text-anchor="middle">Short transaction</text>
+<path d="M142 567V585" class="arrow" marker-end="url(#tip)"/>
+<rect class="gold" x="32" y="585" width="220" height="67" rx="12"/><text x="142.0" y="613" class="node-title" text-anchor="middle">Fail fast</text><text x="142.0" y="637" class="body" text-anchor="middle">SOLD_OUT</text>
+<rect class="teal" x="288" y="119" width="220" height="88" rx="12"/><text x="398.0" y="147" class="node-title" text-anchor="middle">Search Active-Active</text><text x="398.0" y="171" class="body" text-anchor="middle">Search Service</text><text x="398.0" y="194" class="body" text-anchor="middle">OpenSearch + Redis</text>
+<path d="M398 207V222" class="async" marker-end="url(#tip)"/>
+<rect class="node" x="288" y="222" width="220" height="76" rx="12"/><text x="398.0" y="250" class="node-title" text-anchor="middle">Regional read views</text><text x="398.0" y="274" class="body" text-anchor="middle">us-west and Europe</text>
+<text x="291" y="325" class="kicker" text-anchor="start">Booking · single writer</text>
+<rect class="violet" x="288" y="347" width="220" height="76" rx="12"/><text x="398.0" y="375" class="node-title" text-anchor="middle">US + Europe traffic</text><text x="398.0" y="399" class="body" text-anchor="middle">Route by hotel_id</text>
+<path d="M398 423V478" class="arrow" marker-end="url(#tip)"/>
+<rect class="teal" x="288" y="478" width="220" height="89" rx="12"/><text x="398.0" y="506" class="node-title" text-anchor="middle">H123 → us-west</text><text x="398.0" y="530" class="body" text-anchor="middle">Home-region writer</text><text x="398.0" y="553" class="body" text-anchor="middle">Hold and reservation</text>
+<text x="398" y="620" class="body" text-anchor="middle">One writer sells the last room.</text>
+</svg>

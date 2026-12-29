@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 696" width="540" height="696" role="img" aria-labelledby="title desc" xml:lang="zh">
+<title id="title">两阶段酒店搜索</title>
+<desc id="desc">搜索先召回候选酒店，再查 Redis 摘要并精算报价。结果不足时在预算内继续扩召回。</desc>
+<style>
+  svg {font-family:system-ui,-apple-system,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;color-scheme:light dark}
+  .canvas {fill:#f6f9f9;stroke:#bacbcd}
+  .panel {fill:#fff;stroke:#c4d2d6}
+  .node {fill:#eef4f6;stroke:#a6bbc4}
+  .teal {fill:#d9f2ec;stroke:#6da99d}
+  .gold {fill:#fff0d8;stroke:#c69c5f}
+  .violet {fill:#efeaf7;stroke:#aa99bc}
+  .title,.subhead,.node-title {font-weight:730;fill:#142834}
+  .title {font-size:28px}
+  .subhead {font-size:22px}
+  .node-title {font-size:21px}
+  .body,.kicker {font-size:19px;fill:#324f5c}
+  .kicker {font-weight:720;fill:#225d51}
+  .arrow,.async {fill:none;stroke:#4e6d78;stroke-width:2}
+  .async {stroke-dasharray:6 5}
+  .tip {fill:#4e6d78}
+  @media (prefers-color-scheme:dark) {
+    .canvas {fill:#12232d;stroke:#496874}
+    .panel {fill:#192f3a;stroke:#43616d}
+    .node {fill:#233d49;stroke:#587583}
+    .teal {fill:#17473f;stroke:#599a8c}
+    .gold {fill:#4b3622;stroke:#a68b5e}
+    .violet {fill:#3b304c;stroke:#8f7da4}
+    .title,.subhead,.node-title {fill:#f1f8f7}
+    .body {fill:#c8dce2}
+    .kicker {fill:#a5dbce}
+    .arrow,.async {stroke:#acc7ce}
+    .tip {fill:#acc7ce}
+  }
+</style>
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path class="tip" d="M0 0 8 4 0 8Z"/></marker></defs>
+<rect class="canvas" x="1" y="1" width="538" height="694" rx="18"/>
+<text x="24" y="43" class="title" text-anchor="start">两阶段酒店搜索</text>
+<rect class="node" x="36" y="65" width="468" height="48" rx="12"/><text x="270.0" y="96.0" class="node-title" text-anchor="middle">POST /v1/hotels/search</text>
+<path d="M270 113V132" class="arrow" marker-end="url(#tip)"/>
+<rect class="teal" x="36" y="132" width="468" height="74" rx="12"/><text x="270.0" y="160" class="node-title" text-anchor="middle">OpenSearch</text><text x="270.0" y="184" class="body" text-anchor="middle">约 200 到 300 个候选 hotel_id</text>
+<path d="M270 206V225" class="arrow" marker-end="url(#tip)"/>
+<rect class="node" x="36" y="225" width="468" height="102" rx="12"/><text x="270.0" y="253" class="node-title" text-anchor="middle">第一阶段 · 批量查 Redis</text><text x="270.0" y="277" class="body" text-anchor="middle">avail_summary:{hotel_id}:YYYY-MM</text><text x="270.0" y="300" class="body" text-anchor="middle">bitmap + min_price 筛至约 80 家</text>
+<path d="M270 327V346" class="arrow" marker-end="url(#tip)"/>
+<rect class="gold" x="36" y="346" width="468" height="100" rx="12"/><text x="270.0" y="374" class="node-title" text-anchor="middle">第二阶段 · 精算报价</text><text x="270.0" y="398" class="body" text-anchor="middle">RoomInventoryDay JOIN RateDay</text><text x="270.0" y="421" class="body" text-anchor="middle">检查每一晚，排出前 20 家</text>
+<path d="M270 446V465" class="arrow" marker-end="url(#tip)"/>
+<rect class="violet" x="36" y="465" width="468" height="103" rx="12"/><text x="270.0" y="493" class="node-title" text-anchor="middle">渐进扩召回</text><text x="270.0" y="517" class="body" text-anchor="middle">候选 1 到 200 只找到 8 家</text><text x="270.0" y="540" class="body" text-anchor="middle">按剩余工作预算继续查 201 到 400</text>
+<path d="M504 516H519V169H504" class="async" marker-end="url(#tip)"/>
+<path d="M270 568V587" class="arrow" marker-end="url(#tip)"/>
+<rect class="node" x="36" y="587" width="468" height="85" rx="12"/><text x="270.0" y="615" class="node-title" text-anchor="middle">用 search_after 分页</text><text x="270.0" y="639" class="body" text-anchor="middle">query_hash · last_sort_values</text><text x="270.0" y="662" class="body" text-anchor="middle">search_generation</text>
+</svg>
