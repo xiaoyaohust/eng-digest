@@ -6,14 +6,14 @@
     <description>Daily digest of engineering blog posts from top tech companies</description>
     <language>en-us</language>
     <atom:link href="https://systemcraftlab.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 29 Dec 2026 16:56:34 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 16:48:16 GMT</lastBuildDate>
     <generator>Eng Digest</generator>
     <item>
-      <title>Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong</title>
-      <link>https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/</link>
-      <description>The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog.</description>
-      <pubDate>Tue, 29 Dec 2026 16:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/</guid>
+      <title>Coding agents, automation, and Git under the hood: Top blog posts of 2026</title>
+      <link>https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/</link>
+      <description>Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog.</description>
+      <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/</guid>
       <source>GitHub Blog</source>
     </item>
   </channel>
