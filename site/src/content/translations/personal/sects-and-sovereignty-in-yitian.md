@@ -26,6 +26,16 @@ draft: false
 
 服装和道具容易把这层分别盖住。影视里的冠帽、宽袍、拂尘会让人想起道姑，单凭这些物件很难判定角色的宗教身份。拂尘起初可以拂尘驱虫，佛教律藏准许僧人用拂子驱蚊，禅宗后来也有住持持拂上堂说法的仪式。道教同样把拂尘用作法器。峨眉山自身也有两重记忆。它早见于道教洞天的记述，唐末至两宋间，普贤道场的名声渐盛，山中长期佛道并存。佛门祖师坐镇峨嵋，有山岳信仰可依，银幕上又很容易唤起另一重印象。 [国立台湾历史博物馆藏拂尘](https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2006.003.0161)、[《佛光大辞典》“拂子”](https://www.fodizi.tw/f05/70907.html)、[韩坤《峨眉山佛教源流考》](https://www.social.uestc.edu.cn/article/doi/1008-8105%282010%2904-0035-05?viewType=citedby-info)、[《峨眉山及普贤道场研究》](https://dlbs.liberal.ntu.edu.tw/DLMBS/search/search_detail.jsp?seq=161584)
 
+<figure>
+  <a href="/images/personal/sects-and-sovereignty-in-yitian/mount-emei-golden-summit.webp" title="查看原尺寸图片"><img src="/images/personal/sects-and-sovereignty-in-yitian/mount-emei-golden-summit.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="四川峨眉山金顶殿宇与普贤菩萨造像。" /></a>
+  <figcaption>四川峨眉山金顶。峨眉山早见于道教洞天记述，唐宋以来又以普贤道场著称。Zhou Yuji1028摄，<a href="https://commons.wikimedia.org/wiki/File:Golden_Top_of_Mount_Emei.jpg">Wikimedia Commons</a>，CC BY SA 4.0。</figcaption>
+</figure>
+
+<figure>
+  <a href="/images/personal/sects-and-sovereignty-in-yitian/wudang-mountain.webp" title="查看原尺寸图片"><img src="/images/personal/sects-and-sovereignty-in-yitian/wudang-mountain.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="湖北武当山山脊上的道教宫观建筑群。" /></a>
+  <figcaption>湖北武当山道教宫观建筑群，是金庸笔下武当一派所依托的历史名山。xiquinhosilva摄，<a href="https://commons.wikimedia.org/wiki/File:Wudang_Mountain_(54131425234).jpg">Wikimedia Commons</a>，CC BY 2.0。</figcaption>
+</figure>
+
 ## 小明王的名号从哪里来
 
 峨嵋的门规能管到谁，取决于弟子以什么身份入门。红巾军的故事把相近的问题推到了州县和军营。一句预言能把人聚起来，起兵之后，众人还须决定奉谁为君，谁来领兵。
@@ -38,6 +48,11 @@ draft: false
 </figure>
 
 白莲会、弥勒降生和明王出世常被连在一起谈，其中最难坐实的是明王称号背后的教派关系。明教是摩尼教在中国的称呼之一。吴晗把红巾军与明教相联系，认为大明国号也由此而来。杨讷反对白莲教与明教已经合流的说法，仍重视“明王出世”对于国号的意义。陈学霖则追索这个称号在佛教净土文献中的来历。北方红巾军用过的宗教号召与它建立的宋政权有史料可查，凭一个“明”字就把韩氏父子归进摩尼教的组织谱系，证据还差了一截。金庸给教派安排了波斯渊源，又让分散的反元力量共认光明顶的总坛，才有了一个能让主角号令群雄的明教。 [陈学霖《明朝“国号”的缘起及“火德”问题》](https://www.cuhk.edu.hk/ics/journal/articles/v50p071.pdf)、[陈学霖述杨讷的考证](https://www.cuhk.edu.hk/ics/journal/articles/v50p071.pdf#page=21)、[新修版第四十回](https://yitian.5000yan.com/42050.html)
+
+<figure>
+  <a href="/images/personal/sects-and-sovereignty-in-yitian/caoan-mani-statue.webp" title="查看原尺寸图片"><img src="/images/personal/sects-and-sovereignty-in-yitian/caoan-mani-statue.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="福建晋江草庵石构寺庙外观，为元代遗存的摩尼教（明教）建筑。" /></a>
+  <figcaption>福建晋江草庵摩尼教寺庙，建于元代，是中国现存唯一的摩尼教（明教）遗迹与摩尼光佛造像所在。Zhangzhugang摄，<a href="https://commons.wikimedia.org/wiki/File:Jinjiang_Cao%27an_20120229-03.jpg">Wikimedia Commons</a>，CC BY SA 4.0。</figcaption>
+</figure>
 
 ## 总坛的号令到了应天
 

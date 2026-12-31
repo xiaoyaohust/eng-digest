@@ -29,6 +29,16 @@ Du Dajin is a lay disciple of Shaolin who earns his living running the Dragon Ga
 
 Costumes can obscure the distinction. A headdress, a loose robe, or a fly whisk on television may suggest a Daoist priestess. Buddhist monastic rules also allowed a whisk to brush away insects, and in Chan Buddhism it came to be held by the abbot when addressing an assembly. Daoists use it in ritual as well. Mount Emei itself preserves both associations. Early Daoist accounts describe it as a sacred grotto. From the late Tang into the Song it gained renown as a center of devotion to the bodhisattva Samantabhadra, and the traditions coexisted on the mountain for centuries. A Buddhist founder has a natural home there, and the visual language of Daoism can still look at home on the same mountain. [National Museum of Taiwan History collection](https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2006.003.0161), [Fo Guang Buddhist Dictionary on the whisk](https://www.fodizi.tw/f05/70907.html), [Han Kun on Mount Emei Buddhism](https://www.social.uestc.edu.cn/article/doi/1008-8105%282010%2904-0035-05?viewType=citedby-info), [Study of Mount Emei and Samantabhadra](https://dlbs.liberal.ntu.edu.tw/DLMBS/search/search_detail.jsp?seq=161584)
 
+<figure>
+  <a href="/images/personal/sects-and-sovereignty-in-yitian/mount-emei-golden-summit.webp" title="Open full size image"><img src="/images/personal/sects-and-sovereignty-in-yitian/mount-emei-golden-summit.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="Golden Summit of Mount Emei in Sichuan with Buddhist temple halls and the monumental statue of Samantabhadra." /></a>
+  <figcaption>Golden Summit of Mount Emei in Sichuan, a mountain long linked with devotion to the bodhisattva Samantabhadra alongside earlier Daoist traditions. Photograph by Zhou Yuji1028, <a href="https://commons.wikimedia.org/wiki/File:Golden_Top_of_Mount_Emei.jpg">Wikimedia Commons</a>, CC BY SA 4.0.</figcaption>
+</figure>
+
+<figure>
+  <a href="/images/personal/sects-and-sovereignty-in-yitian/wudang-mountain.webp" title="Open full size image"><img src="/images/personal/sects-and-sovereignty-in-yitian/wudang-mountain.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="Daoist temple complexes built along the wooded mountain ridges of Wudang Mountain in Hubei." /></a>
+  <figcaption>Daoist temple architecture on Wudang Mountain in Hubei, the real world sacred mountain behind Jin Yong's Wudang school. Photograph by xiquinhosilva, <a href="https://commons.wikimedia.org/wiki/File:Wudang_Mountain_(54131425234).jpg">Wikimedia Commons</a>, CC BY 2.0.</figcaption>
+</figure>
+
 ## How Han Lin’er became the Little King of Light
 
 At Emei, the rules that govern a disciple depend on how that person belongs to the school. The Red Turban story moves a similar problem into garrison towns and army camps. A prophecy can bring people together. Once they rise in rebellion, someone has to take the throne and someone has to lead the troops.
@@ -41,6 +51,11 @@ The *History of the Yuan* connects Han Shantong’s family with White Lotus gath
 </figure>
 
 The White Lotus, Maitreya’s descent, and the coming of a King of Light often appear together in accounts of the rebellion. The institutional meaning of that last title remains disputed. Mingjiao was one Chinese name for Manichaeism. Wu Han argued that the rebels had ties to it and that the name of the Ming dynasty came from the religion. Yang Ne rejected the claim that the White Lotus had merged with Manichaeism, while still assigning weight to the title King of Light in the choice of the dynastic name. Chen Hok Lam traced the title through Buddhist Pure Land writings. The sources document the religious appeals and the restoration of the Song name. A shared word for light can only carry the argument about religious affiliation so far. Jin Yong gives his rebels a fictional headquarters at Bright Peak, with Persian origins for their creed and a single leader to whom several armies can swear obedience. [Chen Hok Lam on the Ming dynastic name](https://www.cuhk.edu.hk/ics/journal/articles/v50p071.pdf), [Chen’s discussion of Yang’s findings](https://www.cuhk.edu.hk/ics/journal/articles/v50p071.pdf#page=21), [latest revision, chapter forty](https://yitian.5000yan.com/42050.html)
+
+<figure>
+  <a href="/images/personal/sects-and-sovereignty-in-yitian/caoan-mani-statue.webp" title="Open full size image"><img src="/images/personal/sects-and-sovereignty-in-yitian/caoan-mani-statue.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="Stone temple of Cao'an in Jinjiang, Fujian, the only surviving Manichaean shrine in China built during the Yuan period." /></a>
+  <figcaption>Cao'an in Jinjiang, Fujian, a Yuan dynasty stone shrine preserving China's sole surviving Manichaean (Mingjiao) temple and carved image of Mani. Photograph by Zhangzhugang, <a href="https://commons.wikimedia.org/wiki/File:Jinjiang_Cao%27an_20120229-03.jpg">Wikimedia Commons</a>, CC BY SA 4.0.</figcaption>
+</figure>
 
 ## How far orders from Bright Peak carried
 
