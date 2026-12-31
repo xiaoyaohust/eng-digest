@@ -24,6 +24,11 @@ draft: false
 
 《秦本纪》末尾的太史公曰写得更省略：“秦以其先造父封赵城，为赵氏。”照前文的世系，造父是旁支，秦君一支只是沾了他的光。唐代司马贞的《史记索隐》还记下另一种解释，说始皇生在赵国，所以叫赵政。名字也有异文。《史记集解》引徐广，说“政”一作“正”，又引宋忠，说他正月初一出生，所以名正。《赵正书》写作“赵正”，正好和这条古注相合。 [《秦始皇本纪》三家注](https://zh.wikisource.org/wiki/史記三家註/卷006)
 
+<figure>
+  <a href="/images/personal/ying-zheng-or-zhao-zheng/qin-shi-huang-portrait.webp" title="查看原尺寸图片"><img src="/images/personal/ying-zheng-or-zhao-zheng/qin-shi-huang-portrait.webp" width="1189" height="1600" loading="lazy" decoding="async" alt="十九世纪清代画册中的秦始皇冕服立像。" /></a>
+  <figcaption>十九世纪清代画册中的秦始皇像。这位君主在《史记》里写“姓赵氏”，在后世通俗称呼中则多称嬴政。佚名绘，<a href="https://commons.wikimedia.org/wiki/File:QinShiHuang19century.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
+</figure>
+
 ## 男子称氏
 
 明末清初的顾炎武写过一篇《原姓》，归纳《春秋》时代的称谓规则：男子称氏，女子称姓。孔子是子姓孔氏，《史记》称他“字仲尼，姓孔氏”。屈原是“楚之同姓”，即芈姓，以屈为氏。商鞅出自卫国公族，《商君列传》说他“姓公孙氏，其祖本姬姓也”。女子则以姓为核心，晋献公宠爱的骊姬是来自骊戎的姬姓女子，息妫是嫁到息国的妫姓女子。顾炎武还说，国君称国，不称氏，庶人无氏，只称名。 [《日知录集释》卷二十三](https://zh.wikisource.org/wiki/日知錄集釋/23)、[《商君列传》](https://zh.wikisource.org/wiki/史記_%28維基文庫點校本%29/卷068)
@@ -36,6 +41,11 @@ draft: false
 
 出土简牍把这一过程记得更细。湖南龙山里耶出土的秦代简牍，主要是洞庭郡迁陵县的文书档案，大部分属于秦始皇时期。其中第八层编号1555的一枚木牍是一名小吏的履历，写了他的爵位上造、籍贯、任职天数和年龄，接着写“族王氏”。上造是秦二十等爵里的第二级，这位名叫援的县吏，很难说是什么贵族后代。
 
+<figure>
+  <a href="/images/personal/ying-zheng-or-zhao-zheng/liye-qin-slips.webp" title="查看原尺寸图片"><img src="/images/personal/ying-zheng-or-zhao-zheng/liye-qin-slips.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="湖南龙山里耶出土的秦代洞庭郡迁陵县木牍文书。" /></a>
+  <figcaption>湖南龙山里耶出土秦代迁陵县木牍文书，与文中记载“族王氏”的小吏履历出自同一批档案。Urga摄，<a href="https://commons.wikimedia.org/wiki/File:%E9%87%8C%E8%80%B6%E7%A7%A6%E7%B0%A1.jpg">Wikimedia Commons</a>，CC BY SA 4.0。</figcaption>
+</figure>
+
 祁萌在2021年发表的研究里梳理过这类材料。她指出，里耶出土的秦代户籍简，多在户主的私名前记下氏，关中秦人平民墓葬出土的陶器上也刻着“杜氏十斗”“冯氏十斗”一类的字样。不晚于战国晚期，秦国平民已经比较普遍地拥有氏。官文书提到一个人的家族，写的是“族某氏”。这种格式延续到汉初。张家山汉墓出土的《奏谳书》收有一份高祖十年，即前197年上报的案卷，案中女子南被记作“齐国，族田氏”。 [祁萌《从“族某氏”到“姓某氏”》](https://www.cas.buu.edu.cn/module/download/downfile.jsp?classid=0&filename=fad06153aafd48f9a492c93048a0c165.pdf)
 
 <figure>
@@ -44,6 +54,11 @@ draft: false
 </figure>
 
 祁萌的看法是，秦和汉初文书里写在私名前的那个字，应当理解为氏。平民的簿籍里本来就没有古姓的位置。按这个思路回头看刘邦，问题就换了方向。丰邑中阳里的一个农家子弟，倘若出现在秦代的户籍或履历里，能登记的大概只有刘这个氏，这是笔者的推想。他的家族未必知道自己属于哪个古姓，也没有什么场合需要知道。
+
+<figure>
+  <a href="/images/personal/ying-zheng-or-zhao-zheng/shuihudi-qin-slips.webp" title="查看原尺寸图片"><img src="/images/personal/ying-zheng-or-zhao-zheng/shuihudi-qin-slips.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="湖北云梦睡虎地出土的秦代竹简律令与官文书。" /></a>
+  <figcaption>湖北云梦睡虎地出土秦代竹简，呈现秦代基层官吏日常抄录与使用的行政文书形制。湖北省博物馆藏，猫猫的日记本摄，<a href="https://commons.wikimedia.org/wiki/File:Bamboo_Slips_of_Qin_Dynasty_Unearthed_from_Shuihudi_2013-01.JPG">Wikimedia Commons</a>，CC BY SA 3.0。</figcaption>
+</figure>
 
 ## “姓某氏”从哪里来
 

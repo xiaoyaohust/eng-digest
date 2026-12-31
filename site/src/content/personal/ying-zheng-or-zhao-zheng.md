@@ -27,6 +27,11 @@ The *Basic Annals of Qin* states that the rulers of Qin belonged to the Ying xin
 
 The historian’s comment at the end of the Annals compresses this further. “Qin, because its ancestor Zaofu was enfeoffed at Zhaocheng, became the Zhao shi.” By the genealogy given earlier, Zaofu belonged to a collateral branch, and the Qin line borrowed his distinction. The Tang commentator Sima Zhen recorded another explanation: the First Emperor was born in Zhao and was therefore called Zhao Zheng. His personal name also has a variant. An earlier commentary quotes Xu Guang saying that Zheng 政 is written Zheng 正 in some copies, and Song Zhong saying he was named 正 because he was born on the first day of the first month. The *Book of Zhao Zheng* uses that second character. [Basic Annals of the First Emperor with commentaries](https://zh.wikisource.org/wiki/史記三家註/卷006)
 
+<figure>
+  <a href="/images/personal/ying-zheng-or-zhao-zheng/qin-shi-huang-portrait.webp" title="Open full size image"><img src="/images/personal/ying-zheng-or-zhao-zheng/qin-shi-huang-portrait.webp" width="1189" height="1600" loading="lazy" decoding="async" alt="Nineteenth century Qing album portrait depicting Qin Shi Huang in ceremonial imperial robes and crown." /></a>
+  <figcaption>A nineteenth century Qing album portrait of Qin Shi Huang, the ruler called Zhao Zheng in the <em>Shiji</em> and Ying Zheng in modern usage. Unknown artist, <a href="https://commons.wikimedia.org/wiki/File:QinShiHuang19century.jpg">Wikimedia Commons</a>, Public domain.</figcaption>
+</figure>
+
 ## Men used the shi
 
 Gu Yanwu, writing in the transition from Ming to Qing, summarized the naming rules of the Spring and Autumn period in an essay titled *On the Origins of Surnames*. Men used the shi and women used the xing. Confucius belonged to the Zi xing and the Kong shi, and the *Shiji* describes him as “styled Zhongni, xing Kong shi.” Qu Yuan was “of the same xing as the kings of Chu,” the Mi xing, with Qu as his shi. Lord Shang came from the ducal house of Wei, and his biography says he was “xing Gongsun shi, his ancestors originally of the Ji xing.” Women were named by their xing. Lady Li, favored by Duke Xian of Jin, was a woman of the Ji xing from the Li Rong. Xi Gui was a woman of the Gui xing married into the state of Xi. Gu adds that a ruler was named by his state, without a shi, and that commoners had no shi and used only a personal name. [Gu Yanwu, Rizhilu, volume twenty three](https://zh.wikisource.org/wiki/日知錄集釋/23), [Biography of Lord Shang](https://zh.wikisource.org/wiki/史記_%28維基文庫點校本%29/卷068)
@@ -39,6 +44,11 @@ These rules describe aristocratic records of the Spring and Autumn period, and t
 
 Excavated documents trace the change more closely. Qin wooden documents found at Liye in Longshan, Hunan, come mainly from the archives of Qianling County in Dongting Commandery, and most date from the First Emperor’s reign. One board from layer eight, numbered 1555, is a service record for a minor official. It gives his rank as shangzao, his home village, his days in office, and his age of thirty seven, and then reads “zu Wang shi.” Shangzao was the second of the twenty Qin ranks. Yuan, the county clerk named in the record, is unlikely to have descended from nobility.
 
+<figure>
+  <a href="/images/personal/ying-zheng-or-zhao-zheng/liye-qin-slips.webp" title="Open full size image"><img src="/images/personal/ying-zheng-or-zhao-zheng/liye-qin-slips.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="Wooden administrative slips from the Qin county archive excavated at Liye in Longshan, Hunan." /></a>
+  <figcaption>Qin wooden administrative slips from the Qianling County archive at Liye, Hunan, the same corpus preserving clerk records written in the “zu X shi” format. Photograph by Urga, <a href="https://commons.wikimedia.org/wiki/File:%E9%87%8C%E8%80%B6%E7%A7%A6%E7%B0%A1.jpg">Wikimedia Commons</a>, CC BY SA 4.0.</figcaption>
+</figure>
+
 Qi Meng reviewed this material in a 2021 study. She notes that Qin household registers from Liye usually record a shi before the householder’s personal name, and that pottery from commoners’ graves in the Guanzhong region bears inscriptions such as “Du shi, ten dou” and “Feng shi, ten dou.” By the late Warring States at the latest, commoners in Qin commonly had a shi. Official documents that mentioned a person’s family wrote “zu X shi.” The format continued into the early Han. A case file from tomb 247 at Zhangjiashan, reported in the tenth year of Emperor Gaozu, 197 BCE, records a woman named Nan as “of the kingdom of Qi, zu Tian shi.” [Qi Meng, From zu X shi to xing X shi](https://www.cas.buu.edu.cn/module/download/downfile.jsp?classid=0&filename=fad06153aafd48f9a492c93048a0c165.pdf)
 
 <figure>
@@ -47,6 +57,11 @@ Qi Meng reviewed this material in a 2021 study. She notes that Qin household reg
 </figure>
 
 In Qi Meng’s reading, the word placed before a personal name in Qin and early Han documents should be understood as a shi. Commoners’ registers had no place for an ancient xing. Seen this way, the question about Liu Bang changes direction. A farmer’s son from Zhongyang village in Feng, had he appeared in a Qin register or service record, would probably have been entered under the shi Liu alone. That is my inference. His family may never have known which ancient xing it belonged to, and nothing required them to know.
+
+<figure>
+  <a href="/images/personal/ying-zheng-or-zhao-zheng/shuihudi-qin-slips.webp" title="Open full size image"><img src="/images/personal/ying-zheng-or-zhao-zheng/shuihudi-qin-slips.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="Inscribed Qin dynasty bamboo legal and administrative slips excavated from Shuihudi in Yunmeng, Hubei." /></a>
+  <figcaption>Qin bamboo legal and administrative slips excavated at Shuihudi in Yunmeng, Hubei, illustrating the bureaucratic writing of Qin local officials. Hubei Provincial Museum, photograph by 猫猫的日记本, <a href="https://commons.wikimedia.org/wiki/File:Bamboo_Slips_of_Qin_Dynasty_Unearthed_from_Shuihudi_2013-01.JPG">Wikimedia Commons</a>, CC BY SA 3.0.</figcaption>
+</figure>
 
 ## Where xing X shi came from
 
