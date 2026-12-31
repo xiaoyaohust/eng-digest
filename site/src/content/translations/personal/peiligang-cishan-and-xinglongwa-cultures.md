@@ -63,6 +63,11 @@ draft: false
 
 把这些线索放回嵩山东麓，工具的样子就有了来由。岗地能种黍，低洼处能种稻，坡上的栎林每年秋天落下大量橡子，湿地提供纤维和鱼。哪一种都靠得住一点，哪一种也不够吃一年。磨盘、镰和铲正好能在几种活之间换着用，裴李岗人便把力气花在了这些通用的工具上。
 
+<figure>
+  <img src="/images/personal/peiligang-cishan-and-xinglongwa-cultures/peiligang-pottery-ding.webp" width="954" height="954" alt="河南新郑裴李岗遗址出土的红陶鼎，藏于河南博物院。" loading="lazy" decoding="async" />
+  <figcaption>河南新郑裴李岗遗址出土的红陶鼎，现藏河南博物院，是中原早期新石器时代最具代表性的炊器之一。摄影：Gary Lee Todd，来源 <a href="https://commons.wikimedia.org/wiki/File:Ding,_Peiligang_Xinzheng.Henan_provincial_museum.jpg">Wikimedia Commons</a>，CC BY SA 4.0。</figcaption>
+</figure>
+
 ## 活人与祖先分开住
 
 裴李岗遗址在双洎河拐弯处的一片岗地上，约六万平方米，年代约 8000 至 7600 cal BP。西边是古河道，东南是低湿地。住人的地方有房子、窖穴和陶窑，墓地在另一边，两者只在西南部有些重叠。目前没有找到壕沟，不过遗址破坏得厉害，不能断定从来没有。 [裴李岗遗址新发现](http://www.zhongguowenwubao.com/portal/DigitPager/paperDetail/publishdate/2026-03-14/paperId/22376/id/111004)
@@ -112,6 +117,11 @@ draft: false
 
 裴李岗人做饭的办法不同。那里用夹砂的深腹罐，也有带三足的鼎，足和器身连成一体，直接就能立在火上。磁山也有三足钵，数量不占优势。同样要把锅架到火上，一处把脚做在锅上，一处把脚单独做出来，这种差别不影响填饱肚子，年复一年传了下去。学者拿它来区分两支文化，靠的就是习惯的顽固。
 
+<figure>
+  <img src="/images/personal/peiligang-cishan-and-xinglongwa-cultures/cishan-yu-and-stands.webp" width="1600" height="1067" alt="河北磁山文化直壁陶盂与三件陶支脚组合。" loading="lazy" decoding="async" />
+  <figcaption>磁山文化陶盂与陶支脚组合，展现了冀南聚落用三件支脚托举平底陶盂炊煮的独特火塘做法。摄影：Windmemories，来源 <a href="https://commons.wikimedia.org/wiki/File:20250118_Pottery_Yu_and_Pottery_Stands.jpg">Wikimedia Commons</a>，CC BY SA 4.0。</figcaption>
+</figure>
+
 ## 牤牛河边成排的房子
 
 兴隆洼在大凌河支流牤牛河上游的一片坡地上。考古队在这里揭开 184 座房址、462 个灰坑。最早的村子外围有一圈椭圆形壕沟，直径 166 至 183 米，沟宽约两米，留存的深度半米到一米，西北面留出入口。沟里的房子沿西北到东南的方向排成八排，每排十到十三座。 [兴隆洼遗址](https://www.cssn.cn/lsx/lsx_kgx/202210/t20221024_5552674.shtml) · [兴隆洼文化的聚落形态](https://www.sinoss.net/uploadfile/2010/1130/10696.pdf)
@@ -133,6 +143,11 @@ draft: false
 编号 M117 的墓里，死者两耳旁各有一件玉玦。**玦**是带缺口的圆环，缺口用来夹住或穿过耳垂。兴隆洼文化的玉器还有匕形器、管、斧、锛和凿，都用透闪石一类的软玉制成。玉料坚韧，不能像燧石那样一敲就成形，要用沙子加水慢慢磨，用绳子带着沙一点点割出缺口。村里有人愿意把许多天的工夫花在一对耳饰上。 [兴隆洼文化的玉器](https://www.sohu.com/a/4939685_124636)
 
 旧书常说兴隆洼玉器是中国最早的玉器，这句话现在要改。黑龙江饶河小南山出土了约九千年前的玉器，其中也有玉玦，比兴隆洼早了将近一千年。兴隆洼的玉器仍是西辽河一带已知最早的一批，做玉的手艺可能与更北、更东的人群有关。 [小南山遗址的早期玉器](https://wlt.hlj.gov.cn/wlt/c114161/202005/c00_31102128.shtml)
+
+<figure>
+  <img src="/images/personal/peiligang-cishan-and-xinglongwa-cultures/xinglongwa-pottery-jar.webp" width="634" height="994" alt="辽宁出土的兴隆洼文化筒形陶罐，藏于中国国家博物馆。" loading="lazy" decoding="async" />
+  <figcaption>1990 年辽宁出土的兴隆洼文化平底筒形陶罐，现藏中国国家博物馆，器表饰辽西地区常见的压印几何纹带。摄影：Gary Lee Todd，来源 <a href="https://commons.wikimedia.org/wiki/File:Neolithic_pottery_jar,_Xinglongwa_Culture,_Liaoning,_1990.JPG">Wikimedia Commons</a>，CC BY SA 4.0。</figcaption>
+</figure>
 
 <figure>
 <img src="/images/personal/peiligang-cishan-xinglongwa/settlement-zh.svg" width="720" height="900" alt="三种村庄空间的对照示意图。裴李岗的居住区与墓地分开；磁山台地上窖穴密布，房址稀少；兴隆洼壕沟内房屋成排，少数死者埋在屋内。" decoding="async" loading="lazy">

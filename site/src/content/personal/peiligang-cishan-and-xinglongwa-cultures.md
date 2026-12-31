@@ -63,6 +63,11 @@ Other evidence speaks for the crops. Among the charred seeds floated out of soil
 
 Set back on the eastern side of Mount Song, the toolkit makes sense. The rises could grow millet and the low ground rice, the oak woods dropped quantities of acorns every autumn, and the wetlands supplied fiber and fish. Each source could be counted on to a degree, and none could feed people all year. Slabs, sickles, and spades could move from one task to another, and the people of Peiligang put their effort into these general tools.
 
+<figure>
+  <img src="/images/personal/peiligang-cishan-and-xinglongwa-cultures/peiligang-pottery-ding.webp" width="954" height="954" alt="Red pottery tripod ding cooking vessel of the Peiligang culture from Xinzheng, displayed at the Henan Museum." loading="lazy" decoding="async" />
+  <figcaption>Red pottery tripod ding excavated at Peiligang in Xinzheng and displayed at the Henan Museum, a hallmark cooking vessel of the Central Plains early Neolithic. Photo by Gary Lee Todd via <a href="https://commons.wikimedia.org/wiki/File:Ding,_Peiligang_Xinzheng.Henan_provincial_museum.jpg">Wikimedia Commons</a>, CC BY SA 4.0.</figcaption>
+</figure>
+
 ## The living and the ancestors apart
 
 The Peiligang site occupies a rise at a bend of the Shuangji River. It covers about 60,000 square meters and dates to about 8000 to 7600 cal BP. An old river channel lies to the west and wet lowland to the southeast. The living area had houses, storage pits, and kilns, and the cemetery was on another side, with some overlap only in the southwest. No ditch has been found so far, though the site is badly damaged and one may once have existed. [New discoveries at Peiligang](http://www.zhongguowenwubao.com/portal/DigitPager/paperDetail/publishdate/2026-03-14/paperId/22376/id/111004)
@@ -112,6 +117,11 @@ When the supports are arranged by layer, a small change appears: the later the s
 
 People at Peiligang cooked another way. They used deep jars tempered with sand, and also tripods whose feet were joined to the body and could stand directly over a fire. Cishan had bowls with three feet too, though in smaller numbers. Both places had to raise a pot above the flames. One attached the feet to the pot, and the other made them separately. The difference had no effect on whether people were fed, and it was handed down year after year. Scholars can use it to tell the two cultures apart because habits are stubborn.
 
+<figure>
+  <img src="/images/personal/peiligang-cishan-and-xinglongwa-cultures/cishan-yu-and-stands.webp" width="1600" height="1067" alt="Straight walled pottery yu vessel resting on three curved clay supports of the Cishan culture." loading="lazy" decoding="async" />
+  <figcaption>Straight walled pottery yu vessel set atop three clay supports from the Cishan culture of southern Hebei, showing the hearth arrangement used instead of footed tripods. Photo by Windmemories via <a href="https://commons.wikimedia.org/wiki/File:20250118_Pottery_Yu_and_Pottery_Stands.jpg">Wikimedia Commons</a>, CC BY SA 4.0.</figcaption>
+</figure>
+
 ## Houses in rows above the Mangniu River
 
 Xinglongwa lies on a slope near the upper Mangniu, a tributary of the Daling River. Archaeologists have uncovered 184 houses and 462 pits there. An oval ditch enclosed the earliest village. It was 166 to 183 meters across and about two meters wide, survives to a depth of half a meter to a meter, and left an entrance on the northwest. The houses inside stood in eight rows running from northwest to southeast, with ten to thirteen houses in each. [The Xinglongwa site](https://www.cssn.cn/lsx/lsx_kgx/202210/t20221024_5552674.shtml) · [Settlement patterns of the Xinglongwa culture](https://www.sinoss.net/uploadfile/2010/1130/10696.pdf)
@@ -133,6 +143,11 @@ Xinglongwa has more than thirty graves of this kind inside houses. Compared with
 In grave M117, a jade slit ring lay beside each ear of the dead. A slit ring, or ***jue***, is a ring with a gap, which gripped or passed through the earlobe. The jades of the Xinglongwa culture also include spoon shaped pendants, tubes, axes, adzes, and chisels, all made of nephrite. The stone is tough and cannot be shaped by striking, as flint can. It has to be ground slowly with sand and water, and the gap is cut bit by bit with a cord carrying sand. Someone in the village was willing to spend many days on a pair of ear ornaments. [Jades of the Xinglongwa culture](https://www.sohu.com/a/4939685_124636)
 
 Older books often call the Xinglongwa jades the earliest in China, and that statement now needs correcting. Xiaonanshan in Raohe, Heilongjiang, has produced jades about 9,000 years old, slit rings among them, nearly a thousand years before Xinglongwa. The Xinglongwa jades are still the earliest group known around the West Liao, and the craft may be linked to people farther north and east. [Early jades from Xiaonanshan](https://wlt.hlj.gov.cn/wlt/c114161/202005/c00_31102128.shtml)
+
+<figure>
+  <img src="/images/personal/peiligang-cishan-and-xinglongwa-cultures/xinglongwa-pottery-jar.webp" width="634" height="994" alt="Cylindrical impressed pottery jar of the Xinglongwa culture excavated in Liaoning, displayed at the National Museum of China." loading="lazy" decoding="async" />
+  <figcaption>Flat bottomed cylindrical jar of the Xinglongwa culture excavated in Liaoning in 1990 and housed in the National Museum of China, bearing the impressed geometric bands typical of the West Liao basin. Photo by Gary Lee Todd via <a href="https://commons.wikimedia.org/wiki/File:Neolithic_pottery_jar,_Xinglongwa_Culture,_Liaoning,_1990.JPG">Wikimedia Commons</a>, CC BY SA 4.0.</figcaption>
+</figure>
 
 <figure>
 <img src="/images/personal/peiligang-cishan-xinglongwa/settlement-en.svg" width="720" height="900" alt="Schematic comparison of space in three villages. At Peiligang the living area and cemetery are apart. The Cishan terrace is dense with pits and has few houses. At Xinglongwa houses stand in rows inside a ditch, and a few of the dead are buried indoors." decoding="async" loading="lazy">
