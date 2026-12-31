@@ -17,6 +17,11 @@ draft: false
 
 前651年，齐桓公在葵丘会盟诸侯，周襄王派人送来祭肉，特许他不必下拜，桓公仍然坚持下拜受赐。前635年，晋文公出兵平定王室内乱，送襄王回到王城，随后请求死后使用天子规格的隧葬。襄王拒绝了，理由是“王章也。未有代德而有二王，亦叔父之所恶也”。他转而把阳樊、温、原等地赐给晋国。土地可以让出去，天下只有一个王这条规矩不能让，王室很清楚自己手里还剩下什么。
 
+<figure>
+  <a href="/images/personal/eastern-zhou-kings-and-the-royal-title/zhou-king-bronze-ding.webp" title="查看原尺寸图片"><img src="/images/personal/eastern-zhou-kings-and-the-royal-title/zhou-king-bronze-ding.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="洛阳东周王城天子驾六博物馆藏东周王室青铜鼎。" /></a>
+  <figcaption>洛阳东周王城天子驾六博物馆藏东周青铜鼎，周王室虽领地狭小，仍保有礼器与王号象征。Gary Todd摄，<a href="https://commons.wikimedia.org/wiki/File:Eastern_Zhou_Bronze_Ding_-_Cast_for_Zhou_King.jpg">Wikimedia Commons</a>，CC0。</figcaption>
+</figure>
+
 三年后，晋文公在城濮击败楚军。前632年五月，诸侯在践土会盟，襄王策命文公为侯伯，赐给他车服、弓矢和虎贲三百人。同年冬天，文公在温地会合诸侯，把襄王也召了过来。《春秋》只写了一句“天王狩于河阳”，《左传》引孔子的话解释说：“以臣召君，不可以训。”霸主已经能让天子随叫随到，仍要借他的册命来号令别国，史官也愿意替这份体面遮掩。
 
 为什么没有哪个强国干脆取而代之？战国人把这笔账算得很直白。前316年，张仪主张攻韩逼周，挟天子以令天下，司马错反对说：“劫天子，恶名也，而未必利也。”按《史记》的记载，前281年楚国打算图谋周室，西周武公去见楚相昭子，说周地截长补短不过百里，“名为天下共主，裂其地不足以肥国，得其众不足以劲兵。虽无攻之，名为弑君”，又警告说“臣恐天下以器仇楚也”。楚国于是作罢。周地太小，打下来没有多少收益，动手的人却会给所有对手送上讨伐自己的理由。王室的弱小就这样成了护身符。
@@ -62,6 +67,11 @@ draft: false
 
 更硬的证据来自地下。河北平山出土的中山王方壶铸于前四世纪末，那时中山称王已有十来年。铭文谴责燕王哙让位给相国子之，说这会让篡位的臣子“上觐于天子之庙，而退与诸侯齿长于会同”，上逆于天，下不顺于人。铭文还得意地记下，中山伐燕有功，“天子不忘其有勋，使其老策赏仲父，诸侯皆贺”。中山国君已经是王，周天子的嘉奖仍然值得铸进青铜。李学勤、李零在考释中称这时的周天子“名存实亡”，他派人来策赏，依旧算一件体面事。
 
+<figure>
+  <a href="/images/personal/eastern-zhou-kings-and-the-royal-title/zeng-hou-yi-bells.webp" title="查看原尺寸图片"><img src="/images/personal/eastern-zhou-kings-and-the-royal-title/zeng-hou-yi-bells.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="湖北省博物馆藏战国早期曾侯乙编钟，三层木架上悬挂成套青铜礼乐器。" /></a>
+  <figcaption>战国早期曾侯乙编钟，可见东周诸侯国依然在礼乐青铜器上投入庞大财力与规格。湖北省博物馆藏，Windmemories摄，<a href="https://commons.wikimedia.org/wiki/File:20230208_Chime_bells_of_Marquis_Yi_of_Zeng.jpg">Wikimedia Commons</a>，CC BY SA 4.0。</figcaption>
+</figure>
+
 体面归体面，周王的家底已经见空。前367年，赵、韩两国出面把周分成西周、东周两个小国，末代的赧王寄居在西周公的地盘上，自己几乎没有可以支配的土地。后来所说的债台高筑，源头在《汉书·诸侯王表》里的“逃责之台”，东汉服虔注释说，赧王欠债还不起，被债主催逼，逃到台上躲避。为伐秦向富户借军费的情节见于后世小说《东周列国志》，早期注释里只有欠债。前256年，西周君联合诸侯攻秦失败，把三十六邑、三万人口献给秦国，赧王也在这一年去世。前249年，秦相吕不韦灭掉东周国，两个小周国至此都归了秦。
 
 ## 敢称王，不敢称天子
@@ -82,6 +92,11 @@ draft: false
 ## 神圣罗马帝国能照出什么
 
 东周后期常让人想到神圣罗马帝国。两边都有一位号令不动各邦的共主，也都有邦国自己征税、养兵、缔约。1648年的《威斯特伐利亚和约》明文允许帝国各邦与外国结盟，条件是不得针对皇帝和帝国。1701年，勃兰登堡选帝侯腓特烈在柯尼斯堡加冕，称“在普鲁士的国王”，和战国诸侯抬高名号颇有几分相似。
+
+<figure>
+  <a href="/images/personal/eastern-zhou-kings-and-the-royal-title/holy-roman-empire-1400.webp" title="查看原尺寸图片"><img src="/images/personal/eastern-zhou-kings-and-the-royal-title/holy-roman-empire-1400.webp" width="1600" height="1290" loading="lazy" decoding="async" alt="十九世纪历史地图集绘制的约1400年神圣罗马帝国疆域与邦国分布图。" /></a>
+  <figcaption>约1400年的神圣罗马帝国地图，出自古斯塔夫·德罗伊森历史地图集，呈现名义共主之下各邦林立的格局。波兰国家图书馆藏，<a href="https://commons.wikimedia.org/wiki/File:Holy_Roman_Empire_around_1400_(134037786).jpg">Wikimedia Commons</a>，公有领域。</figcaption>
+</figure>
 
 差别同样清楚。神圣罗马皇帝由选帝侯选出，程序写在1356年的《金玺诏书》里，波希米亚国王本身就是选帝侯，帝国之内早已容得下国王。各邦的权利有诏书和条约可查，周代诸侯的地位则靠宗法、册命和礼仪来维系，没有留下一部成文法来划定天子与诸侯的界限。腓特烈称王之前，先用出兵支持换取了皇帝利奥波德一世的承认，王号也落在帝国疆界以外的普鲁士公国。魏惠王和齐威王相王，并没有征求周显王同意的记载。皇帝身后还有哈布斯堡家族自己的领地和军队，周王身后只剩洛阳附近的一小块地。这个类比能帮人理解名义共主为何可以长期存在，推到更细的地方就会失真。
 
