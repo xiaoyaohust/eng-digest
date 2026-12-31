@@ -35,6 +35,11 @@ draft: false
 
 **末次冰盛期**（Last Glacial Maximum，简称 LGM）指最近一次冰期里全球陆地冰量最大的阶段。Clark 等人综合各地冰川年代，把它的主段放在距今约 2.65 万至 1.9 万年之间。那时北美和北欧压着厚达数千米的冰盖，大量海水以冰的形式留在陆上，全球平均海面比今天低一百二十米以上。Lambeck 等人结合地质观测和地壳形变模型，估计在距今约 2.1 万年前后，海面最低时比今天低约 134 米。各地的相对海面还要受地壳升降和沉积压实的影响，这个数字是全球平均意义上的估计。[Clark 等人论末次冰盛期年代](https://doi.org/10.1126/science.1172873) · [Lambeck 等人的海平面重建](https://doi.org/10.1073/pnas.1411762111)
 
+<figure>
+  <a href="/images/personal/environmental-change-after-the-last-glacial-maximum/lgm-world-map-21ka.webp" title="查看原尺寸图片"><img src="/images/personal/environmental-change-after-the-last-glacial-maximum/lgm-world-map-21ka.webp" width="1600" height="790" loading="lazy" decoding="async" alt="距今两万一千年末次冰盛期全球古地理复原图，可见大面积冰盖与外扩的海岸线。" /></a>
+  <figcaption>距今两万一千年末次冰盛期全球古地理复原图，黑线为现代海岸，清晰显示东亚沿海大幅裸露的大陆架。Christopher R. Scotese 与 Nicky M. Wright绘，<a href="https://commons.wikimedia.org/wiki/File:Mollweide_Paleographic_Map_of_Earth,_21_Ka_(Late_Pleistocene_Age).png">Wikimedia Commons</a>，CC BY 4.0。</figcaption>
+</figure>
+
 同样一百多米的落差，落在不同的海岸上，效果天差地别。东亚东侧的大陆架坡度极缓：渤海的平均水深只有十八米左右，黄海平均也只有四十多米，东海的陆架向外延伸数百公里才到陆坡边缘。海面下降一百米，陡峭的岩岸只后退几公里，这里的海岸线却要向东推出几百公里。渤海、黄海的全部和东海陆架的大部分因此露出水面，与今天的华北平原、苏北平原连成一体。台湾海峡大部分水深不到一百米，冰盛期时台湾与福建之间多半有陆地相连。朝鲜半岛与九州之间的海峡较深，多数复原认为那里仍保留一条狭窄水道，日本列岛没有与大陆完全连通。第一章第三节已经讨论过海平面与陆架的一般关系，这里只强调一点：东亚的浅陆架让海面的每一次升降，都直接转化为成千上万平方公里的土地得失。[第一章第三节：更新世气候变化与东亚地理环境](/zh/personal/china-history/pleistocene-climate-and-east-asian-geography/)
 
 露出的陆架上有河、有沼泽、也有沙丘。黄河、长江和许多小河在这里继续向东流，切出深浅不一的河谷，河谷之间是草地、沼泽和沙丘。古黄河穿过如今的渤海海峡一带进入黄海洼地，古长江在今天长江口以东继续延伸，它们最终在东海陆架的外缘入海。今天沉在水下几十米的地方，当年可能是猎人追踪马群和野驴的河滩。这些地方的遗址如今很难寻找，它们被后来的海水和泥沙覆盖，这也是沿海早期遗址稀少的原因之一。
@@ -87,6 +92,11 @@ draft: false
 
 冰消期给东亚带来的冲击，有两种快慢悬殊的节奏。
 
+<figure>
+  <a href="/images/personal/environmental-change-after-the-last-glacial-maximum/bohai-sea-map.webp" title="查看原尺寸图片"><img src="/images/personal/environmental-change-after-the-last-glacial-maximum/bohai-sea-map.webp" width="922" height="903" loading="lazy" decoding="async" alt="现代渤海及周边华北沿海平原地图，末次冰盛期时这片浅海曾为裸露陆地。" /></a>
+  <figcaption>现代渤海及周边平原地图。末次冰盛期时渤海盆地曾大部出露为陆，冰消期海侵将其重新淹没。NormanEinstein绘，<a href="https://commons.wikimedia.org/wiki/File:Bohai_Sea_map.png">Wikimedia Commons</a>，CC BY SA 3.0。</figcaption>
+</figure>
+
 第一种是气候的跳变，以百年甚至几十年计。博令暖期开始时，季风在一两百年内增强；新仙女木开始时，北方的冷干化用了三百多年；结束时，季风回升只用了二十年左右。对狩猎采集者来说，这种速度意味着祖父辈熟悉的资源分布，到孙辈时可能已经不再可靠。博令与阿勒罗德暖期持续了近两千年，足够让许多人群习惯更多的湿地、坚果和野生禾草；新仙女木的回冷则持续了一千二百多年，前一时期赖以为生的资源可能大片收缩。
 
 第二种是海面的上涨，持续时间更长，局部也有突发的加速。冰盖融化的水回到海洋，全球海面从冰盛期的低位持续上升。其中最剧烈的一次叫**融水脉冲 1A**（Meltwater Pulse 1A）。Deschamps 等人用塔希提岛的珊瑚礁钻芯测定，这次脉冲开始不早于距今 14,650 年，结束早于距今 14,310 年，在当地造成的海面上升达十几米到二十米左右，恰好与博令暖期的开始同时。在几百年里抬升十几米，相当于每年一厘米以上。[Deschamps 等人论融水脉冲 1A](https://doi.org/10.1038/nature10902)
@@ -100,6 +110,11 @@ draft: false
 ## 秦岭淮河两侧：南北不同的应对
 
 冰消期的气候信号落到中国南北，结果各不相同。这条分界线大致就是今天的秦岭和淮河一线。
+
+<figure>
+  <a href="/images/personal/environmental-change-after-the-last-glacial-maximum/yellow-river-delta-nasa.webp" title="查看原尺寸图片"><img src="/images/personal/environmental-change-after-the-last-glacial-maximum/yellow-river-delta-nasa.webp" width="1600" height="1334" loading="lazy" decoding="async" alt="卫星遥感拍摄的黄河三角洲入海口泥沙淤积地貌。" /></a>
+  <figcaption>黄河三角洲入海口卫星影像，呈现河流输沙与海平面升降如何持续重塑华北低地海岸。NASA地球观测站，<a href="https://commons.wikimedia.org/wiki/File:Yellow_River_Delta.jpeg">Wikimedia Commons</a>，公有领域。</figcaption>
+</figure>
 
 秦岭是一道东西走向、主峰海拔三千多米的山脉，冬天挡住北方南下的冷空气，夏天又让来自南方的暖湿气流难以越过。淮河在秦岭以东延续了这条界线。今天一月平均气温零度线和年降水量八百毫米线大致都沿着这一线走，北边冬季结冰、以旱地植物为主，南边冬季少冰、水网密布。冰消期时这条界线的位置会随气候南北摆动，但它分隔出的两种基本生态格局一直存在。
 

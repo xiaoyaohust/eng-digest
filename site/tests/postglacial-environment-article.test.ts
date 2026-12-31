@@ -61,7 +61,7 @@ describe("Volume I, Chapter 4, Section 1: environment after the Last Glacial Max
       assert.doesNotMatch(svg, /<text/);
     }
     for (const text of [en, zh]) {
-      assert.equal((text.match(/<figcaption>/g) ?? []).length, 5);
+      assert.equal((text.match(/<figcaption>/g) ?? []).length, 8);
       const image = metadata(text).socialImage;
       assert.equal(image.width, 1200);
       assert.equal(image.height, 630);
