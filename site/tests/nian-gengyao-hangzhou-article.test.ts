@@ -26,7 +26,9 @@ function article(path: string, lang: "en" | "zh") {
       return "paragraph";
     }),
     links: [...body.matchAll(/\]\(([^)]+)\)/g)].map(match => match[1]),
-    figures: [...body.matchAll(/<img src="([^"]+)" width="(\d+)" height="(\d+)"/g)]
+    figures: [...body.matchAll(/<img src="([^"]+\.svg)" width="(\d+)" height="(\d+)"/g)]
+      .map(([, src, width, height]) => ({ src, width, height })),
+    photos: [...body.matchAll(/<img src="(\/images\/personal\/nian-gengyao-and-the-hangzhou-general\/[^"]+\.webp)" width="(\d+)" height="(\d+)"/g)]
       .map(([, src, width, height]) => ({ src, width, height })),
     descriptions: [...body.matchAll(/<figcaption>([^<]+)<\/figcaption>| alt="([^"]+)"/g)]
       .map(match => match[1] ?? match[2]),
@@ -55,12 +57,13 @@ describe("History Talks: Nian Gengyao and the Hangzhou general", () => {
   });
 
   it("pairs three outlined diagrams and two complete 1200 by 630 PNG cards", () => {
-    for (const { lang, data, figures, descriptions } of editions) {
+    for (const { lang, data, figures, photos, descriptions } of editions) {
       assert.deepEqual(
         figures.map(figure => figure.src),
         ["ranks", "authority", "timeline"].map(name => folder + "/" + name + "-" + lang + ".svg"),
       );
-      assert.equal(descriptions.length, 6);
+      assert.equal(photos.length, 3);
+      assert.equal(descriptions.length, 9);
       for (const { src, width, height } of figures) {
         const svg = read("../public" + src);
         assert.ok(svg.includes('width="' + width + '" height="' + height + '" viewBox="0 0 ' + width + " " + height + '"'));

@@ -35,9 +35,19 @@ draft: false
 
 抚远大将军则有另一份差事。青海罗卜藏丹津起事后，年羹尧以这个身份统领出征各路，甘肃提督岳钟琪等将领也在战事中受其节制。雍正二年（1724年），清军击破罗卜藏丹津部众，罗卜藏丹津本人逃脱。年羹尧以青海军功进一等公，又有雍正元年所加的太保衔。公爵和太保是赏给个人的爵位与荣衔。领兵跨越省界、调度各路将领，则有大将军的任命和印信作凭据。
 
+<figure>
+  <a href="/images/personal/nian-gengyao-and-the-hangzhou-general/qing-banner-cavalry.webp" title="查看原尺寸图片"><img src="/images/personal/nian-gengyao-and-the-hangzhou-general/qing-banner-cavalry.webp" width="1034" height="628" loading="lazy" decoding="async" alt="十八世纪清宫铜版战图，表现八旗骑兵在西北边疆作战的场景。" /></a>
+  <figcaption>清代宫廷铜版画《呼尔满大捷图》（郎世宁等起稿），展现十八世纪清军八旗在西北疆场的作战风貌。<a href="https://commons.wikimedia.org/wiki/File:The_Great_Victory_at_Qurman.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
+</figure>
+
 还有一重权力无法从官名上看出来。雍正一度准年羹尧对文武员缺提出人选，兵部、吏部照旨知悉或办理。董建中考证“年选”时指出，这种做法以皇帝放权为前提。年羹尧影响的不只是川陕的任用，连浙江台州副将和江南的绿营游击也有经他举荐的人选。任命仍须皇帝认可。只要雍正收回这份信任，他在官制之外取得的人事影响便没有可以凭借的条文。
 
 年羹尧接手的杭州旗营有自己的官兵、训练、旗籍与钱粮，要守的是东南重镇。他可以办理驻防所涉的旗务和案件，也能为驻防请饷。浙江一省的钱粮、州县官的考核、民人案件的常规审转和各地绿营，仍沿原有渠道办理。这个范围还要按当时的杭州看。《八旗通志初集》已记雍正六年筹设乍浦水师营衙署，雍正七年（1729年）才有杭州官兵移驻，乾隆朝谕旨也把水师满兵设立记在七年。年羹尧到任那年，他手里还没有这支旗兵水师。
+
+<figure>
+  <a href="/images/personal/nian-gengyao-and-the-hangzhou-general/hangzhou-west-lake-qing.webp" title="查看原尺寸图片"><img src="/images/personal/nian-gengyao-and-the-hangzhou-general/hangzhou-west-lake-qing.webp" width="900" height="584" loading="lazy" decoding="async" alt="清代十八世纪中期杭州西湖与城郭全景图。" /></a>
+  <figcaption>清代十八世纪中期《西湖全景图》，呈现清代东南重镇杭州城郭与西湖地貌。<a href="https://clevelandart.org/art/2025.82.4">克利夫兰艺术博物馆藏 2025.82.4</a>，CC0。</figcaption>
+</figure>
 
 同称将军，外地的例子也未必相同。杭州、江宁和荆州驻防在有督抚、州县和绿营的地区，旗营在当地另有一套管理体系。盛京、宁古塔和黑龙江等地，将军往往还担着范围更广的区域军政，具体事务仍因地而异。宁古塔将军已移驻吉林，后世多称吉林将军。再往后看，伊犁将军辖下有驻兵、屯田和分任各城事务的官员，设职已是乾隆二十七年（1762年）。这个后来的例子能说明将军职权随驻地而异，放回雍正三年就早了。
 
@@ -49,6 +59,11 @@ draft: false
 ## 先交印，再议罪
 
 四月十二日己卯（1725年5月23日），《清世宗实录》卷三十一记雍正指责年羹尧举劾失当、扰及南坪寨和隐瞒青海蒙古饥荒，同一道谕旨又说他还能操练兵丁，命其“调补浙江杭州将军”。当时兼理巡抚事的甘肃提督岳钟琪奉命速赴西安署理川陕总督印务。抚远大将军印奉命送京，岳钟琪自己的奋威将军印若已无用，也要送回。五月中旬，岳钟琪已抵西安接替。年羹尧后来停在仪征候旨，雍正又催他赴任。调令的日期、交接和到任，中间各有一段路。
+
+<figure>
+  <a href="/images/personal/nian-gengyao-and-the-hangzhou-general/yongzheng-armoured.webp" title="查看原尺寸图片"><img src="/images/personal/nian-gengyao-and-the-hangzhou-general/yongzheng-armoured.webp" width="740" height="960" loading="lazy" decoding="async" alt="清代宫廷绘雍正皇帝戎装像，身披铠甲佩带弓箭。" /></a>
+  <figcaption>清宫绘雍正皇帝戎装像。清代佚名宫廷画师绘，<a href="https://commons.wikimedia.org/wiki/File:Armoured_Yongzheng.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
+</figure>
 
 六月二十八日（1725年8月6日），朝廷削去太保衔。七月二十日（8月27日），因郃阳修堡余银处分案，一等公降为二等公。七月二十五日（9月1日），因盐茶案又降三等公。七月二十七日（9月3日），雍正革去他的杭州将军，授闲散章京，令在杭州效力，由鄂弥达署理将军印务。到这一天，四月给他的旗营也交给了别人。八月初十（9月16日），他又降为一等精奇尼哈番，也就是后来定名的一等子爵。八月二十四日和二十六日（9月30日和10月2日），又降到后来所称的一等男爵和一等轻车都尉。
 
