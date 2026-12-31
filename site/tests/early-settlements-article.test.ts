@@ -75,7 +75,7 @@ describe("Volume I, Chapter 4, Section 4: early Holocene settlements and mobilit
       assert.doesNotMatch(svg, /<text/);
     }
     for (const text of [en, zh]) {
-      assert.equal((text.match(/<figcaption>/g) ?? []).length, 5);
+      assert.equal((text.match(/<figcaption>/g) ?? []).length, 8);
       const image = metadata(text).socialImage;
       assert.equal(image.width, 1200);
       assert.equal(image.height, 630);

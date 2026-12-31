@@ -112,6 +112,11 @@ draft: false
 
 **【史料/考古存在争议】** 桥头本身是什么地方，也有不同看法。台地上有墓葬、成坑的精美陶器和一组带石柱础的柱洞，磨盘和收割工具却很少。王佳静等人认为它是举行葬仪和宴饮的场所，平时没有人住；浙江的上山文化陈列资料则在台地南部标出一座半地穴房址，认为那一片可能是居住区。如果前一种看法成立，它说明的是另一种停留：住在别处的人，会为了死者和聚会回到同一个地方。[上山文化基本陈列资料](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3609/site/attach/0/e320be221f7f4f1d8fe9f5eed0e0f01e.pdf)
 
+<figure>
+  <img src="/images/personal/early-holocene-settlements-and-mobility/kuahuqiao-site-excavation.webp" width="1600" height="1063" alt="杭州跨湖桥遗址博物馆遗址厅内保留的探方、柱洞与文化层。" loading="lazy" decoding="async" />
+  <figcaption>杭州跨湖桥遗址博物馆内保留的探方、柱洞与居住堆积，年代距今约八千年。摄影：猫猫的日记本，来源 <a href="https://commons.wikimedia.org/wiki/File:Kuahuqiao_Site_Museum_06_2014-07.JPG">Wikimedia Commons</a>，CC BY SA 4.0。</figcaption>
+</figure>
+
 ## 华南：走开以后再回来
 
 再往南，石灰岩地区提供了现成的屋顶。桂林的甑皮岩是孤峰脚下的一个山洞，洞口朝向西南，背风向阳，旁边水洞里的地下河四季不断，周围的湖沼里螺蚌很多。遗址面积只有两百平方米左右，人们从距今约 12,000 年一直用到约 7,000 年，留下厚厚的螺壳层和二十多座墓。死者多是双腿蜷曲的蹲踞姿势，或者侧身屈肢。
@@ -123,6 +128,11 @@ draft: false
 福建漳平的奇和洞，把洞穴和房屋放到了一起。洞里有一片用河滩卵石铺成的地面，常被用来说明早期定居，但它属于距今 17,000 至 12,000 年的旧石器时代末期，不能算进全新世。时代更晚的地层里，人们用砂质土和烧土把地面垫平，上面留有柱洞、灶和木骨泥墙的残块。木骨泥墙是用树枝编成骨架再抹上泥，等于在天然洞穴里又隔出一间屋子。**【史料/考古存在争议】** 这座房子的年代，各处介绍不一，有的归入新石器时代早期，有的归入中期，这一期的总范围长达距今约 10,000 至 7,000 年。它能说明有人肯在洞里动工盖房，却不能用来证明福建一万年前已有定居村落。[2011年度十大考古新发现对奇和洞的介绍](https://www.sohu.com/a/223027022_556515) · [范志泉谈奇和洞遗址](https://news.ifeng.com/c/8TDEIBmCrKz)
 
 新的海岸线上也有了人。今天马祖列岛中的亮岛，出土了两具分别属于距今约 8,300 年和 7,600 年的人骨。前一位男性的耳道里长有骨瘤，这种病变常见于长期潜入冷水的人，研究者据此推测他以潜水捕捞为生。海水收走了旧的低地，也在大陆边缘造出海湾和岛屿，有人很快学会了靠新的海岸过日子。[亮岛人骨的体质研究报道](https://newtalk.tw/news/view/2017-09-14/97556)
+
+<figure>
+  <img src="/images/personal/early-holocene-settlements-and-mobility/zengpiyan-cave-site.webp" width="1600" height="1067" alt="广西桂林甑皮岩洞穴遗址内保留的考古发掘探方。" loading="lazy" decoding="async" />
+  <figcaption>广西桂林甑皮岩洞穴遗址内的发掘区，记录了华南全新世早期人群反复回到同一洞穴栖居的堆积。摄影：Zhangzhugang，来源 <a href="https://commons.wikimedia.org/wiki/File:Guilin_Zengpiyan_Yizhi_2012.10.03_15-55-45.jpg">Wikimedia Commons</a>，CC BY SA 3.0。</figcaption>
+</figure>
 
 <figure>
   <a href="/images/personal/early-settlements/paths-zh.svg" title="查看大图"><img src="/images/personal/early-settlements/paths-zh.svg" width="720" height="860" loading="lazy" decoding="async" alt="三栏对照北方、长江下游和华南在全新世初期的地形、代表遗址、住处、留下的器物、墓葬和停留方式。北方为湖滨、河流阶地和草原边缘，长江下游为盆地高台，华南为石灰岩洞穴和新海岸。底部一行说明各自仍不清楚的问题。" /></a>
@@ -156,6 +166,11 @@ draft: false
 人和土地的关系也在改变。可以推想，每年回到同一片河滩采集的人，会记得哪一丛草结籽最多，会清掉挡路的灌木，也会把吃剩的种子丢在住处周围肥沃的垃圾堆上。这些举动离种田还很远，却让植物和人的住处越来越近。四台的早期居民盖房时还没有栽培的粟，那里的炭化粟黍要到距今约 7,700 年以后的房屋里才成批出现，中间隔着两千多年。在北方的这个角落，房子走在了庄稼的前面。
 
 这段历史里没有一条统一的路。甑皮岩的人在洞穴之间轮转了几千年，始终没有盖起村子；东胡林有墓葬而没有房屋；四台很早就有房屋，两期遗存之间却缺了一千多年；上山一带从小聚落走到了带壕沟的大聚落。把它们排成从低到高的台阶，是后人看到结局以后的安排，对当时的人来说，每一种都是能把日子过下去的办法。
+
+<figure>
+  <img src="/images/personal/early-holocene-settlements-and-mobility/kuahuqiao-spindle-whorl.webp" width="1600" height="1200" alt="杭州跨湖桥遗址出土的陶纺轮与线轮。" loading="lazy" decoding="async" />
+  <figcaption>杭州跨湖桥遗址出土的陶纺轮与线轮，反映了定居时间拉长后聚落内持续开展的纺织手作。摄影：猫猫的日记本，来源 <a href="https://commons.wikimedia.org/wiki/File:Pottery_Spinning_Wheel_and_Thread_Wheel_Excavated_at_Kuahuqiao_Site_of_Hangzhou_2014-01.JPG">Wikimedia Commons</a>，CC BY SA 3.0。</figcaption>
+</figure>
 
 <figure>
   <a href="/images/personal/early-settlements/chain-zh.svg" title="查看大图"><img src="/images/personal/early-settlements/chain-zh.svg" width="720" height="880" loading="lazy" decoding="async" alt="自上而下的流程图：陆架被淹、河湖改道，磨盘陶器与储藏让一些地点值得再来，整营搬走的代价升高，出现留守基地与小队外出，反复使用留下活动面、灰坑、墓葬、房屋和壕沟。中间分出北方、长江下游、华南三条路，底部以虚线箭头指向第五章的栽培和第六章的村落，标明本期尚未发生。" /></a>
