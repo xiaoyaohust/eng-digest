@@ -15,6 +15,11 @@ draft: false
 
 东汉的荆州辖七郡：南阳、南郡、江夏、武陵、长沙、零陵、桂阳。刘表把州治设在襄阳，襄阳当时属南郡，南郡的郡治在江陵。后来常说的襄阳郡，是曹操得荆州之后才从南郡北部分出来的，《晋书·地理志》记为“魏武尽得荆州之地，分南郡以北立襄阳郡”。所以刘琮投降时，曹操接收的是旧有的七郡建制，驻有曹军的，是南阳和南郡的襄阳、江陵等核心城池。
 
+<figure>
+  <a href="/images/personal/cao-cao-red-cliffs-and-the-south-bank/jingzhou-city-wall.webp" title="查看原尺寸图片"><img src="/images/personal/cao-cao-red-cliffs-and-the-south-bank/jingzhou-city-wall.webp" width="1600" height="900" loading="lazy" decoding="async" alt="湖北荆州古城东门宾阳楼与城墙，即汉末南郡治所江陵故地。" /></a>
+  <figcaption>荆州古城东门宾阳楼及明清城墙，建于汉末南郡治所江陵故地。Fxqf摄，<a href="https://commons.wikimedia.org/wiki/File:%E8%8D%86%E5%B7%9E%E5%8F%A4%E5%9F%8E%E5%AE%BE%E9%98%B3%E6%A5%BC.jpg">Wikimedia Commons</a>，CC BY SA 4.0。</figcaption>
+</figure>
+
 江夏要复杂得多。这年春天孙权西征江夏，杀了太守黄祖，只是“虏其人民而还”，没有据守。曹操入荆州后任命刘表旧将文聘为江夏太守，统领本部兵马。另一边，刘表长子刘琦此前已出任江夏太守，带着一万多人驻在汉水入江处的夏口。一郡两太守，背后是两股互不相让的力量。
 
 长江以南的四郡，史书里看不到曹军进驻的记载。《三国志·刘巴传》说，刘巴北上投奔曹操，曹操“辟为掾，使招纳长沙、零陵、桂阳”。需要派人去招纳，说明这三郡还没有真正落入掌握。裴松之注引《零陵先贤传》，说刘巴到了零陵，“事不成”。赤壁战后，刘备南征四郡，武陵太守金旋、长沙太守韩玄、桂阳太守赵范、零陵太守刘度相继投降。他们在赤壁之前对曹操的态度，史书没有交代，能确定的只是这些地方的归属尚未落实。
@@ -51,6 +56,11 @@ draft: false
 
 这段话出自《周瑜传》正文，说话的是没有留下姓名的议者，《资治通鉴》几乎原样采录，把发言人写成“长史张昭等”。它代表了东吴朝堂当时的普遍判断：曹操拿到了刘表的舰队，长江已由双方共有。
 
+<figure>
+  <a href="/images/personal/cao-cao-red-cliffs-and-the-south-bank/mengchong-warship.webp" title="查看原尺寸图片"><img src="/images/personal/cao-cao-red-cliffs-and-the-south-bank/mengchong-warship.webp" width="450" height="389" loading="lazy" decoding="async" alt="北宋兵书《武经总要》中的蒙冲战船木刻插图。" /></a>
+  <figcaption>北宋曾公亮等编纂《武经总要》中的蒙冲战船图，展现了后世兵书对《三国志》所记“蒙冲斗舰”一类突击战船的描绘。<a href="https://commons.wikimedia.org/wiki/File:Mengchong.png">Wikimedia Commons</a>，公有领域。</figcaption>
+</figure>
+
 曹操追击刘备时急于抢占江陵，《先主传》说是因为“江陵有军实，恐先主据之”。到江陵后，他用刘表留下的船、荆州的水手和北方的步骑一同东进，《武帝纪》记他“自江陵征备，至巴丘”。《周瑜传》写赤壁初战，“公军败退，引次江北”，可见曹军原先在南岸也有部署，交战失利才退回北岸。水陆俱下就是曹操原定的打法，赤壁是这套打法在江面上输掉的结果。
 
 曹操给孙权的信里自称“今治水军八十万众”，是恫吓之辞。裴注引《江表传》记周瑜的估计，北方士兵“不过十五六万，且军已久疲”，刘表降众“亦极七八万耳，尚怀狐疑”。周瑜有为主战打气的动机，但北军疲惫、降军未附这两点，和荆州的现状吻合。
@@ -78,6 +88,11 @@ draft: false
 > 今北土既未平安，加马超、韩遂尚在关西，为操后患。且舍鞍马，仗舟楫，与吴越争衡，本非中国所长。又今盛寒，马无藁草，驱中国士众远涉江湖之间，不习水土，必生疾病。
 
 后来的记载几乎一一应验。《武帝纪》说“公至赤壁，与备战，不利。于是大疫，吏士多死者，乃引军还”，《吴主传》说曹军“士卒饥疫，死者大半”。曹操事后写信给孙权，也说“赤壁之役，值有疾病，孤烧船自退”。所以我不太同意裴松之把疾疫归于天意。冬季远征、北方士兵不服水土，这些风险战前就被对手点破，曹操选择了承担。急攻有它的理由，也是一场押上主力的赌博，赌的是在疾病蔓延和联军成形之前结束战事。
+
+<figure>
+  <a href="/images/personal/cao-cao-red-cliffs-and-the-south-bank/fierce-battle-red-cliff.webp" title="查看原尺寸图片"><img src="/images/personal/cao-cao-red-cliffs-and-the-south-bank/fierce-battle-red-cliff.webp" width="464" height="900" loading="lazy" decoding="async" alt="清代乾隆时期彩绘立轴《赤壁鏖兵图》，描绘江面战船烈火熊熊、峭壁耸立。" /></a>
+  <figcaption>清乾隆时期（1736至1795年）佚名画作《赤壁鏖兵图》，表现后世视觉记忆中的赤壁火攻江战。<a href="https://clevelandart.org/art/2025.97">克利夫兰艺术博物馆藏 2025.97</a>，CC0。</figcaption>
+</figure>
 
 <figure>
   <a href="/images/personal/chibi-south-bank/choices-zh.svg"><img src="/images/personal/chibi-south-bank/choices-zh.svg" width="720" height="644" loading="lazy" decoding="async" alt="急攻与缓图的权衡矩阵。四行约束分别是荆州消化程度、孙刘整合速度、关中西北隐患、季节与后勤。缓图一列（贾诩先安荆州）：有时间整编降军、接管江南诸郡、积蓄粮草；孙刘有时间巩固同盟，刘备可抢先收取江南四郡；主力难以长期驻在南方，马超、韩遂仍在关西；可以避开隆冬，就地征粮。急攻一列（裴松之的辩护）：荆州人心向孙刘，抚安难以奏效；趁刘备新败、同盟初成时出击，周瑜只带来三万人；正因关右不稳，只能速战；隆冬缺草料，北方士卒不服水土，周瑜战前已料到疾病。底部写实际结果：曹操选择急攻，冬季在赤壁失利，军中大疫，引军北还，曹仁守江陵一年多后弃城，江南四郡归附刘备。" /></a>
