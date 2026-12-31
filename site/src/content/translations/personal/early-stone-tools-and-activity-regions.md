@@ -47,6 +47,11 @@ draft: false
 
 泥河湾盆地位于今天河北西北部和山西东北部交界一带。远古的湖泊与入湖水流曾把细泥和砂砾铺在盆地里，人和动物到过水边，后来沉积物又盖住了部分活动遗迹。湖岸会随着水位移动，露出的地面与出产石料的地方也会变。今天能比较的几处点位，相当于这一过程里碰巧保存下来的几个断面。[马圈沟早期遗址与古湖沉积](https://doi.org/10.1038/nature02829)、[泥河湾三处遗址的石器比较](https://pmc.ncbi.nlm.nih.gov/articles/PMC8288396/)。
 
+<figure>
+  <a href="/images/personal/early-stone-tools-and-activity-regions/nihewan-basin-terraces.webp" title="查看原尺寸图片"><img src="/images/personal/early-stone-tools-and-activity-regions/nihewan-basin-terraces.webp" width="1200" height="798" loading="lazy" decoding="async" alt="河北西北部泥河湾盆地的古湖相与河流相沉积阶地外景。" /></a>
+  <figcaption>河北泥河湾盆地沉积阶地外景，古湖滨堆积保存了马圈沟、小长梁、东谷坨等早更新世石器遗址。黑夜有灯摄，<a href="https://commons.wikimedia.org/wiki/File:%E6%B3%A5%E6%B2%B3%E6%B9%BE_-_panoramio.jpg">Wikimedia Commons</a>，CC BY 3.0。</figcaption>
+</figure>
+
 马圈沟最低含石器层的研究给出约 166 万年前的年代，并报道了被解释为石器加工动物组织留下的骨面痕迹。这样就可以把石头和一种活动放到同一个问题里看：附近既有可加工的动物组织，也有可以产生锋刃的石料。骨痕即使支持切割，也还需要别的证据才能判断动物是怎样死的、人取到了哪些部位、肉和骨有没有被带走。这个区分影响对遗址的理解。短暂停留处理一个部位和在这里长期获取食物，会留下很不同的遗留物分布。[马圈沟的石器与动物骨骼报告](https://doi.org/10.1038/nature02829)。
 
 小长梁和东谷坨相距很近，两处古人类都大量使用附近的燧石角砾。这样的石料由有棱角的小块组成，石块之间还可能有裂隙。一块料能从哪里下手，常受天然形状限定。小长梁的石器报告和东谷坨的比较发现，两处都能辨认出拿着石核直接用石锤敲击，也见到把石核搁在石砧上从上方敲击的办法。后者称为两极剥片。石核小到手里不好把持时，石砧可以提供支撑，制品上也常留下上下受力造成的破碎。两处原料相近，出土组合中的技术比例却有差别，东谷坨的自由手剥片在该项研究里更加常见。[东谷坨的剥片技术与小长梁对比](https://doi.org/10.1371/journal.pone.0185101)。
@@ -78,6 +83,11 @@ draft: false
 ## 百色的一块手斧怎样获得年代
 
 广西百色盆地沿右江展开。河水搬来并磨圆的石块后来留在阶地里，史前打制者可以就地挑选适合敲击的大块料。木头难保存，石器木柄也很少留下，考古学家所说的手斧，指一种经过整形并具有一定刃部布局的大型石器，名称并不直接说明握法。百色一些标本由石英岩等当地河滩砾石打成，两面都经过剥片。另一部分器物以别的方式修出尖端或切削边缘。地点之间的材料组成与器形也有变化。[百色盆地枫树岛两面器研究](https://www.sciencedirect.com/science/article/pii/S0047248414000396)。
+
+<figure>
+  <a href="/images/personal/early-stone-tools-and-activity-regions/acheulean-biface-comparison.webp" title="查看原尺寸图片"><img src="/images/personal/early-stone-tools-and-activity-regions/acheulean-biface-comparison.webp" width="1600" height="1600" loading="lazy" decoding="async" alt="法国圣阿舍利出土的早旧石器时代两面打制阿舍利手斧两面观，供形制对照。" /></a>
+  <figcaption>法国圣阿舍利出土的典型两面打制阿舍利手斧（图卢兹自然历史博物馆藏），常被拿来与广西百色盆地的大型砾石手斧作形制对照。Didier Descouens摄，<a href="https://commons.wikimedia.org/wiki/File:Biface_de_St_Acheul_MHNT.jpg">Wikimedia Commons</a>，CC BY SA 4.0。</figcaption>
+</figure>
 
 2000 年，侯亚梅、里克·波茨等人发表了百色石器与玻璃陨石的共同出土情况，并报告玻璃陨石约 80.3 万年前的年代。玻璃陨石是大撞击造成的熔融物冷却形成的颗粒，名称虽带陨石，成分主要来自地球表面被熔化的物质。实验室测到的是撞击形成玻璃的时间。要把这个年龄用于石器，现场首先要证明两者在沉积中的关系。若河水把早先沉下去的玻璃翻出来，跟很晚才掉进去的石器混在一起，同一层里的两件东西便不能共享一个年代。枫树岛等地点的研究价值正在于发掘记录提供了同层关系，并据沉积状况讨论玻璃有没有被再搬运。[百色盆地原始年代论文](https://doi.org/10.1126/science.287.5458.1566)、[枫树岛地层与石器报告](https://www.sciencedirect.com/science/article/pii/S0047248414000396)。
 
