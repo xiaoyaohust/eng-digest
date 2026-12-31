@@ -24,6 +24,11 @@ draft: false
 
 轧棉机的例子更直接。惠特尼在1793年造出的机器省去了脱籽的人工，种棉和摘棉却仍然要靠人手。棉花变得有利可图，种植园主便要更多土地和更多奴隶。美国的奴隶人数在1800年接近九十万，到1860年达到三百九十五万。人数增长里有自然繁衍的部分，轧棉机的作用是让这套制度更赚钱，也更难放弃。
 
+<figure>
+  <a href="/images/personal/technology-and-political-order/cotton-gin-1869.webp" title="查看原尺寸图片"><img src="/images/personal/technology-and-political-order/cotton-gin-1869.webp" width="800" height="600" loading="lazy" decoding="async" alt="1869年《哈珀斯周刊》刊载的版画，描绘美国南方黑奴操作早期轧棉机。" /></a>
+  <figcaption>1869年《哈珀斯周刊》所载版画，描绘美国南方奴隶操作早期轧棉机。威廉·谢泼德绘，美国国会图书馆藏，<a href="https://commons.wikimedia.org/wiki/File:Cotton_gin_harpers.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
+</figure>
+
 铁路和飞机进入战争，也要这样看。1914年夏天，欧洲各国按事先排好的时刻表，用火车把军队送往边境。到第二次世界大战，轰炸机把战火带到后方城市，1945年8月又在广岛和长崎投下原子弹。它们在战争里是动员和杀伤的工具，把它们当成一套失灵的和平装置，是找错了对象。
 
 核武器的情况要分开说。核大国之间至今没有打过全面战争，有限的冲突却发生过。1969年3月，中苏军队在珍宝岛交火，两国当时都有核武器。1999年，印度和巴基斯坦在卡吉尔打了一场有限战争，距离两国1998年的核试验只有一年。大战没有发生，许多人归功于核威慑。贝尔和米勒2015年的统计研究则认为，双方都有核武器的国家，彼此开战的可能性并没有显著降低。这场争论还没有定论，能确定的只有一点：边界争端没有因为核武器而消失。
@@ -41,6 +46,11 @@ draft: false
 
 海一直这么宽，决裂却发生在七年战争之后。英国国债从1756年的七千五百万英镑涨到1763年的一亿三千三百万，战后又在北美留驻一万人的军队，议会于是要殖民地分担开支。殖民地早已有了自己的议事机构，弗吉尼亚的民选议会在1619年就开过会。1765年，反对印花税的各殖民地代表声明，只有本地议会才能向他们征税。次年英国议会通过《宣示法案》，宣称自己有权在一切事务上约束殖民地。双方争的是谁说了算。开战以后，1778年与法国的同盟又给了独立一方关键的外援。
 
+<figure>
+  <a href="/images/personal/technology-and-political-order/boston-tea-party.webp" title="查看原尺寸图片"><img src="/images/personal/technology-and-political-order/boston-tea-party.webp" width="1600" height="917" loading="lazy" decoding="async" alt="十九世纪石版画，描绘1773年波士顿倾茶事件中殖民地居民在港口倾倒茶箱的场景。" /></a>
+  <figcaption>1846年纳撒尼尔·柯里尔石版画《波士顿港倾茶》，表现1773年北美殖民地围绕征税权爆发的冲突。<a href="https://commons.wikimedia.org/wiki/File:Boston_Tea_Party_w.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
+</figure>
+
 同一片海的另一头，牙买加走了另一条路。那里从1664年起就有议会，也抗议过《宣示法案》的原则，却没有加入独立。历史学者克莱顿提醒过，十三州独立时，西半球至少还有十九个英国殖民地留在帝国里。牙买加的奴隶远多于白人，种植园主害怕起义，需要英军保护。1775年12月，牙买加议会还专门致信国王，感谢他答应派兵。
 
 所以这个类比能保留的部分不多：边缘社会有了自己的生产和政治机构，就很可能会争管辖权。争到什么地步，要看税收、债务、安全和外援。把它搬到火星上，就只剩推测了。通信延迟尤其不能照搬，电波从火星到地球单程最多约二十分钟，比十八世纪横渡大西洋的信件快得多。火星居民要靠设备供应空气和水，谁控制补给，谁就握着当年伦敦没有的筹码。1967年的《外层空间条约》又禁止各国对天体主张主权，将来的管辖权从哪里来，眼下没有答案。
@@ -55,6 +65,11 @@ draft: false
 物质极大丰富如果真能实现，会拿掉一大类冲突，因为很多争斗确实是为了活下去。有些东西却不会随产量增加，官职就是其中之一。
 
 中世纪的威尼斯可以拿来检验这个想法。长途贸易让一批商人富了起来，他们用财力限制总督的权力，1172年建立了议会。财富继续增长，门却慢慢关上了。1297年起的一系列法令改变了大议会的入选资格，到1323年，席位已经变成少数家族世袭的权利，这些家族后来又把别人挡在最赚钱的远洋贸易之外。1310年，几家贵族密谋推翻政府，事败之后，威尼斯设立了十人委员会来监视政敌。
+
+<figure>
+  <a href="/images/personal/technology-and-political-order/venice-doges-palace.webp" title="查看原尺寸图片"><img src="/images/personal/technology-and-political-order/venice-doges-palace.webp" width="1600" height="1144" loading="lazy" decoding="async" alt="十八世纪画家卡纳莱托笔下的威尼斯总督府与潟湖仪仗船只。" /></a>
+  <figcaption>卡纳莱托所绘威尼斯总督府与海滨仪仗，威尼斯大议会与十人委员会便设于此。<a href="https://commons.wikimedia.org/wiki/File:Canaletto_-_Doge_of_Venice_Departing_for_the_Lido.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
+</figure>
 
 威尼斯远远谈不上人人富足，它只能说明一件较小的事：城市变富，没有让人们对谁能坐进议会变得不在乎。总督只有一位，荣誉如果人人都有，也就不再是荣誉。由此往前推一步，是我的看法。一座太空城的空气再充足，也总要有人决定谁来管阀门，出了事故由谁负责，谁有权修改安全规则。这类问题靠增产解决不了。
 
