@@ -29,9 +29,19 @@ The records disagree about the altitude. A NASA memorial article says about 80 m
 
 The men of Soyuz 11 never left their ship. To find the moments closest to being lost, we have to look at the people who went outside.
 
+<figure>
+  <a href="/images/personal/adrift-in-space/soyuz-11-crew.webp" title="Open full size image"><img src="/images/personal/adrift-in-space/soyuz-11-crew.webp" width="836" height="448" loading="lazy" decoding="async" alt="Commemorative 1971 Soviet postage stamp showing the three Soyuz 11 cosmonauts Georgy Dobrovolsky, Vladislav Volkov, and Viktor Patsayev." /></a>
+  <figcaption>Georgy Dobrovolsky, Vladislav Volkov, and Viktor Patsayev on a 1971 Soviet commemorative stamp. USSR Post, <a href="https://commons.wikimedia.org/wiki/File:Soyuz_11_crew.jpg">Wikimedia Commons</a>, Public domain.</figcaption>
+</figure>
+
 ## The nearest approaches
 
 On February 7, 1984, during the Challenger mission STS 41B, Bruce McCandless flew out of the cargo bay wearing the Manned Maneuvering Unit, with no line of any kind attached. At his farthest he was about 98 meters from the shuttle. On the same day Robert Stewart took the same unit out to about 91 meters. The photograph of McCandless became famous: a small white figure hung above the blue Earth, to all appearances helpless and alone.
+
+<figure>
+  <a href="/images/personal/adrift-in-space/bruce-mccandless-mmu.webp" title="Open full size image"><img src="/images/personal/adrift-in-space/bruce-mccandless-mmu.webp" width="1600" height="1600" loading="lazy" decoding="async" alt="Astronaut Bruce McCandless II floating untethered above the curved blue Earth in the Manned Maneuvering Unit during Challenger mission STS 41B in February 1984." /></a>
+  <figcaption>Bruce McCandless II flies untethered in the Manned Maneuvering Unit above Earth during STS 41B on February 7, 1984. Photograph by NASA, <a href="https://commons.wikimedia.org/wiki/File:Bruce_McCandless_II_during_EVA_in_1984.jpg">Wikimedia Commons</a>, Public domain.</figcaption>
+</figure>
 
 The argument beforehand had been practical. NASA managers wanted the two men on a tether some ninety meters long or more, and paid for a device like an oversize fishing reel to wind it in. The astronauts objected. A long line could catch on an antenna, the robot arm, or someone's foot, and flying free would be safer. They could say so because two safeguards stood behind them. The unit ran on nitrogen thrusters and could bring its wearer home, and if it failed, the shuttle could fly over and collect him. On the second spacewalk, two days later, a foot restraint floated out of the bay. The commander did steer Challenger over to it, and McCandless caught it by hand.
 
@@ -40,6 +50,11 @@ Among the unplanned scares, the most widely told dates from December 1977. The S
 Another case has no name attached. In May 2014 the magazine *Air & Space* quoted Joe Tanner, who had made seven spacewalks and once headed the spacewalk branch of the NASA astronaut office. He could think of only one instance in which somebody was completely untethered on a spacewalk. It lasted a few seconds, and he would rather not say who it was. This is a veteran's recollection. It comes with no date, and I found no public incident report, so I can only pass it on as he told it.
 
 On the International Space Station the safeguard of the shuttle is gone. A station cannot turn around and chase a person. The protection moved onto the astronaut instead. A long tether on a spring reel runs back to the airlock. A short one at the waist is clipped from one handrail to the next. On the back sits a small propulsion pack called SAFER, short for Simplified Aid for EVA Rescue. It was test flown from the shuttle in September 1994. It too fires nitrogen, and it can stop a tumble by itself. All its gas together can change a person's speed by about 3 meters per second, enough for an emergency only. When the European Space Agency described it in 2017, it had never been used outside of tests.
+
+<figure>
+  <a href="/images/personal/adrift-in-space/ed-white-gemini-4.webp" title="Open full size image"><img src="/images/personal/adrift-in-space/ed-white-gemini-4.webp" width="1488" height="998" loading="lazy" decoding="async" alt="Astronaut Edward White floating outside the Gemini 4 spacecraft above Earth, attached by a gold wrapped umbilical tether." /></a>
+  <figcaption>Edward White tethered to Gemini 4 during the first American spacewalk in June 1965, showing the umbilical line that kept early spacewalkers linked to their craft. Photograph by NASA, <a href="https://commons.wikimedia.org/wiki/File:Astronaut_Edward_White_first_American_spacewalk_Gemini_4.jpg">Wikimedia Commons</a>, Public domain.</figcaption>
+</figure>
 
 <figure>
   <a href="/images/personal/adrift-in-space/boundary-en.svg"><img src="/images/personal/adrift-in-space/boundary-en.svg" width="720" height="896" loading="lazy" decoding="async" alt="Moments when human spaceflight came closest to the boundary. In 1971 Soyuz 11 loses pressure at 129 to 168 kilometers, three die, and the bodies land with the capsule. In 1977 Romanenko leans out without his tether fastened, still held by an umbilical. In 1984 McCandless flies about 98 meters out with no tether and returns on the Manned Maneuvering Unit. In 1994 the SAFER rescue pack is test flown. In the station era a long tether, a short tether, and SAFER form three layers. People lost adrift: zero." /></a>

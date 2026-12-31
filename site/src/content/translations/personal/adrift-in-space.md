@@ -26,9 +26,19 @@ draft: false
 
 联盟11号的三个人没有离开过飞船。要找最接近漂失的时刻，得去看出舱的人。
 
+<figure>
+  <a href="/images/personal/adrift-in-space/soyuz-11-crew.webp" title="查看原尺寸图片"><img src="/images/personal/adrift-in-space/soyuz-11-crew.webp" width="836" height="448" loading="lazy" decoding="async" alt="1971年苏联纪念邮票上的联盟11号三名宇航员肖像，分别为多布罗沃利斯基、沃尔科夫和帕察耶夫。" /></a>
+  <figcaption>1971年苏联纪念邮票上的联盟11号乘员多布罗沃利斯基、沃尔科夫与帕察耶夫。苏联邮政发行，<a href="https://commons.wikimedia.org/wiki/File:Soyuz_11_crew.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
+</figure>
+
 ## 离漂走最近的几次
 
 1984年2月7日，挑战者号执行STS 41B任务，布鲁斯·麦坎德利斯背着载人机动装置飞出货舱，身上没有任何绳索，最远离开航天飞机约98米。同一天，罗伯特·斯图尔特也用这套装置飞到了约91米外。麦坎德利斯的那张照片流传极广，一个小小的白色人影悬在蓝色地球上方，看上去孤立无援。
+
+<figure>
+  <a href="/images/personal/adrift-in-space/bruce-mccandless-mmu.webp" title="查看原尺寸图片"><img src="/images/personal/adrift-in-space/bruce-mccandless-mmu.webp" width="1600" height="1600" loading="lazy" decoding="async" alt="1984年2月挑战者号任务期间，宇航员布鲁斯·麦坎德利斯穿戴载人机动装置在蓝色地球上方无绳悬浮。" /></a>
+  <figcaption>1984年2月7日STS 41B任务期间，布鲁斯·麦坎德利斯穿戴载人机动装置在地球上方无绳飞行。NASA摄，<a href="https://commons.wikimedia.org/wiki/File:Bruce_McCandless_II_during_EVA_in_1984.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
+</figure>
 
 事先的争论倒是很实际。NASA管理层本来想给他们拴一根将近百米甚至更长的绳子，还花钱做了一个像大号渔轮的收绳器。两名宇航员反对，理由是长绳容易缠住天线、机械臂或者人的脚，不系反而安全。他们敢这样说，因为背后有两道保险：身上的装置用氮气推进，可以自己飞回来，万一失灵，航天飞机还能开过去接人。两天后的第二次出舱中，一个脚部固定架漂出货舱，指令长果然操纵航天飞机靠过去，让麦坎德利斯一把抓住了它。
 
@@ -37,6 +47,11 @@ draft: false
 另一次没有名字。2014年5月，美国《航空与航天》杂志采访了乔·坦纳，他七次出舱，主管过NASA宇航员办公室的出舱事务。他说自己只想得起一次，有人在太空行走时完全没有系绳，只有几秒钟，是谁他不愿说。这是一位老手的回忆，没有日期，也找不到公开的事故记录，我只能照原样转述。
 
 到了国际空间站，航天飞机那道保险没有了，空间站不可能掉头去追一个人。保护于是都加在宇航员身上。一根自动收放的长绳连着气闸舱，腰间的短绳随着移动从一根扶手换扣到下一根，背后还有一个叫SAFER的小型推进背包。它1994年9月在航天飞机上试飞，同样喷氮气，能自动止住翻滚，全部燃料合起来只能提供每秒约3米的速度变化，只够应急。欧洲航天局2017年介绍它时说，除了测试，它从来没有派上过用场。
+
+<figure>
+  <a href="/images/personal/adrift-in-space/ed-white-gemini-4.webp" title="查看原尺寸图片"><img src="/images/personal/adrift-in-space/ed-white-gemini-4.webp" width="1488" height="998" loading="lazy" decoding="async" alt="1965年双子座4号任务中，宇航员爱德华·怀特借金色包覆脐带缆与飞船相连，在地球上方进行舱外活动。" /></a>
+  <figcaption>1965年6月双子座4号任务中，爱德华·怀特系着脐带缆在舱外漂浮，呈现早期出舱活动与飞船之间的物理连接。NASA摄，<a href="https://commons.wikimedia.org/wiki/File:Astronaut_Edward_White_first_American_spacewalk_Gemini_4.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
+</figure>
 
 <figure>
   <a href="/images/personal/adrift-in-space/boundary-zh.svg"><img src="/images/personal/adrift-in-space/boundary-zh.svg" width="720" height="896" loading="lazy" decoding="async" alt="载人航天史上最接近太空边界的几个节点。1971年联盟11号在129至168公里高度失压，三人遇难，遗体随返回舱落地。1977年罗曼年科没有扣好安全绳，缆线仍连着空间站。1984年麦坎德利斯无绳飞离约98米，靠载人机动装置自主返回。1994年SAFER应急背包试飞。空间站时代有长绳、短绳和SAFER三层保护。漂失人数为零。" /></a>
