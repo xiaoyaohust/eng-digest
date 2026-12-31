@@ -61,6 +61,11 @@ draft: false
 
 裴文中毕业于北京大学地质学系，进入地质调查所工作后参加周口店发掘。1929 年，他还是年轻的野外工作者。12 月 2 日发现的头盖骨，保存了此前牙齿材料无法显示的颅部结构。[古脊椎所关于裴文中的介绍](https://www.ivpp.cas.cn/kxcb/kpdt/202401/t20240123_6963585.html)记录了这个日期和他的研究经历。
 
+<figure>
+  <a href="/images/personal/zhoukoudian-peking-man-and-homo-erectus/zhoukoudian-locality-1.webp" title="查看原尺寸图片"><img src="/images/personal/zhoukoudian-peking-man-and-homo-erectus/zhoukoudian-locality-1.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="北京周口店第一地点猿人洞石灰岩裂隙遗址，1929年裴文中在此发现首枚北京人头盖骨。" /></a>
+  <figcaption>周口店第一地点（龙骨山）猿人洞发掘遗址，1929年12月裴文中在此发现第一颗北京人头盖骨。Siyuwj摄，<a href="https://commons.wikimedia.org/wiki/File:The_site_of_the_first_discovered_skull_cap_of_Peking_Man.JPG">Wikimedia Commons</a>，CC BY SA 3.0。</figcaption>
+</figure>
+
 这件材料的重要性，在于可以用一组相互联系的结构检查早先分类。研究者终于能够比较额部、眉脊、颅顶及枕部等区域，而不必让牙齿独自承担全部判断。较完整的头盖骨也不等于一颗完整无缺的人头，面部、下颌与身体其他部位的认识，仍要依靠其他材料。
 
 头盖骨离开沉积时，发现也没有结束。硬结的围岩需要谨慎清理，破片需要判断位置，标本与层位记录需要对应。修理者和野外工人的技术，直接决定哪些细节还能保留下来。研究史若只记下最后捧起化石的人，就会把这些使证据可用的劳动隐藏起来。
@@ -135,6 +140,11 @@ Goldberg、Weiner 等人 2001 年的[遗址形成过程研究](https://doi.org/1
 
 周口店的用火形象形成很早。烧骨、受热石块、炭屑和被解释为灰烬的沉积，使研究者把洞穴与人类使用火联系起来。火如果能够反复利用，会影响食物处理、温度条件和活动安排，因此它成为理解北京人生活的关键问题。争论也恰好发生在“看见受热”与“证明人在原地控制火”之间。
 
+<figure>
+  <a href="/images/personal/zhoukoudian-peking-man-and-homo-erectus/zhoukoudian-ash-layer.webp" title="查看原尺寸图片"><img src="/images/personal/zhoukoudian-peking-man-and-homo-erectus/zhoukoudian-ash-layer.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="周口店北京人遗址第一地点洞穴剖面中的深色灰烬堆积层。" /></a>
+  <figcaption>周口店第一地点剖面中被称为灰烬层的堆积，是北京人用火争论的核心现场证据。Siyuwj摄，<a href="https://commons.wikimedia.org/wiki/File:Ash_layer_of_the_ape_hall,_Peking_Man_Site.JPG">Wikimedia Commons</a>，CC BY SA 3.0。</figcaption>
+</figure>
+
 1998 年，Weiner、徐钦琦、Goldberg、刘金毅与 Bar Yosef 对第 10 层相关证据进行检查，报告存在烧过的骨骼，却没有找到支持原地燃烧的直接灰烬或木炭记录。[这项研究](https://doi.org/10.1126/science.281.5374.251)质疑的是特定材料能否证明原位燃烧，不能概括为所有层位从来没有火，更不能把未检出某类残留等同于证明北京人没有用火能力。
 
 2009 年开始的新发掘，获得了可以保留空间关系的新材料。高星、张双权、张乐、陈福友等人在 2017 年发表的[用火研究](https://doi.org/10.1086/692501)，重点提出第 4 层存在原地用火证据，并强调更下部层位仍需进一步检验。第 4 层的新结果可以改变对这一层的判断，却不能直接覆盖第 8 至第 10 层的所有争论。
@@ -153,6 +163,11 @@ Goldberg、Weiner 等人 2001 年的[遗址形成过程研究](https://doi.org/1
 ## 战争带走了原物 记录使研究得以继续
 
 1937 年，日本全面侵华战争打断了周口店的持续发掘。野外工作受阻，人员与收藏的安全成为直接问题。到 1941 年，协和医学院保存的大批北京人化石，在准备转移保护的背景下失踪。战争改变的不只是研究进度，还改变了后人能够接触到的材料种类。
+
+<figure>
+  <a href="/images/personal/zhoukoudian-peking-man-and-homo-erectus/peking-man-reconstruction.webp" title="查看原尺寸图片"><img src="/images/personal/zhoukoudian-peking-man-and-homo-erectus/peking-man-reconstruction.webp" width="1600" height="1472" loading="lazy" decoding="async" alt="魏敦瑞依据周口店原标本复原的北京人女性头骨正侧视图。" /></a>
+  <figcaption>魏敦瑞复原的北京人头骨图，与模型、测量记录一起使1941年原标本失踪后的研究得以延续。Franz Weidenreich绘，<a href="https://commons.wikimedia.org/wiki/File:Peking_Man_Weidenreich.png">Wikimedia Commons</a>，公有领域。</figcaption>
+</figure>
 
 关于化石最终去了哪里，出现过沉船、被埋藏、遭扣押等多种说法。【史料存在争议】这些线索没有形成足以确认最终去向的证据链，不能把某一种叙述写成已经查明的结局。北京市文物部门的[遗失事件介绍](https://wwj.beijing.gov.cn/bjww/wwjzzcslm/1737418/1738090/wwgs/623000/index.html)记录了保护转移的安排与后来出现的不同说法。
 

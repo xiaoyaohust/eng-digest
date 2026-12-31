@@ -69,6 +69,11 @@ A significant discovery depends on the ability to preserve its information as we
 
 Pei Wenzhong graduated in geology from Peking University and joined the Geological Survey before working at Zhoukoudian. He was still a young field researcher in 1929. The skullcap discovered on December 2 preserved cranial structures unavailable from the earlier dental material. [The IVPP's account of Pei](https://www.ivpp.cas.cn/kxcb/kpdt/202401/t20240123_6963585.html) records the discovery date and his scientific career.
 
+<figure>
+  <a href="/images/personal/zhoukoudian-peking-man-and-homo-erectus/zhoukoudian-locality-1.webp" title="Open full size image"><img src="/images/personal/zhoukoudian-peking-man-and-homo-erectus/zhoukoudian-locality-1.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="Excavated limestone fissure at Zhoukoudian Locality 1 marking the spot where Pei Wenzhong uncovered the first Peking Man skullcap in 1929." /></a>
+  <figcaption>Zhoukoudian Locality 1 (Dragon Bone Hill), marking the limestone fissure where Pei Wenzhong discovered the first Peking Man skullcap in December 1929. Photograph by Siyuwj, <a href="https://commons.wikimedia.org/wiki/File:The_site_of_the_first_discovered_skull_cap_of_Peking_Man.JPG">Wikimedia Commons</a>, CC BY SA 3.0.</figcaption>
+</figure>
+
 The specimen allowed earlier classification to be checked using connected structures. Researchers could compare the frontal region, brow, vault, and occipital region without asking teeth to support every inference. A relatively complete skullcap still differs from a complete head. Understanding the face, lower jaw, and rest of the body required other evidence.
 
 Removal from the deposits did not complete the discovery. Hardened matrix needed careful preparation; fragments required positioning; specimen identities had to remain linked to stratigraphy. Preparators and field workers directly affected which details survived. A history remembering only the person who lifted a fossil conceals labor that made it usable evidence.
@@ -143,6 +148,11 @@ Regional tool traditions will receive separate treatment in a later installment.
 
 The association of Zhoukoudian with fire developed early. Burned bones, heated stones, charcoal, and sediments interpreted as ash connected the cave with human fire use. Repeated access to fire could affect food processing, thermal conditions, and activities, making it central to interpretations of Peking Man. Debate concerned the steps between recognizing heating and establishing human control of fire in place.
 
+<figure>
+  <a href="/images/personal/zhoukoudian-peking-man-and-homo-erectus/zhoukoudian-ash-layer.webp" title="Open full size image"><img src="/images/personal/zhoukoudian-peking-man-and-homo-erectus/zhoukoudian-ash-layer.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="Exposed cave sediments and dark ash bearing deposit inside Locality 1 at the Zhoukoudian Peking Man site." /></a>
+  <figcaption>Stratified sediments and ash bearing layers exposed at Zhoukoudian Locality 1, central to long running debates over early hominin fire use. Photograph by Siyuwj, <a href="https://commons.wikimedia.org/wiki/File:Ash_layer_of_the_ape_hall,_Peking_Man_Site.JPG">Wikimedia Commons</a>, CC BY SA 3.0.</figcaption>
+</figure>
+
 In 1998, Weiner, Qinqi Xu, Goldberg, Jinyi Liu, and Bar Yosef investigated evidence associated with Layer 10. They reported burned bones without direct ash or charcoal evidence supporting combustion in place. [Their study](https://doi.org/10.1126/science.281.5374.251) challenged the interpretation of particular material. It did not establish an absence of fire throughout all layers or prove that Peking Man lacked the ability to use it.
 
 New excavation beginning in 2009 recovered material with preserved spatial relationships. [A 2017 study](https://doi.org/10.1086/692501) by Xing Gao, Shuangquan Zhang, Yue Zhang, and Fuyou Chen argued for evidence of fire use in place in Layer 4, while calling for further investigation of lower horizons. Findings in Layer 4 can revise that layer's interpretation without automatically settling every issue concerning Layers 8 to 10.
@@ -161,6 +171,11 @@ In 2022, Chao Huang, Jingshu Li, and Xing Gao published X ray diffraction resear
 ## Wartime loss made surviving documentation indispensable
 
 The expansion of Japan's invasion of China in 1937 interrupted sustained excavation at Zhoukoudian. Fieldwork became unsafe, and protecting staff and collections became an immediate concern. In 1941, a major collection of Peking Man fossils held at Peking Union Medical College disappeared amid preparations for protective transfer. The war changed the kinds of material later researchers could examine as well as the pace of work.
+
+<figure>
+  <a href="/images/personal/zhoukoudian-peking-man-and-homo-erectus/peking-man-reconstruction.webp" title="Open full size image"><img src="/images/personal/zhoukoudian-peking-man-and-homo-erectus/peking-man-reconstruction.webp" width="1600" height="1472" loading="lazy" decoding="async" alt="Franz Weidenreich's anatomical reconstruction of a female Peking Man skull in frontal and side views." /></a>
+  <figcaption>Franz Weidenreich's anatomical reconstruction of a Peking Man skull, part of the casts and monographs that enabled continued study after the 1941 wartime loss of the originals. Drawing by Franz Weidenreich, <a href="https://commons.wikimedia.org/wiki/File:Peking_Man_Weidenreich.png">Wikimedia Commons</a>, Public domain.</figcaption>
+</figure>
 
 Shipwrecks, burial, and seizure have all figured in accounts of the fossils' destination. [Historical evidence remains disputed] These leads have not established a verified chain of evidence locating the missing collection. None should be narrated as a confirmed ending. [The Beijing cultural heritage authority's account](https://wwj.beijing.gov.cn/bjww/wwjzzcslm/1737418/1738090/wwgs/623000/index.html) describes transfer arrangements and the conflicting accounts that followed.
 
