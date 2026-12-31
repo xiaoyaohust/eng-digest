@@ -101,6 +101,11 @@ draft: false
 
 贾湖前后出土约四十四支骨笛：1986 年和 1987 年二十五支，2001 年九支，2013 年十支。它们大多用丹顶鹤的尺骨做成，尺骨是翅膀里最长的一根，中空，壁薄而硬。做笛的人锯掉两头的关节，磨平骨管，在上面刻出标记，再钻出音孔。 [二孔骨笛的仿制实验](https://www.huain.com/article/gudi/2026/0113/3500.html) · [河南博物院馆长谈贾湖骨笛](http://www.ha.chinanews.com.cn/news/dszx/2023/0716/47847.shtml)
 
+<figure>
+  <img src="/images/personal/jiahu-and-early-farming-villages/red-crowned-crane.webp" width="1600" height="1067" alt="丹顶鹤（Grus japonensis）。" loading="lazy" decoding="async" />
+  <figcaption>丹顶鹤（Grus japonensis）。贾湖工匠正是选取这种大型涉禽中空细长的尺骨来钻孔制笛。摄影：Alastair Rae，来源 <a href="https://commons.wikimedia.org/wiki/File:Grus_japonensis_-Hokkaido,_Japan_-several-8_(1).jpg">Wikimedia Commons</a>，CC BY SA 2.0。</figcaption>
+</figure>
+
 M282 里那支完好的笛子编号 M282:20，长 23.6 厘米。第二、三、四孔旁边留着浅浅的圆印，正式的孔开在离圆印约一毫米半的地方。最末的第七孔上方 4.4 毫米处，有一个钻透的小孔。研究者推想，做笛的人先钻了小孔，一吹偏高，便在下面补开一个大孔，又把其余几孔的位置跟着挪了挪。另一支编号 M78:1 的笛子上，有三个孔的标记改过三回。也有学者认为那个小孔是骨头天然长成的。标记和改动本身没有疑问：孔的位置要先试再定。 [贾湖骨笛的测音研究](https://doi.org/10.1017/S0003598X00113432) · [舞阳贾湖骨笛](https://www.chnmus.net/content/redirect?id=512152053903974657)
 
 它们能吹出什么，1987 年以来测过多次。1999 年《自然》杂志发表 M282:20 的测音结果，从此「贾湖七孔笛能吹七声音阶」流传开来。这句话需要拆开看。2004 年，张居中、萧兴华和李润权比较了五支保存较好的笛子。第一期的两支出自同一座墓，一支五孔，吹得出四个不同的音，一支六孔，吹得出完整的五声音阶。第二期 M282 的两支都是七孔，各吹出六个不同的音，缺一个「发」。到第三期，M253 出土的八孔笛才凑齐七个音，还能换三个不同的起音。 [最早的可吹奏乐器](https://doi.org/10.1038/43865) · [贾湖骨笛的测音研究](https://doi.org/10.1017/S0003598X00113432)
@@ -108,6 +113,11 @@ M282 里那支完好的笛子编号 M282:20，长 23.6 厘米。第二、三、�
 **【史料/考古存在争议】** 早年测过 M282:20 的黄翔鹏留了余地，说它至少有六声，也可能七声齐备。结果取决于吹法。同一支笛子竖着吹和斜着吹，音高和音域都会变，古人把嘴唇放在哪里，已经无从得知。能够确定的是，孔从五个增加到八个，音从四个增加到七个，用了大约一千年；M282 那两支笛子长短不同，主音却只差半音的五十分之一，人耳听不出来。研究者推测，新笛是照着旧笛的声音做的。样本只有五支，作者自己也把结论称为初步的看法。 [舞阳贾湖骨笛](https://www.chnmus.net/content/redirect?id=512152053903974657) · [贾湖骨笛的测音研究](https://doi.org/10.1017/S0003598X00113432)
 
 这就能明白断笛为什么要修。鹤的翅骨长短粗细各不相同，照搬孔距做不出同样的声音，得边钻边吹，一点点找。做成一支不容易，记住它的声音更不容易。那支绑好的旧笛，既能用，也能给下一支笛子定音。手艺就这样从一个人传到另一个人，中间隔着许多代。
+
+<figure>
+  <img src="/images/personal/jiahu-and-early-farming-villages/jiahu-bone-flute.webp" width="1600" height="1068" alt="河南舞阳贾湖遗址出土的鹤骨七孔骨笛，音孔旁可见细小调音孔。" loading="lazy" decoding="async" />
+  <figcaption>河南舞阳贾湖遗址出土的骨笛，以丹顶鹤尺骨钻孔制成，主音孔旁可见反复试吹修正音高的细小调音孔。摄影：Cangminzho，来源 <a href="https://commons.wikimedia.org/wiki/File:Bone_Flute.jpg">Wikimedia Commons</a>，CC BY SA 4.0。</figcaption>
+</figure>
 
 <figure>
 <img src="/images/personal/jiahu/finds-zh.svg" width="720" height="1000" alt="贾湖四类发现的证据与争议。骨笛：五孔四音，六孔五音，七孔六音，八孔七音。龟甲与石子：发声、占卜、盛放等解释并存。刻划符号：约十七例，多数学者不视为文字。陶器残留：稻米、蜂蜜与山楂或葡萄。" decoding="async" loading="lazy">
