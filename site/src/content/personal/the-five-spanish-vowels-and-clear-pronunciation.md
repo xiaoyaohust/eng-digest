@@ -335,4 +335,4 @@ The length of an unstressed vowel can change with your pace. Aim to make each of
 
 Tomorrow use audio production script B to record the two sets of words that contrast. Then record the three words with several syllables in Question 5 using script E. Save the recording with the date and 2.2 in [the personal learning portfolio from 1.4](/personal/spanish/building-a-study-plan-and-learning-portfolio/). Write down one movement to change. A day later, record the same words and compare the two attempts.
 
-In Section 2.3, Consonants and Spelling Patterns, you will use spellings you recognized today, such as *que* and *guiso*, to see how the letters before a vowel represent consonant sounds.
+In [Section 2.3, Consonants and Spelling Patterns](/personal/spanish/consonants-and-spelling-correspondences/), you will use spellings you recognized today, such as *que* and *guiso*, to see how the letters before a vowel represent consonant sounds.

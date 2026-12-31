@@ -330,4 +330,4 @@ draft: false
 
 明天按音频制作脚本 B 录下两组对立词，再按脚本 E 的第 5 题录下三个多音节词。存进 [1.4 建立的个人学习档案](/zh/personal/spanish/building-a-study-plan-and-learning-portfolio/)，标上日期和 2.2。写下一个具体改动，隔一天用相同的词重录，比较改动前后。
 
-下一节 2.3《辅音与拼写对应规律》会用到今天认出的 *que* 和 *guiso* 一类拼写，看元音前面的字母怎样对应到辅音。
+下一节 [2.3《辅音与拼写对应规律》](/zh/personal/spanish/consonants-and-spelling-correspondences/)会用到今天认出的 *que* 和 *guiso* 一类拼写，看元音前面的字母怎样对应到辅音。
