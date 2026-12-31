@@ -70,6 +70,11 @@ These distinctions matter to later work. A surface find may have eroded out of i
 
 Teeth are particularly useful in paleoanthropology. Hard enamel and aspects of dental form can survive after other parts of a jaw have disappeared. At Yuanmou, researchers can examine crown size, structures on the tongue facing surface, and marginal form, comparing them with apes, other members of Homo, and modern humans. Classification should depend on combinations of traits rather than an impression that the teeth are large.
 
+<figure>
+  <a href="/images/personal/yuanmou-lantian-and-early-human-presence/yuanmou-man-incisors.webp" title="Open full size image"><img src="/images/personal/yuanmou-lantian-and-early-human-presence/yuanmou-man-incisors.webp" width="1570" height="1600" loading="lazy" decoding="async" alt="Two upper central incisor fossils of Yuanmou Man displayed at the Geological Museum of China." /></a>
+  <figcaption>The two upper central incisors of Yuanmou Man displayed at the Geological Museum of China, the core human fossil specimens from Yuanmou. Photograph by Jonathan Chen, <a href="https://commons.wikimedia.org/wiki/File:Yuanmou_Man_NGMC.jpg">Wikimedia Commons</a>, CC BY 4.0.</figcaption>
+</figure>
+
 Zhou Guoxing and Hu Chengzhi's [reassessment of the Yuanmou incisors](https://www.ivpp.cas.cn/cbw/gjzdwxb/xbwzxz/200904/t20090428_2386420.html) examined differences from ape teeth and those of later humans. Such comparisons explain why the specimens entered discussions of early humans. Enlarging the comparative sample can subsequently test the precision of an earlier classification. Continued use of a name does not settle every taxonomic detail.
 
 Homo erectus is a classification used to compare fossils with related morphological characteristics. It does not mean that upright walking began with this species, and it cannot replace a description of an individual specimen. With only two incisors, a cautious account can describe affinities with early Homo and broadly defined Homo erectus. A complete skull shape, stature, or brain volume cannot be supplied by the species name.
@@ -101,6 +106,11 @@ Explaining the result requires retaining both the material dated and its relatio
 
 Lantian provides more material than Yuanmou, but its place name can merge distinct discoveries. A hominin mandible was found at Chenjiawo in 1963, followed by a cranium at Gongwangling in 1964. Accounts of Lantian Man frequently discuss them together. They came from different places, cannot be joined into one individual's head, and need not have belonged to contemporaries simply because they were discovered in successive years.
 
+<figure>
+  <a href="/images/personal/yuanmou-lantian-and-early-human-presence/lantian-man-cranium.webp" title="Open full size image"><img src="/images/personal/yuanmou-lantian-and-early-human-presence/lantian-man-cranium.webp" width="1600" height="1549" loading="lazy" decoding="async" alt="Fossil cranium of Lantian Man from Gongwangling on display at the Paleozoological Museum of China." /></a>
+  <figcaption>The Gongwangling cranium of Lantian Man displayed at the Institute of Vertebrate Paleontology and Paleoanthropology, Beijing. Photograph by Jonathan Chen, <a href="https://commons.wikimedia.org/wiki/File:Lantian_Man_IVPP.jpg">Wikimedia Commons</a>, CC BY 4.0.</figcaption>
+</figure>
+
 [A study of the chronology of Chinese hominin sites](https://www.anthropol.ac.cn/EN/article/downloadArticleFile.do?attachType=PDF&id=1022) distinguishes the localities. Chenjiawo is generally placed within a later Middle Pleistocene framework, while Gongwangling's revised chronology places it in the Early Pleistocene. Saying only that Lantian Man lived approximately 1.63 million years ago can incorrectly give the Chenjiawo mandible the same age. The specific locality matters.
 
 The Gongwangling cranium provides more cranial structures for comparison, although preservation is imperfect. Deformation and erosion after burial altered some measurable features. Treating a reconstructed outline as an unmodified original can overstate measurement certainty. Classification requires distinguishing directly preserved structures from those compared after physical assembly or digital processing.
@@ -112,6 +122,11 @@ A discovery therefore remains open to investigation after a specimen enters a co
 ## Missing sediment changed Gongwangling's position in time
 
 Gongwangling was long assigned an age of approximately 1.15 million years. Reinvestigation by Zhu Zhaoyu, Robin Dennell, Huang Weiwen, and colleagues identified a stratigraphic hiatus. Sediments previously treated as a continuous sequence did not preserve all the intervening time. The fossil horizon needed correlation with older paleosol units. The research appeared online in 2014 and in a 2015 journal issue. [The revised dating paper](https://pubmed.ncbi.nlm.nih.gov/25456822/) proposed approximately 1.63 million years.
+
+<figure>
+  <a href="/images/personal/yuanmou-lantian-and-early-human-presence/lantian-discovery-site-1965.webp" title="Open full size image"><img src="/images/personal/yuanmou-lantian-and-early-human-presence/lantian-discovery-site-1965.webp" width="1255" height="574" loading="lazy" decoding="async" alt="Archival 1965 photograph showing the loess hill and excavation locality where the Lantian Man fossil was discovered." /></a>
+  <figcaption>The Lantian Man discovery site photographed in 1965, showing the thick loess deposits of the Wei River basin. China Pictorial, <a href="https://commons.wikimedia.org/wiki/File:1965-7_1965%E5%B9%B4_%E8%93%9D%E7%94%B0%E4%BA%BA%E9%81%97%E9%AA%B8%E5%8F%91%E7%8E%B0%E5%9C%B0_X.jpg">Wikimedia Commons</a>, Public domain.</figcaption>
+</figure>
 
 A hiatus resembles missing pages in a book. Adjacent surviving pages need not describe adjacent days. Sediment may not have accumulated during an interval, or erosion may later have removed it. Treating that gap as a complete sequence can place older material in a younger chronological framework. Correcting the correlation changes the fossil's inferred age.
 

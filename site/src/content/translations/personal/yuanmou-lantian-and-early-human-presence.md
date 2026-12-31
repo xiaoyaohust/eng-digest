@@ -61,6 +61,11 @@ draft: false
 
 牙齿在古人类研究中格外有用。牙釉质较坚硬，某些牙齿的形态也能在颌骨其他部分消失后保留下来。对元谋材料，研究者可以观察牙冠大小、舌面的结构和边缘形态，比较它们与古猿、其他人属成员及现代人的异同。判断依据应当是一组特征，不是“牙齿很大”这样的单一印象。
 
+<figure>
+  <a href="/images/personal/yuanmou-lantian-and-early-human-presence/yuanmou-man-incisors.webp" title="查看原尺寸图片"><img src="/images/personal/yuanmou-lantian-and-early-human-presence/yuanmou-man-incisors.webp" width="1570" height="1600" loading="lazy" decoding="async" alt="中国地质博物馆展出的元谋人两枚上中门齿化石。" /></a>
+  <figcaption>中国地质博物馆展出的元谋人两枚上中门齿化石，是元谋直立人研究的核心人骨标本。Jonathan Chen摄，<a href="https://commons.wikimedia.org/wiki/File:Yuanmou_Man_NGMC.jpg">Wikimedia Commons</a>，CC BY 4.0。</figcaption>
+</figure>
+
 周国兴与胡承志对元谋门齿的[再研究](https://www.ivpp.cas.cn/cbw/gjzdwxb/xbwzxz/200904/t20090428_2386420.html)，着重讨论了它们与猿类及较晚人类牙齿的区别。这类比较解释了为什么研究者把材料纳入早期人类讨论。后来扩大比较样本，又可以检验早先的分类是否足够精细。名称沿用，并不表示每一个分类细节都已不再变化。
 
 “直立人”是古人类的分类名称，常用于比较一批具有相关形态特征的化石。它不表示人类到了这个物种才开始直立行走，也不能替代对每件标本的描述。只有两枚门齿时，适合较谨慎地说明它们与早期人属及广义直立人的形态联系。至于头骨的完整形状、身高和脑容量，不能靠这个分类名直接填出来。
@@ -92,6 +97,11 @@ draft: false
 
 蓝田人的材料比元谋丰富一些，也更容易被一个地名合并。1963 年，陈家窝发现古人类下颌骨；1964 年，公王岭发现古人类头骨。它们后来经常共同出现在“蓝田人”的介绍里。下颌骨与头骨却来自不同地点，不能拼成同一个人的头部，也不能因为发现年份相近就视为同时生活。
 
+<figure>
+  <a href="/images/personal/yuanmou-lantian-and-early-human-presence/lantian-man-cranium.webp" title="查看原尺寸图片"><img src="/images/personal/yuanmou-lantian-and-early-human-presence/lantian-man-cranium.webp" width="1600" height="1549" loading="lazy" decoding="async" alt="中国古动物馆展出的蓝田公王岭直立人头骨化石。" /></a>
+  <figcaption>中国科学院古脊椎动物与古人类研究所展出的蓝田公王岭直立人头骨化石。Jonathan Chen摄，<a href="https://commons.wikimedia.org/wiki/File:Lantian_Man_IVPP.jpg">Wikimedia Commons</a>，CC BY 4.0。</figcaption>
+</figure>
+
 [关于中国古人类遗址年代的研究](https://www.anthropol.ac.cn/EN/article/downloadArticleFile.do?attachType=PDF&id=1022)指出了两个地点的区别。陈家窝通常被放在较晚的中更新世框架中；公王岭的重新测年则把它推向早更新世。通俗介绍若只写“蓝田人生活在约一百六十三万年前”，容易使读者以为陈家窝那件下颌骨也有同样年龄。较准确的表达应把地点说全。
 
 公王岭的头骨使研究者能够观察更多颅骨特征，但保存状态并不完美。埋藏后的变形与侵蚀，会改变一些能够量度的结构。把复原后的轮廓当成未经改变的原物，可能夸大测量的确定性。因此，关于古人类的分类，需要同时说明哪些结构直接保存，哪些经拼合或数字处理才得以比较。
@@ -103,6 +113,11 @@ draft: false
 ## 公王岭被漏掉的一段地层时间
 
 公王岭曾长期被赋予约一百一十五万年的年代。朱照宇、Robin Dennell、黄慰文等人重新调查后指出，剖面存在地层缺失。原来被当成连续的一段沉积，实际上没有保存全部时间；头骨所在层位应当与更早的古土壤单元对比。研究于 2014 年在线发表，正式收入 2015 年期刊。[公王岭重新测年的论文](https://pubmed.ncbi.nlm.nih.gov/25456822/)给出约一百六十三万年的解释。
+
+<figure>
+  <a href="/images/personal/yuanmou-lantian-and-early-human-presence/lantian-discovery-site-1965.webp" title="查看原尺寸图片"><img src="/images/personal/yuanmou-lantian-and-early-human-presence/lantian-discovery-site-1965.webp" width="1255" height="574" loading="lazy" decoding="async" alt="1965年《人民画报》拍摄的陕西蓝田人化石发现地黄土地层外景。" /></a>
+  <figcaption>1965年拍摄的蓝田人化石发现地外景，可见渭河盆地深厚的黄土堆积剖面。《人民画报》，<a href="https://commons.wikimedia.org/wiki/File:1965-7_1965%E5%B9%B4_%E8%93%9D%E7%94%B0%E4%BA%BA%E9%81%97%E9%AA%B8%E5%8F%91%E7%8E%B0%E5%9C%B0_X.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
+</figure>
 
 地层缺失可以理解为一本缺页的书。上下两页紧挨着，不代表叙述只过去了一天。在沉积环境中，某个时期可能没有留下足够沉积，也可能在后来遭到侵蚀。如果把缺失当成完整连续的累积，就会把较早材料放进偏晚的年龄框架。修正这段关联，头骨的时间位置随之改变。
 
