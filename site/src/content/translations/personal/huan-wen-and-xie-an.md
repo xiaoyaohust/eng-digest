@@ -25,6 +25,11 @@ draft: false
 桓温能在士族的圈子里行动自如。郗超参与他的机密，王坦之做过他的长史，王羲之曾致书殷浩，劝他顾全内外的关系。〈言语〉还写桓温与刘惔一同听讲《礼记》，讲起自己的玄学体会，刘惔当场挑剔。谢安在东山有了名声，弟弟谢万兵败被废后，他应桓温之聘做了司马。后来他与王坦之共扶幼主。谢安从桓温的幕府走到与他相持的朝廷，正好说明门第、名望、幕府资历和官职如何交织。 [《世说新语·言语》](https://zh.wikisource.org/wiki/世說新語/言語)、[《世说新语·方正》](https://zh.wikisource.org/wiki/世說新語/方正)、[《晋书》谢安传](https://zh.wikisource.org/wiki/晉書/卷079)、[《晋书》王羲之传](https://zh.wikisource.org/wiki/晉書/卷080)
 
 <figure>
+  <a href="/images/personal/huan-wen-and-xie-an/lantingji-xu.webp" title="查看原尺寸图片"><img src="/images/personal/huan-wen-and-xie-an/lantingji-xu.webp" width="1600" height="888" loading="lazy" decoding="async" alt="唐冯承素摹本王羲之《兰亭序》局部，展现东晋士族名士的书法风气。" /></a>
+  <figcaption>唐冯承素摹本王羲之《兰亭序》（353年）局部，映照王羲之、谢安与桓温所处的东晋士族文化圈。Leungcwd集本整理，<a href="https://commons.wikimedia.org/wiki/File:Lantingji_Xu_%E8%98%AD%E4%BA%AD%E5%BA%8F_(cropped).png">Wikimedia Commons</a>，CC BY SA 3.0。</figcaption>
+</figure>
+
+<figure>
   <a href="/images/personal/huan-wen-and-xie-an/two-figures-zh.svg"><img src="/images/personal/huan-wen-and-xie-an/two-figures-zh.svg" width="720" height="590" loading="lazy" decoding="async" alt="桓温与谢安的政治角色、权力来源和名士形象对照，附两套人物索引计数。两人在桓温幕府有上下级关系，后来在新亭与九锡问题上相持。" /></a>
   <figcaption>桓温与谢安出入同一个士族圈子，能调动的权力却各有来路。</figcaption>
 </figure>
@@ -64,6 +69,11 @@ draft: false
 梁代刘孝标（462至521年）的注，引书数量随统计口径而异。李剑锋转引逯耀东所计，经史子集有414种，福田文彬概括各家所见约为四百至五百种。《贤媛》写陶侃以腌鱼赠母，刘注举出孙吴孟宗馈母的相近故事，怀疑后人移到陶侃身上。注在这里留下了怀疑的理由，也留下了可供复查的对象。唐初官修《晋书》晚约两百年，采录过许多《世说》轶事。两处措辞越相近，有时越该先查是否有共同来源或承袭关系。即使意见不同，也要问它们各从何处得来。《晋书》对新亭的两篇本传，就能让人看清同一部书也保留了不同强度的判断。 [《梁书》刘峻传](https://zh.wikisource.org/wiki/梁書/卷50)、[李剑锋论取材](https://journal.ujn.edu.cn/rc-pub/front/front-article/download/87084648/lowqualitypdf/论《世说新语》的史学用典及对其%3F简远玄胜特点的影响.pdf)、[福田文彬论刘注引书](https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/download.php/AA12810295-20170331-0051.pdf?file_id=131422)、[《世说新语·贤媛》](https://zh.wikisource.org/wiki/世說新語/賢媛)、[《晋书》采录《世说》的研究](https://www.zjujournals.com/soc/article/2019/1008-942X-49-4-148.html)
 
 〈雅量〉结末把王坦之判在谢安之下，这句话透出了叙述者的尺度。把礼仪和神色维持到最后，配得上把持朝局。把这当作南朝士族偏爱的一种政治姿态，能解释它为何反复出现。可同一本书的〈尤悔〉还写谢安在雨夜对车夫发怒，也写桓温反问：“既不能流芳后世，亦不足复遗臭万载邪？”《晋书》桓温传也载此语，少了一个“亦”字。桓温身上还有收复洛阳的战功和郗超这样的士族合作者，谢安也会动用官职和人事安排。淝水战后，桓冲去世，朝中有人主张让谢玄接管其地，谢安却把三州分给桓石民、桓伊、桓石虔，以免谢家军权过重，也让桓氏各有其位。只记得一个会吟诗、一个想夺位，就看不见这两人为何能在同一间屋里相持。 [《世说新语·雅量》](https://zh.wikisource.org/wiki/世說新語/雅量)、[《世说新语·尤悔》](https://zh.wikisource.org/wiki/世說新語/尤悔)、[《晋书》桓温传](https://zh.wikisource.org/wiki/晉書/卷098)、[《晋书》谢安传](https://zh.wikisource.org/wiki/晉書/卷079)、[田余庆《东晋门阀政治》](https://detail.youzan.com/show/goods?alias=3nwnerw1ljkcfpn&from_source=gbox_seo)
+
+<figure>
+  <a href="/images/personal/huan-wen-and-xie-an/seven-sages-brick-relief.webp" title="查看原尺寸图片"><img src="/images/personal/huan-wen-and-xie-an/seven-sages-brick-relief.webp" width="1600" height="1238" loading="lazy" decoding="async" alt="南京出土东晋南朝墓葬竹林七贤模印砖画拓片，人物席坐林下。" /></a>
+  <figcaption>南京（东晋建康）附近墓葬出土竹林七贤模印砖画，呈现《世说新语》所推重的南朝士族仪态与气度。<a href="https://commons.wikimedia.org/wiki/File:Seven_Sages_of_the_Bamboo_Grove.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
+</figure>
 
 回到新亭，席上先说过哪一句话，已很难考定。传下来的几种讲法却都把一个问题交给了谢安：当兵卫就在眼前，朝臣还能做什么？把《世说》当作一部经过编选的士族集体回忆来读，这几种声音可以并存。书里既有当时的权力难题，也有他们希望后人记住的举止。至于桓温，少了他手里的兵，谢安上台阶时吟的那一声，也就失去了分量。
 
