@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="582" viewBox="0 0 400 582" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">批量导入与公平调度</title>
+  <desc id="desc">100 万行数据随文件上传</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#56718d"/></marker>
+  </defs>
+  <rect width="400" height="582" fill="#f4f8fc"/>
+  <path d="M16 15h368" stroke="#238578" stroke-width="3"/>
+  <g font-family="system-ui, PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif">
+    <text x="16" y="46" text-anchor="start" font-size="23" font-weight="750" fill="#172f46">批量导入与公平调度</text>
+    <text x="16" y="70" text-anchor="start" font-size="15" font-weight="500" fill="#3c5872">100 万行数据随文件上传</text>
+    <path d="M200 156V169" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M200 232V245" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M200 326V339" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M200 403V416" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <rect x="16" y="90" width="368" height="66" rx="10" fill="#e9f2ff" stroke="#93abd0"/>
+    <text x="28" y="114" text-anchor="start" font-size="17" font-weight="750" fill="#215894">卖家 → 上传 URL → 对象存储</text>
+    <text x="28" y="136" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">直接上传 CSV / JSON</text>
+    <rect x="16" y="170" width="368" height="62" rx="10" fill="#ffffff" stroke="#b5c5d8"/>
+    <text x="28" y="194" text-anchor="start" font-size="17" font-weight="750" fill="#163450">POST /v1/item-imports</text>
+    <text x="28" y="216" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">提交文件引用 → jobId</text>
+    <rect x="16" y="246" width="368" height="80" rx="10" fill="#efedfa" stroke="#a9a1cf"/>
+    <text x="28" y="270" text-anchor="start" font-size="17" font-weight="750" fill="#503d89">队列与任务进度</text>
+    <text x="28" y="292" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">QUEUED → RUNNING</text>
+    <text x="28" y="312" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">COMPLETED / PARTIAL_FAILED / FAILED</text>
+    <rect x="16" y="340" width="368" height="63" rx="10" fill="#fff0dd" stroke="#dca978"/>
+    <text x="28" y="364" text-anchor="start" font-size="17" font-weight="750" fill="#8c451a">公平调度</text>
+    <text x="28" y="386" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">按卖家限流 · 批量写入有独立 DB 预算</text>
+    <rect x="16" y="417" width="368" height="76" rx="10" fill="#e4f6f2" stroke="#76b5a8"/>
+    <text x="28" y="441" text-anchor="start" font-size="17" font-weight="750" fill="#136453">独立 worker 池</text>
+    <text x="28" y="463" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">复用在线校验与带版本的写入逻辑</text>
+    <text x="28" y="483" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">单行原子写入</text>
+    <path d="M200 493V507" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <rect x="16" y="509" width="368" height="58" rx="10" fill="#ffffff" stroke="#b5c5d8"/>
+    <text x="28" y="533" text-anchor="start" font-size="17" font-weight="750" fill="#163450">记录部分成功</text>
+    <text x="28" y="555" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">成功/失败计数 · 可下载的逐行错误报告</text>
+  </g>
+</svg>

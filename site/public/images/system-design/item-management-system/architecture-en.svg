@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="666" viewBox="0 0 400 666" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">High level architecture</title>
+  <desc id="desc">One commit path for online and bulk writes</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#56718d"/></marker>
+  </defs>
+  <rect width="400" height="666" fill="#f4f8fc"/>
+  <path d="M16 15h368" stroke="#238578" stroke-width="3"/>
+  <g font-family="system-ui, PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif">
+    <text x="16" y="46" text-anchor="start" font-size="23" font-weight="750" fill="#172f46">High level architecture</text>
+    <text x="16" y="70" text-anchor="start" font-size="15" font-weight="500" fill="#3c5872">One commit path for online and bulk writes</text>
+    <rect x="16" y="86" width="368" height="29" rx="5" fill="#dce7f2"/>
+    <text x="28" y="106" text-anchor="start" font-size="15" font-weight="750" fill="#1e435f">Online requests and bulk ingestion</text>
+    <path d="M105 179V195" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M105 252V269" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M295 179V195" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M295 252V269" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M295 329V355" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M295 416V421" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M105 374V416H181Q189 416 189 422V445H196" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M63 374V431" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+    <path d="M366 477V525" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M75 570V587H325" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M75 587V598" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M200 587V598" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M325 587V598" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <rect x="16" y="125" width="178" height="54" rx="10" fill="#ffffff" stroke="#b5c5d8"/>
+    <text x="105.0" y="149" text-anchor="middle" font-size="17" font-weight="750" fill="#163450">Seller / internal</text>
+    <text x="105.0" y="171" text-anchor="middle" font-size="16" font-weight="500" fill="#172f46">API clients</text>
+    <rect x="206" y="125" width="178" height="54" rx="10" fill="#ffffff" stroke="#b5c5d8"/>
+    <text x="295.0" y="149" text-anchor="middle" font-size="17" font-weight="750" fill="#163450">Seller</text>
+    <text x="295.0" y="171" text-anchor="middle" font-size="16" font-weight="500" fill="#172f46">Uploads bulk file</text>
+    <rect x="16" y="197" width="178" height="55" rx="10" fill="#e9f2ff" stroke="#93abd0"/>
+    <text x="105.0" y="221" text-anchor="middle" font-size="17" font-weight="750" fill="#215894">API Gateway</text>
+    <text x="105.0" y="243" text-anchor="middle" font-size="16" font-weight="500" fill="#172f46">AuthN · rate limit</text>
+    <rect x="206" y="197" width="178" height="55" rx="10" fill="#efedfa" stroke="#a9a1cf"/>
+    <text x="295.0" y="221" text-anchor="middle" font-size="17" font-weight="750" fill="#503d89">Object storage</text>
+    <text x="295.0" y="243" text-anchor="middle" font-size="16" font-weight="500" fill="#172f46">CSV / JSON</text>
+    <rect x="16" y="271" width="178" height="103" rx="10" fill="#e9f2ff" stroke="#93abd0"/>
+    <text x="105.0" y="295" text-anchor="middle" font-size="17" font-weight="750" fill="#215894">Item Service</text>
+    <text x="105.0" y="317" text-anchor="middle" font-size="16" font-weight="500" fill="#172f46">AuthZ · validation</text>
+    <text x="105.0" y="337" text-anchor="middle" font-size="16" font-weight="500" fill="#172f46">State machine · OCC</text>
+    <text x="105.0" y="357" text-anchor="middle" font-size="16" font-weight="500" fill="#172f46">Idempotency</text>
+    <rect x="206" y="271" width="178" height="58" rx="10" fill="#efedfa" stroke="#a9a1cf"/>
+    <text x="295.0" y="295" text-anchor="middle" font-size="17" font-weight="750" fill="#503d89">Queue</text>
+    <text x="295.0" y="317" text-anchor="middle" font-size="16" font-weight="500" fill="#172f46">Buffers import jobs</text>
+    <rect x="206" y="356" width="178" height="60" rx="10" fill="#efedfa" stroke="#a9a1cf"/>
+    <text x="295.0" y="380" text-anchor="middle" font-size="17" font-weight="750" fill="#503d89">Bulk workers</text>
+    <text x="295.0" y="402" text-anchor="middle" font-size="16" font-weight="500" fill="#172f46">Same write rules</text>
+    <rect x="16" y="433" width="140" height="44" rx="10" fill="#e4f6f2" stroke="#76b5a8"/>
+    <text x="86.0" y="457" text-anchor="middle" font-size="15" font-weight="750" fill="#136453">Redis cache</text>
+    <rect x="198" y="423" width="186" height="54" rx="10" fill="#e4f6f2" stroke="#76b5a8"/>
+    <text x="291.0" y="447" text-anchor="middle" font-size="17" font-weight="750" fill="#136453">Primary Item DB</text>
+    <text x="291.0" y="469" text-anchor="middle" font-size="16" font-weight="500" fill="#172f46">Source of truth</text>
+    <path d="M16 510H384" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+    <text x="16" y="501" text-anchor="start" font-size="15" font-weight="750" fill="#1e435f">After commit · asynchronous projections</text>
+    <rect x="16" y="527" width="368" height="43" rx="10" fill="#e4f6f2" stroke="#76b5a8"/>
+    <text x="200.0" y="551" text-anchor="middle" font-size="17" font-weight="750" fill="#136453">CDC → Kafka</text>
+    <rect x="16" y="600" width="118" height="52" rx="10" fill="#ffffff" stroke="#b5c5d8"/>
+    <text x="75.0" y="624" text-anchor="middle" font-size="14" font-weight="750" fill="#163450">Search Indexer</text>
+    <text x="75.0" y="646" text-anchor="middle" font-size="16" font-weight="500" fill="#172f46">OpenSearch</text>
+    <rect x="141" y="600" width="118" height="52" rx="10" fill="#ffffff" stroke="#b5c5d8"/>
+    <text x="200.0" y="624" text-anchor="middle" font-size="14" font-weight="750" fill="#163450">Audit Writer</text>
+    <text x="200.0" y="646" text-anchor="middle" font-size="16" font-weight="500" fill="#172f46">Object store</text>
+    <rect x="266" y="600" width="118" height="52" rx="10" fill="#ffffff" stroke="#b5c5d8"/>
+    <text x="325.0" y="624" text-anchor="middle" font-size="14" font-weight="750" fill="#163450">Downstream</text>
+    <text x="325.0" y="646" text-anchor="middle" font-size="16" font-weight="500" fill="#172f46">Consumers</text>
+  </g>
+</svg>

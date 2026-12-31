@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="666" viewBox="0 0 400 666" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">整体架构</title>
+  <desc id="desc">在线与批量写入共用提交路径</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#56718d"/></marker>
+  </defs>
+  <rect width="400" height="666" fill="#f4f8fc"/>
+  <path d="M16 15h368" stroke="#238578" stroke-width="3"/>
+  <g font-family="system-ui, PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif">
+    <text x="16" y="46" text-anchor="start" font-size="23" font-weight="750" fill="#172f46">整体架构</text>
+    <text x="16" y="70" text-anchor="start" font-size="15" font-weight="500" fill="#3c5872">在线与批量写入共用提交路径</text>
+    <rect x="16" y="86" width="368" height="29" rx="5" fill="#dce7f2"/>
+    <text x="28" y="106" text-anchor="start" font-size="15" font-weight="750" fill="#1e435f">在线请求与批量导入</text>
+    <path d="M105 179V195" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M105 252V269" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M295 179V195" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M295 252V269" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M295 329V355" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M295 416V421" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M105 374V416H181Q189 416 189 422V445H196" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M63 374V431" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+    <path d="M366 477V525" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M75 570V587H325" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M75 587V598" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M200 587V598" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M325 587V598" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <rect x="16" y="125" width="178" height="54" rx="10" fill="#ffffff" stroke="#b5c5d8"/>
+    <text x="105.0" y="149" text-anchor="middle" font-size="17" font-weight="750" fill="#163450">卖家 / 内部调用方</text>
+    <text x="105.0" y="171" text-anchor="middle" font-size="16" font-weight="500" fill="#172f46">API 客户端</text>
+    <rect x="206" y="125" width="178" height="54" rx="10" fill="#ffffff" stroke="#b5c5d8"/>
+    <text x="295.0" y="149" text-anchor="middle" font-size="17" font-weight="750" fill="#163450">卖家</text>
+    <text x="295.0" y="171" text-anchor="middle" font-size="16" font-weight="500" fill="#172f46">上传批量文件</text>
+    <rect x="16" y="197" width="178" height="55" rx="10" fill="#e9f2ff" stroke="#93abd0"/>
+    <text x="105.0" y="221" text-anchor="middle" font-size="17" font-weight="750" fill="#215894">API Gateway</text>
+    <text x="105.0" y="243" text-anchor="middle" font-size="16" font-weight="500" fill="#172f46">认证 · 限流</text>
+    <rect x="206" y="197" width="178" height="55" rx="10" fill="#efedfa" stroke="#a9a1cf"/>
+    <text x="295.0" y="221" text-anchor="middle" font-size="17" font-weight="750" fill="#503d89">对象存储</text>
+    <text x="295.0" y="243" text-anchor="middle" font-size="16" font-weight="500" fill="#172f46">CSV / JSON</text>
+    <rect x="16" y="271" width="178" height="103" rx="10" fill="#e9f2ff" stroke="#93abd0"/>
+    <text x="105.0" y="295" text-anchor="middle" font-size="17" font-weight="750" fill="#215894">Item Service</text>
+    <text x="105.0" y="317" text-anchor="middle" font-size="16" font-weight="500" fill="#172f46">授权 · 校验</text>
+    <text x="105.0" y="337" text-anchor="middle" font-size="16" font-weight="500" fill="#172f46">状态机 · 乐观锁</text>
+    <text x="105.0" y="357" text-anchor="middle" font-size="16" font-weight="500" fill="#172f46">幂等</text>
+    <rect x="206" y="271" width="178" height="58" rx="10" fill="#efedfa" stroke="#a9a1cf"/>
+    <text x="295.0" y="295" text-anchor="middle" font-size="17" font-weight="750" fill="#503d89">队列</text>
+    <text x="295.0" y="317" text-anchor="middle" font-size="16" font-weight="500" fill="#172f46">缓冲导入任务</text>
+    <rect x="206" y="356" width="178" height="60" rx="10" fill="#efedfa" stroke="#a9a1cf"/>
+    <text x="295.0" y="380" text-anchor="middle" font-size="17" font-weight="750" fill="#503d89">批量 worker</text>
+    <text x="295.0" y="402" text-anchor="middle" font-size="16" font-weight="500" fill="#172f46">复用 Item 写入规则</text>
+    <rect x="16" y="433" width="140" height="44" rx="10" fill="#e4f6f2" stroke="#76b5a8"/>
+    <text x="86.0" y="457" text-anchor="middle" font-size="15" font-weight="750" fill="#136453">Redis 旁路缓存</text>
+    <rect x="198" y="423" width="186" height="54" rx="10" fill="#e4f6f2" stroke="#76b5a8"/>
+    <text x="291.0" y="447" text-anchor="middle" font-size="17" font-weight="750" fill="#136453">主 Item DB</text>
+    <text x="291.0" y="469" text-anchor="middle" font-size="16" font-weight="500" fill="#172f46">权威数据源</text>
+    <path d="M16 510H384" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+    <text x="16" y="501" text-anchor="start" font-size="15" font-weight="750" fill="#1e435f">提交后 · 异步更新派生视图</text>
+    <rect x="16" y="527" width="368" height="43" rx="10" fill="#e4f6f2" stroke="#76b5a8"/>
+    <text x="200.0" y="551" text-anchor="middle" font-size="17" font-weight="750" fill="#136453">CDC → Kafka</text>
+    <rect x="16" y="600" width="118" height="52" rx="10" fill="#ffffff" stroke="#b5c5d8"/>
+    <text x="75.0" y="624" text-anchor="middle" font-size="14" font-weight="750" fill="#163450">搜索索引器</text>
+    <text x="75.0" y="646" text-anchor="middle" font-size="16" font-weight="500" fill="#172f46">OpenSearch</text>
+    <rect x="141" y="600" width="118" height="52" rx="10" fill="#ffffff" stroke="#b5c5d8"/>
+    <text x="200.0" y="624" text-anchor="middle" font-size="14" font-weight="750" fill="#163450">审计写入器</text>
+    <text x="200.0" y="646" text-anchor="middle" font-size="16" font-weight="500" fill="#172f46">对象存储</text>
+    <rect x="266" y="600" width="118" height="52" rx="10" fill="#ffffff" stroke="#b5c5d8"/>
+    <text x="325.0" y="624" text-anchor="middle" font-size="14" font-weight="750" fill="#163450">下游系统</text>
+    <text x="325.0" y="646" text-anchor="middle" font-size="16" font-weight="500" fill="#172f46">事件消费者</text>
+  </g>
+</svg>

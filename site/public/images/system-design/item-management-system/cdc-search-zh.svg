@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="612" viewBox="0 0 400 612" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">CDC、搜索与审计</title>
+  <desc id="desc">按序传递变更，按当前状态决策</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#56718d"/></marker>
+  </defs>
+  <rect width="400" height="612" fill="#f4f8fc"/>
+  <path d="M16 15h368" stroke="#238578" stroke-width="3"/>
+  <g font-family="system-ui, PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif">
+    <text x="16" y="46" text-anchor="start" font-size="23" font-weight="750" fill="#172f46">CDC、搜索与审计</text>
+    <text x="16" y="70" text-anchor="start" font-size="15" font-weight="500" fill="#3c5872">按序传递变更，按当前状态决策</text>
+    <path d="M200 155V172" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M200 239V254H105V269" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M200 254H295V269" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M105 354V371" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M295 354V371" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M105 443V455H200V483" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <rect x="16" y="90" width="368" height="65" rx="10" fill="#e9f2ff" stroke="#93abd0"/>
+    <text x="28" y="114" text-anchor="start" font-size="17" font-weight="750" fill="#215894">Item DB 提交</text>
+    <text x="28" y="136" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">CDC 读取已持久化的变更</text>
+    <rect x="16" y="174" width="368" height="65" rx="10" fill="#efedfa" stroke="#a9a1cf"/>
+    <text x="28" y="198" text-anchor="start" font-size="17" font-weight="750" fill="#503d89">Kafka · 分区键 item_id</text>
+    <text x="28" y="220" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">同一 Item 有序 · 至少交付一次</text>
+    <rect x="16" y="271" width="178" height="83" rx="10" fill="#e4f6f2" stroke="#76b5a8"/>
+    <text x="28" y="295" text-anchor="start" font-size="17" font-weight="750" fill="#136453">搜索索引器</text>
+    <text x="28" y="317" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">只应用更高的</text>
+    <text x="28" y="337" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">event.version</text>
+    <rect x="206" y="271" width="178" height="83" rx="10" fill="#ffffff" stroke="#b5c5d8"/>
+    <text x="218" y="295" text-anchor="start" font-size="16" font-weight="750" fill="#163450">审计写入器</text>
+    <text x="218" y="317" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">追加精确的变更</text>
+    <text x="218" y="337" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">按版本去重</text>
+    <rect x="16" y="373" width="178" height="70" rx="10" fill="#e4f6f2" stroke="#76b5a8"/>
+    <text x="28" y="397" text-anchor="start" font-size="17" font-weight="750" fill="#136453">OpenSearch</text>
+    <text x="28" y="419" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">候选 Item ID</text>
+    <rect x="206" y="373" width="178" height="70" rx="10" fill="#ffffff" stroke="#b5c5d8"/>
+    <text x="218" y="397" text-anchor="start" font-size="16" font-weight="750" fill="#163450">对象存储</text>
+    <text x="218" y="419" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">审计故障不阻塞写入</text>
+    <rect x="16" y="485" width="368" height="110" rx="10" fill="#e9f2ff" stroke="#93abd0"/>
+    <text x="28" y="509" text-anchor="start" font-size="17" font-weight="750" fill="#215894">Item Serving</text>
+    <text x="28" y="531" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">批量读取候选项并核验归属</text>
+    <text x="28" y="551" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">关键读检查当前状态</text>
+    <text x="28" y="571" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">购买资格以当前 Item 状态为准</text>
+  </g>
+</svg>

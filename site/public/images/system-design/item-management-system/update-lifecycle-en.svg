@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="620" viewBox="0 0 400 620" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">Update, cache, and lifecycle</title>
+  <desc id="desc">The primary DB checks the expected version</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#56718d"/></marker>
+  </defs>
+  <rect width="400" height="620" fill="#f4f8fc"/>
+  <path d="M16 15h368" stroke="#238578" stroke-width="3"/>
+  <g font-family="system-ui, PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif">
+    <text x="16" y="46" text-anchor="start" font-size="23" font-weight="750" fill="#172f46">Update, cache, and lifecycle</text>
+    <text x="16" y="70" text-anchor="start" font-size="15" font-weight="500" fill="#3c5872">The primary DB checks the expected version</text>
+    <path d="M200 157V172" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M200 259V278H105V291" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M200 259V278H295V291" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M295 367V379" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <rect x="16" y="90" width="368" height="67" rx="10" fill="#e9f2ff" stroke="#93abd0"/>
+    <text x="28" y="114" text-anchor="start" font-size="17" font-weight="750" fill="#215894">PATCH with If-Match: N</text>
+    <text x="28" y="136" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">Merge attributes or specify a field mask</text>
+    <rect x="16" y="174" width="368" height="85" rx="10" fill="#e4f6f2" stroke="#76b5a8"/>
+    <text x="28" y="198" text-anchor="start" font-size="17" font-weight="750" fill="#136453">Conditional DB write</text>
+    <text x="28" y="220" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">version = N</text>
+    <text x="28" y="240" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">Commit new state at version N + 1</text>
+    <rect x="16" y="293" width="178" height="74" rx="10" fill="#fff0dd" stroke="#dca978"/>
+    <text x="28" y="317" text-anchor="start" font-size="16" font-weight="750" fill="#8c451a">409 Conflict</text>
+    <text x="28" y="339" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">Re-read, merge,</text>
+    <text x="28" y="359" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">and retry</text>
+    <rect x="206" y="293" width="178" height="74" rx="10" fill="#e4f6f2" stroke="#76b5a8"/>
+    <text x="218" y="317" text-anchor="start" font-size="16" font-weight="750" fill="#136453">DB commit</text>
+    <text x="218" y="339" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">DELETE cached value</text>
+    <text x="218" y="359" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">after commit</text>
+    <rect x="16" y="381" width="368" height="68" rx="10" fill="#efedfa" stroke="#a9a1cf"/>
+    <text x="28" y="405" text-anchor="start" font-size="17" font-weight="750" fill="#503d89">Fence old cache fills</text>
+    <text x="28" y="427" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">Reject stale versions after invalidation</text>
+    <rect x="16" y="461" width="368" height="29" rx="5" fill="#dce7f2"/>
+    <text x="28" y="481" text-anchor="start" font-size="15" font-weight="750" fill="#1e435f">Explicit lifecycle commands</text>
+    <path d="M112 530H149" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M249 530H285" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+    <text x="130" y="506" text-anchor="middle" font-size="13" font-weight="600" fill="#172f46">activate</text>
+    <text x="268" y="506" text-anchor="middle" font-size="13" font-weight="600" fill="#172f46">deactivate</text>
+    <text x="268" y="558" text-anchor="middle" font-size="13" font-weight="600" fill="#172f46">activate</text>
+    <rect x="16" y="510" width="96" height="40" rx="10" fill="#ffffff" stroke="#b5c5d8"/>
+    <text x="64.0" y="534" text-anchor="middle" font-size="15" font-weight="750" fill="#163450">DRAFT</text>
+    <rect x="149" y="510" width="100" height="40" rx="10" fill="#e4f6f2" stroke="#76b5a8"/>
+    <text x="199.0" y="534" text-anchor="middle" font-size="15" font-weight="750" fill="#136453">ACTIVE</text>
+    <rect x="285" y="510" width="99" height="40" rx="10" fill="#ffffff" stroke="#b5c5d8"/>
+    <text x="334.5" y="534" text-anchor="middle" font-size="15" font-weight="750" fill="#163450">INACTIVE</text>
+    <rect x="16" y="568" width="368" height="40" rx="10" fill="#fff0dd" stroke="#dca978"/>
+    <text x="200.0" y="592" text-anchor="middle" font-size="15" font-weight="750" fill="#8c451a">Any live state → DELETED via soft delete</text>
+  </g>
+</svg>

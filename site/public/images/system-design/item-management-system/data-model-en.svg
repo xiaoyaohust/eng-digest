@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="612" viewBox="0 0 400 612" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">Data model and seller indexes</title>
+  <desc id="desc">Point reads and ordered seller lists</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#56718d"/></marker>
+  </defs>
+  <rect width="400" height="612" fill="#f4f8fc"/>
+  <path d="M16 15h368" stroke="#238578" stroke-width="3"/>
+  <g font-family="system-ui, PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif">
+    <text x="16" y="46" text-anchor="start" font-size="23" font-weight="750" fill="#172f46">Data model and seller indexes</text>
+    <text x="16" y="70" text-anchor="start" font-size="15" font-weight="500" fill="#3c5872">Point reads and ordered seller lists</text>
+    <path d="M200 176V196" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M200 304V324" fill="none" stroke="#56718d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <rect x="16" y="90" width="368" height="86" rx="10" fill="#e9f2ff" stroke="#93abd0"/>
+    <text x="28" y="114" text-anchor="start" font-size="17" font-weight="750" fill="#215894">Item document</text>
+    <text x="28" y="136" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">PK: item_id · current state and version</text>
+    <text x="28" y="156" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">Core fields, attributes map, media refs</text>
+    <rect x="16" y="198" width="368" height="106" rx="10" fill="#e4f6f2" stroke="#76b5a8"/>
+    <text x="28" y="222" text-anchor="start" font-size="17" font-weight="750" fill="#136453">Seller GSIs</text>
+    <text x="28" y="244" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">PK: seller_id or seller_id#status</text>
+    <text x="28" y="264" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">SK: updated_at#item_id</text>
+    <text x="28" y="284" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">Newest first · opaque cursor</text>
+    <rect x="16" y="326" width="368" height="153" rx="10" fill="#fff0dd" stroke="#dca978"/>
+    <text x="28" y="350" text-anchor="start" font-size="17" font-weight="750" fill="#8c451a">A hot seller splits across buckets</text>
+    <text x="28" y="372" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">NIKE · 10M items</text>
+    <text x="28" y="392" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">NIKE#0 … NIKE#15 · query in parallel</text>
+    <text x="28" y="412" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">hash(item_id) % 16</text>
+    <text x="28" y="432" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">Merge sorted results → top 50</text>
+    <text x="28" y="452" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">Regular seller: 1 shard · Large: 16 or 64</text>
+    <rect x="16" y="501" width="188" height="94" rx="10" fill="#efedfa" stroke="#a9a1cf"/>
+    <text x="28" y="525" text-anchor="start" font-size="15" font-weight="750" fill="#503d89">ExternalItemMapping</text>
+    <text x="28" y="547" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">Conditional write</text>
+    <text x="28" y="567" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">Item + seller SKU key</text>
+    <rect x="213" y="501" width="171" height="94" rx="10" fill="#ffffff" stroke="#b5c5d8"/>
+    <text x="225" y="525" text-anchor="start" font-size="16" font-weight="750" fill="#163450">CategorySchema</text>
+    <text x="225" y="547" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">Category + version</text>
+    <text x="225" y="567" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">Validation cache</text>
+  </g>
+</svg>

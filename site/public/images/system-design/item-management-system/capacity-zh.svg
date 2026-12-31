@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="494" viewBox="0 0 400 494" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">容量估算</title>
+  <desc id="desc">1 亿个活跃商品</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#56718d"/></marker>
+  </defs>
+  <rect width="400" height="494" fill="#f4f8fc"/>
+  <path d="M16 15h368" stroke="#238578" stroke-width="3"/>
+  <g font-family="system-ui, PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif">
+    <text x="16" y="46" text-anchor="start" font-size="23" font-weight="750" fill="#172f46">容量估算</text>
+    <text x="16" y="70" text-anchor="start" font-size="15" font-weight="500" fill="#3c5872">1 亿个活跃商品</text>
+    <rect x="16" y="90" width="368" height="88" rx="10" fill="#e9f2ff" stroke="#93abd0"/>
+    <text x="28" y="114" text-anchor="start" font-size="17" font-weight="750" fill="#215894">存储</text>
+    <text x="28" y="136" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">1 亿 × 约 4 KB ≈ 400 GB 原始数据</text>
+    <text x="28" y="156" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">含副本和索引约 1 至 1.5 TB</text>
+    <rect x="16" y="190" width="368" height="108" rx="10" fill="#e4f6f2" stroke="#76b5a8"/>
+    <text x="28" y="214" text-anchor="start" font-size="17" font-weight="750" fill="#136453">读流量</text>
+    <text x="28" y="236" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">平均 50K QPS · 峰值 250K</text>
+    <text x="28" y="256" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">Redis 有效命中率 85%</text>
+    <text x="28" y="276" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">数据库平均约 7.5K 次读取/秒</text>
+    <rect x="16" y="310" width="368" height="88" rx="10" fill="#fff0dd" stroke="#dca978"/>
+    <text x="28" y="334" text-anchor="start" font-size="17" font-weight="750" fill="#8c451a">写流量</text>
+    <text x="28" y="356" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">每天 15M 次，平均约 174 次/秒</text>
+    <text x="28" y="376" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">批量突发 5K 至 20K 次/秒</text>
+    <rect x="16" y="410" width="368" height="68" rx="10" fill="#efedfa" stroke="#a9a1cf"/>
+    <text x="28" y="434" text-anchor="start" font-size="17" font-weight="750" fill="#503d89">Kafka 事件</text>
+    <text x="28" y="456" text-anchor="start" font-size="16" font-weight="500" fill="#172f46">5K 次变更/秒 × 1 至 2 KB ≈ 5 至 10 MB/s</text>
+  </g>
+</svg>
