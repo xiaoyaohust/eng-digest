@@ -47,6 +47,11 @@ draft: false
 
 大荔的价值在于可量的部分多。吴新智研究了头骨不同部位的尺寸和组合，指出它与中国其他更新世材料存在若干相似处，也有落在更广泛变异范围内的特征。后来他与人类学家希拉·阿思蕾娅把大荔置于东亚、欧洲和非洲的比较样本中。仅看面骨时，大荔较接近研究纳入的部分智人样本；颅顶和面骨共同参与比较时，所显示的亲缘线索更为混合。这项结果说明，不同部位各自保存着信息，挑一个最像的部位，不能代表整件标本。[吴新智的大荔头骨测量](https://www.anthropol.ac.cn/EN/abstract/abstract1444.shtml)、[阿思蕾娅与吴新智的比较](https://doi.org/10.1002/ajpa.23305)。
 
+<figure>
+  <a href="/images/personal/middle-pleistocene-hominin-diversity/dali-cranium-replica.webp" title="查看原尺寸图片"><img src="/images/personal/middle-pleistocene-hominin-diversity/dali-cranium-replica.webp" width="1600" height="1537" loading="lazy" decoding="async" alt="陕西大荔中更新世古人类头骨模型，可见粗壮眉脊与保存较完整的面骨。" /></a>
+  <figcaption>1978年陕西大荔发现的中更新世古人类头骨模型，兼具粗壮眉脊与较扁平的面部形态。Gary Todd摄，<a href="https://commons.wikimedia.org/wiki/File:Dali_Man_Skull,_Replica.jpg">Wikimedia Commons</a>，CC0。</figcaption>
+</figure>
+
 形态相似之所以棘手，一部分原因是比较对象并不等量。有的头骨缺了脸，有的压扁了颅顶，有的只保留一颗牙。测量时若为迁就残缺而剔除一些部位，能够纳入更多标本，代价是留下的信息变少。若只选最完整的头骨，测量项目多了，样本面却变窄。体型、年龄和保存变形也会影响距离。两项比较得出不同结果时，要先看它们纳入了什么、怎样处理残缺，再决定差异是否属于古人类本身。
 
 1984 年，北京大学考古系吕遵谔带队在辽宁营口金牛山发掘出一件古人类个体。周围已经有动物化石等研究基础。这次收获尤其难得，因为除破损头骨外，还有归于同一个体的骨盆和肢骨。吴汝康主持的头骨研究记录了赵中义如何把碎块复原。后来，吕遵谔与凯伦·罗森伯格、克里斯托弗·拉夫比较骨盆和长骨，据骨盆判断这个个体可能是女性，并用骨骼比例讨论较宽的身体和寒冷环境适应。[吴汝康的金牛山头骨复原报告](https://www.ivpp.ac.cn/cbw/rlxxb/xbwzxz/201205/P020120531341826535212.pdf)、[金牛山个体的体形分析](https://doi.org/10.1073/pnas.0508681103)。
@@ -113,6 +118,11 @@ draft: false
 ## 广西材料让直立人和丹尼索瓦人出现在相近时段
 
 曾经很容易把这些材料依次排成几个阶段：较古老的直立人、若干形态过渡的古人类、再往后的智人。这个办法的问题首先是年代。2026 年一项牙釉质古蛋白研究把距今约 40 万年的周口店、安徽和县和河南孙家洞的六枚直立人牙齿放在一起比较，找到这批标本共有的蛋白变体。即使有些牙或颌在外观上不像周口店，蛋白仍给出它们彼此可比较的依据。在这批已知材料上建立参照，才有可能判断年代更晚的牙齿是不是仍带有相似的信号。[中国直立人牙釉质蛋白研究](https://doi.org/10.1038/s41586-026-10478-8)。
+
+<figure>
+  <a href="/images/personal/middle-pleistocene-hominin-diversity/maba-cranium.webp" title="查看原尺寸图片"><img src="/images/personal/middle-pleistocene-hominin-diversity/maba-cranium.webp" width="1488" height="1116" loading="lazy" decoding="async" alt="广东曲江马坝发现的古人类头骨模型，可见圆弧形眼眶与厚重眉脊。" /></a>
+  <figcaption>广东马坝人头骨化石模型，呈现华南地区中晚更新世古人类头骨形态的区域多样性。Ryan Somma摄，<a href="https://commons.wikimedia.org/wiki/File:Maba._Homo_heidelbergensis.jpg">Wikimedia Commons</a>，CC BY SA 2.0。</figcaption>
+</figure>
 
 同年 11 月，廖伟和包括克莱芒·扎诺利、弗里多·韦尔克在内的合作者，报道了广西崇左岜仙洞和那线洞的九枚古人类牙齿，两洞材料的总体年龄范围约为距今 32.4 万至 18.4 万年。研究以齿形归入直立人的材料中，四枚做过蛋白检测的牙齿带有与上述参照相符的衍生变体，并在另一位置有所不同。较晚的时间和南方地点于是有了实物支撑。岜仙洞另有一枚受检牙齿，形态和若干蛋白特征与这些直立人材料有别，研究者保留其归属。少了一种参照特征，未必足以把它归到现有的另一支。[广西岜仙洞与那线洞研究](https://doi.org/10.1038/s41586-026-11271-3)。
 
