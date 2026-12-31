@@ -80,6 +80,11 @@ draft: false
 
 种稻的人须赶在合适的水位整地，鱼进入浅水或退回河槽时，能下手的地方也跟着移。把住地放在能下到滩边、也能往高处退的地方，便可以在这些机会之间换手。眼下的材料能支持这种季节性的生计安排，尚不足以排出一张某村某月的捕鱼、种稻与采集日历。大溪的鱼骨也不能移去替关庙山统计食谱。各处人家把能收获的东西带回各自的村落，慢慢累积出相似又有差别的生计。后来有人愿意在一段堤埂或一道壕沟上做更费工的事，前提之一是有些家庭可以在开工时继续供给食物。村庄就地兼取几样食物，才有较多办法调度这部分劳力。 [巫山动物遗存][bones] · [城头山与洞庭的水陆资源][yasuda] · [城头山壕沟取样][seeds]
 
+<figure>
+  <img src="/images/personal/daxi-and-the-middle-yangtze/daxi-red-pottery-bowl.webp" width="1600" height="1067" alt="四川博物院藏新石器时代大溪文化红陶圈足碗。" loading="lazy" decoding="async" />
+  <figcaption>四川博物院藏大溪文化红陶圈足碗，展现了三峡与江汉平原一带广泛流行的磨光红陶传统。摄影：Gary Todd，来源 <a href="https://commons.wikimedia.org/wiki/File:Neolithic_Daxi_Culture_Bowl_(9958209035).jpg">Wikimedia Commons</a>，CC0。</figcaption>
+</figure>
+
 ## 埋在鱼骨旁的人
 
 巫山大溪墓地让人一眼认出的是屈肢葬，即下葬时膝、髋等关节处于弯曲状态，有人仰卧，有人侧卧。公开的墓地研究按出土关系指出，较早一批常见仰身屈肢，较晚材料中仰身直肢增多。同一个墓地先后有两样做法，足以提醒人们不要凭一副骨架把葬姿定成整个区域的标志。面对空的墓坑，人们可以看出亲属事先留了多少位置。面对弯得很紧的膝盖，骨架能记录最后的姿态。绳、席之类即便用过，通常也很难确认。从姿态直接推说死者受约束、属于某个身份，或亲属相信某种来世，都缺少另外一层证据。 [大溪墓地背景与葬式变化][cemetery] · [巫山发掘报告后记][daxinote]
@@ -102,6 +107,11 @@ draft: false
 **【史料/考古存在争议】** 仅凭浅色器表或相似的压纹，白陶的产地至今很难一概而论。看得出陶工学会了某个器形，尚须再查胎土和烧制痕迹，才能分辨所见是成品往来、手艺传递，还是各村用附近的泥做出了相似效果。大溪墓葬的玉石研究已着手比较矿物成分与产地，给出了若干可能的料源，其结论也有赖于所能取得的对照样品。一件玉饰在墓中所处的位置可以细到骨架的某个部位，原料来到村里的路径却常隔着几个还未找到的环节。把胎色、器形和材料来源分开核对，才看得见一个村庄学了邻村的什么，又照旧保留了哪些手艺。 [汤家岗白陶研究][tang] · [巫山大溪玉石料源研究][jade]
 
 <figure>
+  <img src="/images/personal/daxi-and-the-middle-yangtze/daxi-pottery-bottle.webp" width="1067" height="1600" alt="四川博物院藏新石器时代大溪文化红陶瓶。" loading="lazy" decoding="async" />
+  <figcaption>四川博物院藏大溪文化红陶瓶，体现了长江中游聚落在日常炊器之外规整流畅的制陶造型。摄影：Gary Todd，来源 <a href="https://commons.wikimedia.org/wiki/File:Neolithic_Daxi_Culture_Bottle_(9958252256).jpg">Wikimedia Commons</a>，CC0。</figcaption>
+</figure>
+
+<figure>
 <img src="/images/personal/daxi-middle-yangtze/pottery-zh.svg" width="720" height="760" alt="示意汤家岗圈足白陶盘、城头山 H315 红陶釜和红胎黑彩弧颈罐。" decoding="async" loading="lazy">
 <figcaption>图四　汤家岗的戳印圈足白陶盘，与城头山 H315 的粗泥红陶釜和红胎黑彩罐分别绘出。罐体残缺，图中实线保留口颈的示意轮廓。<br><span lang="en">Figure 4. The stamped white dish with a ring foot comes from Tangjiagang. The coarse red cooking pot and the red jar with black paint come from Chengtoushan pit H315. The jar is incomplete and the solid outline shows its surviving rim and neck schematically.</span></figcaption>
 </figure>
@@ -113,6 +123,11 @@ draft: false
 首次筑墙在大溪早期已有依据。填土上的居住堆积和墙脚下面的先后关系，让发掘者把它与较晚的屈家岭加筑区别开。对墙到底分几次修，早期总报告与后来东墙局部的解剖有不同计数。**【史料/考古存在争议】** 这里可以确定大溪阶段已有壕与首期墙，屈家岭阶段又有加筑，尚不能让不同墙段的每一层施工土逐一对应。用晚期墙的宽高估算最早那次用工，也会把后来累加的土算给前人。汤家岗发掘报告另有该时期聚落壕沟的记录。一处地方已经有挖沟经验，仍须另看何时第一次筑墙以及工程在遗址上占了多大范围。 [首次筑墙的校正年代][yasuda] · [墙体各次增修的记录][wallreport] · [东墙再发掘][laterwall] · [汤家岗聚落壕沟][tang]
 
 挖一截沟，一户人家或可自己做。若要让沟沿着多人出入的地方延伸，施工就得留出通路，还得处理挖出的土。墙与沟交接的地方，后来还得清淤补土。人们能够把劳力集中到一处并重复维护，这是遗存支持的社会变化。某一段墙体是否为了缓洪，某一个入口是否为了管控出入，则要看地形、水流、通道与各次改筑的关系。同一道沟在不同时候也可能担负不同用处。围墙里找到墓地、房址和坑，并不能指认统一的指挥者。把考察放到整个峡江和江汉、洞庭平原，能核到大溪阶段的这类大工程仍集中在少数地点。地势、收获和邻里的关系让筑墙成为其中一些村庄做得到的事，许多地方的安排则仍在房地与沟边完成。 [城头山工程地层][wallreport] · [长江中游聚落的比较研究][regional]
+
+<figure>
+  <img src="/images/personal/daxi-and-the-middle-yangtze/daxi-black-pottery-cup.webp" width="1600" height="1067" alt="四川博物院藏新石器时代大溪文化黑陶杯。" loading="lazy" decoding="async" />
+  <figcaption>四川博物院藏大溪文化黑陶杯，反映了长江中游陶窑同时掌握氧化红陶与还原黑陶烧成技术的面貌。摄影：Gary Todd，来源 <a href="https://commons.wikimedia.org/wiki/File:Neolithic_Daxi_Culture_Black_Cup_(9958231124).jpg">Wikimedia Commons</a>，CC0。</figcaption>
+</figure>
 
 ## 过江的器物与留下来的地方做法
 
