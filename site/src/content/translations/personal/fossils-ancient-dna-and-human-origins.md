@@ -28,6 +28,11 @@ draft: false
 
 古人类化石包括牙齿、颌骨、头骨和身体其他部位的遗存。它们首先保存的是个体身体的部分信息。牙齿的形状与磨耗、骨骼的尺寸与结构，以及损伤和发育状态，可以帮助研究者讨论分类、成长和生活经历。不同部位的保存机会不同，一枚牙齿与一具较完整骨架能够回答的问题也不一样。
 
+<figure>
+  <a href="/images/personal/fossils-ancient-dna-and-human-origins/neanderthal-type-skullcap.webp" title="查看原尺寸图片"><img src="/images/personal/fossils-ancient-dna-and-human-origins/neanderthal-type-skullcap.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="德国尼安德特河谷发现的尼安德特人模式标本头盖骨。" /></a>
+  <figcaption>德国尼安德特河谷发现的尼安德特人模式标本头盖骨，在古DNA技术出现之前，这类骨骼形态一直是人群比较的主要依据。Eunostos摄，<a href="https://commons.wikimedia.org/wiki/File:Calotte_cr%C3%A2nienne,_type_de_l%27esp%C3%A8ce_Homo_neanderthalensis,_vall%C3%A9e_de_N%C3%A9ander.jpg">Wikimedia Commons</a>，CC BY SA 4.0。</figcaption>
+</figure>
+
 形态比较通常要观察一组特征怎样组合。某种眉脊形状、较大的牙齿或较厚的骨壁，未必只属于一个人群。同一种群内部也存在差异，年龄、性别、个体发育和病变又会影响形态。把一个显眼特征直接当成物种标签，容易忽略其他材料。[哈尔滨头骨的原始分类论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8454552/)就展示了研究者如何依据多项特征组合提出分类。
 
 化石还可能在埋藏中受压、缺失或破裂。拼合与数字复原可以恢复一部分可比较的结构，却也需要决定缺口如何补、碎片怎样放置。复原结果中的某个角度或比例，可能同时受到原物保存状态和复原方案影响。比较时应分清直接保留下来的部分与后来估计的部分，而不是把三维模型每一个表面都视为同样可靠。
@@ -89,6 +94,11 @@ DNA 是可以携带遗传信息的分子。活细胞不断维护和修复它，�
 
 西伯利亚阿尔泰山区的丹尼索瓦洞，在地理上连接着中国境内材料与更广的欧亚讨论。2008 年发现的一小块指骨，后来提供了遗传材料。2010 年发表的基因组研究，识别出一个与尼安德特人和现代人关系不同的古老人群。这种认识没有等待一具具有完整外貌的骨架出现。[Reich 等人的原始研究](https://pmc.ncbi.nlm.nih.gov/articles/PMC4306417/)记录了这一转变。
 
+<figure>
+  <a href="/images/personal/fossils-ancient-dna-and-human-origins/denisova-cave-entrance.webp" title="查看原尺寸图片"><img src="/images/personal/fossils-ancient-dna-and-human-origins/denisova-cave-entrance.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="西伯利亚阿尔泰山丹尼索瓦洞洞口外景，丹尼索瓦人古DNA即在此洞出土指骨中测得。" /></a>
+  <figcaption>俄罗斯阿尔泰山丹尼索瓦洞外景，古DNA研究正是在此洞出土的一节小指骨中首次识别出丹尼索瓦人。Демин Алексей Барнаул摄，<a href="https://commons.wikimedia.org/wiki/File:%D0%98%D0%B7%D0%B2%D0%B5%D1%81%D1%82%D0%BD%D0%B0%D1%8F_%D0%BD%D0%B0_%D0%B2%D0%B5%D1%81%D1%8C_%D0%9C%D0%B8%D1%80_%D0%94%D0%B5%D0%BD%D0%B8%D1%81%D0%BE%D0%B2%D0%B0_%D0%BF%D0%B5%D1%89%D0%B5%D1%80%D0%B0._01.jpg">Wikimedia Commons</a>，CC BY SA 4.0。</figcaption>
+</figure>
+
 这使“丹尼索瓦人”最初主要成为一个通过分子证据识别的亲缘类别。它与某些先依据头骨形态划分、再寻找分子验证的名称，形成了不同的认识起点。后来发现的颌骨、牙齿或头骨，需要通过新的比较，才能与这个类别建立联系。不能因为形态尚不完全清楚，就给所有难以分类的亚洲化石都贴上这个名字。
 
 2018 年，Slon 等人对丹尼索瓦洞另一块骨片的分析，支持其所属个体的母亲为尼安德特人、父亲为丹尼索瓦人。这是双亲关系的具体证据，使不同古老人群发生过生育联系的判断更直接。[这项研究](https://www.nature.com/articles/s41586-018-0455-x)说明，分支之后仍可能有基因交流。
@@ -105,6 +115,11 @@ DNA 是可以携带遗传信息的分子。活细胞不断维护和修复它，�
 ## 夏河材料让分子亲缘落到具体地理空间
 
 甘肃夏河的白石崖溶洞位于青藏高原东北部。2019 年，陈发虎、张东菊、Frido Welker、Jean-Jacques Hublin 等合作者发表下颌骨研究。尽管没有从这件材料中取得可用于分类的古 DNA，研究者利用保存的蛋白序列，将其与丹尼索瓦人联系起来。[原始论文](https://www.nature.com/articles/s41586-019-1139-x)据附着碳酸盐的铀系年代，给出至少约 16 万年的年龄下限。
+
+<figure>
+  <a href="/images/personal/fossils-ancient-dna-and-human-origins/xiahe-mandible.webp" title="查看原尺寸图片"><img src="/images/personal/fossils-ancient-dna-and-human-origins/xiahe-mandible.webp" width="1600" height="869" loading="lazy" decoding="async" alt="青藏高原东北缘白石崖溶洞出土的夏河人下颌骨侧面照，保留两枚臼齿。" /></a>
+  <figcaption>甘肃白石崖溶洞出土的夏河人下颌骨，经古蛋白分析确认与丹尼索瓦人亲缘密切。张东菊摄，<a href="https://commons.wikimedia.org/wiki/File:Xiahe_mandible.jpg">Wikimedia Commons</a>，CC BY SA 4.0。</figcaption>
+</figure>
 
 年龄下限与精确生活年代不同。附着物何时形成，与骨骼何时进入环境之间有需要解释的关系。因此，“至少约 16 万年”不能在转述中变成“恰好生活在 16 万年前”。这类限制直接关系到我们能否把化石放进某个环境阶段，也关系到同一地点不同材料是否代表同时发生的活动。
 

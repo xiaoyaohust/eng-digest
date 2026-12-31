@@ -36,6 +36,11 @@ Studying prehistoric populations within China requires separate judgments about 
 
 Hominin fossils include teeth, jaws, skulls, and remains from other parts of the body. They initially preserve information about particular individuals. Tooth shape and wear, skeletal dimensions and structure, and signs of injury or development can help researchers investigate classification, growth, and life experiences. Preservation differs between body parts. A tooth and a more complete skeleton do not answer identical questions.
 
+<figure>
+  <a href="/images/personal/fossils-ancient-dna-and-human-origins/neanderthal-type-skullcap.webp" title="Open full size image"><img src="/images/personal/fossils-ancient-dna-and-human-origins/neanderthal-type-skullcap.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="The original Neanderthal type specimen skullcap discovered in the Neander Valley, Germany." /></a>
+  <figcaption>The Neanderthal type specimen skullcap from the Neander Valley, showing the distinctive cranial morphology that long anchored paleoanthropological comparisons before ancient DNA. Photograph by Eunostos, <a href="https://commons.wikimedia.org/wiki/File:Calotte_cr%C3%A2nienne,_type_de_l%27esp%C3%A8ce_Homo_neanderthalensis,_vall%C3%A9e_de_N%C3%A9ander.jpg">Wikimedia Commons</a>, CC BY SA 4.0.</figcaption>
+</figure>
+
 Morphological comparison commonly examines combinations of characteristics. A particular brow ridge, large teeth, or thick bone need not be exclusive to one population. Variation exists within populations, while age, sex, development, and disease also affect form. Turning one conspicuous feature into a species label can neglect other evidence. [The original classification paper for the Harbin cranium](https://pmc.ncbi.nlm.nih.gov/articles/PMC8454552/) illustrates the use of multiple features to propose a classification.
 
 Burial can also compress, break, or remove parts of a fossil. Physical assembly and digital reconstruction can restore structures for comparison, but require decisions about how gaps should be filled and fragments positioned. An angle or proportion in a reconstruction may reflect both the preserved specimen and the reconstruction method. Directly preserved structures must be distinguished from estimated ones; the surfaces of a three dimensional model do not all carry equal evidential weight.
@@ -97,6 +102,11 @@ When mitochondrial and nuclear DNA suggest different relationships, the first qu
 
 Denisova Cave in the Altai Mountains of Siberia connects evidence within China to a wider Eurasian discussion. A small finger bone discovered in 2008 later supplied genetic material. Genome research published in 2010 identified an archaic population with relationships distinct from those of Neanderthals and modern humans. Recognition did not require a skeleton revealing the complete appearance of its owner. [Reich and colleagues' original study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4306417/) records that change.
 
+<figure>
+  <a href="/images/personal/fossils-ancient-dna-and-human-origins/denisova-cave-entrance.webp" title="Open full size image"><img src="/images/personal/fossils-ancient-dna-and-human-origins/denisova-cave-entrance.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="Entrance of Denisova Cave in the Altai Mountains of Siberia where Denisovan DNA was first sequenced." /></a>
+  <figcaption>Entrance to Denisova Cave in the Altai Mountains, Siberia, where ancient DNA from a small finger bone first identified the Denisovans. Photograph by Демин Алексей Барнаул, <a href="https://commons.wikimedia.org/wiki/File:%D0%98%D0%B7%D0%B2%D0%B5%D1%81%D1%82%D0%BD%D0%B0%D1%8F_%D0%BD%D0%B0_%D0%B2%D0%B5%D1%81%D1%8C_%D0%9C%D0%B8%D1%80_%D0%94%D0%B5%D0%BD%D0%B8%D1%81%D0%BE%D0%B2%D0%B0_%D0%BF%D0%B5%D1%89%D0%B5%D1%80%D0%B0._01.jpg">Wikimedia Commons</a>, CC BY SA 4.0.</figcaption>
+</figure>
+
 Denisovans consequently began primarily as a population recognized through molecular relationships. This differs from names first assigned through skull morphology and subsequently tested with molecular evidence. Connecting later jaws, teeth, or crania to this group requires further comparisons. Uncertainty about Denisovan morphology cannot justify assigning every difficult Asian fossil to the category.
 
 In 2018, Slon and colleagues' analysis of another bone fragment from Denisova Cave supported an individual with a Neanderthal mother and a Denisovan father. This supplied specific evidence of parentage, making reproductive contact between different archaic populations more directly observable. [The study](https://www.nature.com/articles/s41586-018-0455-x) demonstrates the possibility of gene flow after divergence.
@@ -113,6 +123,11 @@ The finding challenges diagrams of human evolution whose branches separate and n
 ## Xiahe placed molecular relationships in a specific geographical setting
 
 Baishiya Karst Cave near Xiahe in Gansu lies on the northeastern Tibetan Plateau. In 2019, Chen Fahu, Zhang Dongju, Frido Welker, Jean-Jacques Hublin, and collaborators published a study of a mandible from the site. Although no ancient DNA suitable for classification was recovered from the specimen, surviving protein sequences connected it with Denisovans. [The original paper](https://www.nature.com/articles/s41586-019-1139-x) reports a minimum age of approximately 160,000 years, based on uranium series dating of adhering carbonate.
+
+<figure>
+  <a href="/images/personal/fossils-ancient-dna-and-human-origins/xiahe-mandible.webp" title="Open full size image"><img src="/images/personal/fossils-ancient-dna-and-human-origins/xiahe-mandible.webp" width="1600" height="869" loading="lazy" decoding="async" alt="Lateral view of the Xiahe fossil mandible with two attached molars from Baishiya Karst Cave on the Tibetan Plateau." /></a>
+  <figcaption>Lateral view of the Xiahe mandible from Baishiya Karst Cave in Gansu, linked to Denisovans through ancient protein analysis. Photograph by Dongju Zhang, <a href="https://commons.wikimedia.org/wiki/File:Xiahe_mandible.jpg">Wikimedia Commons</a>, CC BY SA 4.0.</figcaption>
+</figure>
 
 A minimum age differs from the exact time an individual lived. The relationship between carbonate formation and the bone's entry into its surroundings needs interpretation. At least approximately 160,000 years cannot become exactly 160,000 years in retelling. Such limits affect whether a fossil can be assigned to a particular environmental stage and whether different remains at a site represent contemporary activity.
 
