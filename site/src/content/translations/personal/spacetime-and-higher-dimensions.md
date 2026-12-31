@@ -20,6 +20,11 @@ draft: false
 
 1908 年，赫尔曼·闵可夫斯基在科隆演讲，把这样的关系写成四维几何。一个事件由三项空间坐标和一项时间坐标确定。运动状态不同的观察者会以不同方式划分空间和时间，事件之间由这两者合起来决定的时空间隔却一致。时间在间隔公式里和空间项的符号不同，这一差异关系到哪些事件之间来得及传递信号。到了 1915 年，爱因斯坦给出广义相对论的场方程，把物质与能量和时空曲率联系起来。物体自由下落和光线经过太阳，都可以用这套几何来描述。
 
+<figure>
+  <a href="/images/personal/spacetime-and-higher-dimensions/hermann-minkowski.webp" title="查看原尺寸图片"><img src="/images/personal/spacetime-and-higher-dimensions/hermann-minkowski.webp" width="580" height="854" loading="lazy" decoding="async" alt="数学家赫尔曼·闵可夫斯基的历史肖像照，他于1908年提出四维时空几何。" /></a>
+  <figcaption>赫尔曼·闵可夫斯基像。佚名，<a href="https://commons.wikimedia.org/wiki/File:Hermann_Minkowski.png">Wikimedia Commons</a>，公有领域。</figcaption>
+</figure>
+
 水星先给出了一道可以核对的旧题。水星每次经过离太阳最近的位置，这个位置在轨道上的方向都会缓慢转动。把其他行星的扰动等已知影响扣除，旧理论还差大约每世纪 43 角秒。爱因斯坦在 1915 年用新理论算出了这项余量。1919 年日全食则提供了另一种测量。月亮遮住太阳后，两支观测队分别在普林西比岛和巴西索布拉尔拍摄太阳附近的恒星，比较星像的位置。亚瑟·爱丁顿参加了普林西比岛的观测。合用两地纳入结论的数据，光线偏折量与广义相对论相符。当时底片的精度有限，后来的观测才把这项早期引力透镜检验做得更精确。
 
 到了原子钟实验，连天文望远镜都用不上。美国国家标准与技术研究院用铝离子钟直接量出了高度和运动对钟速的影响。全球定位系统（GPS）的卫星钟运动得更快，仅考虑运动会比地面钟走得慢。卫星所在高度引力势较高，钟走得更快，这项效应在 GPS 轨道上占上风。两项加在一起，未经补偿的卫星钟每天约快 38 微秒。定位依赖信号传播时间，系统必须补偿这个钟速差。
@@ -66,6 +71,11 @@ draft: false
 
 大型强子对撞机（LHC）从另一端寻找线索。紧致方向上的量子运动在四维描述中可以表现为一系列更重的激发态，也就是卡鲁扎克莱因模。有些模型还允许碰撞产生的引力子离开膜。实验人员会查找垂直于束流的总动量缺口，能带走动量而未被探测器看到的普通粒子也会造成这类信号。欧洲核子研究中心的紧凑缪子螺线管（CMS）合作组在单光子加缺失横动量的研究中没有发现显著偏离标准模型的结果，只能对所检验的大额外维度模型设限。
 
+<figure>
+  <a href="/images/personal/spacetime-and-higher-dimensions/cern-cms-detector.webp" title="查看原尺寸图片"><img src="/images/personal/spacetime-and-higher-dimensions/cern-cms-detector.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="欧洲核子研究中心大型强子对撞机地下实验大厅内的紧凑缪子螺线管（CMS）探测器实景。" /></a>
+  <figcaption>CERN 紧凑缪子螺线管探测器。SimonWaldherr摄，<a href="https://commons.wikimedia.org/wiki/File:CERN_LHC_CMS_11.jpg">Wikimedia Commons</a>，CC BY SA 4.0。</figcaption>
+</figure>
+
 引力波还提供了一把很长的尺。2017 年双中子星并合事件 GW170817 同时留下引力波与电磁信号。2018 年发表的一项分析利用电磁观测得到独立距离，再与由引力波振幅推得的距离比较。若引力波会向大尺度额外维度泄漏，在同一距离处就可能比四维理论预期的更弱。这次比较与四维传播相容，对会造成显著衰减的模型形成约束。它能排除哪些情形，要看泄漏从多远开始、幅度如何随距离变化。
 
 这些搜索迄今没有给出公认的额外维度证据。宇宙可以只有四维时空，更高维度也可以只在理论中充当组织方程的数学结构。暂时测不到某类效应，会缩小一套模型能成立的范围。要把高维空间当作物理事实，还需要一个能够和四维解释区分开、并经得起独立检验的信号。
@@ -82,6 +92,11 @@ draft: false
 </figure>
 
 照片和切片给了两种借用已有直觉的办法。纸上画一个立方体，投影会压掉深度，但还能从线条看出哪些顶点相邻。把四维超立方体投影到三维，再画到纸上，常会得到一个大立方体套着一个小立方体。连接对应顶点的线可以帮助我们追踪四维中的邻接关系。截面只取物体与选定平面或空间的交集，就像《平面国》居民看到的圆。投影保留整个物体在低维里的线索，截面给出其中一层，两者都允许我们从看得见的东西推回原来的几何。
+
+<figure>
+  <a href="/images/personal/spacetime-and-higher-dimensions/tesseract-projection.webp" title="查看原尺寸图片"><img src="/images/personal/spacetime-and-higher-dimensions/tesseract-projection.webp" width="520" height="260" loading="lazy" decoding="async" alt="四维超立方体在三维空间中的球极投影双视图渲染。" /></a>
+  <figcaption>超立方体球极投影。Maninthemasterplan作，<a href="https://commons.wikimedia.org/wiki/File:3D_stereographic_projection_tesseract.PNG">Wikimedia Commons</a>，CC BY SA 3.0。</figcaption>
+</figure>
 
 日常空间感来自长期适应三维环境的感官系统。两只眼睛的图像有细小差异，头一动，远近物体移动的幅度又不一样。大脑利用这些线索估计深度，并把视觉、触觉和身体位置合在一起，让人伸手抓住杯沿。这些线索在多出来的空间方向上没有日常对应物。但说人类永远学不会任何四维直觉，证据还不够。一项小规模虚拟现实研究发现，参与者可以借助呈现在三维中的线索学会判断四维线段的长短和夹角。这类受限的判断与在真实街道上感觉前后左右，仍是不同层次的经验。
 
