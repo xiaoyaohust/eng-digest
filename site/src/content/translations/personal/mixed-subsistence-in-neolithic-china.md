@@ -78,6 +78,11 @@ draft: false
 
 甘肃大地湾提供了同一地点前后两张账。约 7900 至 7200 cal BP 的早段已有少量黍，骨骼样本显示若干狗吃过较多 C4 食物，早期人骨样本有限。村里带回来的野生猎物和采集食物仍有用处。约 5900 cal BP，到更晚一批人和动物的样本，粟黍信号已很强，作物进了人的日常饮食，也被用来喂猪和狗。再向东看，仰韶时期的西坡动物骨与关中蒋刘的人骨提供了两种旁证。西坡部分猪犬摄入较多 C4 食物。蒋刘研究的人骨组平均 δ¹³C 为 −8.1‰，研究者据当地参照将它解释为以 C4 食物为主。西坡是饲喂的证据，蒋刘才能直接问人的饮食。合在一起看，田里的粮稳定以后，连村里的养猪方式也更容易围绕粮食组织。各地强化的快慢并不一样，猎物和水产在若干聚落照常有用。 [大地湾分期与同位素](https://doi.org/10.1073/pnas.0809960106) · [西坡猪犬](https://www.sciencedirect.com/science/article/pii/S0305440305000609) · [蒋刘人骨](https://doi.org/10.1038/s40494-025-01814-8)
 
+<figure>
+  <img src="/images/personal/mixed-subsistence-in-neolithic-china/neolithic-bone-harpoon.webp" width="1600" height="1067" alt="山西博物院藏新石器时代带倒刺骨鱼镖。" loading="lazy" decoding="async" />
+  <figcaption>山西博物院藏新石器时代骨鱼镖，表明在种植粟黍之外，渔猎工具仍是北方村落获取食物的重要手段。摄影：Gary Todd，来源 <a href="https://commons.wikimedia.org/wiki/File:Neolithic_Bone_Harpoon_(10099233625).jpg">Wikimedia Commons</a>，CC0。</figcaption>
+</figure>
+
 ## 长江湿地，稻旁边还有水
 
 钱塘江南岸跨湖桥的早期耕作约见于 7700 cal BP。沉积物里的花粉、藻类和微炭指向一种与湿地水位打交道的办法：清开部分灌木，利用低湿地种稻。研究者还推测当地用过土埂，调节略带咸味的水。稻能享到湿地肥力，也可能随着水位大变一道受损。长江中游的澧阳平原上，彭头山文化的八十垱出土稻、野大豆、菱和多种鱼，动物遗存还有獐与麂。稻是经过了怎样的管理，研究者对粒形有不同解释。长江中游北缘的南阳盆地则有另一处可比的材料。八里岗早期约 8650 至 8250 cal BP 的土样里，出土稻的同时也出土橡子。研究者推测起初利用冲积地和雨水，较晚才有更系统的稻田管理。河滩旁和沿海沼泽里的种稻办法各有来由。 [八十垱发掘资料与稻粒解读](https://doi.org/10.1086/659965) · [跨湖桥湿地沉积](https://doi.org/10.1038/nature06135) · [八里岗浮选序列](https://doi.org/10.1371/journal.pone.0139885)
@@ -87,6 +92,11 @@ draft: false
 水里的蛋白质同样有分量。田螺山许多层位以乌鳢和鲫鱼为常见鱼类，另有鲤以及可能来自河口水域的花鲈。不同地方丢进去的骨头并不一样：鱼骨坑 H1 以鲫为主，同遗址一些地层里的乌鳢更多。至于林缘和草地，田螺山已鉴定的哺乳动物标本中，梅花鹿在三个阶段分别占 36.7%、38.3% 和 43.4%，还见到麂类。三个分母都限于各阶段可鉴定的哺乳动物标本，鱼没有算进去。梅花鹿的重要性因此有了比「发现过鹿骨」更扎实的依据，鹿肉在整桌食物中的重量仍无从照这个数推算。 [田螺山鱼骨分布](https://discovery.ucl.ac.uk/id/eprint/1473389/1/Zhang_Ying_thesis_2015.pdf#page=157) · [田螺山梅花鹿标本，图三](https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2021.812910/full)
 
 到本卷时限以后的良渚时期，约 5300 至 4300 cal BP，下游部分聚落才有更强的独立证据说明稻已成主食。茅山的稻田和沟渠显示人们持续整治水土、扩大耕作的投入。祝墓村的浮选样本以稻为唯一已鉴定谷物，同时也有可利用的瓜果等植物。良渚古城若干地点的动物遗存仍能看出野生动物的分量。一年有多少谷物入仓，和每天端上桌的肉从哪里来，是两条可以往不同方向走的线。 [茅山稻田与水管理](https://doi.org/10.1177/0959683614522310) · [祝墓村浮选](https://doi.org/10.1016/j.quaint.2016.01.010) · [良渚的猪与野生动物](https://pmc.ncbi.nlm.nih.gov/articles/PMC8214443/)
+
+<figure>
+  <img src="/images/personal/mixed-subsistence-in-neolithic-china/water-caltrop-trapa.webp" width="656" height="496" alt="菱角果实标本及其尺寸参照。" loading="lazy" decoding="async" />
+  <figcaption>菱角果实标本。在长江下游湿地聚落里，菱角、芡实与橡子与稻谷并存，长期分担着重要的热量来源。摄影：Travus，来源 <a href="https://commons.wikimedia.org/wiki/File:Fruit_of_Trapa_natans_(water_caltrop_or_water_chestnut).jpg">Wikimedia Commons</a>，CC BY SA 2.5。</figcaption>
+</figure>
 
 ## 辽西山林里的粟黍
 
@@ -114,6 +124,11 @@ draft: false
 夏末到初秋，谷物熟，菱和芡实在一些湿地也可采。几种食物同时到手时，人还要挑出去壳、晾晒、搬运或赶在涨水前取回的活。迟一点成熟的橡子和核桃能把采集延到深秋。干粮放进合适的窖穴或陶容器，须避免受潮、虫鼠进食。食物放在不同地方，遇一次进水便少些一齐报废的机会。橡子要去涩、干燥，耗去的水和劳力也该算进去。储藏把秋天收来的食物分给寒季和下次播种，春天到来以后还剩下多少，取决于这些看不见的损耗。 [坚果加工与保存](https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2022.996649/full) · [田螺山植物加工残留](https://doi.org/10.1038/s41598-018-35227-4)
 
 冬天水边采食机会变少的聚落，鹿和野猪可能补上鲜肉。在田螺山，研究者用幼鹿换牙阶段与推估出生季节比较，再检查雄鹿角的生长状态。能推估季节的牙齿样本里，有一半以上指向冬天，也有其他季节的记录。田螺山这一组材料比按现代习惯猜测的四季表更靠近事实。它能支持当地梅花鹿在冬季猎得较多，解释不了每次狩猎的动机，也不能直接搬到辽西的猪和岭南的鱼上。 [田螺山梅花鹿季节研究，图七](https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2021.812910/full)
+
+<figure>
+  <img src="/images/personal/mixed-subsistence-in-neolithic-china/kuahuqiao-dugout-canoe.webp" width="1600" height="1063" alt="杭州跨湖桥遗址出土的新石器时代独木舟。" loading="lazy" decoding="async" />
+  <figcaption>杭州跨湖桥遗址出土的距今约八千年独木舟，展现了湿地居民深入水域捕鱼和采集水生植物的交通工具。摄影：猫猫的日记本，来源 <a href="https://commons.wikimedia.org/wiki/File:Dugout_Canoe_Excavated_at_Kuahuqiao_Site_of_Hangzhou_02_2014-07.JPG">Wikimedia Commons</a>，CC BY SA 4.0。</figcaption>
+</figure>
 
 <figure>
 <img src="/images/personal/mixed-subsistence/seasons-zh.svg" width="720" height="815" alt="春夏从播种和捕鱼开始，入秋收谷与采水生果实，深秋存坚果，冬季动用储粮并狩猎。" decoding="async" loading="lazy">
