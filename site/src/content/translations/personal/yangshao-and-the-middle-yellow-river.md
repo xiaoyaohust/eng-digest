@@ -75,7 +75,17 @@ draft: false
 
 半坡出土的一件人面鱼纹彩陶盆，图案画在盆内。盆平放时，视线可以顺内壁落到鱼和人面。1955 年出土的这件藏于中国国家博物馆，能确认到半坡居住区；同类盆还有用作儿童瓮棺盖的记录，不能给馆藏这件再配一个未经核实的墓号。鱼的轮廓、人面的组合和盆内的观看位置是足以比较的东西。它是否用来表达鱼的崇拜，或有另一种意义，尚缺能说明图意的材料。 [半坡馆藏记录][face] · [半坡出土地点和器物比较][facecontext]
 
+<figure>
+  <img src="/images/personal/yangshao-and-the-middle-yellow-river/banpo-fish-basin.webp" width="1600" height="1165" alt="陕西半坡遗址出土的仰韶文化人面鱼纹彩陶盆。" loading="lazy" decoding="async" />
+  <figcaption>陕西半坡类型人面鱼纹彩陶盆，黑彩绘于盆内壁，俯视可见完整构图。摄影：Rosemania，来源 <a href="https://commons.wikimedia.org/wiki/File:Banpo_bowl.jpg">Wikimedia Commons</a>，CC BY 2.0。</figcaption>
+</figure>
+
 到三门峡庙底沟，1956 年陕县发掘所出的一件花瓣纹彩陶盆，黑彩排在盆外壁上半部。陶工用圆点和弧边三角组成连续的纹带，红胎上留出的空隙也成为图形的一部分。盆放在眼前，能沿着外壁看到一段接一段的弧。这里说的花瓣，是对图案形状的称呼，还不能认到某一株植物。在华州泉护村，报告里的 H188∶472 和 H14∶192 留下了可逐片比较的彩绘。丹江下王岗二期也有用弧边三角、圆点装饰的钵。它们同三门峡那件盆的形制和整圈画法可以有差别，构成纹样的办法却已经为不同地方所用。 [庙底沟出土花瓣纹盆][petals] · [泉护村发掘单位及下王岗的比较][south]
+
+<figure>
+  <img src="/images/personal/yangshao-and-the-middle-yellow-river/miaodigou-petal-basin.webp" width="1387" height="958" alt="1956 年河南陕县庙底沟出土的花瓣纹彩陶盆，藏于中国国家博物馆。" loading="lazy" decoding="async" />
+  <figcaption>1956 年河南陕县庙底沟遗址出土的花瓣纹彩陶盆，现藏中国国家博物馆，黑彩弧边三角与圆点环绕盆外壁展开。摄影：Gary Lee Todd，来源 <a href="https://commons.wikimedia.org/wiki/File:Neolithic_painted_pottery_basin,_Yangshao_Culture,_Miaodigou_type,_Henan,_1956.jpg">Wikimedia Commons</a>，CC BY SA 4.0。</figcaption>
+</figure>
 
 <figure>
 <img src="/images/personal/yangshao-middle-yellow-river/pottery-zh.svg" width="720" height="840" alt="原创纹样示意图对比半坡盆内分组的人面与鱼，以及庙底沟盆外上半部由圆点与弧边三角构成的花瓣纹带。" decoding="async" loading="lazy">
@@ -93,6 +103,11 @@ draft: false
 南面可以把证据收得更紧。下王岗在淅川丹江河谷，二期钵上的圆点和弧边三角能同泉护村有编号的材料相较。下王岗的炊器搭配里，鼎分量很重。到了同期有重叠的[大溪传统](/zh/personal/china-history/daxi-and-the-middle-yangtze/)，城头山东北墙下 T1620 至 T1622 的第 14、15 层保存着釜、圈足碗和曲颈罐等组合，稻田和水沟也有成组证据。在大溪分布的北缘，枣阳雕龙碑二期的 T2314 ④A∶121 标本有勾叶、弧边三角、圆点排成的纹带。研究者把它同西坡 F102∶2 等中游的勾连涡纹相比，后者属于也有学者称为西阴文化的这一传统。雕龙碑的器物组合来自多种传统。一条具体的纹带可用来比较，器物从哪个村传到哪个村，证据还缺一环。峡江到洞庭湖的主要器物组合仍属大溪，已在仰韶核心分布区以外。 [下王岗与泉护村的分期材料][south] · [大溪早期的城头山层位][daxi] · [雕龙碑及西坡彩陶出土单位][spiral] · [大溪彩陶勾连涡纹研究][daxispiral] · [城头山稻田研究][fields]
 
 再看西面。甘肃秦安大地湾的仰韶层和洮河流域后来兴起的马家窑，给得出器形、纹样与做陶方法的连续线索。比较半坡、马家窑和瓦罐嘴若干陶片的研究发现，三地的彩陶与粗陶有相近的原料选择和加工办法，马家窑粗陶所掺的矿物还反映了当地及周边支沟的取料。**【史料/考古存在争议】** 旧称里有「甘肃仰韶」，也有人把马家窑放在晚期仰韶分支之内。这里采用近年的制陶研究所用的划分，把马家窑写成同仰韶有承接关系的西部传统。甘肃东部材料有重叠，向青海走，马家窑相关组合更能说明当地的分类。工艺上的相似支持学习与传递，仍须逐处判断是陶器到了那里，还是掌握技术的人到了那里。 [甘青陶片的成分与工艺][clay] · [旧分类及其争议][xiyin]
+
+<figure>
+  <img src="/images/personal/yangshao-and-the-middle-yellow-river/dadiwan-painted-bottle.webp" width="1067" height="1600" alt="甘肃秦安大地湾遗址出土的仰韶时期人头形器口彩陶瓶。" loading="lazy" decoding="async" />
+  <figcaption>甘肃秦安大地湾遗址出土的仰韶时期人头形器口彩陶瓶，展现了仰韶彩陶传统向西延伸至陇东河谷的面貌。摄影：Siyuwj，来源 <a href="https://commons.wikimedia.org/wiki/File:Distant_dialogue_exhibition_of_Dadiwan_site,_2017-03-04_05.jpg">Wikimedia Commons</a>，CC BY SA 4.0。</figcaption>
+</figure>
 
 <figure>
 <img src="/images/personal/yangshao-middle-yellow-river/edges-zh.svg" width="720" height="810" alt="三处边缘的证据对照。西边比较陶片胎土，南边比较地层与器物组合，东边比较大汶口墓中的随葬器物。" decoding="async" loading="lazy">
