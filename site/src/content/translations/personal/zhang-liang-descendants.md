@@ -22,6 +22,11 @@ draft: false
 
 张良确实帮过吕后。刘邦想废太子，吕后派人逼张良出主意，他建议请出四位刘邦一直请不动的老人，太子的位置就此保住。刘邦死后，吕后感念他，劝他不要再辟谷，好好吃饭。两人有交情，这一点没有疑问。要说他是吕家的死党，史料撑不起来。
 
+<figure>
+  <a href="/images/personal/zhang-liang-descendants/zhang-liang-portrait.webp" title="查看原尺寸图片"><img src="/images/personal/zhang-liang-descendants/zhang-liang-portrait.webp" width="1400" height="1600" loading="lazy" decoding="async" alt="台北故宫博物院藏《历代圣贤半身像册》中的西汉留侯张良画像。" /></a>
+  <figcaption>《历代圣贤半身像册》中的西汉留侯张良像。台北故宫博物院藏，<a href="https://commons.wikimedia.org/wiki/File:%E6%AD%B7%E4%BB%A3%E8%81%96%E8%B3%A2%E5%8D%8A%E8%BA%AB%E5%83%8F_%E5%86%8A_%E5%BC%B5%E8%89%AF_(Zhang_Liang).png">Wikimedia Commons</a>，CC BY 4.0。</figcaption>
+</figure>
+
 公元前188年，惠帝去世，吕后哭丧却没有眼泪。张辟强当时十五岁，任侍中，他对丞相说，太后是在提防你们这些大臣，不如请她拜吕台、吕产、吕禄为将，统领南北军，这样“君等幸得脱祸矣”。丞相照办，《史记》随后写道：“吕氏权由此起。”后人记住了这一句，把他归入吕后一党。可他的话是说给丞相听的，理由是让大臣免祸。公元前180年诛灭诸吕，《史记》写的是“诸吕男女，无少长皆斩之”，没有提到张家。张辟强此后下落不明，说他死在这场政变里，找不到依据。
 
 继承爵位的是另一个儿子张不疑。《史记》的功臣年表记得很具体：文帝五年，即公元前175年，他“坐与门大夫谋杀故楚内史，当死，赎为城旦，国除”。门大夫是侯府的属官，内史是诸侯国管民政的官，城旦是一种苦役。《留侯世家》也写五年，罪名却作“不敬”。《汉书》自己就有两种说法，功臣表作五年，张良传作三年。年份差两年，罪名详略不同，结果一致：侯国没了，死罪赎成了苦役。文帝即位时他仍是留侯，过了几年才出事，史书没有把这桩案子和诛吕连在一起。背后有没有别的政治考虑，现在无从判断。
@@ -54,6 +59,11 @@ draft: false
 
 《三国志》说张鲁是“沛国丰人也”，祖父张陵客居蜀地，在山中学道，传给儿子张衡，再传给张鲁。《后汉书》所记大致相同。两部书都没有提张良。范晔并不忌讳写这种事，他在张皓传里写了，在文苑传里又说河间人张超是“留侯良之后”，写到张鲁祖孙三代时却一个字也没有。沉默不能证明此事不存在，至少说明他没有见到这种说法，或者见到了没有采用。
 
+<figure>
+  <a href="/images/personal/zhang-liang-descendants/late-han-warlords-map.webp" title="查看原尺寸图片"><img src="/images/personal/zhang-liang-descendants/late-han-warlords-map.webp" width="1275" height="902" loading="lazy" decoding="async" alt="东汉末年割据形势图，标出张鲁割据的汉中与益州刘璋及北方诸侯的位置。" /></a>
+  <figcaption>东汉末年各地势力分布图，标出张鲁长期据守的汉中与巴蜀之间的地理格局。SY绘，<a href="https://commons.wikimedia.org/wiki/File:End_of_Han_Dynasty_Warlords.png">Wikimedia Commons</a>，CC BY SA 4.0。</figcaption>
+</figure>
+
 道教自己的早期文献也不提。今本葛洪《神仙传》介绍张道陵，也就是张陵，只说他是沛国人，原是太学书生。现在能见到的较早说法，出自南朝刘宋时的《三天内解经》，太上老君“取张良玄孙道陵显明道气，以助汉世”。张陵在汉顺帝时入蜀，那时张良已经死了三百多年，中间只隔三代人，年代上说不通。
 
 后来的道书一直在改这个数字。唐末五代杜光庭的《仙传拾遗》写“其孙道陵”，这个“孙”也许只是泛指后代。南宋《三洞群仙录》作“六代孙”。元代《历世真仙体道通鉴》作“八世孙”，并且逐代列出了名字。明代《汉天师世家》改称“九世祖良”，列出的名单同样是从张良到张道陵一共十人，八与九的差别多半出在数法上。
@@ -68,6 +78,11 @@ draft: false
 ## 为什么总是张良
 
 天下张姓名人很多，道教选中张良有它的道理。《史记》里，圯上老人送他一卷书，说“读此则为王者师矣”。晚年他又表示“愿弃人间事，欲从赤松子游”，学起了辟谷。开国元勋、帝王之师、神人授书、求仙修道，四种身份集中在一个人身上，几乎不用改写就能放进道教的祖师传。天师的位子又是父子相传，有这样一位远祖，世袭也多了一层来历。
+
+<figure>
+  <a href="/images/personal/zhang-liang-descendants/mount-qingcheng-gate.webp" title="查看原尺寸图片"><img src="/images/personal/zhang-liang-descendants/mount-qingcheng-gate.webp" width="1600" height="1195" loading="lazy" decoding="async" alt="四川青城山山门实景，为早期天师道在巴蜀传教的圣地。" /></a>
+  <figcaption>四川青城山山门。道教传统奉此山为张道陵创立天师道、结茅传道之所。A0110110010摄，<a href="https://commons.wikimedia.org/wiki/File:FRONT_GATE_OF_QINGCHENG.JPG">Wikimedia Commons</a>，CC0。</figcaption>
+</figure>
 
 早期天师道文献《大道家令戒》已经把两人放在同一条线上，说道先把黄石之书授给张良，后来老君又授张道陵为天师，但没有说他们有血缘。历史学者郭硕认为，血缘说在晋宋之际出现，可能与刘裕有关。刘裕自称汉室后裔，《三天内解经》也说“宋帝刘氏是汉之苗胄”。刘邦的后代再得天下，张良的后代再来辅佐，故事就完整了。这是一种解释，经文本身没有说明编造的动机。
 
