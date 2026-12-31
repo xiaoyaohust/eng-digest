@@ -64,6 +64,11 @@ draft: false
 房子能一修再修，才谈得上村子在原地留下厚厚的堆积。木工要在搬来新木以后知道旧梁还有多宽，邻人也得让出空地，才能把桩打正。共享的做法可以从重复出现的接合方式看出来，至于建造时怎样分工，谁保管工具，有没有专做木工的人，构件上没有写。考古能看到的是已经练熟的工序和重复做出的结果。把它们放进长期定居的环境里，手艺的来处才比一座整齐的复原房更好理解。
 
 <figure>
+  <img src="/images/personal/hemudu-majiabang-and-the-lower-yangtze/hemudu-ivory-birds-sun.webp" width="1067" height="1600" alt="河姆渡文化双鸟朝阳象牙蝶形器，藏于中国国家博物馆。" loading="lazy" decoding="async" />
+  <figcaption>河姆渡文化双鸟朝阳纹象牙雕器，现藏中国国家博物馆，展现了姚江饱水地层所保存的精细有机质雕刻工艺。摄影：Gary Todd，来源 <a href="https://commons.wikimedia.org/wiki/File:Neolithic_ivory_phoenix.jpg">Wikimedia Commons</a>，CC0。</figcaption>
+</figure>
+
+<figure>
 <img src="/images/personal/hemudu-majiabang/houses-zh.svg" width="720" height="910" alt="姚江架空木屋与太湖低台居址剖面，下方放大企口板与穿销榫头。" decoding="async" loading="lazy">
 <figcaption>图二　架空楼面让浅水从梁下通过，低台上的房屋靠地势和周边沟道排水。剖面依据出土桩位与木构件绘制，墙面和屋顶是推想的。<br><span lang="en">Figure 2. A raised floor lets shallow water pass beneath the beams. A house on a low rise can drain around its edges. Excavated posts and joints inform the drawings. The walls and roofs are inferred.</span></figcaption>
 </figure>
@@ -103,11 +108,21 @@ draft: false
 
 太湖的代表器形是腰沿釜，也叫腰檐釜。器腹上部向外出一圈沿，像给釜身加了一道可以托住的肩。把釜搁到承托物上，釜底可以往下探，留出火和热气走的空间，这是形制支持的一种用法；需要确知某口釜怎样上灶，还得看同出的支承器和器底火痕。同一种做法经反复使用，陶工会知道凸沿做多厚才好拿、好架，邻村也能认出这个模样。湾西沈家里发现有刻划纹的腰檐釜，显示常见的器形到了另一处，还能长出当地做法。 [马家浜发掘报告][majiabang] · [马家浜遗址比较][majtypes] · [萧山沈家里与赵家墩][xiaoshan]
 
+<figure>
+  <img src="/images/personal/hemudu-majiabang-and-the-lower-yangtze/hemudu-black-pottery-fu.webp" width="1264" height="1600" alt="浙江余姚河姆渡遗址出土的夹炭黑陶釜。" loading="lazy" decoding="async" />
+  <figcaption>浙江余姚河姆渡遗址出土的夹炭黑陶釜，是杭州湾南岸村落最具代表性的日常炊器。摄影：Editor at Large，来源 <a href="https://commons.wikimedia.org/wiki/File:CMOC_Treasures_of_Ancient_China_exhibit_-_black_pottery_cauldron.jpg">Wikimedia Commons</a>，CC BY SA 2.5。</figcaption>
+</figure>
+
 南岸木胎朱漆碗显示了另一串工序。先把胎木挖出形状、磨好，再在表面施漆，器物的红色和陶土经火烧成的红不同。跨湖桥的漆弓形器、井头山带漆的木件都早于这件碗，漆料在长江下游的使用时间比碗长。河姆渡的象牙双鸟朝阳蝶形器有穿孔，曾怎样系挂仍待讨论，两只鸟和圆纹也无法落实到某个有名字的神。骨哨、纺轮、骨针和可能参与织作的木件留下了别的工作痕迹。纺织工具证明会纺、会缝或会编织，若要认定用了蚕丝，还需能辨出材料的实物。 [国家博物馆展出的河姆渡器物][museum] · [井头山木器漆层分析][lacquer] · [浙江新石器漆器的材料研究][lacquermaterials]
 
 太湖一带的墓地留下了可以横着读的记录。在草鞋山马家浜层的墓葬中，不少死者俯身，四肢伸直，密集地排在一处。有的随少量陶器、骨器或小玉饰，有的身边几乎没有器物。圩墩也提供了墓葬和生活遗物的对照，那里的鸟骨研究还显示，环太湖的村民同样从湿地取用野生动物。墓地是在同一个地点一回回使用才形成的。几座墓叠压或打破，能看出先后；身体朝向和放置方式反复出现，可以读出当时一部分人的葬礼惯例。靠姿势认定亲属关系，或把一处墓地的比例套在整个太湖地区，证据都还欠缺。 [草鞋山墓葬记录][caograves] · [圩墩鸟类利用研究][weidun] · [马家浜发掘报告][majiabang]
 
 马家浜命名地有墓出玉玦，崧泽遗址归入马家浜期的遗存也有玉玦。它像留了缺口的小环，靠近头部出土的可解释为耳饰。选料、切口和磨光都得下工夫，同一工艺还可做成骨玦。弧形的璜在稍后的崧泽墓里更便于追踪，不能把一对玉玦、一件玉璜写成马家浜墓里人人都有的配套。南岸同样有玉石饰物；现有证据更适合比较器物与墓地的组合，以及人们在随葬时给玉留下多少位置。北方兴隆洼也有玉玦，相似的缺口形状本身不能把两个地区接成一条传播线。 [马家浜发掘报告][majiabang] · [崧泽遗址的墓葬与玉器][songsite] · [早期稻田的水管理][water]
+
+<figure>
+  <img src="/images/personal/hemudu-majiabang-and-the-lower-yangtze/majiabang-jade-jue.webp" width="1600" height="1067" alt="上海博物馆藏马家浜文化玉玦。" loading="lazy" decoding="async" />
+  <figcaption>上海博物馆藏马家浜文化玉玦，在太湖流域墓葬中常出土于死者头部两侧，多解释为耳饰。摄影：Gary Todd，来源 <a href="https://commons.wikimedia.org/wiki/File:Majiabang_Culture_Jade_Jue.jpg">Wikimedia Commons</a>，CC0。</figcaption>
+</figure>
 
 <figure>
 <img src="/images/personal/hemudu-majiabang/objects-zh.svg" width="720" height="965" alt="河姆渡黑陶、漆器与牙雕，马家浜腰沿釜、玉玦，稍晚的崧泽玉璜，以及俯身葬侧面示意。" decoding="async" loading="lazy">
