@@ -43,6 +43,11 @@ draft: false
 
 人恰好就是一种很能折腾地面的动物。砍柴、烧火、挖坑、踩出小路、倾倒垃圾，都会在住处周围开出裸露的空地，还给土里添上灰烬和养分。人在一处停留得越久，这类空地就越大，狗尾草一类的野草也就越往营地跟前长。所以在有人动手播种以前，人和这些草已经住得很近了。
 
+<figure>
+  <img src="/images/personal/millet-farming-in-the-yellow-river-basin/foxtail-millet-setaria.webp" width="1600" height="1067" alt="粟（Setaria italica）籽粒标本特写。" loading="lazy" decoding="async" />
+  <figcaption>粟（Setaria italica，即谷子）籽粒标本，由华北野生狗尾草驯化而来。摄影：Roger Culos，来源 <a href="https://commons.wikimedia.org/wiki/File:Setaria_italica_MHNT.BOT.2015.34.19.jpg">Wikimedia Commons</a>，CC BY SA 4.0。</figcaption>
+</figure>
+
 ## 夏天的雨，冬天的粮
 
 这些草后来能够养人，首先靠的是黄河中游的雨水和泥土。
@@ -149,6 +154,11 @@ draft: false
 还有一点需要提防。黍在火里比粟更容易烧坏，炭化种子可能低估了黍；黍壳的植硅体又比粟壳更耐保存，植硅体可能高估了黍。两种材料的偏差方向相反，说到“黍多粟少”时，最好看它们是否互相印证。
 
 <figure>
+  <img src="/images/personal/millet-farming-in-the-yellow-river-basin/broomcorn-millet-panicum.webp" width="1600" height="1067" alt="黍（Panicum miliaceum）籽粒标本特写。" loading="lazy" decoding="async" />
+  <figcaption>黍（Panicum miliaceum，即糜子）籽粒标本，耐旱且生长期短，在北方早期新石器遗存中常先于粟占优势。摄影：Roger Culos，来源 <a href="https://commons.wikimedia.org/wiki/File:Panicum_miliaceum_MHNT.BOT.2015.34.20.jpg">Wikimedia Commons</a>，CC BY SA 4.0。</figcaption>
+</figure>
+
+<figure>
   <a href="/images/personal/millet-origins/two-millets-zh.svg" title="查看大图"><img src="/images/personal/millet-origins/two-millets-zh.svg" width="720" height="860" loading="lazy" decoding="async" alt="左右对比黍与粟。黍穗松散，生长期45至100天，适宜年降水300至500毫米，每公顷约750公斤；粟穗紧密，生长期60至120天，适宜年降水400至700毫米，每公顷约1170公斤。下方示意两者在黄河中游的相对比重，距今约6000年前后由黍多转为粟多。" /></a>
   <figcaption>图四　两种小米的日程、用水和分布。产量与气候数字来自现代品种，只能作参考。下方的比重变化是示意，不是逐年统计。<br /><span lang="en">Figure 4. Season, water, and distribution of the two millets. Yield and climate figures come from modern varieties and serve only as a guide. The shift shown at the bottom is schematic and is not a year by year count.</span></figcaption>
 </figure>
@@ -180,6 +190,11 @@ draft: false
 第三处改动在土地上。野草丛谁都可以去采，花了一个春天整理出来的地就不同了，付出过劳动的人会认为收成应当归自己。早期的地块很小，也许种几年就换一处，这种归属感能有多强，目前只能推测。
 
 这三处改动起初都很轻，随时可以退回去。等到小米在食物里占了大头，退路才慢慢变窄。孩子多了，熟悉的野生草丛被开成了地，再要回到从前的走法，附近已经没有足够的空间。农业真正把人留住，要等到这个时候，而那已经是距今六千多年以后的事。
+
+<figure>
+  <img src="/images/personal/millet-farming-in-the-yellow-river-basin/peiligang-stone-sickle.webp" width="1440" height="960" alt="河南郏县出土的裴李岗文化带齿石镰，藏于中国国家博物馆。" loading="lazy" decoding="async" />
+  <figcaption>1976 年河南郏县出土的裴李岗文化带齿石镰，现藏中国国家博物馆，用于收割谷穗。摄影：Gary Lee Todd，来源 <a href="https://commons.wikimedia.org/wiki/File:Neolithic_stone_sickle,_Peiligang_Culture,_Jiaxian,_Henan,_1976.JPG">Wikimedia Commons</a>，CC BY SA 4.0。</figcaption>
+</figure>
 
 ## 讲到粟黍为止
 

@@ -48,6 +48,11 @@ These wild grasses share a habit: they like full sun and freshly disturbed groun
 
 Human beings happen to be very good at disturbing the ground. Cutting wood, lighting fires, digging pits, treading paths, and dumping rubbish all open bare patches around a dwelling place and add ash and nutrients to the soil. The longer people stayed in one spot, the larger these patches became and the closer foxtail and similar grasses grew to the camp. Before anyone sowed a seed, people and these grasses were already living side by side.
 
+<figure>
+  <img src="/images/personal/millet-farming-in-the-yellow-river-basin/foxtail-millet-setaria.webp" width="1600" height="1067" alt="Close up photograph of foxtail millet seeds in the Muséum de Toulouse botanical collection." loading="lazy" decoding="async" />
+  <figcaption>Seeds of foxtail millet (Setaria italica), domesticated in northern China from wild green foxtail. Photo by Roger Culos via <a href="https://commons.wikimedia.org/wiki/File:Setaria_italica_MHNT.BOT.2015.34.19.jpg">Wikimedia Commons</a>, CC BY SA 4.0.</figcaption>
+</figure>
+
 ## Summer rain and winter food
 
 That these grasses could later feed people was owed first of all to the rain and the soil of the middle Yellow River.
@@ -154,6 +159,11 @@ Several causes therefore lay behind the exchange. On the side of the plants, fox
 One more caution is needed. Broomcorn is more easily destroyed by fire than foxtail, so charred seeds may underestimate it. Its husk phytoliths also survive better than those of foxtail, so phytoliths may overestimate it. The two kinds of evidence err in opposite directions, and any claim that there was more of one than the other is best checked against both.
 
 <figure>
+  <img src="/images/personal/millet-farming-in-the-yellow-river-basin/broomcorn-millet-panicum.webp" width="1600" height="1067" alt="Close up photograph of broomcorn millet seeds in the Muséum de Toulouse botanical collection." loading="lazy" decoding="async" />
+  <figcaption>Seeds of broomcorn millet (Panicum miliaceum), the drought tolerant grain that often appeared earlier in northern Neolithic assemblages before foxtail millet overtook it. Photo by Roger Culos via <a href="https://commons.wikimedia.org/wiki/File:Panicum_miliaceum_MHNT.BOT.2015.34.20.jpg">Wikimedia Commons</a>, CC BY SA 4.0.</figcaption>
+</figure>
+
+<figure>
   <a href="/images/personal/millet-origins/two-millets-en.svg" title="View full size"><img src="/images/personal/millet-origins/two-millets-en.svg" width="720" height="860" loading="lazy" decoding="async" alt="Side by side comparison of broomcorn and foxtail millet. Broomcorn has a loose head, a season of 45 to 100 days, suits 300 to 500 millimetres of rain, and yields about 750 kilograms per hectare. Foxtail has a dense head, a season of 60 to 120 days, suits 400 to 700 millimetres, and yields about 1,170 kilograms. A schematic band below shows the main grain of the middle Yellow River shifting from broomcorn to foxtail about 6,000 years ago." /></a>
   <figcaption>Figure 4. Season, water, and distribution of the two millets. Yield and climate figures come from modern varieties and serve only as a guide. The shift shown at the bottom is schematic and is not a year by year count.<br /><span lang="zh-CN">图四　两种小米的日程、用水和分布。产量与气候数字来自现代品种，只能作参考。下方的比重变化是示意，不是逐年统计。</span></figcaption>
 </figure>
@@ -185,6 +195,11 @@ The second change was in stores. Most gathered food was eaten soon, but harveste
 The third change was in land. Anyone could pick from a wild stand. A patch that had taken a whole spring to prepare was another matter, and those who had worked on it would feel that its harvest was theirs. Early plots were small and may have been abandoned for new ones after a few years, so how strong this sense of ownership became can only be guessed.
 
 At first all three changes were slight and could be undone at any time. Only when millet made up most of the food did the way back begin to narrow. There were more children, familiar stands of wild grass had been opened as fields, and there was no longer enough empty country nearby to go back to the old way of moving. This was the point at which farming came to hold people in place, and it arrived only some six thousand years ago.
+
+<figure>
+  <img src="/images/personal/millet-farming-in-the-yellow-river-basin/peiligang-stone-sickle.webp" width="1440" height="960" alt="Serrated Neolithic stone sickle from the Peiligang culture found in Jiaxian, Henan, exhibited at the National Museum of China." loading="lazy" decoding="async" />
+  <figcaption>Serrated stone sickle of the Peiligang culture excavated in Jiaxian, Henan in 1976, now in the National Museum of China. Photo by Gary Lee Todd via <a href="https://commons.wikimedia.org/wiki/File:Neolithic_stone_sickle,_Peiligang_Culture,_Jiaxian,_Henan,_1976.JPG">Wikimedia Commons</a>, CC BY SA 4.0.</figcaption>
+</figure>
 
 ## Where this section stops
 
