@@ -75,6 +75,11 @@ draft: false
 河北徐水的南庄头，是中国境内最早一批常被引用的犬科发现之一。遗址各层年代不一，后来直接测定的两件犬类标本，校正区间合计约为距今 10,220 至 9,480 年。**【史料/考古存在争议】** 早期鉴定主要依据一块左下颌骨，其年代不能直接套用另外两件标本的测年。袁靖量得它的齿列长 79.4 毫米，比他量过的几头狼短一截，狼约为 90 毫米。他另外举出的一条理由是牙齿排得紧，照前面说的新检验，这一条分量变轻了。另有研究从报告鉴定为犬的骨样中测出偏向 C4 的食性，与其他动物的结果有差别。颌骨与食性合在一起，支持当地很早就有人犬往来，仍不足以确定东亚犬的驯化起点。[袁靖论中国古代家养动物的起源](https://doi.org/10.3724/sp.j.1461.2021.01001) · [南庄头动物骨骼的稳定同位素分析](https://www.researchgate.net/publication/353879988_hebeixushuinanzhuangtouyizhidongwugugedewendingtongweisufenxi)
 
 <figure>
+  <img src="/images/personal/domestication-of-pigs-dogs-and-other-animals/dawenkou-dog-pottery-gui.webp" width="1440" height="960" alt="山东出土的大汶口文化犬形陶鬶，藏于中国国家博物馆。" loading="lazy" decoding="async" />
+  <figcaption>1974 年山东出土的大汶口文化犬形陶鬶，现藏中国国家博物馆，映照出犬在早期农耕聚落中的日常地位。摄影：Gary Lee Todd，来源 <a href="https://commons.wikimedia.org/wiki/File:Neolithic_dog-shaped_pottery_gui,_Dawenkou_Culture,_Shandong,_1974.JPG">Wikimedia Commons</a>，CC BY SA 4.0。</figcaption>
+</figure>
+
+<figure>
   <a href="/images/personal/animal-domestication/map-zh.svg" title="查看大图"><img src="/images/personal/animal-domestication/map-zh.svg" width="720" height="920" loading="lazy" decoding="async" alt="中国东部示意地图。标出南庄头、兴隆洼、磁山、贾湖、大地湾、关家、西坡、跨湖桥，以及余姚的井头山和田螺山。" /></a>
   <figcaption>图二　早期犬、猪考古遗址选录。沿海各点采用现代海岸线定位。双色点分别对应犬和猪，空心点提示家养判定仍有争议。<br /><span lang="en">Figure 2. Selected sites with early dog and pig evidence. Coastal sites are located against the modern shoreline. Two colours mark evidence for both animals. Open circles indicate a disputed domestic status.</span></figcaption>
 </figure>
@@ -122,6 +127,11 @@ draft: false
 最后这一步拖得最久。村外的山林里到处是野猪，放养的母猪可能与野外公猪交配，形态上的改变也不必整齐。史蒂文斯（Chris Stevens）等人汇总了黄河流域上千枚第三臼齿，明显的缩短发生在距今约 8,500 至 7,500 年，之后还在慢慢变小，一直延续到青铜时代。从村边捡食到牙齿变短，再到完全靠人喂养，在现有的区域材料里前后跨了几千年。
 
 <figure>
+  <img src="/images/personal/domestication-of-pigs-dogs-and-other-animals/wild-boar-sus-scrofa.webp" width="762" height="738" alt="东亚野猪（Sus scrofa）。" loading="lazy" decoding="async" />
+  <figcaption>东亚野猪（Sus scrofa），中国家猪历经数千年由本地野猪群体独立驯化而来。摄影：Lord Koxinga，来源 <a href="https://commons.wikimedia.org/wiki/File:2010_07_19400_7206_Wenshan_District,_Taipei,_Zoo,_Sus_scrofa_taivanus,_Formosan_wild_boar,_Taiwan_(cropped).JPG">Wikimedia Commons</a>，CC BY SA 3.0。</figcaption>
+</figure>
+
+<figure>
   <a href="/images/personal/animal-domestication/pathway-zh.svg" title="查看大图"><img src="/images/personal/animal-domestication/pathway-zh.svg" width="720" height="960" loading="lazy" decoding="async" alt="四格示意从猎取野猪到村边捡食，再到投喂与放养，最后到稳定繁育与选择性宰杀。每一格配一类相应证据。" /></a>
   <figcaption>图三　猪在村边留下来的几种途径。箭头表示可能顺序，跨湖桥同时留下了好几种阶段的证据。猪栏为示意。<br /><span lang="en">Figure 3. How pigs could come to stay at the village edge. The arrows show one possible sequence. Kuahuqiao preserves evidence of several stages at once. The pen is schematic.</span></figcaption>
 </figure>
@@ -137,6 +147,11 @@ draft: false
 长江下游的村子周围是另一番样子。湿地里有菱角、芡实和鱼，山上有橡子，野猪和鹿也多。有水和林果，放出去的猪有机会自己找食。在跨湖桥、河姆渡与田螺山一带，大牙和小牙的猪共见于遗址材料。继续猎野猪、宽松放养和可能的杂交，都可以造成这种分布。河姆渡可判龄的猪里，约四成半超过两岁，和西坡集中在两岁前的情形不同。董宁宁和袁靖比较南北材料，认为中原的养猪越来越精细，长江下游的人却长期偏爱野味，家猪只是补充。同一种动物，被两种土地养成了两种关系。[董宁宁与袁靖论中原与长江下游的家猪](https://doi.org/10.15184/aqy.2020.122) · [本乡一美等人论中国早期养猪的南北差异](https://doi.org/10.1093/af/vfab021)
 
 淮河流域的渠沟给了一个校验。渠沟猪群在骨形上有差异，猪骨的碳值却大多偏向 C3，和野生动物接近。那里的家猪即使受人管理，也未必能留下大地湾式的粟作信号。[渠沟遗址的猪骨同位素研究](https://www.sciengine.com/parse/pdf/1001-7410/1C6D7BA85EDF42CB955AD71743CB2D66.pdf)
+
+<figure>
+  <img src="/images/personal/domestication-of-pigs-dogs-and-other-animals/hemudu-pottery-pig.webp" width="1288" height="891" alt="浙江河姆渡遗址出土的新石器时代陶猪，藏于中国国家博物馆。" loading="lazy" decoding="async" />
+  <figcaption>1974 年浙江河姆渡遗址出土的陶猪，现藏中国国家博物馆，吻部变短、腹部圆润，已呈现明显家猪体态。摄影：Gary Lee Todd，来源 <a href="https://commons.wikimedia.org/wiki/File:Neolithic_pottery_pig,_Hemudu_Culture,_Zhejiang,_1974.jpg">Wikimedia Commons</a>，CC BY SA 4.0。</figcaption>
+</figure>
 
 ## 为什么养猪
 

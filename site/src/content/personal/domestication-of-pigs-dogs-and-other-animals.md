@@ -80,6 +80,11 @@ Domestic dogs (*Canis familiaris*) long predate farming. A 2026 study recovered 
 Nanzhuangtou in Xushui, Hebei, yielded one of the earliest canid finds often cited from China. The site's layers date to different periods. Two canid specimens directly dated in a later study fall within a combined calibrated span of about 10,220 to 9,480 years ago. **[Disputed evidence]** The early identification rested largely on a left lower jaw. The dates from the two other specimens do not date that jaw. Yuan Jing measured its tooth row at 79.4 millimetres, shorter than the roughly 90 millimetres he found in several wolves. He also pointed to the closely set teeth, a feature that now carries less weight. Another study found a dietary shift toward C4 foods in bone samples identified as dogs, unlike the other animals sampled. Together the jaw and diet suggest an early association between people and dogs, with too little to establish where the East Asian dogs first came from. [Yuan Jing on the origins of domestic animals in China](https://doi.org/10.3724/sp.j.1461.2021.01001) · [Isotope analysis of the fauna at Nanzhuangtou](https://www.researchgate.net/publication/353879988_hebeixushuinanzhuangtouyizhidongwugugedewendingtongweisufenxi)
 
 <figure>
+  <img src="/images/personal/domestication-of-pigs-dogs-and-other-animals/dawenkou-dog-pottery-gui.webp" width="1440" height="960" alt="Neolithic dog shaped pottery gui pitcher from the Dawenkou culture in Shandong, exhibited at the National Museum of China." loading="lazy" decoding="async" />
+  <figcaption>Dog shaped pottery gui pitcher of the Neolithic Dawenkou culture excavated in Shandong in 1974, now in the National Museum of China. Photo by Gary Lee Todd via <a href="https://commons.wikimedia.org/wiki/File:Neolithic_dog-shaped_pottery_gui,_Dawenkou_Culture,_Shandong,_1974.JPG">Wikimedia Commons</a>, CC BY SA 4.0.</figcaption>
+</figure>
+
+<figure>
   <a href="/images/personal/animal-domestication/map-en.svg" title="View full size"><img src="/images/personal/animal-domestication/map-en.svg" width="720" height="920" loading="lazy" decoding="async" alt="Map of eastern China locating Nanzhuangtou, Xinglongwa, Cishan, Jiahu, Dadiwan, Guanjia, Xipo, Kuahuqiao, and the nearby Jingtoushan and Tianluoshan sites in Yuyao." /></a>
   <figcaption>Figure 2. Selected sites with early dog and pig evidence. Coastal sites are located against the modern shoreline. Two colours mark evidence for both animals. Open circles indicate a disputed domestic status.<br /><span lang="zh-CN">图二　早期犬、猪考古遗址选录。沿海各点采用现代海岸线定位。双色点分别对应犬和猪，空心点提示家养判定仍有争议。</span></figcaption>
 </figure>
@@ -127,6 +132,11 @@ The pieces suggest one way things might have unfolded. Village rubbish first dre
 That last step could take the longest. There were wild boar in the woods beyond the village. A sow that ranged outside could mate with a wild male, and physical changes need not follow in lockstep. Chris Stevens and colleagues assembled measurements from over a thousand third molars in the Yellow River basin. A marked shortening occurs about 8,500 to 7,500 years ago, with more gradual reduction into the Bronze Age. The available regional evidence spans thousands of years from eating at the edge of the settlement to smaller teeth and sustained reliance on feed from people.
 
 <figure>
+  <img src="/images/personal/domestication-of-pigs-dogs-and-other-animals/wild-boar-sus-scrofa.webp" width="762" height="738" alt="East Asian wild boar standing on dirt ground." loading="lazy" decoding="async" />
+  <figcaption>An East Asian wild boar (Sus scrofa), the wild relative from which domestic pigs in China were independently domesticated over millennia. Photo by Lord Koxinga via <a href="https://commons.wikimedia.org/wiki/File:2010_07_19400_7206_Wenshan_District,_Taipei,_Zoo,_Sus_scrofa_taivanus,_Formosan_wild_boar,_Taiwan_(cropped).JPG">Wikimedia Commons</a>, CC BY SA 3.0.</figcaption>
+</figure>
+
+<figure>
   <a href="/images/personal/animal-domestication/pathway-en.svg" title="View full size"><img src="/images/personal/animal-domestication/pathway-en.svg" width="720" height="960" loading="lazy" decoding="async" alt="Four panels trace hunting wild boar, scavenging at the village edge, feeding and free ranging, then sustained breeding and selective slaughter. Each panel identifies relevant evidence." /></a>
   <figcaption>Figure 3. How pigs could come to stay at the village edge. The arrows show one possible sequence. Kuahuqiao preserves evidence of several stages at once. The pen is schematic.<br /><span lang="zh-CN">图三　猪在村边留下来的几种途径。箭头表示可能顺序，跨湖桥同时留下了好几种阶段的证据。猪栏为示意。</span></figcaption>
 </figure>
@@ -142,6 +152,11 @@ The pigs at Dadiwan went the same way later. They were eating substantial amount
 Lower Yangtze villages had water chestnuts, fox nuts and fish in their wetlands, acorns on higher ground and plentiful boar and deer. Pigs let out to range could find food for themselves where there was water and woodland fruit. Large and small pig teeth occur together in the material from around Kuahuqiao, Hemudu and Tianluoshan. Continued hunting, loose management and interbreeding could all help produce that distribution. At Hemudu nearly half the pigs whose ages could be estimated were over two. At Xipo, deaths clustered before that age. Dong Ningning and Yuan Jing found that people in the Central Plains managed pigs more intensively over time, while pigs long remained a supplement to wild meat in the lower Yangtze. The same animal found a different place in each setting. [Dong and Yuan on pigs in the Central Plains and the lower Yangtze](https://doi.org/10.15184/aqy.2020.122) · [Hongo and colleagues on early pig management in northern and southern China](https://doi.org/10.1093/af/vfab021)
 
 Qugou in the Huai basin gives a check on that reading. The pigs differed in bone shape, but most carbon values were consistent with a C3 diet close to that of wild animals. Even managed pigs at this site need not have left the kind of millet signal seen at Dadiwan. [The isotope study of pig bones from Qugou](https://www.sciengine.com/parse/pdf/1001-7410/1C6D7BA85EDF42CB955AD71743CB2D66.pdf)
+
+<figure>
+  <img src="/images/personal/domestication-of-pigs-dogs-and-other-animals/hemudu-pottery-pig.webp" width="1288" height="891" alt="Neolithic dark clay figurine of a pig from the Hemudu culture in Zhejiang, exhibited at the National Museum of China." loading="lazy" decoding="async" />
+  <figcaption>Clay figurine of a pig from the Hemudu culture, excavated in Zhejiang in 1974 and displayed at the National Museum of China, showing the shorter snout and fuller body typical of domestic stock. Photo by Gary Lee Todd via <a href="https://commons.wikimedia.org/wiki/File:Neolithic_pottery_pig,_Hemudu_Culture,_Zhejiang,_1974.jpg">Wikimedia Commons</a>, CC BY SA 4.0.</figcaption>
+</figure>
 
 ## Why raise pigs?
 
