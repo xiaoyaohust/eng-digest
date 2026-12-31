@@ -45,6 +45,11 @@ The historians were not concerned with feeling either. "Sister and brother monop
 
 The removal of Murong Chong reads differently when set beside the way Former Qin treated the people it conquered. After taking Yan, Fu Jian pardoned Murong Wei, made him Marquis of Xinxing, and appointed him a minister. The *Book of Jin* also records that he moved one hundred thousand households of eastern notables and mixed peoples into the Wei River valley around Chang'an, known as Guanzhong. The *Comprehensive Mirror* gives one hundred fifty thousand. The two figures probably count the same migration in different ways. Murong Chui, who had fled to Qin a year earlier, and the Qiang leader Yao Chang, who had surrendered with his followers in 357, both held senior commands for years. Conquered ruling families and their people were settled around the capital.
 
+<figure>
+  <a href="/images/personal/fu-jian-and-murong-chong/former-qin-map-376.webp" title="Open full size image"><img src="/images/personal/fu-jian-and-murong-chong/former-qin-map-376.webp" width="1091" height="774" loading="lazy" decoding="async" alt="Historical map of China in 376 showing Former Qin ruling northern China facing Eastern Jin across the Huai and Yangzi frontier." /></a>
+  <figcaption>Former Qin at the height of its northern unification in 376, facing Eastern Jin in the south. Map by SY, <a href="https://commons.wikimedia.org/wiki/File:Sixteen_Kingdoms_376_AD_(2).jpg">Wikimedia Commons</a>, CC BY 4.0.</figcaption>
+</figure>
+
 Wang Meng had doubts about this from the start. As he was dying in 375 he told Fu Jian: "Though Jin lies remote south of the Yangzi, it carries on the legitimate calendar. … The Xianbei and the Western Qiang are our enemies, and in the end they will bring us harm. They should be removed step by step, for the good of the state." These words change how his earlier remonstrance reads. What follows is my own inference. A boy from a fallen royal house was living at the ruler's side and holding his exclusive favor. Wang Meng may have been worried about the Murong family's closeness to the center of power as much as about palace manners.
 
 Fu Jian did not follow this last advice. In 380 he did the opposite. He took one hundred fifty thousand Di households from Sanyuan, Jiuzong, Wudu, Qian, and Yong, put them under princes of his own clan, and dispersed them to garrisons at Ye, Luoyang, Puban, Jinyang, Fuhan, and elsewhere. The Fu family were Di, and these households were the most reliable fighting strength of Former Qin. At the farewell feast the courtier Zhao Zheng took up a zither and sang: "You send your own kin far away and keep the Xianbei. When trouble comes, to whom will you turn?" Fu Jian laughed and ignored him.
@@ -56,9 +61,19 @@ Fu Jian did not follow this last advice. In 380 he did the opposite. He took one
 
 The histories record only one fact about Murong Chong after he left the palace. When he rose in 384, he was Grand Administrator of Pingyang, near modern Linfen in Shanxi, across the Yellow River from Guanzhong. A Yan prince who had been a palace favorite governed a commandery some fourteen years later. This was how Fu Jian handled the conquered: office and trust in return for obedience. The arrangement held while the Qin army was strong. In 384 the minister Quan Yi described the situation: "Murong Wei and his clan and kin are all in the capital, and the Xianbei are spread through the capital district. This is the gravest danger to the state." By the time he said it, the crisis had begun.
 
+<figure>
+  <a href="/images/personal/fu-jian-and-murong-chong/former-qin-roof-tile.webp" title="Open full size image"><img src="/images/personal/fu-jian-and-murong-chong/former-qin-roof-tile.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="Circular earthenware roof tile end from the Former Qin period, displayed in the National Museum of China." /></a>
+  <figcaption>Pottery roof tile end from the Former Qin period (351 to 394), excavated in Hebei and displayed in the National Museum of China. Photograph by Gary Todd, <a href="https://commons.wikimedia.org/wiki/File:Sixteen_Kingdoms_Pottery_Roof_Tile_End_(9832861606).jpg">Wikimedia Commons</a>, CC0.</figcaption>
+</figure>
+
 ## A brocade robe after the Fei River
 
 In 383 Fu Jian's army was routed at the Fei River. His forces scattered, and only the thirty thousand men under Murong Chui stayed intact. Murong Chui's relatives urged him to kill Fu Jian, but he refused and handed the troops back to him. He then asked leave to go and pacify the north, and there he rebuilt the state of Yan. This is a reminder that ethnic identity did not settle each person's choices in a mechanical way.
+
+<figure>
+  <a href="/images/personal/fu-jian-and-murong-chong/battle-of-fei-river.webp" title="Open full size image"><img src="/images/personal/fu-jian-and-murong-chong/battle-of-fei-river.webp" width="916" height="586" loading="lazy" decoding="async" alt="Campaign map showing the advance of Former Qin armies toward Shouchun and the Battle of the Fei River in 383." /></a>
+  <figcaption>Map of the 383 Battle of the Fei River campaign between Former Qin and Eastern Jin, whose defeat triggered the rapid breakup of Fu Jian's northern empire. Map by SY, <a href="https://commons.wikimedia.org/wiki/File:Battle_of_Fei_River.png">Wikimedia Commons</a>, CC BY SA 4.0.</figcaption>
+</figure>
 
 The Xianbei in Guanzhong moved faster. In 384 Murong Chong's elder brother Murong Hong rose near Huayin, and Murong Chong rose at Pingyang with twenty thousand men. He attacked Puban, was defeated by the Qin general Dou Chong, and fled with eight thousand horsemen to join his brother. Soon afterward Murong Hong's adviser Gao Gai and others decided that Hong had less standing than Chong and enforced the law too harshly. They killed Hong and made Murong Chong Imperial Younger Brother. Murong Chong defeated Qin armies west of Zheng and at Bashang and occupied Epang. In the twelfth month of that year Murong Wei, still inside Chang'an, plotted to ambush Fu Jian. The plot was discovered, and Fu Jian killed Murong Wei and his clan. Every Xianbei in the city, old or young, man or woman, was put to death.
 

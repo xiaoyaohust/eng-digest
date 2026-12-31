@@ -38,6 +38,11 @@ draft: false
 
 把慕容冲送出宫，放在前秦对待降众的整体做法里看，意味会更清楚。苻坚灭燕后赦免慕容暐，封他为新兴侯，任命为尚书。《晋书》还记载他把关东豪杰和各族杂居人口十万户迁入关中，《资治通鉴》记作十五万户，两书数字不同，可视为同一次迁徙的不同统计。更早投奔前秦的慕容垂、357年率部归降的羌人首领姚苌，也都长期担任高级将领。被征服的统治家族连同部众，被安置在京城周围。
 
+<figure>
+  <a href="/images/personal/fu-jian-and-murong-chong/former-qin-map-376.webp" title="查看原尺寸图片"><img src="/images/personal/fu-jian-and-murong-chong/former-qin-map-376.webp" width="1091" height="774" loading="lazy" decoding="async" alt="公元376年前秦统一北方后的形势图，北为前秦，南与东晋隔淮水长江对峙。" /></a>
+  <figcaption>公元376年前秦统一北方时的形势图，版图横跨关中、关东与凉州，南与东晋对峙。SY绘，<a href="https://commons.wikimedia.org/wiki/File:Sixteen_Kingdoms_376_AD_(2).jpg">Wikimedia Commons</a>，CC BY 4.0。</figcaption>
+</figure>
+
 王猛对此一直有保留。375年他临终时对苻坚说：“晋虽僻处江南，然正朔相承……鲜卑、西羌，我之仇敌，终为人患，宜渐除之，以便社稷。”这句话让人重新理解他当年的切谏。以下是我的推测：一个亡国皇族的少年留在君主身边并且专宠，王猛担心的可能不只是宫廷风气，还有慕容家族与权力核心的距离。
 
 苻坚没有采纳王猛的遗言，反而在380年做了一个方向相反的安排。他把三原、九嵕、武都、汧、雍一带的氐人十五万户，交给宗室子弟分领，分散到邺、洛阳、蒲阪、晋阳、枹罕等方镇。苻氏出自氐人，这些氐户是前秦最可靠的武力。送别时，近臣赵整弹琴唱道：“远徙种人留鲜卑，一旦缓急语阿谁！”苻坚笑而不纳。
@@ -49,9 +54,19 @@ draft: false
 
 慕容冲出宫以后的经历，史书只留下一个结果：到384年起兵时，他的身份是平阳太守。平阳在今山西临汾一带，与关中隔黄河相望。一个曾在宫中专宠的前燕宗室，十几年后手握一郡。这正是苻坚处理降众的方式，用官爵和信任换取服从。只要前秦军队强盛，这套办法就能维持。384年，大臣权翼对局面的描述是：“今暐及宗族种类尽在京师，鲜卑之众布于畿甸，实社稷之元忧。”说这话时，危机已经来了。
 
+<figure>
+  <a href="/images/personal/fu-jian-and-murong-chong/former-qin-roof-tile.webp" title="查看原尺寸图片"><img src="/images/personal/fu-jian-and-murong-chong/former-qin-roof-tile.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="中国国家博物馆藏前秦时期圆形陶瓦当，出土于河北。" /></a>
+  <figcaption>前秦时期（351至394年）陶瓦当，出土于河北，现藏中国国家博物馆。Gary Todd摄，<a href="https://commons.wikimedia.org/wiki/File:Sixteen_Kingdoms_Pottery_Roof_Tile_End_(9832861606).jpg">Wikimedia Commons</a>，CC0。</figcaption>
+</figure>
+
 ## 淝水之后的一领锦袍
 
 383年，苻坚在淝水大败。诸军溃散，只有慕容垂统领的三万人完整无损。慕容垂的亲族劝他趁机杀掉苻坚，他没有照做，把兵交还给苻坚，随后以镇抚北方为由请求离开，重建燕国。这件事提醒我们，族群身份并不机械地决定每个人的选择。
+
+<figure>
+  <a href="/images/personal/fu-jian-and-murong-chong/battle-of-fei-river.webp" title="查看原尺寸图片"><img src="/images/personal/fu-jian-and-murong-chong/battle-of-fei-river.webp" width="916" height="586" loading="lazy" decoding="async" alt="383年前秦与东晋淝水之战进军与交战路线图。" /></a>
+  <figcaption>公元383年淝水之战形势图。此战前秦主力溃散，成为关中鲜卑与西羌相继起兵的转折点。SY绘，<a href="https://commons.wikimedia.org/wiki/File:Battle_of_Fei_River.png">Wikimedia Commons</a>，CC BY SA 4.0。</figcaption>
+</figure>
 
 关中的鲜卑人行动得更快。384年，慕容冲的哥哥慕容泓在华阴一带起兵，慕容冲也在平阳起兵，有众二万，进攻蒲阪，被秦将窦冲击败，率八千骑投奔慕容泓。不久慕容泓的谋臣高盖等人认为慕容泓威望不如慕容冲，且执法苛峻，把他杀了，拥立慕容冲为皇太弟。慕容冲先后在郑西和灞上击败秦军，占据阿房城。这一年十二月，留在长安城中的慕容暐谋划伏杀苻坚，事情败露，苻坚杀了慕容暐及其宗族，城内鲜卑无论老少男女尽数被杀。
 
