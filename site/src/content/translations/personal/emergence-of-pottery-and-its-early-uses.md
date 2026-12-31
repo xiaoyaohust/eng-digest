@@ -53,6 +53,11 @@ draft: false
 
 江西万年县大源乡位于赣东北，是一处被石灰岩低山环绕的小盆地，往西不远就是鄱阳湖平原。盆地里的仙人洞是一座宽敞的石灰岩洞穴，离它不远的山坡上还有一处叫吊桶环的岩棚。二十世纪六十年代，江西的考古工作者在仙人洞发掘出一批粗糙的陶片，器表有条纹或绳纹，胎中夹着粗大的砂粒，后来复原出直口、深腹、圜底的罐。当时的测年手段有限，这批陶器的年代长期没有定论。
 
+<figure>
+  <a href="/images/personal/emergence-of-pottery-and-its-early-uses/early-pottery-hearth-illustration.webp" title="查看原尺寸图片"><img src="/images/personal/emergence-of-pottery-and-its-early-uses/early-pottery-hearth-illustration.webp" width="1248" height="832" loading="lazy" decoding="async" alt="华南石灰岩洞口火塘中放置早年粗陶圜底罐的水彩插图，旁有橡果与河蚌壳。" /></a>
+  <figcaption>原创科普插图，表现华南石灰岩洞口火塘中以粗陶圜底器烹煮食物的场景。本图为当代插图，并非考古发掘照片或特定出土器物。</figcaption>
+</figure>
+
 1993 年和 1995 年，北京大学、江西省文物考古研究所与美国学者组成的中美联合考古队重新发掘了仙人洞和吊桶环。吊桶环的地层从旧石器时代晚期延续到新石器时代早期，与仙人洞可以互相对照。发掘者认为，吊桶环更像是人们外出狩猎、处理猎物的临时地点，仙人洞则是反复返回居住的地方。赵志军分析吊桶环地层里的稻属植硅体，提出这里的人群在更新世末已经采集野生稻，较晚的地层中则出现了带有栽培特征的稻。稻作起源是第五章的主题，这里只需要记住一点：在万年盆地，陶器出现的时间远早于栽培稻。[赵志军对吊桶环稻属植硅体的研究](https://doi.org/10.1017/s0003598x00087524)
 
 2009 年，北京大学与哈佛大学、波士顿大学等机构合作，再次发掘仙人洞，目标就是给最早的陶片定年。测年用的是**加速器质谱**（Accelerator Mass Spectrometry，简称 AMS）技术。传统的放射性碳测年要等待碳十四原子衰变、计数放出的射线，需要几克甚至更多的样品；AMS 直接把样品里的碳原子按质量分开，逐个数出碳十四的数量，几毫克炭屑或一小块骨头就够了。样品少，研究者就能挑选与陶片紧贴在同一层位的单块木炭和兽骨，而不必把整层的炭灰混在一起测。
@@ -82,6 +87,11 @@ draft: false
 
 今天的陶器要经过练泥、拉坯、晾干、入窑烧成几道工序，窑温可以控制在一千度上下。两万年前的人没有陶窑，也没有陶轮，他们要用手边的泥土和篝火，做出一件能直接架在火上反复烧煮的容器。这在工程上有三道难关。
 
+<figure>
+  <a href="/images/personal/emergence-of-pottery-and-its-early-uses/early-neolithic-cord-pottery.webp" title="查看原尺寸图片"><img src="/images/personal/emergence-of-pottery-and-its-early-uses/early-neolithic-cord-pottery.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="河南信阳市博物馆藏新石器时代早期手制陶器。" /></a>
+  <figcaption>河南信阳市博物馆藏新石器时代早期手制陶器，可见早期泥条盘筑与低温烧制陶器的质朴器形。Gary Todd摄，<a href="https://commons.wikimedia.org/wiki/File:Neolithic_Pottery_03.jpg">Wikimedia Commons</a>，CC0。</figcaption>
+</figure>
+
 第一道难关是干燥开裂。黏土加水才能塑形，晾干时水分蒸发，泥坯会收缩，外层干得快、里层干得慢，就会裂开。第二道难关是烧成。泥坯在火里升温，残余的水分变成蒸汽，如果胎体太密，蒸汽排不出去，坯体就会爆裂。第三道难关是使用中的冷热冲击。一只盛着水的陶罐架在火上，外壁被火烤到几百度，内壁却贴着不到一百度的水；煮完从火上取下，又会迅速冷却。陶胎内外受热膨胀的程度不同，裂纹就从最薄弱处开始扩展。材料学把一件器物承受这种急冷急热而不开裂的能力叫作**抗热震性**（thermal shock resistance）。
 
 早期陶工应对这三道难关的办法，是往黏土里掺东西。考古学把这些有意加入的颗粒称为**羼和料**（temper）。华南早期陶器多夹粗大的石英、长石砂粒；北方一些遗址的陶片夹着炭化的植物碎屑，称为夹炭陶；其他地区还有掺碎贝壳的做法。粗颗粒在泥坯中形成骨架，减少干燥收缩，给水汽留出排出的通道。Tite 等人的材料实验表明，胎体疏松、夹粗颗粒的陶器强度较低，却更能阻止裂纹扩展：裂纹延伸到砂粒或孔隙处就会被截住，不容易贯穿整个器壁，因而更能承受冷热冲击。对一件炊器来说，这种取舍很划算。Skibo 等人做过夹植物羼和料的实验，发现这类陶器更轻，成型和干燥更快，适合需要经常搬动或临时制作的人群。[Tite 等人论古代陶器的强度、韧性与抗热震性](https://doi.org/10.1111/1475-4754.00019) · [Skibo 等人对夹植物羼和料陶器的实验](https://doi.org/10.2307/281335)
@@ -100,6 +110,11 @@ draft: false
 ## 北方的平底罐
 
 华北出现陶器要晚得多。目前山东境内年代最早的陶器出自淄博临淄的赵家徐姚遗址，距今约一万三千二百年。这里是旧石器时代向新石器时代过渡阶段的一处活动地点，核心区约四百平方米，出土了陶片、陶塑和带切割痕的鹿骨、鸟骨。发掘者介绍，陶片属于夹炭的红陶，烧制火候不高。[中国日报转载新华社对赵家徐姚遗址的报道](https://www.chinadaily.com.cn/a/202301/14/WS63c22b5ba31057c47eba99b8.html)
+
+<figure>
+  <a href="/images/personal/emergence-of-pottery-and-its-early-uses/peiligang-red-pottery-pot.webp" title="查看原尺寸图片"><img src="/images/personal/emergence-of-pottery-and-its-early-uses/peiligang-red-pottery-pot.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="河南新郑出土裴李岗文化红陶釜，现藏郑州博物馆。" /></a>
+  <figcaption>河南新郑出土裴李岗文化红陶罐（郑州博物馆藏），呈现华北新石器时代早期日常陶器的器形特征。Gary Todd摄，<a href="https://commons.wikimedia.org/wiki/File:Peiligang_Culture_Red_Pottery_Pot,_Xinzheng.jpg">Wikimedia Commons</a>，CC0。</figcaption>
+</figure>
 
 再晚一些，陶器在燕山南北、华北平原边缘的多个地点出现。河北阳原的于家沟遗址位于泥河湾盆地，出土了十余件夹砂陶片，最大的一块是黄褐色平底器的底部残片，年代在距今一万一千年以上，具体数字因测年方法不同而有出入。河北徐水南庄头遗址在太行山东麓的湖沼边缘，年代约为距今一万一千五百年至一万一千年，出土陶片四十余件，能辨认的器形主要是平底的罐，个别可能是钵，罐底常有烟熏火烧的痕迹；同出的还有石磨盘、石磨棒和狗的骨骼。北京怀柔转年遗址流行平底的筒形罐和直壁的盂，年代约为距今一万一千三百年至一万零三百年。北京门头沟东胡林遗址的年代约为距今一万一千年至九千五百年。山东沂源扁扁洞是鲁中山地的一处洞穴，测年多落在距今一万一千年至九千六百年前后。[孙波等人对扁扁洞遗址的研究](https://doi.org/10.1016/j.quaint.2014.06.013)
 
