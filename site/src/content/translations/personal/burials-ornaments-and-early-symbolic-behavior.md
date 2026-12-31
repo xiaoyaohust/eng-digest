@@ -49,6 +49,11 @@ draft: false
 
 宁夏水洞沟处在黄河上游与鄂尔多斯边缘相接的开阔地带。北方曾生活着已灭绝的鸵鸟，水洞沟饰珠使用的蛋壳被研究者鉴定为安氏鸵鸟的蛋壳。草原和半荒漠能提供这种材料，能找到壳的范围与某个营地经常走动的范围不一定重合。耐磨且有弧度的壳片适合做轻小的圆片，也容易在打孔时裂开。海贝原本的外形可以直接成为饰物的一部分，蛋壳圆珠的大小和边缘则主要由制作者定下来。两者都能穿系，手工花在不同地方。[水洞沟蛋壳珠工艺实验与测量](https://doi.org/10.1016/j.jas.2017.07.003)
 
+<figure>
+  <a href="/images/personal/burials-ornaments-and-early-symbolic-behavior/shizitan-eggshell-beads.webp" title="查看原尺寸图片"><img src="/images/personal/burials-ornaments-and-early-symbolic-behavior/shizitan-eggshell-beads.webp" width="809" height="381" loading="lazy" decoding="async" alt="山西柿子滩遗址29地点出土的旧石器时代晚期钻孔鸵鸟蛋壳串珠。" /></a>
+  <figcaption>山西柿子滩29地点出土的旧石器时代晚期钻孔鸵鸟蛋壳珠，清晰记录了打磨与钻孔工序。Song等2022年，<a href="https://commons.wikimedia.org/wiki/File:OES_Shizitan_-_Song_et_al._2022.jpg">Wikimedia Commons</a>，CC BY 4.0。</figcaption>
+</figure>
+
 水洞沟第 2 地点的年代模型把一段间歇活动放在约 35,000 至 28,000 年前。蛋壳珠工艺研究的样品主要出自其中第 2 文化层，论文把这批材料约定在 31,000 年前。更下方还发现一枚淡水贝饰，不能拿上层珠子的年龄给它定年。第 7 和第 8 地点也有蛋壳珠，几处地点合起来可以比较手艺，年代须按各自的出土情形判断。先前讨论火塘时看见的是一个地面上遗物的疏密；一枚珠子的粗细和孔壁，为同一地点添上了另一种尺度。[第 2 地点年代模型](https://doi.org/10.1371/journal.pone.0232682) · [第 2 地点下层淡水贝饰](https://doi.org/10.1371/journal.pone.0155847)
 
 **穿孔微痕分析**看的是孔壁的走势与孔缘的变化。制坯时先取一片大小合用的壳，孔可以在修成圆形以前做。尖石反复旋转会在孔壁留下弧状擦痕，从两面动手可能形成双锥形，要结合坯的断面和实验品看。用小石刃逐点修边，会在外缘留下细小的剥落面，接着磨圆又会抹去一部分早先的痕迹。实物里有边还粗、孔偏在一侧的例子，也有磨得匀净的成品。先有孔的断片能说明做到哪一步坏掉。若一件珠两侧尖口已经被磨平，须考虑最后修整和长期穿系两种过程。实验能把一种动作留下的形状做出来，通常不能仅靠一个环形擦痕指认所用石钻的型号。[蛋壳珠制造、磨痕与实验复作](https://doi.org/10.1016/j.jas.2017.07.003)
@@ -68,6 +73,11 @@ draft: false
 
 山顶洞的饰物既有獾、狐和虎等动物的牙，也有马鹿、梅花鹿等鹿牙、鸟骨管、鲤科鱼的眶上骨、海蚶壳和穿孔石质小件。磨制的有眼骨针属于工艺工具，从它可以谈缝制技术；把三颗獾牙缝到织物还是兽皮上，针眼不能代替消失的衣物作答。复查者比较裴文中的记录、翻模和找到的原件，发现第 2 层牙孔周围常见放射状刻痕，第 4 层常见从不同方向刻削的痕迹。两件陈列的古牙还被认出是近代才穿的孔，已从研究组合中剔除。馆藏材料能补足老记录，也要经得起和记录相同的检验。[山顶洞佩饰、穿孔与红色残留复查](https://doi.org/10.1016/j.jhevol.2021.103088)
 
+<figure>
+  <a href="/images/personal/burials-ornaments-and-early-symbolic-behavior/red-ochre-hematite.webp" title="查看原尺寸图片"><img src="/images/personal/burials-ornaments-and-early-symbolic-behavior/red-ochre-hematite.webp" width="1600" height="1541" loading="lazy" decoding="async" alt="天然赤铁矿矿物标本，研磨后即为旧石器时代墓葬与饰物常用的赤铁矿红粉。" /></a>
+  <figcaption>天然赤铁矿标本。史前人群研磨此类氧化铁矿物制成红色颜料，撒于山顶洞下室墓葬周边或涂染佩饰。DanielCD摄，<a href="https://commons.wikimedia.org/wiki/File:Hematite.jpg">Wikimedia Commons</a>，CC BY SA 3.0。</figcaption>
+</figure>
+
 裴文中把洞内较高的空间与下室分别记录，主要的人类头骨和一些其他人骨来自下室区域，附近还记录到红色粉末或颗粒、穿孔牙和骨饰。**赭石**是富含铁氧化物的天然土状或矿物颜料，里面常有赤铁矿；赤铁矿是可使粉末呈红色的一种矿物。三颗重见的獾牙上检出的赭石说明饰品本身曾接触颜料。下室的红色遗存与人骨、饰物同处一片空间，支持有意安置死者和使用红色的解释。粉末也可能从染过的衣物落下，或因洞穴里后来的水流和扰动挪了位置。要从颜色推到有人在某一具遗体上撒粉，还需要原位颜色分布、骨骼位置和堆积顺序吻合。洞中其他层也有赭石，红色本身不能替墓坑划界。[山顶洞墓葬研究史](https://izvestiageoarh.isu.ru/en/article?id=306) · [动物骨埋藏研究](https://doi.org/10.1086/588637)
 
 【史料/考古存在争议】山顶洞曾常被介绍成约 18,000 年前的遗址。早年有下部第 5 层动物骨给出约 18,000 多个未校正的放射性碳年，而上覆层也报出过年轻得多的结果；这些读数需要与地层一起复查。2018 年研究从馆藏动物骨重新取样，利用**加速器质谱放射性碳测年**（AMS）直接计数样品中的碳同位素，并经超滤等前处理尽量除掉胶原中的污染，再用校正曲线换算历年。团队提出遗址考古层的最小年代约为 35,100 至 33,500 年前，第 4 层集中出土饰物的一带可能早到约 38,400 至 35,800 年前。两组结果约束的是不同位置。样品用发掘坐标、日期和当时的记录回配地层，洞穴堆积也有穴居动物扰动等问题。原来发现的人骨在战争年代失踪，重测也就没有给三具头骨或每一次埋葬直接定年。[旧测年与层位回顾](https://izvestiageoarh.isu.ru/en/article/file?id=306#page=4) · [2018 年山顶洞重测](https://pubmed.ncbi.nlm.nih.gov/29778246/) · [2021 年层位复核](https://doi.org/10.1016/j.jhevol.2021.103088)
@@ -82,6 +92,11 @@ draft: false
 ## 死者的位置
 
 考古发掘判断刻意埋葬，通常看骨骼有没有保留身体原来的连接，是否有挖坑切过旧地层的边界，坑内填土、骨架姿势和伴随器物是否能相互印证。手脚的一些小关节容易在腐解后散开，仍连在一起有助判断尸体曾在原地腐解；石块可能是人摆的，也可能从洞顶落下。下室以下的低凹处，在山顶洞动物骨研究中被解释为天然陷阱，提醒人们同一座洞里可以有几种堆积来源。山顶洞下室有几类相互靠近的遗存，使葬仪的解释一直有分量。分辨先后安置了几次、是否回来看过，以旧发掘留下的资料很难做到。[山顶洞动物骨的埋藏过程](https://doi.org/10.1086/588637) · [山顶洞墓葬解释](https://izvestiageoarh.isu.ru/en/article?id=306)
+
+<figure>
+  <a href="/images/personal/burials-ornaments-and-early-symbolic-behavior/upper-cave-skull-tools.webp" title="查看原尺寸图片"><img src="/images/personal/burials-ornaments-and-early-symbolic-behavior/upper-cave-skull-tools.webp" width="1600" height="1042" loading="lazy" decoding="async" alt="北京周口店山顶洞人头骨模型与伴出的石器及器物复制品。" /></a>
+  <figcaption>周口店山顶洞人头骨及伴出器物模型，下室墓葬与赤铁矿粉及穿孔饰物共存。SSYoung摄，<a href="https://commons.wikimedia.org/wiki/File:Skull_and_Stone_Tools_of_Upper_Cave_Man_(Cast).JPG">Wikimedia Commons</a>，CC BY SA 4.0。</figcaption>
+</figure>
 
 南方石灰岩洞穴的资料给了更具体的参照。覆盖能保护地面，背阴干燥的小环境有利于保存一部分骨和有机残留；滴水通道可能溶蚀或裹走材料，碳酸钙结壳有时封存原位痕迹，也会遮住原来的表面。不同洞室、甚至几步之内，条件都可能有差别。贵州招果洞 M1 的人骨有直接 AMS 测年，约 11,068 至 10,663 年前，按全球地质界线属全新世初。广西隆林约 11,500 年前的部分头骨依据相关沉积材料定年，也已在全新世开始之后。它的地层与形态值得讨论，不能仅因洞里出人骨就把它列成一处有完整葬具关系的冰期墓地。[招果洞人骨研究](https://pubmed.ncbi.nlm.nih.gov/32964411/) · [隆林洞的年代与化石背景](https://pmc.ncbi.nlm.nih.gov/articles/PMC3303470/)
 
