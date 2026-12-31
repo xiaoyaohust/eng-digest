@@ -48,6 +48,7 @@ describe("AI Foundations topic assignments", () => {
       "From Real-World Problems to AI Tasks",
       "Introduction to AI",
       "Regression and Classification Models",
+      "Unsupervised Learning and Feature Engineering",
     ]);
   });
 });

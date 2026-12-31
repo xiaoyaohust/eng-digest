@@ -11,6 +11,7 @@ const chineseTopics: Readonly<Record<string, string>> = {
   "A Unified Framework for Machine Learning": "机器学习的统一框架",
   "Regression and Classification Models": "回归与分类模型",
   "Decision Trees and Ensemble Learning": "决策树与集成学习",
+  "Unsupervised Learning and Feature Engineering": "无监督学习与特征工程",
 };
 
 export function aiSectionName(lang: ArticleLanguage): string {
