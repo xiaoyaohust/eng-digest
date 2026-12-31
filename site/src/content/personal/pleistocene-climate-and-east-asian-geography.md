@@ -37,6 +37,11 @@ Following [Layers, Dates, and Past Environments](/personal/china-history/stratig
 
 Before the Pleistocene began, East Asia already contained high mountains, an interior far from the sea, and lowlands facing the western Pacific. The Tibetan Plateau and its surrounding ranges formed through long geological processes. A single ice age did not suddenly raise the plateau. Understanding Pleistocene environments begins with these more persistent conditions, then considers how cooling and warming acted upon them.
 
+<figure>
+  <a href="/images/personal/pleistocene-climate-and-east-asian-geography/qinling-mountains.webp" title="Open full size image"><img src="/images/personal/pleistocene-climate-and-east-asian-geography/qinling-mountains.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="Aerial view of the rugged ridges and valleys of the Qinling Mountain Range in Shaanxi." /></a>
+  <figcaption>Aerial view of the Qinling Mountains, a major topographic and climatic divide between northern and southern East Asia. Photograph by P. K. Koo, <a href="https://commons.wikimedia.org/wiki/File:Aerial_view_of_Qinling_Mountain_Range,_Dec_2_2024.jpg">Wikimedia Commons</a>, CC BY SA 4.0.</figcaption>
+</figure>
+
 The ocean supplies moisture, but that moisture does not reach every part of the continent equally. Mountains obstruct and direct airflow. Air crossing ranges may lose some of its moisture, while the penetration of moist air into the interior varies with the seasons. Elevation also affects temperature, snow, and growing seasons. Plateaus, basins, valleys, and coasts at the same latitude consequently need not develop similar environments under the same global cooling.
 
 For people living by gathering and hunting, these differences shaped daily possibilities. The length of winter, the freezing of water, the ripening of edible plants, and the seasonal movements of animals all affected where and when people could stay. Mean annual temperature captures only part of those conditions. A place with a short summer and long winter might offer abundant resources during its warm season while presenting a different subsistence problem during the rest of the year.
@@ -83,6 +88,11 @@ In 2016, Cheng Hai, R. Lawrence Edwards, and colleagues extended a Chinese cave 
 
 Some of the fine material on the Loess Plateau arrived as windblown dust from drier regions. During certain intervals, dust inputs were greater and vegetation cover weaker. During others, relatively warm and moist conditions favored vegetation and soil development. Repeated processes left sequences of loess and ancient soils. A paleosol is not an automatically formed, tidy boundary marking every warm interval: winds, sediment sources, accumulation rates, and local soil formation all affect the record.
 
+<figure>
+  <a href="/images/personal/pleistocene-climate-and-east-asian-geography/loess-plateau-terrain.webp" title="Open full size image"><img src="/images/personal/pleistocene-climate-and-east-asian-geography/loess-plateau-terrain.webp" width="1100" height="733" loading="lazy" decoding="async" alt="Deeply incised gullies and terraced ridges of the Chinese Loess Plateau." /></a>
+  <figcaption>Gully and ridge terrain of the Chinese Loess Plateau, built up by repeated cycles of windblown dust deposition and soil formation through the Pleistocene. Photograph by 黄河山曲, <a href="https://commons.wikimedia.org/wiki/File:Loess_Plateau_geomorphology%E2%80%94%E2%80%942012-4_-_panoramio.jpg">Wikimedia Commons</a>, CC BY SA 3.0.</figcaption>
+</figure>
+
 The work of Chinese Academy of Sciences geologists Liu Dongsheng, also published as Tungsheng Liu, and Ding Zhongli connected these terrestrial sequences with the study of past monsoons. Their questions concerned both the succession at a section and whether different places preserved comparable changes. Their [review of Chinese loess and the paleomonsoon](https://www.annualreviews.org/content/journals/10.1146/annurev.earth.26.1.111) discusses evidence for repeated advances and retreats of the rainfall belt during Pleistocene glacial cycles.
 
 This provides a way to understand one constraint on northern populations. More dispersed water and food can change the costs of remaining in one place and of moving elsewhere. Greater dust accumulation cannot, by itself, establish that people immediately left. Valleys, springs, and local wetlands might retain conditions different from surrounding open ground. People might also alter the season or extent of their use of an area. These are possible responses to test against occupation evidence, rather than a single observed choice shared by every population.
@@ -92,6 +102,11 @@ The Nihewan Basin offers a specific geographical reference. Its Early Pleistocen
 ## Falling sea level changed the amount of exposed land
 
 The growth of large bodies of land ice stores more water on land, lowering global mean sea level. Deglaciation returns water to the ocean, raising that mean level. Near the Last Glacial Maximum, global mean sea level was roughly 120 to 130 meters below today's level, with some reconstructions producing lower estimates. Combining geological observations with models of Earth deformation, Lambeck and colleagues estimate a minimum of approximately 134 meters below the present level around 21,000 years ago. This is the result of a particular reconstruction, rather than an identical fall at every coast. [The original study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4217469/) explains the relationship between ice volume and estimated sea level.
+
+<figure>
+  <a href="/images/personal/pleistocene-climate-and-east-asian-geography/lgm-exposed-shelf.webp" title="Open full size image"><img src="/images/personal/pleistocene-climate-and-east-asian-geography/lgm-exposed-shelf.webp" width="850" height="591" loading="lazy" decoding="async" alt="Paleogeographic map of Southeast and southern East Asia during the Last Glacial Maximum showing exposed continental shelves." /></a>
+  <figcaption>Exposed continental shelf of Sundaland and southern coastal seas during the Last Glacial Maximum compared with modern coastlines. Map by ש.מירון, <a href="https://commons.wikimedia.org/wiki/File:Sundaland-at-the-Last-Glacial-Maximum-showing-the-modern-distribution-of-land-in-dark.png">Wikimedia Commons</a>, CC BY SA 4.0.</figcaption>
+</figure>
 
 An equal vertical fall can have very different effects on different coasts. A gently sloping continental shelf can expose extensive land, while a steep coast may experience a smaller horizontal shoreline shift. The shallow shelves of the Yellow Sea and East China Sea are consequently significant. Some lowlands available to prehistoric populations lie beyond the present coastline, and a modern coastal city need not have stood beside the sea at the time being studied.
 

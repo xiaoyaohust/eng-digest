@@ -28,6 +28,11 @@ draft: false
 
 更新世开始之前，东亚已经有高大的山地、远离海洋的内陆，以及面向西太平洋的低地。青藏高原及周围山系的形成经历了漫长的地质过程，不能说成某一次冰期突然抬升出一座高原。理解更新世环境，需要先看到这些较为持久的条件，再看冷暖变化如何作用于它们。
 
+<figure>
+  <a href="/images/personal/pleistocene-climate-and-east-asian-geography/qinling-mountains.webp" title="查看原尺寸图片"><img src="/images/personal/pleistocene-climate-and-east-asian-geography/qinling-mountains.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="陕西秦岭山脉连绵山脊与河谷的航拍地貌。" /></a>
+  <figcaption>秦岭山脉航拍地貌，这道东西走向的山脉长期构成东亚南北气候与植被的重要分界。P. K. Koo摄，<a href="https://commons.wikimedia.org/wiki/File:Aerial_view_of_Qinling_Mountain_Range,_Dec_2_2024.jpg">Wikimedia Commons</a>，CC BY SA 4.0。</figcaption>
+</figure>
+
 海洋可以提供水汽，但水汽不会均匀到达大陆各处。空气流动受到山地阻挡和引导，越过山脉的气流可能失去部分水分，进入内陆的湿润空气也会随季节变化。海拔还会改变气温、积雪和植物生长季。因此，同一个纬度上的高原、盆地、河谷和沿海地区，不会仅仅因为承受同一次全球降温，就变成相同的环境。
 
 对依靠采集和狩猎生活的人群而言，这些差别关系到每天能够获得什么。冬季持续多久，水面是否封冻，适宜食用的植物何时成熟，动物在一年中到哪里活动，都影响驻留地点与移动安排。年平均气温只能概括其中一部分条件。一个夏季短、冬季漫长的地区，即使暖季有丰富资源，也需要解决其余季节的生计。
@@ -74,6 +79,11 @@ draft: false
 
 在黄土高原，一部分细颗粒物质由风从较干燥的地区带来并沉积。某些阶段，尘土输入较多、植被保护较弱；另一些阶段，较温暖湿润的条件有利于植物和土壤发育。长期反复作用，留下黄土与古土壤交替的序列。不过，古土壤不是每个暖期都自动形成的一条整齐分界，风力、物源、沉积速率和当地成土条件都会影响它。
 
+<figure>
+  <a href="/images/personal/pleistocene-climate-and-east-asian-geography/loess-plateau-terrain.webp" title="查看原尺寸图片"><img src="/images/personal/pleistocene-climate-and-east-asian-geography/loess-plateau-terrain.webp" width="1100" height="733" loading="lazy" decoding="async" alt="沟壑纵横、梁峁起伏的中国黄土高原地貌。" /></a>
+  <figcaption>中国黄土高原的沟壑梁峁地貌，深厚黄土堆积记录了更新世反复交替的粉尘沉积与古土壤发育。黄河山曲摄，<a href="https://commons.wikimedia.org/wiki/File:Loess_Plateau_geomorphology%E2%80%94%E2%80%942012-4_-_panoramio.jpg">Wikimedia Commons</a>，CC BY SA 3.0。</figcaption>
+</figure>
+
 刘东生、丁仲礼等中国科学院地质学家的工作，将这些陆地记录与古季风研究联系起来。他们关心的既有一处剖面的先后，也有不同地区的记录是否表现出可比较的变化。其[黄土与古季风综述](https://www.annualreviews.org/content/journals/10.1146/annurev.earth.26.1.111)讨论了雨带在更新世冰期和间冰期之间反复进退的证据。
 
 由此可以理解北方人群所面对的一种约束：当水源和可食资源更加分散时，停留在原地与移动到别处的成本都会变化。可是，黄土增加并不能单独证明人群立刻撤离。河谷、泉水和局部湿地，可能与周围开阔地区保有不同条件；人群还可能改变驻留季节或利用范围。这些是需要遗址材料检验的可能反应，不能写成已经观察到的同一种选择。
@@ -83,6 +93,11 @@ draft: false
 ## 海水退去后陆地面积会改变
 
 大规模陆地冰体增长，会将更多水储存在陆地上，全球平均海平面因而下降。退冰时，水返回海洋，平均海平面上升。末次冰盛期附近，全球平均海平面比今天低约一百二十至一百三十米，一些重建得到更低的数值。Lambeck 等人在综合地质记录并考虑地球形变后，估计约 2.1 万年前可低至约 134 米。这是特定重建的结果，不能当作每一处海岸的统一下降量。[原始研究](https://pmc.ncbi.nlm.nih.gov/articles/PMC4217469/)说明了全球冰量与海平面估算之间的关系。
+
+<figure>
+  <a href="/images/personal/pleistocene-climate-and-east-asian-geography/lgm-exposed-shelf.webp" title="查看原尺寸图片"><img src="/images/personal/pleistocene-climate-and-east-asian-geography/lgm-exposed-shelf.webp" width="850" height="591" loading="lazy" decoding="async" alt="末次冰盛期低海平面时期东南亚及华南周边裸露大陆架的古地理地图。" /></a>
+  <figcaption>末次冰盛期低海平面时期巽他陆架与华南近海裸露陆地范围与现代海岸线对照。ש.מירון绘，<a href="https://commons.wikimedia.org/wiki/File:Sundaland-at-the-Last-Glacial-Maximum-showing-the-modern-distribution-of-land-in-dark.png">Wikimedia Commons</a>，CC BY SA 4.0。</figcaption>
+</figure>
 
 海平面垂直下降同样的距离，对不同海岸的影响差别很大。海底坡度平缓的陆架，可能露出大片土地；岸外迅速变深的地区，岸线水平移动就可能较小。黄海和东海的浅陆架因此特别值得注意。史前人群曾经可以利用的低地，有一部分不在今天岸线以内，现代滨海城市也不一定处在当时的海边。
 
