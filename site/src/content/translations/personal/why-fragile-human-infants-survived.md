@@ -22,6 +22,11 @@ draft: false
 
 1960年，谢伍德·沃什伯恩提出了后来被称为「产科困境」的经典解释。直立行走改变了骨盆，胎儿的头却随着脑的增大越来越难通过产道。按这个解释，有利于行走的骨盆与顺利分娩所需的空间之间存在取舍，较早结束胎儿期可以缓解冲突。胎头与产道的配合至今仍关系到分娩难度。争论在于，骨盆变宽究竟会给行走带来多大代价，以及这种取舍能解释多少出生时机的差异。[沃什伯恩原文](https://pubmed.ncbi.nlm.nih.gov/13843002/)、[产科困境再评估](https://pmc.ncbi.nlm.nih.gov/articles/PMC8518115/)。
 
+<figure>
+  <a href="/images/personal/why-fragile-human-infants-survived/primate-pelvis-infant-skull.webp" title="查看原尺寸图片"><img src="/images/personal/why-fragile-human-infants-survived/primate-pelvis-infant-skull.webp" width="1444" height="616" loading="lazy" decoding="async" alt="黑猩猩、早期人科化石与现代人的骨盆产道和新生儿颅骨尺寸解剖对比图。" /></a>
+  <figcaption>多种灵长类与人类的骨盆产道及新生儿颅骨尺寸解剖对比，可见现代人类分娩时产道空间尤为紧促。ArchaeoMouse绘，<a href="https://commons.wikimedia.org/wiki/File:A_Visual_Comparison_of_the_Pelvis_and_Bony_Birth_Canal_Vs._the_Size_of_Infant_Skull_in_Primate_Species.png">Wikimedia Commons</a>，CC BY SA 4.0。</figcaption>
+</figure>
+
 2012年，霍莉·邓斯沃思等人在《美国国家科学院院刊》提出妊娠与生长的能量假说，简称 EGG。他们把目光移向妊娠后期，胎儿的能量需求继续上升，母体能长期维持的能量支出却有限。这样一来，即使产道有余量，延长妊娠也未必可行。人类的妊娠相对于母体体型并不短，这也是他们质疑「骨盆把孕期截短」的理由之一。原假说把母体可持续支出的上限估在非孕时基础代谢率的约2.1倍，后来汇总多组测量资料的研究却没有发现孕妇在临产前普遍接近这个上限。代谢供给与通过产道是两个不同的问题，两种限制可以同时存在，各自起了多大作用仍有争论。[妊娠与代谢研究](https://pubmed.ncbi.nlm.nih.gov/22932870/)、[孕期能量支出再分析](https://pubmed.ncbi.nlm.nih.gov/38022799/)、[产科困境再评估](https://pmc.ncbi.nlm.nih.gov/articles/PMC8518115/)。
 
 <figure>
@@ -37,6 +42,11 @@ draft: false
 
 比较现存人群和大型类人猿，会发现一个看似矛盾的现象。采集狩猎人群的孩子常在约2至3岁断奶，早期综述给出平均生育间隔约3.7年。黑猩猩多在约4至5岁断奶，常见生育间隔约5至6年。红毛猩猩更久，分别约6至8岁和7至9年。这些是群体层面的典型值。一项采用统一口径的对照把幼崽早夭后较短的间隔也计入，黑猩猩与采集狩猎人群的平均间隔就成了4.2年与3.7年。间隔短意味着照料期可以重叠，总生育数还取决于母亲活多久、何时开始生育，以及孩子能不能长大。[人类生活史综述](https://pmc.ncbi.nlm.nih.gov/articles/PMC2409099/)、[童年发育综述](https://pmc.ncbi.nlm.nih.gov/articles/PMC5947556/)、[人口学对照](https://pmc.ncbi.nlm.nih.gov/articles/PMC6600907/)。
 
+<figure>
+  <a href="/images/personal/why-fragile-human-infants-survived/chimpanzee-mother-infant.webp" title="查看原尺寸图片"><img src="/images/personal/why-fragile-human-infants-survived/chimpanzee-mother-infant.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="乌干达基巴莱森林国家公园中一只野生黑猩猩母亲怀抱幼崽。" /></a>
+  <figcaption>乌干达基巴莱森林国家公园里的野生黑猩猩母子。黑猩猩母亲通常在较长的生育间隔内独自哺乳并照料一只幼崽。Giles Laurent摄，<a href="https://commons.wikimedia.org/wiki/File:006_Chimpanzee_mother_and_baby_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg">Wikimedia Commons</a>，CC BY SA 4.0。</figcaption>
+</figure>
+
 断奶只意味着不再吃母乳。一个刚断奶的孩子还吃不了成人找来的所有食物，也没法独自找够吃的。坦桑尼亚哈扎人的田野研究发现，母亲有了新生儿以后，祖母采集的食物能补上一部分断奶孩子所需。其他群体里，父亲、年长的兄姐、亲属和非亲属也会分担觅食、抱孩子或看护，实际分工因地而异。祖母假说进一步推测，这种帮助可能影响了人类长寿的演化。观察得到的是照料和供给，至于它们在史前多早出现、各有多大作用，证据还不足。[哈扎人田野研究](https://content.csbs.utah.edu/~hawkes/Hawkes_al97HadzaTimeAllocationGrams%20CA.pdf)、[合作育儿综述](https://www.annualreviews.org/content/journals/10.1146/annurev.anthro.012809.105054)。
 
 <figure>
@@ -49,6 +59,11 @@ draft: false
 沃尔克和阿特金森在2013年论文的摘要里汇总了20个采集狩猎社会与43组历史人口资料。综合估计约27%的婴儿未满周岁便死亡，约47.5%的孩子未活到研究所用的青春期近似界线，约15岁。按表分开看，采集狩猎样本两项均值是26.8%与48.8%，历史样本是26.9%与46.2%。这些是均值，后一项从出生算起，已经包含首年死亡。各表有缺项，原始记录的年龄界线也有差异。它们能说明早年死亡是重大的生存压力，不能当作某一支旧石器人群的死亡登记。[期刊摘要](https://www.sciencedirect.com/science/article/abs/pii/S1090513812001237)、[沃尔克和阿特金森原文及表格](https://www.researchgate.net/publication/256641936_Infant_and_child_death_in_the_human_environment_of_evolutionary_adaptation)。
 
 把这些死亡都算到猛兽头上也会误读材料。有死因记录的采集狩猎群体里，感染等疾病占了不少，营养不足、意外和暴力同样有影响。较早的人类亲族确实曾是猎物。南非陶恩幼儿的眼眶和头骨损伤与大型猛禽在灵长类猎物身上留下的痕迹相符。这具化石让捕食的危险变得具体，却无法告诉我们同一时期有多少孩子死于捕食，更无法量出用火和群体防护普及之前的死亡率。[采集狩猎者的死因研究](https://gurven.anth.ucsb.edu/sites/default/files/sitefiles/papers/GurvenKaplan2007pdr.pdf)、[陶恩幼儿化石研究](https://www.scielo.org.za/j/sajs/a/VJnTgg74Wm6cKcw8yzRJ9dx/?lang=en)。
+
+<figure>
+  <a href="/images/personal/why-fragile-human-infants-survived/taung-child-skull.webp" title="查看原尺寸图片"><img src="/images/personal/why-fragile-human-infants-survived/taung-child-skull.webp" width="1600" height="1326" loading="lazy" decoding="async" alt="南非发现的非洲南方古猿陶恩幼儿化石颅骨与脑内模复制品。" /></a>
+  <figcaption>南非陶恩幼儿（非洲南方古猿）化石颅骨及脑内模模型，其眼眶损伤被认为可能来自大型猛禽捕食。Didier Descouens摄，<a href="https://commons.wikimedia.org/wiki/File:Australopithecus_africanus_-_Cast_of_taung_child.jpg">Wikimedia Commons</a>，CC BY SA 4.0。</figcaption>
+</figure>
 
 如果每代最终留下能生育的女儿略多于母亲一代，幼年死亡率即使很高，人口仍可能增长。很小的净增幅，经过数万年累积也足以改变种群规模。这是复利能说明的事。史前的人口并不会按同一个速度增长，有些地方扩张，有些地方遭遇饥荒、疾病或灾变而缩小，甚至消失。人口模型之所以要考虑这些起落，正因为把近代观测到的增长率一路推回远古，会得到大得不可信的结果。等到智人较持久地扩散出非洲时，非洲境内的活动范围已伸进从雨林到近乎沙漠的多种环境。考古研究据此提出，能在不同地方找到食物和住处，可能帮助了后来的扩张。[采集狩猎人口增长模型](https://pmc.ncbi.nlm.nih.gov/articles/PMC6600907/)、[走出非洲前的人类活动范围](https://www.nature.com/articles/s41586-025-09154-0)。
 
