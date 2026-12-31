@@ -62,8 +62,12 @@ test("a crawler without JavaScript receives separate Chinese and English metadat
       expect(schemas.find((item: { "@type": string }) => item["@type"] === "Article").inLanguage).toBe(language);
       const response = await request.get(image); expect(response.ok()).toBe(true);
       const png = await response.body(); expect([png.readUInt32BE(16), png.readUInt32BE(20)]).toEqual([1200, 627]);
-      await expect(page.locator(".prose figure img:visible")).toHaveCount(4);
-      await expect(page.locator(".prose figure img").first()).toHaveAttribute("src", new RegExp(`sequence-${language === "zh-CN" ? "zh" : "en"}\\.svg$`));
+      const suffix = language === "zh-CN" ? "zh" : "en";
+      await expect(page.locator(".prose figure img:visible")).toHaveCount(7);
+      const diagrams = page.locator(`.prose figure img[src$="-${suffix}.svg"]:visible`);
+      await expect(diagrams).toHaveCount(4);
+      await expect(diagrams.first()).toHaveAttribute("src", new RegExp(`sequence-${suffix}\\.svg$`));
+      await expect(page.locator('.prose figure img[src^="/images/personal/stratigraphy-dating-and-past-environments/"][src$=".webp"]:visible')).toHaveCount(3);
     }
   } finally { await context.close(); }
   const sitemap = await (await request.get("/sitemap-0.xml")).text();

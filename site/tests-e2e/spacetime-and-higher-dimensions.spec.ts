@@ -31,16 +31,28 @@ for (const width of [390, 1280]) {
       if (width === 390) {
         expect(await tableRegion.evaluate((region) => region.scrollWidth > region.clientWidth)).toBe(true);
       }
-      const images = page.locator(`.prose figure img[src^="${assets}/"]`);
-      await expect(images).toHaveCount(3);
+      const diagrams = page.locator(`.prose figure img[src^="${assets}/"][src$="-${lang}.svg"]`);
+      await expect(diagrams).toHaveCount(3);
       for (const [index, name] of ["lineage", "search", "projection"].entries()) {
-        const image = images.nth(index);
+        const image = diagrams.nth(index);
         await expect(image).toHaveAttribute("src", `${assets}/${name}-${lang}.svg`);
         await image.scrollIntoViewIfNeeded();
         expect(await image.evaluate(async (element: HTMLImageElement) => {
           await element.decode();
           const frame = element.getBoundingClientRect();
           return element.naturalWidth === 960 && frame.width > 0 && frame.left >= 0 && frame.right <= innerWidth;
+        })).toBe(true);
+      }
+      const photos = page.locator(`.prose figure img[src^="${assets}/"][src$=".webp"]`);
+      await expect(photos).toHaveCount(3);
+      for (const name of ["hermann-minkowski", "cern-cms-detector", "tesseract-projection"]) {
+        const photo = page.locator(`.prose figure img[src="${assets}/${name}.webp"]`);
+        await expect(photo).toHaveCount(1);
+        await photo.scrollIntoViewIfNeeded();
+        expect(await photo.evaluate(async (element: HTMLImageElement) => {
+          await element.decode();
+          const frame = element.getBoundingClientRect();
+          return element.naturalWidth > 0 && frame.width > 0 && frame.left >= 0 && frame.right <= innerWidth;
         })).toBe(true);
       }
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
