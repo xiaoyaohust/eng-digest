@@ -50,6 +50,11 @@ The middle and lower Yangtze is full of such edges. In the middle reaches, the L
 
 Loess slopes cannot hold standing water, and the millets grew there on summer rain. Along the Yangtze there was never a shortage of water. The trouble was that it was too plentiful, too deep, or unpredictable. Anyone opening a plot in the south first had to work out where the water came from and when it would leave.
 
+<figure>
+  <img src="/images/personal/rice-farming-in-the-yangtze-river-basin/wild-rice-oryza-rufipogon.webp" width="1067" height="1600" alt="Common wild rice plants growing in shallow water at National Taiwan University." loading="lazy" decoding="async" />
+  <figcaption>Common wild rice (Oryza rufipogon), the wetland ancestor of domesticated Asian rice. Photo by Daderot via <a href="https://commons.wikimedia.org/wiki/File:Oryza_rufipogon_-_National_Taiwan_University_-_DSC01108.JPG">Wikimedia Commons</a>, CC0.</figcaption>
+</figure>
+
 ## Scars, fans, and field ridges
 
 Eating rice, growing rice, and having domesticated rice are three different things. Going to a marsh to collect wild grain is **gathering**. Clearing a patch of wet ground, loosening it, sowing, and watching the water level is **cultivation**, a word for what people do. The rice in such a plot may still be the same as wild rice. When the plant itself has changed, so that it no longer sheds ripe grain, its grains are wider and plumper, and it struggles to reproduce without people, it is **domesticated**. A layer of charred rice proves only that somebody ate rice. To separate the three, archaeologists need several measures.
@@ -80,6 +85,11 @@ On the Liyang Plain in the middle reaches, Pengtoushan and Bashidang date to abo
 The upper Huai and the Han River basin lie further north, yet they have produced some very high figures. **[Disputed evidence]** In one group of scars from Jiahu, in Wuyang, Henan, dated to about 9,000 to 8,700 years ago, nearly seventy per cent were of the domesticated type. At Baligang, in Dengzhou, dated to about 8,700 to 8,300 years ago, the figure passes eighty per cent among scars that could be identified, though the grains were still thin. These are as old as Huxi or older, and their figures are several times higher. The studies do not share one way of classifying scars, and moving the immature ones from one class to another can raise the result. It is also possible that wild rice grew scarcer towards the north, so that sown rice crossed with it less often and changed faster. None of these explanations can yet be ruled out. When Pan set the figures side by side, the warning attached was that they follow no common standard, so they should not be read as a simple sequence.
 
 Taken together, these places show that between about 9,000 and 8,000 years ago several groups of people, from the Qiantang River to Dongting Lake and up to the Huai, were already involved with rice at the water's edge, some more deeply than others. Who came first, and whether there was a single source, cannot be answered with the material available.
+
+<figure>
+  <img src="/images/personal/rice-farming-in-the-yangtze-river-basin/majiabang-charred-rice.webp" width="1600" height="1065" alt="Carbonized Neolithic rice grains excavated from the Majiabang site, displayed at Jiaxing Museum." loading="lazy" decoding="async" />
+  <figcaption>Carbonized rice grains excavated from the Neolithic Majiabang site and housed at the Jiaxing Museum in Zhejiang. Photo by 三猎 via <a href="https://commons.wikimedia.org/wiki/File:%E9%A9%AC%E5%AE%B6%E6%B5%9C%E7%82%AD%E5%8C%96%E7%B1%B3%E7%B2%92.jpg">Wikimedia Commons</a>, CC BY SA 4.0.</figcaption>
+</figure>
 
 <figure>
   <a href="/images/personal/rice-origins/map-en.svg" title="View full size"><img src="/images/personal/rice-origins/map-en.svg" width="720" height="900" loading="lazy" decoding="async" alt="Schematic map of the middle and lower Yangtze and the Huai basin, marking fifteen early rice locations. Green marks sites with counts of scars, blue marks sites with remains of fields, and red marks sites whose date or status is disputed. The sites cluster in three watery lowlands: the Liyang, Ningshao, and Taihu plains." /></a>
@@ -134,6 +144,11 @@ Fields this small can only have given a limited harvest. Their advantage was con
 Fields in the middle reaches looked different. Chengtoushan, on the Liyang Plain, had rice fields by about 6,500 to 6,300 years ago. One excavated plot was about 2.7 metres wide and more than twenty metres long, with neither end found and a straight earthen bank on its east and west sides. Ponds and ditches were cut into the natural soil beside it. [Fuller and Qin on water management and labour in the origins of rice](https://doi.org/10.1080/00438240802668321) · [China News Service on Chengtoushan and the Liyang Plain](https://www.chinanews.com.cn/cul/2022/04-27/9740499.shtml)
 
 The small basins downstream, scattered to follow the ground, could be looked after by one household. A long strip like the one at Chengtoushan needed many people to agree and work together.
+
+<figure>
+  <img src="/images/personal/rice-farming-in-the-yangtze-river-basin/hemudu-bone-spade.webp" width="1068" height="1600" alt="Neolithic bone spade with preserved rattan bindings excavated from the Hemudu site in Zhejiang." loading="lazy" decoding="async" />
+  <figcaption>Bone spade (si) with preserved rattan bindings excavated at Hemudu in Yuyao, Zhejiang, made from a large mammal shoulder blade for working wet paddy soils. Photo by Siyuwj via <a href="https://commons.wikimedia.org/wiki/File:Bone_spade_with_rattans_unearthed_at_Hemudu_Site.jpg">Wikimedia Commons</a>, CC BY SA 4.0.</figcaption>
+</figure>
 
 <figure>
   <a href="/images/personal/rice-origins/water-en.svg" title="View full size"><img src="/images/personal/rice-origins/water-en.svg" width="720" height="960" loading="lazy" decoding="async" alt="Four panels from top to bottom show four kinds of rice ground. One, the marsh edge: wild rice stands in water of changing depth. Two, Tianluoshan: a reed marsh is burned, turned, and sown, without ditches or ridges. Three, Caoxieshan and Chuodun: small basin fields joined by openings and ditches to a water pit, so water can be lifted in and drained out. Four, Shi'ao in the Liangzhu period: crossing ridges, canals, and inlets control large fields." /></a>

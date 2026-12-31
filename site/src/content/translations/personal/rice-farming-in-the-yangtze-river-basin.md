@@ -45,6 +45,11 @@ draft: false
 
 黄土坡地留不住水，粟和黍靠夏天的雨就能长；长江边上水从来不缺，麻烦在于水太多、太深，或者来去不定。在南方开一块地，头一件事是弄清水从哪里来、什么时候退。
 
+<figure>
+  <img src="/images/personal/rice-farming-in-the-yangtze-river-basin/wild-rice-oryza-rufipogon.webp" width="1067" height="1600" alt="生长在浅水中的普通野生稻（Oryza rufipogon）。" loading="lazy" decoding="async" />
+  <figcaption>普通野生稻（Oryza rufipogon），即亚洲栽培稻的湿地野生祖先。摄影：Daderot，来源 <a href="https://commons.wikimedia.org/wiki/File:Oryza_rufipogon_-_National_Taiwan_University_-_DSC01108.JPG">Wikimedia Commons</a>，CC0。</figcaption>
+</figure>
+
 ## 断口、扇子和田埂
 
 “吃稻”“种稻”“驯化的稻”是三件事。到沼泽边收野稻来吃，叫**采集**。清理一片湿地，松土、撒种、看着水位，叫**栽培**，说的是人的行为，地里的稻这时可能还和野生的一样。稻自己变了，熟了不再落粒，籽粒更宽更饱满，离开人就难以繁衍，才叫**驯化**。一层炭化的稻米只能证明有人吃过稻，要分清这三件事，考古学家得靠几把不同的尺子。
@@ -75,6 +80,11 @@ draft: false
 淮河上游和汉水流域更靠北，却拿出了比例很高的数字。**【史料/考古存在争议】** 河南舞阳贾湖距今约 9,000 至 8,700 年的一批断口里，驯化型接近七成；邓州八里岗距今约 8,700 至 8,300 年，能够辨认的断口中驯化型超过八成，可是米粒仍然瘦小。比湖西更早或相近的年代，数字却高出好几倍。各家的分类办法不统一，未成熟的断口归到哪一边都可能抬高比例；也有一种可能，野生稻越往北越少，种下的稻不容易与它们杂交，变化本来就快一些。几种解释目前都还不能排除。潘艳把这些数据放在一起时提醒读者，它们没有经过统一的标准，不宜直接排成先后。
 
 把这些地点连起来看，距今约 9,000 至 8,000 年，从钱塘江到洞庭湖，再到淮河，已经有好几群人在水边和稻打交道，做法有深有浅。谁先谁后，哪里是唯一的源头，现有材料回答不了。
+
+<figure>
+  <img src="/images/personal/rice-farming-in-the-yangtze-river-basin/majiabang-charred-rice.webp" width="1600" height="1065" alt="浙江马家浜遗址出土的炭化米粒，藏于嘉兴博物馆。" loading="lazy" decoding="async" />
+  <figcaption>浙江马家浜遗址出土的炭化米粒，现藏嘉兴博物馆，是长江下游早期稻作的直接实物遗存。摄影：三猎，来源 <a href="https://commons.wikimedia.org/wiki/File:%E9%A9%AC%E5%AE%B6%E6%B5%9C%E7%82%AD%E5%8C%96%E7%B1%B3%E7%B2%92.jpg">Wikimedia Commons</a>，CC BY SA 4.0。</figcaption>
+</figure>
 
 <figure>
   <a href="/images/personal/rice-origins/map-zh.svg" title="查看大图"><img src="/images/personal/rice-origins/map-zh.svg" width="720" height="900" loading="lazy" decoding="async" alt="长江中下游与淮河流域示意地图，标出十五处早期稻作地点。绿色为有断口统计的遗址，蓝色为发现稻田遗迹的遗址，红色为年代或性质有争议的遗址。遗址集中在澧阳平原、宁绍平原和太湖平原三处水网地带。" /></a>
@@ -129,6 +139,11 @@ draft: false
 中游的田是另一副样子。澧阳平原的城头山，在距今约 6,500 至 6,300 年已经有了稻田，发掘出来的一块宽约 2.7 米，长度超过二十米，两头还没有找到边，东西两侧有笔直的土埂。旁边的生土上挖有水塘和水沟。[傅稻镰与秦岭论稻作起源中的水管理与劳力](https://doi.org/10.1080/00438240802668321) · [中新网报道城头山与澧阳平原](https://www.chinanews.com.cn/cul/2022/04-27/9740499.shtml)
 
 下游那些随地势散开的小坑，一家人就能照管；城头山这样的长条田，要很多人商量着一起干。
+
+<figure>
+  <img src="/images/personal/rice-farming-in-the-yangtze-river-basin/hemudu-bone-spade.webp" width="1068" height="1600" alt="浙江河姆渡遗址出土的带藤条绑扎痕迹的骨耜。" loading="lazy" decoding="async" />
+  <figcaption>浙江余姚河姆渡遗址出土的带藤骨耜，以大型兽类肩胛骨制成，用于翻耕湿润的水田泥土。摄影：Siyuwj，来源 <a href="https://commons.wikimedia.org/wiki/File:Bone_spade_with_rattans_unearthed_at_Hemudu_Site.jpg">Wikimedia Commons</a>，CC BY SA 4.0。</figcaption>
+</figure>
 
 <figure>
   <a href="/images/personal/rice-origins/water-zh.svg" title="查看大图"><img src="/images/personal/rice-origins/water-zh.svg" width="720" height="960" loading="lazy" decoding="async" alt="四格示意图，从上到下为四种稻田。一，沼泽边：野生稻站在深浅不定的水里。二，田螺山：芦苇沼泽经火烧和翻土后撒种，没有沟埂。三，草鞋山与绰墩：小坑田以水口和小沟相连，通向蓄水坑，可以提水和排水。四，施岙良渚时期：田埂纵横成格，水渠和灌排水口控制大块水田。" /></a>
