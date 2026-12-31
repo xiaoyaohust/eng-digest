@@ -70,6 +70,11 @@ draft: false
 
 柿子滩并非孤例。隔着黄河，陕西宜川的龙王辿遗址出土了细石器、石铲和一件磨盘残块，出磨盘的地层经测定约为距今 2.5 万年，2011 年发表时被称为中国已知最早的磨盘。龙王辿的文化层整体落在距今约 2.9 万至 2.1 万年。黄河两岸的猎人几乎在同一时期用上了磨石，这门手艺比陶器还要早几千年。[张家富等人对龙王辿遗址的测年](https://doi.org/10.1016/j.jas.2011.02.019)
 
+<figure>
+  <img src="/images/personal/plant-resources-and-grain-processing/peiligang-quern-roller.webp" width="1600" height="1217" alt="河南新郑裴李岗遗址出土的新石器时代石磨盘与石磨棒。" loading="lazy" decoding="async" />
+  <figcaption>河南新郑裴李岗遗址出土的石磨盘与石磨棒，展现了北方早期农耕阶段成熟的谷物碾磨工具。摄影：用心阁，来源 <a href="https://commons.wikimedia.org/wiki/File:PeiligangStoneRollerAndQuern.JPG">Wikimedia Commons</a>，CC BY SA 3.0。</figcaption>
+</figure>
+
 ## 华北平原边缘：草籽越来越重要
 
 冰期结束前后，磨盘和陶器开始在华北同时出现。河南新密的李家沟遗址把这个过程压缩在一道剖面里：下面是细石器文化层，已有局部磨光的石器和零星陶片，兽骨以马、牛和大型鹿类为主；上面是距今约一万年前后的早期新石器文化层，出现压印纹粗陶和没有支脚的石磨盘，马和牛骤然减少，中小型鹿类增多。大型猎物的比重下降，与磨盘增多发生在同一个地点的上下两层，广谱化的过程很少有这么直观的例子。[王幼平等人论李家沟与河南最早的陶器](https://doi.org/10.15184/aqy.2015.2)
@@ -81,6 +86,11 @@ draft: false
 北京门头沟的东胡林，年代约为距今 1.1 万至 9,000 年，坐落在清水河北岸的三级阶地上。这条清水河是永定河的支流，与柿子滩那条河只是同名。这里有墓葬、火塘、灰坑、陶片和成套的磨盘磨棒，人们停留的时间应当比柿子滩长。赵志军等人在这里浮选得到十四粒炭化粟和一粒黍。他们根据形态把粟粒归入栽培种，认为这是目前经浮选获得的最早的栽培粟黍，同出的还有野生狗尾草的种子。[赵志军等人对东胡林植物遗存的研究](https://doi.org/10.1515/char-2021-0015)
 
 **【史料/考古存在争议】** 十五粒种子的分量究竟有多重，学界看法不一。Bestel 等人认为，毫无疑问的驯化粟在黄河流域要到距今约 8,000 年前后才出现。Fuller 等人承认东胡林的粟粒大小和形状已有变化，同时提醒，这是否就是连续栽培的开端还不清楚。东胡林的磨盘同样有不同读法：刘莉等人检测了一座墓葬附近的磨盘和磨棒，认为主要用来加工橡子；后来的研究者同意其中有橡子，却指出部分多边形淀粉粒被误认成了长江以南才有的常绿橡子。橡子和草籽在东胡林的食谱里各占多少，还有得争。[刘莉等人对东胡林磨盘的功能分析](https://doi.org/10.1016/j.jas.2010.05.023) · [Fuller 等人论中国北方新石器时代的生产力转变](https://doi.org/10.1017/ehs.2024.31)
+
+<figure>
+  <img src="/images/personal/plant-resources-and-grain-processing/cishan-saddle-quern.webp" width="1600" height="1067" alt="中国北方新石器时代四足石磨盘与石磨棒。" loading="lazy" decoding="async" />
+  <figcaption>中国北方新石器时代石磨盘与石磨棒，用于加工粟黍与多种野生植物籽粒。摄影：Windmemories，来源 <a href="https://commons.wikimedia.org/wiki/File:20250118_Stone_Saddle-quern_and_Roller_01.jpg">Wikimedia Commons</a>，CC BY SA 4.0。</figcaption>
+</figure>
 
 <figure>
   <a href="/images/personal/plant-processing/sites-zh.svg" title="查看大图"><img src="/images/personal/plant-processing/sites-zh.svg" width="720" height="900" loading="lazy" decoding="async" alt="中国东部示意地图，标出北方的柿子滩、龙王辿、李家沟、于家沟、南庄头、东胡林、转年，以及南方的仙人洞与吊桶环、玉蟾岩、牛栏洞、甑皮岩、上山。北方遗址用绿色，南方洞穴用红色，长江下游用赭色，下方列出年代和主要植物证据。" /></a>
@@ -120,6 +130,11 @@ draft: false
 第二道是给草籽脱壳。野生的粟、黍、稻，籽粒外面紧裹着**颖壳**，不去掉就难以消化。**脱壳**（hulling）需要力道恰到好处：太轻，壳不裂；太重，籽粒全碎。野生禾草还有两个麻烦，一株上的籽粒成熟有早有晚，熟透的一碰就落。人们只能在将熟未熟时下手，再把收来的穗子晒干、搓打、舂捣、簸扬。每一步都要耗费人手，也都要一块平整的地面和一段不必搬家的时间。
 
 陶器在这里补上了最后一环。第二节讲过，陶锅能让水连续沸腾几个小时。磨碎的橡子粉可以在锅里再煮再滤，去壳的草籽可以整粒熬成稠粥，不必费力碾成细粉。磨盘负责把植物打开，陶锅负责把它变软，两样器具配合，原本难以下咽的东西就成了可以天天吃的食物。东亚后来以粒食和蒸煮为主的饮食习惯，可以从这套组合里看到雏形。
+
+<figure>
+  <img src="/images/personal/plant-resources-and-grain-processing/acorns-specimen.webp" width="1600" height="1067" alt="大小不一的栎树橡子标本。" loading="lazy" decoding="async" />
+  <figcaption>不同大小的橡子标本。橡子富含淀粉但单宁苦涩，食用前常需去壳、碾磨并浸煮去苦。摄影：David Hill，来源 <a href="https://commons.wikimedia.org/wiki/File:Acorns_small_to_large.jpg">Wikimedia Commons</a>，CC BY 2.0。</figcaption>
+</figure>
 
 <figure>
   <a href="/images/personal/plant-processing/processing-zh.svg" title="查看大图"><img src="/images/personal/plant-processing/processing-zh.svg" width="720" height="820" loading="lazy" decoding="async" alt="三栏流程图，分别列出橡子、野生禾草籽和块根块茎从采集到入口的步骤：橡子需剥壳、研磨、浸滤去单宁、煮熟；草籽需晒干、脱壳、簸扬、熬粥；块根需去皮切片、浸泡换水、捣磨滤粉。每栏标出最费工的一步和换来的好处。" /></a>
