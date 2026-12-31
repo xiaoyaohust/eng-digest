@@ -37,6 +37,11 @@ draft: false
 后来的史家把西魏以来聚集在关中的这批胡汉军事家族称作关陇集团。李家、窦家、独孤家、宇文家和隋朝杨家，几代人互相嫁娶，又轮流执掌朝政。窦毅择婿，来求婚的都是贵公子。窦建德能依靠的，是漳南乡邻对他的信任。
 
 <figure>
+  <a href="/images/personal/dou-jiande-and-li-shimin/tang-taizong-portrait.webp" title="查看原尺寸图片"><img src="/images/personal/dou-jiande-and-li-shimin/tang-taizong-portrait.webp" width="1136" height="1600" loading="lazy" decoding="async" alt="身着明黄龙袍的唐太宗李世民坐像。" /></a>
+  <figcaption>唐太宗李世民坐像。佚名绘，台北故宫博物院藏，<a href="https://commons.wikimedia.org/wiki/File:Tang_Taizong_(cropped).jpg">Wikimedia Commons</a>，公有领域。</figcaption>
+</figure>
+
+<figure>
   <a href="/images/personal/dou-jiande-li-shimin/families-zh.svg"><img src="/images/personal/dou-jiande-li-shimin/families-zh.svg" width="760" height="744" loading="lazy" decoding="async" alt="太穆皇后窦氏与窦建德的对照。前者出自扶风平陵窦氏，父亲窦毅封神武郡公，母亲是宇文泰之女，嫁给李渊。后者是贝州漳南人，世代务农，父名不详，当过里长，611年家人遇害后起兵，618年建立夏国。两边都追认汉代安成侯为祖先，史书没有近亲记载。" /></a>
   <figcaption>一条路经过北周宫廷，一条路从漳南的田里开始，史书没有记下两个窦家有过婚姻往来。</figcaption>
 </figure>
@@ -57,7 +62,17 @@ draft: false
 
 五月己未，公历621年5月28日，两军在汜水边决战。唐军骑兵突入阵中，窦建德退到东面的坡地，带兵攻上去的将领正是窦抗。他打得不太顺利，李世民率骑兵赶到，夏军随后崩溃。窦建德受伤被俘，李世民责问他为何越境来犯，他回答：“今不自来，恐烦远取。”若要在虎牢关找一位舅舅，他在唐军阵中，正与窦建德交手。
 
+<figure>
+  <a href="/images/personal/dou-jiande-and-li-shimin/battle-of-luoyang-hulao.webp" title="查看原尺寸图片"><img src="/images/personal/dou-jiande-and-li-shimin/battle-of-luoyang-hulao.webp" width="1055" height="719" loading="lazy" decoding="async" alt="621年洛阳与虎牢之战形势图，标出唐军围攻洛阳及与窦建德夏军对峙的地理路线。" /></a>
+  <figcaption>621年洛阳与虎牢之战形势图，展现唐、郑、夏三方在河南与河北之间的兵力走向。SS绘，<a href="https://commons.wikimedia.org/wiki/File:Battle_of_Luoyang_Hulao.png">Wikimedia Commons</a>，CC BY SA 4.0。</figcaption>
+</figure>
+
 七月丙寅，公历8月3日，窦建德在长安街市被斩，时年四十九岁。同一天，王世充被赦为平民，因为秦王答应过不杀他。八天之后，窦建德的旧部拥刘黑闼袭取漳南。他们说，夏王俘获淮安王时以客礼相待，唐朝得到夏王就把他杀了。半年之间，刘黑闼就收复了夏国旧地，直到623年初才被擒杀。把这场战争看作关陇与河北之争，大体说得通，阵营却没有那么整齐。跟着李世民冲阵的程知节和秦叔宝都是山东人，窦建德朝中也有裴矩这样的隋朝旧臣。
+
+<figure>
+  <a href="/images/personal/dou-jiande-and-li-shimin/zhaoling-quanmaogua.webp" title="查看原尺寸图片"><img src="/images/personal/dou-jiande-and-li-shimin/zhaoling-quanmaogua.webp" width="1600" height="1188" loading="lazy" decoding="async" alt="昭陵六骏之一拳毛騧石刻浮雕，马身中箭，为李世民征讨河北刘黑闼时的战马。" /></a>
+  <figcaption>唐昭陵六骏“拳毛騧”石刻浮雕，原为李世民在窦建德死后平定河北刘黑闼时的坐骑。宾夕法尼亚大学博物馆藏，SnowFire摄，<a href="https://commons.wikimedia.org/wiki/File:Emperor_Taizong_Horse_Relief_Quanmaogua.jpg">Wikimedia Commons</a>，CC BY 4.0。</figcaption>
+</figure>
 
 <figure>
   <a href="/images/personal/dou-jiande-li-shimin/motives-zh.svg"><img src="/images/personal/dou-jiande-li-shimin/motives-zh.svg" width="760" height="730" loading="lazy" decoding="async" alt="救援洛阳的两条因果链。左侧是小说，紫金山逼舅舅下跪，王世充求救，窦建德领兵五万问罪，最后五王死于驿馆大火，评书另有坐帐打舅舅。右侧是史书，唐军围攻洛阳，刘彬论唇亡齿寒，十余万夏军受阻虎牢，五月决战被俘，七月在长安被斩，八天后刘黑闼起兵。" /></a>

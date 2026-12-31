@@ -40,6 +40,11 @@ Dou Jiande came by another road. He was a native of Zhangnan in Beizhou, near pr
 Later historians gave the name Guanlong group to the military families, Han and non Han, who had gathered around Chang'an since the Western Wei. The Li, the Dou, the Dugu, the Yuwen and the Yang of the Sui married one another for generations and took turns in power. Those who came to shoot at Dou Yi's peacocks were young noblemen. What Dou Jiande could count on was the trust of his neighbors in Zhangnan.
 
 <figure>
+  <a href="/images/personal/dou-jiande-and-li-shimin/tang-taizong-portrait.webp" title="Open full size image"><img src="/images/personal/dou-jiande-and-li-shimin/tang-taizong-portrait.webp" width="1136" height="1600" loading="lazy" decoding="async" alt="Seated court portrait of Emperor Taizong of Tang, Li Shimin, dressed in yellow imperial robes." /></a>
+  <figcaption>Seated portrait of Emperor Taizong of Tang (Li Shimin). Anonymous artist, National Palace Museum, <a href="https://commons.wikimedia.org/wiki/File:Tang_Taizong_(cropped).jpg">Wikimedia Commons</a>, Public domain.</figcaption>
+</figure>
+
+<figure>
   <a href="/images/personal/dou-jiande-li-shimin/families-en.svg"><img src="/images/personal/dou-jiande-li-shimin/families-en.svg" width="760" height="744" loading="lazy" decoding="async" alt="Empress Dou and Dou Jiande compared. She came from the Dou of Pingling in Fufeng. Her father was Duke of Shenwu, her mother a daughter of Yuwen Tai, and she married Li Yuan. He came from a farming family in Zhangnan, with an unnamed father, served as village head, rebelled after his family was killed in 611 and founded Xia in 618. Both sides claimed the Han Marquis of Ancheng as an ancestor. No close kinship is recorded." /></a>
   <figcaption>One path ran through the palace of the Northern Zhou and the other began in the fields of Zhangnan. The histories record no marriage between the two Dou families.</figcaption>
 </figure>
@@ -60,7 +65,17 @@ In the third month of 621, Li Shimin reached Hulao first, and more than a hundre
 
 On the day *jiwei* of the fifth month, May 28, 621, the armies fought beside the Si River. Tang cavalry broke into the Xia lines, Dou fell back to a slope on the east, and the commander who led troops against him there was Dou Kang. The attack went badly at first. Li Shimin came up with his horsemen, and the Xia army collapsed. Dou Jiande was wounded and captured. Li Shimin demanded to know why he had crossed his borders to fight. "Had I not come myself," he replied, "I feared you would have to go far to fetch me." Anyone looking for an uncle at Hulao will find him in the Tang ranks, fighting Dou Jiande.
 
+<figure>
+  <a href="/images/personal/dou-jiande-and-li-shimin/battle-of-luoyang-hulao.webp" title="Open full size image"><img src="/images/personal/dou-jiande-and-li-shimin/battle-of-luoyang-hulao.webp" width="1055" height="719" loading="lazy" decoding="async" alt="Campaign map showing the Tang siege of Luoyang and the confrontation with Dou Jiande's Xia army at Hulao Pass in 621." /></a>
+  <figcaption>Map of the 621 Luoyang and Hulao campaign between Tang, Zheng, and Xia. Map by SS, <a href="https://commons.wikimedia.org/wiki/File:Battle_of_Luoyang_Hulao.png">Wikimedia Commons</a>, CC BY SA 4.0.</figcaption>
+</figure>
+
 On *bingyin* of the seventh month, August 3, Dou Jiande was beheaded in the marketplace at Chang'an at the age of forty nine. On the same day Wang Shichong was spared and reduced to a commoner, because the Prince of Qin had promised him his life. Eight days later, Dou's old officers followed Liu Heita in seizing Zhangnan. The King of Xia, they said, had treated the captured Prince of Huai'an as a guest, and when the Tang captured the King of Xia they killed him. Within half a year Liu Heita had recovered the former lands of Xia. He was not caught and executed until early 623. The war can broadly be read as a contest between Guanlong and Hebei, but the camps were less tidy than that. Cheng Zhijie and Qin Shubao, who charged beside Li Shimin, both came from Shandong, and Dou's court employed former Sui ministers such as Pei Ju.
+
+<figure>
+  <a href="/images/personal/dou-jiande-and-li-shimin/zhaoling-quanmaogua.webp" title="Open full size image"><img src="/images/personal/dou-jiande-and-li-shimin/zhaoling-quanmaogua.webp" width="1600" height="1188" loading="lazy" decoding="async" alt="Limestone relief from Emperor Taizong's Zhao Mausoleum depicting the warhorse Quanmaogua struck by arrows during the 621 campaign." /></a>
+  <figcaption>Limestone relief of Quanmaogua, one of the Six Steeds of Zhao Mausoleum, commemorating a warhorse Li Shimin rode against Liu Heita in Hebei after the fall of Xia. Penn Museum, photograph by SnowFire, <a href="https://commons.wikimedia.org/wiki/File:Emperor_Taizong_Horse_Relief_Quanmaogua.jpg">Wikimedia Commons</a>, CC BY 4.0.</figcaption>
+</figure>
 
 <figure>
   <a href="/images/personal/dou-jiande-li-shimin/motives-en.svg"><img src="/images/personal/dou-jiande-li-shimin/motives-en.svg" width="760" height="730" loading="lazy" decoding="async" alt="Two chains of cause for the rescue of Luoyang. In fiction, the uncle is made to kneel at Zijin Mountain, Wang Shichong asks for help, Dou marches with fifty thousand men, five kings die in a fire, and oral storytelling adds the beating in the tent. In the histories, Tang besieges Luoyang, Liu Bin warns that Xia will be next, more than a hundred thousand troops are held at Hulao, Dou is captured in the fifth month and executed in the seventh, and Liu Heita rises eight days later." /></a>
