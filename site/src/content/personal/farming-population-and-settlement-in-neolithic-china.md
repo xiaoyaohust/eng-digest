@@ -94,6 +94,11 @@ Results elsewhere do not line up in one direction. **[Disputed evidence]** Peopl
 
 Individual cases of disease exist too. In a cemetery of the Songze culture, about 5900 to 5200 cal BP, one young woman among 184 skeletons had damage to the spine that tuberculosis may have caused. The researchers say "possible" because a change in bone rarely matches a single disease. Such finds are a reminder that most illness brought by dense settlement never reached the bones and disappeared once the dead were buried. [Possible tuberculosis in a Songze culture skeleton](https://doi.org/10.1016/j.ijpp.2019.01.002)
 
+<figure>
+  <img src="/images/personal/farming-population-and-settlement-in-neolithic-china/banpo-village-burial.webp" width="966" height="1280" alt="Excavated Neolithic human burial preserved in place at the Banpo Museum in Xi'an." loading="lazy" decoding="async" />
+  <figcaption>Excavated Neolithic burial preserved at the Banpo Museum in Xi'an. Village cemeteries supply the skeletal evidence used to study fertility, childhood stress, and illness in early farming communities. Photo by jensimon7 via <a href="https://commons.wikimedia.org/wiki/File:Banpo_Neolithic_Village_burial.jpg">Wikimedia Commons</a>, CC BY 2.0.</figcaption>
+</figure>
+
 ## How houses became hard to leave
 
 Consider the houses again. The previous chapter described houses, storage pits, and even ditches that had appeared in some places after the ice age, along with several ways in which people left and came back. As farming spread, these things came together, grew in number, and turned from seasonal resources toward the fields. [Chapter 4, Section 4, early Holocene settlement and mobility](/personal/china-history/early-holocene-settlements-and-mobility/)
@@ -107,6 +112,11 @@ The third is the **large ditched village of the Yangshao period**, for which Jia
 Beside southern waters people built in another way. At Hemudu and Tianluoshan they drove rows of timber piles into soft wet ground and raised the living floor above it, away from damp and rising water. Groundwater has preserved many of the posts to this day. People on the loess dug down and people by the water built up. Both kinds of house required felled trees, prepared materials, and many hands, and both needed constant repair. [Timber posts and buildings at Tianluoshan](https://doi.org/10.3208/jgssp.v08.c60)
 
 Most storage pits at Jiangzhai lay close to houses, some with a group of several beside them. The year's harvest went in batch by batch, was covered, and came out again toward spring. With grain underground, people had to stay near it. They kept out damp and mice and held back enough seed for the next sowing. The placement of houses, pits, and open ground shows something else. Each group of houses had storage of its own, and all of them faced the central ground together. Comparing what was found in different groups shows that some stored more grain and some did more craft work. They were not all alike. How such differences turned into rank and power belongs to Chapter 7. [Social and economic organization at Jiangzhai](https://doi.org/10.1016/j.jaa.2012.01.007)
+
+<figure>
+  <img src="/images/personal/farming-population-and-settlement-in-neolithic-china/banpo-neolithic-kiln.webp" width="1600" height="1200" alt="Remains of a Neolithic pottery kiln preserved inside the excavation hall at Banpo in Xi'an." loading="lazy" decoding="async" />
+  <figcaption>Preserved remains of a Neolithic pottery kiln at the Banpo site in Xi'an, showing the fixed production facilities built into permanent farming villages. Photo by Will Clayton via <a href="https://commons.wikimedia.org/wiki/File:Banpo_-_Neolithic_kiln_(4535392749).jpg">Wikimedia Commons</a>, CC BY 2.0.</figcaption>
+</figure>
 
 <figure>
 <img src="/images/personal/farming-population/settlements-en.svg" width="720" height="900" alt="Schematic plans of three forms of settlement: a seasonal camp with a hearth and shelters, a small early village with houses and storage pits, and a large Yangshao village with a ditch, five house groups facing a central open ground, and cemeteries outside." decoding="async" loading="lazy">
@@ -126,6 +136,11 @@ Fields had an upper limit of their own. By one estimate, feeding 50 people on go
 Burning and felling left marks in the soil. Sediments at Xindian in the western Guanzhong basin show grass pollen and charcoal rising together after about 7700 cal BP, which researchers read as the beginning of slash and burn farming. By 5500 cal BP both the charcoal and the number of nearby sites had grown considerably. In pollen records from many places in the Central Plains, trees still made up the majority long afterward. The plain as a whole was not stripped of trees in Yangshao times. Change gathered around villages first and widened outward ring by ring. [Pollen, charcoal, and farming in Guanzhong](https://doi.org/10.1177/0959683609345083) · [Vegetation and population fluctuations in the Central Plains](https://doi.org/10.1088/1748-9326/abdf0a)
 
 The lock could open. One house at Banpo was rebuilt on the same spot at least three times, which shows people choosing the same piece of ground again and again. Some scholars also think that Banpo and Jiangzhai were used intermittently, with people leaving and later returning. Exhausted soil, burned houses, a shifting river, or trouble with neighbors could each make people go. Archaeology can usually show that a village fell out of use and cannot show what happened in the year it did. "Too heavy to move" describes a cost. Villages were abandoned all the same. [A settlement history of the Jing and Wei valleys](https://doi.org/10.1007/s41826-020-00036-0)
+
+<figure>
+  <img src="/images/personal/farming-population-and-settlement-in-neolithic-china/banpo-excavation-hall.webp" width="1600" height="1200" alt="Preserved house foundations, postholes, and storage pits inside the Banpo Museum excavation hall in Xi'an." loading="lazy" decoding="async" />
+  <figcaption>Excavated residential area preserved inside the Banpo Museum in Xi'an, showing overlapping house foundations, hearths, and storage pits from a Yangshao farming village. Photo by Dirrival via <a href="https://commons.wikimedia.org/wiki/File:Banpo_Museus.JPG">Wikimedia Commons</a>, CC BY SA 2.5.</figcaption>
+</figure>
 
 ## Millet leaves the heart of the loess
 

@@ -94,6 +94,11 @@ draft: false
 
 疾病的个案也有。在属于崧泽文化、约 5900 至 5200 cal BP 的一处墓地里，184 具遗骸中有一位年轻女性的脊椎出现了可能由结核造成的破坏。研究者用的词是「可能」，因为骨骼上的病变很少只对应一种病。这类发现提醒我们，密集居住带来的病，大部分没有留在骨头上，埋进土里就看不见了。 [崧泽文化人骨上的可能结核病例](https://doi.org/10.1016/j.ijpp.2019.01.002)
 
+<figure>
+  <img src="/images/personal/farming-population-and-settlement-in-neolithic-china/banpo-village-burial.webp" width="966" height="1280" alt="西安半坡博物馆内原址保留的新石器时代墓葬遗骸。" loading="lazy" decoding="async" />
+  <figcaption>西安半坡博物馆内原址保存的新石器时代墓葬。聚落墓地提供的人骨材料，是研究早期农耕人群生育、营养与健康变化的主要证据。摄影：jensimon7，来源 <a href="https://commons.wikimedia.org/wiki/File:Banpo_Neolithic_Village_burial.jpg">Wikimedia Commons</a>，CC BY 2.0。</figcaption>
+</figure>
+
 ## 房子怎样变得难以离开
 
 再回到地面上的房子。上一章讲过，冰期结束以后，有些地方已经出现房屋、储藏坑，甚至壕沟，也讲过人们走开又回来的几种办法。农业扩展以后，变化在于这些东西凑到了一起，数量变多，围绕的中心也从季节性的资源转到了田地。 [第四章第四节，早全新世的聚落与人群流动](/zh/personal/china-history/early-holocene-settlements-and-mobility/)
@@ -107,6 +112,11 @@ draft: false
 南方的水边是另一套做法。河姆渡和田螺山的人在湿软的地里打下成排木桩，把居住面架到地面以上，隔开潮气和涨水。地下水把许多木柱保存到了今天。黄土里的人往下挖，水边的人往上架，两种房子都要砍树、备料、多人合力，也都要不断修补。 [田螺山的木柱与建筑](https://doi.org/10.3208/jgssp.v08.c60)
 
 姜寨的窖穴大多就在房屋附近，有的房址旁边一组好几个。一年的收成分批放进去，盖好，等到开春再取。粮食藏在地下，人就要守在旁边，既要防潮防鼠，也要在下一个播种季之前留够种子。房屋、窖穴和空地的位置还说明了一件事：每组房子各有自己的储藏，大家又共同对着中央的广场。比较各组房屋的遗物，可以看出有的多存了些粮食，有的多做了些手工，彼此并不完全一样。这些差别怎样变成身份和权力，留到第七章再谈。 [姜寨的社会与经济组织](https://doi.org/10.1016/j.jaa.2012.01.007)
+
+<figure>
+  <img src="/images/personal/farming-population-and-settlement-in-neolithic-china/banpo-neolithic-kiln.webp" width="1600" height="1200" alt="西安半坡遗址发掘厅内保留的新石器时代陶窑遗迹。" loading="lazy" decoding="async" />
+  <figcaption>西安半坡遗址保留的新石器时代陶窑遗迹，体现了定居农耕村落内固定的手工业设施投入。摄影：Will Clayton，来源 <a href="https://commons.wikimedia.org/wiki/File:Banpo_-_Neolithic_kiln_(4535392749).jpg">Wikimedia Commons</a>，CC BY 2.0。</figcaption>
+</figure>
 
 <figure>
 <img src="/images/personal/farming-population/settlements-zh.svg" width="720" height="900" alt="三种居住形态的平面示意：季节性营地只有火塘和棚子，早期小村有房屋和窖穴，仰韶大村有环壕、五组朝向中央空地的房屋和沟外墓地。" decoding="async" loading="lazy">
@@ -126,6 +136,11 @@ draft: false
 烧荒和砍树在土里留下了痕迹。关中西部辛店的沉积物显示，约 7700 cal BP 以后禾本科花粉和木炭同时增加，研究者解读为刀耕火种的开始。到 5500 cal BP，木炭和附近的遗址都多了许多。另一边，中原多处的花粉记录里，林木在此后很久仍占多数，整片平原并没有在仰韶时期被砍光。变化先集中在村庄周围，一圈一圈向外扩。 [关中的花粉、木炭与农业](https://doi.org/10.1177/0959683609345083) · [中原的植被与人口波动](https://doi.org/10.1088/1748-9326/abdf0a)
 
 锁定也有打开的时候。半坡有一座房子在原地至少重建过三次，说明有人反复选择同一块地。也有学者认为，半坡和姜寨曾断断续续地被使用，人走了，过一段又回来。地力下降、房屋烧毁、河道移动或者邻里失和，都可能让人离开。考古材料通常只能看到村庄停用，看不出停用的那一年发生了什么。「搬不走」描述的是代价，历史上的村子照样会废弃。 [泾渭河谷的聚落史](https://doi.org/10.1007/s41826-020-00036-0)
+
+<figure>
+  <img src="/images/personal/farming-population-and-settlement-in-neolithic-china/banpo-excavation-hall.webp" width="1600" height="1200" alt="西安半坡博物馆遗址大厅内保留的房屋基址与窖穴。" loading="lazy" decoding="async" />
+  <figcaption>西安半坡博物馆遗址大厅内保留的仰韶村落居住区遗迹，可见叠压的房址、灶坑与窖穴。摄影：Dirrival，来源 <a href="https://commons.wikimedia.org/wiki/File:Banpo_Museus.JPG">Wikimedia Commons</a>，CC BY SA 2.5。</figcaption>
+</figure>
 
 ## 粟黍离开黄土腹地
 
