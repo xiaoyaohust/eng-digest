@@ -22,6 +22,11 @@ draft: false
 
 第二回派刘备到“定州中山府安喜县”做县尉，一张任命文书足足跨了三个时代。《三国志》写安喜尉，裴松之引《典略》还写明中山安喜。汉末是中山国安喜县。“定州”要等北魏，公元400年由安州改置。“中山府”又是北宋政和三年，即公元1113年升定州后的名号。宋地志里本来就是同一上级政区的前后两名，小说把两名套成了上下两层。开篇的“沛国谯郡”是另一种叠法。曹操传说他是沛国谯人，谯当时是县。后世确实有谯郡，然而把它放进汉末的沛国，一个与郡同级的王国下面就多了一个郡。 [《三国志·先主传》](https://zh.wikisource.org/wiki/三國志/卷32) · [《武帝纪》](https://zh.wikisource.org/wiki/三國志/卷01) · [《魏书·地形志》](https://zh.wikisource.org/wiki/魏書/卷106上) · [《宋史·地理志》](https://zh.wikisource.org/wiki/宋史/卷086) · [《演义》第二回](https://zh.wikisource.org/wiki/三國演義/第002回)
 
+<figure>
+  <a href="/images/personal/the-many-ages-of-the-three-kingdoms/sanguozhi-bu-zhi-fragment.webp" title="查看原尺寸图片"><img src="/images/personal/the-many-ages-of-the-three-kingdoms/sanguozhi-bu-zhi-fragment.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="吐鲁番出土晋代写本《三国志·步骘传》残卷。" /></a>
+  <figcaption>吐鲁番出土晋代写本陈寿《三国志·步骘传》残卷，现藏新疆维吾尔自治区博物馆，是传世史书最早期的纸本见证之一。猫猫的日记本摄，<a href="https://commons.wikimedia.org/wiki/File:A_Fragment_of_Biography_of_Bu_Zhi_History_Books_of_Three_Kingdoms_01_2012-12.JPG">Wikimedia Commons</a>，CC BY SA 3.0。</figcaption>
+</figure>
+
 后来的名称有时会成对钻进故事。汉中在第六十七回叫东川，成都一带成了西川。唐肃宗时剑南分为两川，武人的军政辖区由节度使掌管，东川驻梓州，西川治成都。在小说里这对名称仍有东西之分，东边那一块却换成汉中。孙刘议婚的“南徐”是南朝地名，东晋侨置徐州的背景是北方人口南迁，京口后来成为南徐州治。第五十三回连“润州”也带上了，那是隋代的行政名称。赤壁叙事里的黄州也迟至隋代才有。汉末孙权曾自吴迁丹徒，那里又称京，不能从后来两个州名推回汉代。古人身边的地名可以拿来指认旧事，问题是读者若把它们当作故事当时的政区，就会连辖境和隶属一并读错。 [《演义》第六十七回](https://zh.wikisource.org/wiki/三國演義/第067回) · [第五十三回](https://zh.wikisource.org/wiki/三國演義/第053回) · [《宋书·州郡志》](https://zh.wikisource.org/wiki/宋書/卷35) · [《元和郡县图志》润州条](https://zh.wikisource.org/wiki/元和郡縣圖志/卷25) · [《隋书·地理志》永安郡](https://www.guyushuo.com/shi/suishu/zdesldlx.html) · [剑南两川与汉中](https://systemcraftlab.com/personal/history-talks/why-sichuan-kept-its-name/)
 
 同在三国时段，改名也可能早用几十年。公元196年献帝到了颍川郡许县。曹操在世时当然可以说许都，那说的是都城的身份。黄初二年，即公元221年，曹丕才把许县改作许昌。第八十二回写公元222年的战事，开头就把蜀军铺到巫峡建平。孙吴到公元260年才从宜都析置建平郡。连《资治通鉴》叙这段战事也用了这个后出的地名，胡三省已点明是用后名追记。第八十七回的雍闿又成了“建宁太守”。他原是益州郡大姓，赶走太守张裔，孙权遥任他为永昌太守，永昌当地并未让他进境。到公元225年南中平定后，益州郡才改建宁，以李恢为太守。少说一个“郡”字，也容易把今天所说的整个益州和这个具体的益州郡混在一起。 [《三国志·文帝纪》](https://zh.wikisource.org/wiki/三國志/卷02) · [《后主传》](https://zh.wikisource.org/wiki/三國志/卷33) · [《华阳国志·南中志》](https://zh.wikisource.org/wiki/華陽國志/卷四) · [《资治通鉴》卷六十九及胡注](https://ancient-china-books.github.io/zizhitongjian/OEBPS/Text/6213.html) · [《晋书·地理志》](https://zh.wikisource.org/wiki/晉書/卷015) · [《演义》第八十七回](https://zh.wikisource.org/wiki/三國演義/第087回)
@@ -83,6 +88,11 @@ draft: false
 
 马镫的证据还在变化。小说写到随镫的骑士，仿佛脚下有镫是武将的日常。南京丁奉墓出土的东吴晚期陶骑俑，单侧已有一个镫形，年代约公元271年前后。它是陶俑所呈现的单镫，不能直接说墓里出了可实用的一对金属镫。东晋南京象山墓的陶马则有双镫，另有年代较晚的北燕实物可作对照。几种材料分别回答何时已有某种形制、何时有成对装备，无法证明公元190年前后几支军队已经普遍如此。灵帝在第一回临殿，青蛇落到椅子上，也是同样的证据限度。《后汉书·五行志》记灵帝好胡床，折叠坐具已传入。后人写“椅”，脑海里可能是靠背椅，然而文字没交代靠背、椅腿或形状，不能断言凡是离地高坐都是穿越。 [南京大学所载丁奉墓考古](https://www.nju.edu.cn/info/1056/389441.htm) · [双镫陶马与出土实物](https://paper.people.com.cn/rmrb/pc/attachement/202602/14/ade8b318-69df-4958-be3d-bbb253bec055.pdf) · [故宫博物院所载坐具研究](https://www.dpm.org.cn/Uploads/pdf/1546/T00023_00.pdf)
 
+<figure>
+  <a href="/images/personal/the-many-ages-of-the-three-kingdoms/early-iron-stirrups.webp" title="查看原尺寸图片"><img src="/images/personal/the-many-ages-of-the-three-kingdoms/early-iron-stirrups.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="公元五世纪东亚伽倻地区出土的一对铁质马镫实物。" /></a>
+  <figcaption>公元五世纪东亚铁马镫实物（伽倻时期，韩国国立中央博物馆藏），可见成对实用金属马镫比汉末战乱晚出两个多世纪。Gary Todd摄，<a href="https://commons.wikimedia.org/wiki/File:Gaya_Confederacy_Iron_Stirrups_(17378457343).jpg">Wikimedia Commons</a>，CC0。</figcaption>
+</figure>
+
 铜雀台的错位没有这么多余地。诸葛亮在赤壁开战前把曹植的赋念给周瑜听，借两个乔姓女子来激他。赤壁之战在公元208年，曹操在公元210年冬才营建铜雀台。曹氏父子登台作赋通常系于公元212年前后。杜牧把铜雀台和二乔联到一起，本来是以多年之后的建筑写一个战局掉转的设想。小说让人物在战前就听过赋，文学上是一手激将，时间上则跨了几道年关。甘露寺招亲也用后来读者熟悉的所在安置历史人物，证据却弱一层。刘备婚配孙权之妹约在公元209年，史传记他到京见孙权，并未交代到北固山寺院相亲。镇江甘露寺有以孙吴甘露元年即公元265年为始建年的流传说法，也有吴初始建之说。现可参照的唐代题咏和此后的迁建记载，能证后期的寺，不能替汉末那场招亲担保，也不足以断定更早绝无寺院。 [《演义》第四十四回](https://zh.wikisource.org/wiki/三國演義/第044回) · [第五十四回](https://zh.wikisource.org/wiki/三國演義/第054回) · [顾农《铜雀春深》](https://wenhui.whb.cn/zhuzhan/xueren/20210214/392165.html) · [故宫博物院《甘露寺》](https://www.dpm.org.cn/lemmas/240886.html) · [北固山与吴初建寺说](https://www.jsw.com.cn/2023/0407/1776367.shtml)
 
 <figure>
@@ -97,6 +107,11 @@ draft: false
 “彝陵”和“夷陵”看着只差一个字。史传写夷陵，清代地志和后出的刊本常见彝陵，改字也被联系到清代对“夷”字的避忌。单凭通行本一字，分不出是采用当时地名，还是刊刻时另行改写，也无法追溯到罗贯中。银两的情况相反，用的字没变，用法变了。汉代确有白银，《汉书·食货志》也记铸银锡为白金，说明白银可以进入国家的货币安排。馈赠和保存贵金属自然又是一回事。小说中一次赠银可以合乎常情，若一地日常货款、旅费都用银两结算，就须另找同代账簿或出土材料。区分这两种用法，比拿有银或无银下一句判语能多说明一些问题。 [《三国志·先主传》](https://zh.wikisource.org/wiki/三國志/卷32) · [《演义》第八十二回](https://zh.wikisource.org/wiki/三國演義/第082回) · [《汉书·食货志》](https://zh.wikisource.org/wiki/漢書/卷024)
 
 宋人的笔记已经写到市井孩子听讲三国，会因刘备落败而哭，因曹操落败而叫好。元代有印成图文的《平话》，明嘉靖刊本署罗贯中编次，清初毛氏父子又在前本上整理、评点。这条来路能说明为什么同一部书里，官职有时来自史传，有时顺着后世称谓改了口，地名有时从地方沿革里长了出来，有时为一场戏临时让了一步。它不能替每句误写指定责任人。回到鲁肃讨荆州那张账，州县数目订正了，孙刘之争照样读得下去。多读出来的东西是一个被故事压过去的现实。赤壁之后，三家争夺的是能够养兵、通船并互相救援的郡县。小说历经多代，又让这些郡县有了几朝读者各自叫得响的名字。 [苏轼《东坡志林》卷一](https://zh.wikisource.org/wiki/東坡志林/卷一) · [三国故事的讲史与刊本](https://ccj.pku.edu.cn/Article/DownLoad?id=271016275&type=ArticleFile) · [嘉靖本与毛本](https://ccj.pku.edu.cn/Article/DownLoad?id=271016275&type=ArticleFile#page=2)
+
+<figure>
+  <a href="/images/personal/the-many-ages-of-the-three-kingdoms/dai-jin-three-visits.webp" title="查看原尺寸图片"><img src="/images/personal/the-many-ages-of-the-three-kingdoms/dai-jin-three-visits.webp" width="982" height="1600" loading="lazy" decoding="async" alt="明代画家戴进所绘《三顾茅庐图》立轴，描绘雪中刘备拜访诸葛亮草庐。" /></a>
+  <figcaption>明代戴进《三顾茅庐图》立轴，可见明人以后世的衣冠与山水意象重绘三国故事。故宫博物院藏，<a href="https://commons.wikimedia.org/wiki/File:Dai_Jin-Looking_Three_Times_at_the_Thatched_Hut.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
+</figure>
 
 <figure>
   <img src="/images/personal/three-kingdoms-text-and-history/evidence-zh.svg" width="960" height="720" loading="lazy" alt="四档证据关系图：确凿硬伤、版本或传抄、考证疑点、不宜简单判错。">

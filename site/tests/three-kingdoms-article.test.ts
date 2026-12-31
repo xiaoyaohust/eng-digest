@@ -22,7 +22,8 @@ function readArticle(collection: string) {
   visit(tree, "text", (node) => { prose.push(node.value); });
   visit(tree, "link", (node) => { sources.push(node.url); });
   visit(tree, "html", (node) => {
-    const caption = node.value.match(/<figcaption>([^<]+)<\/figcaption>/)?.[1];
+    const rawCaption = node.value.match(/<figcaption>([\s\S]+?)<\/figcaption>/)?.[1];
+    const caption = rawCaption?.replace(/<[^>]+>/g, "");
     const alt = node.value.match(/\balt="([^"]+)"/)?.[1];
     const src = node.value.match(/\bsrc="([^"]+)"/)?.[1];
     assert.ok(caption && alt && src, "Each figure has a localized caption and alt text");
@@ -73,7 +74,11 @@ describe("the Three Kingdoms essay", () => {
   for (const [lang, article] of [["en", en], ["zh", zh]] as const) {
     it(`uses five outlined SVGs and a 1200 by 630 social card for ${lang}`, async () => {
       const prefix = "/images/personal/three-kingdoms-text-and-history/";
-      assert.deepEqual(article.illustrations, figures.map((name) => `${prefix}${name}-${lang}.svg`));
+      assert.deepEqual(
+        article.illustrations.filter((src) => src.endsWith(".svg")),
+        figures.map((name) => `${prefix}${name}-${lang}.svg`),
+      );
+      assert.equal(article.illustrations.filter((src) => src.endsWith(".webp")).length, 3);
       for (const name of figures) {
         const svg = readFileSync(new URL(`${name}-${lang}.svg`, assets), "utf8");
         assert.match(svg, /<svg\b[^>]*viewBox="0 0 960 720"/);
