@@ -36,6 +36,11 @@ draft: false
 
 假设聚落最早铺设地面甲，随后挖出一个穿过地面的坑乙，坑内后来出现填土丙，最后地面丁把填土和旧地面一起覆盖。可以确定的顺序是甲早于乙，乙早于丙，丙早于丁。坑底虽然比地面甲低，填土丙却形成得更晚。因此，“下面较早”必须放在未受扰动的叠压关系中理解。
 
+<figure>
+  <a href="/images/personal/stratigraphy-dating-and-past-environments/stratigraphic-section.webp" title="查看原尺寸图片"><img src="/images/personal/stratigraphy-dating-and-past-environments/stratigraphic-section.webp" width="1600" height="1068" loading="lazy" decoding="async" alt="雅典凯拉米克斯遗址发掘剖面，清晰呈现上下叠压的文化地层。" /></a>
+  <figcaption>雅典凯拉米克斯考古遗址的地层剖面，展示上下叠压的堆积如何保存相对早晚关系。Giovanni Dall'Orto摄，<a href="https://commons.wikimedia.org/wiki/File:1555_-_Keramikos_archaeological_area,_Athens_-_Stratigraphy_-_Photo_by_Giovanni_Dall%27Orto,_Nov_12_2009.jpg">Wikimedia Commons</a>，署名许可。</figcaption>
+</figure>
+
 如果填土丙里有一块从地面甲带下来的陶片，它的制作年代会早于填坑。较晚的树根或动物洞穴，也可能把新材料带进旧层。前者属于旧物再次进入后来堆积，后者属于后期材料侵入。它们都会使“某层出土某物”与“这层形成于某时”之间出现距离。
 
 对没有直接叠压或打破关系的两组遗迹，研究者需要保留无法确定先后的可能。两座房屋的地面一样深，并不证明同时建造；两个坑里都有同类陶器，也可能只能说明它们处在相近的阶段。把不能确定的部分留白，可以防止后面的年代模型获得一条并不存在的顺序。
@@ -62,6 +67,11 @@ draft: false
 ## 碳十四测的是样品里的碳
 
 碳十四是碳的一种放射性同位素。植物在生长过程中通过光合作用获得碳，动物经食物获得碳。生物体停止交换碳以后，其中的碳十四逐渐衰变。测量剩余比例，并结合相应模型，就能估计这些碳离开生物碳交换过程已经多久。[美国化学会对方法原理的介绍](https://www.acs.org/education/whatischemistry/landmarks/radiocarbon-dating.html)解释了这条推理。
+
+<figure>
+  <a href="/images/personal/stratigraphy-dating-and-past-environments/radiocarbon-ams.webp" title="查看原尺寸图片"><img src="/images/personal/stratigraphy-dating-and-past-environments/radiocarbon-ams.webp" width="800" height="530" loading="lazy" decoding="async" alt="实验室中用于碳十四测年的加速器质谱仪设备。" /></a>
+  <figcaption>用于微量有机样品碳十四测年的加速器质谱仪。劳伦斯利弗莫尔国家实验室，<a href="https://commons.wikimedia.org/wiki/File:1_MV_accelerator_mass_spectrometer.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
+</figure>
 
 若目标是地面甲上的一次做饭活动，一粒在当时烧焦并留在原位的谷物，往往比来历不明的大块木炭更接近问题。谷物的生长周期短，但仍需检查是否储存、搬运或混入。木炭可能取自老树内部，也可能来自反复使用的旧梁。测出的碳形成时间，可能早于烧火的时间，这就是常说的老木效应。
 
@@ -111,6 +121,11 @@ draft: false
 ## 环境记录各自看见了多大的地方
 
 古环境重建研究过去的植被、水文、地貌与气候条件，通常使用代用指标。它们是能够保留下来、与某些环境过程有关的材料或特征。湖底沉积、花粉、木炭和洞穴石笋都能提供线索，但从观察量到环境解释，需要说明中间机制。[美国国家海洋和大气管理局对代用资料的介绍](https://www.ncei.noaa.gov/news/what-are-proxy-data)列出了常用记录。
+
+<figure>
+  <a href="/images/personal/stratigraphy-dating-and-past-environments/cave-flowstone.webp" title="查看原尺寸图片"><img src="/images/personal/stratigraphy-dating-and-past-environments/cave-flowstone.webp" width="1400" height="933" loading="lazy" decoding="async" alt="石灰岩洞穴内由水流沉积形成的层状钙华流石。" /></a>
+  <figcaption>洞穴内逐层沉积的碳酸钙流石，此类洞穴沉积物常用于铀系测年与古气候同位素重建。美国国家公园管理局摄，<a href="https://commons.wikimedia.org/wiki/File:Flowstone_in_Mammoth_Cave,_KY.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
+</figure>
 
 花粉可以帮助识别过去存在过的植物。不同植物产生、传播和保存花粉的能力不同，湖泊接受花粉的范围又受面积与周围地形影响。某种树的花粉占比下降，可以对应森林减少，也可能受其他植物花粉增加影响；百分比图本身不能直接读成森林覆盖率。应结合浓度、沉积条件和其他植物材料解释。[环境遗存采集与解释指南](https://historicengland.org.uk/images-books/publications/environmental-archaeology-3rd/heag327c-environmental-archaeology-appdx2/)讨论了花粉等材料。
 

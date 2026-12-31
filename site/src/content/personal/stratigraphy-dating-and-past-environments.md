@@ -46,6 +46,11 @@ Stratigraphy investigates relationships among deposits and interfaces. An interf
 
 Suppose the settlement first acquired floor A. Pit B was then cut through it, fill C accumulated inside the pit, and floor D eventually covered both the fill and the older floor. The established sequence is A before B, B before C, and C before D. Although the pit bottom lies below floor A, its fill formed later. Superposition must be interpreted within relationships that have not been disturbed.
 
+<figure>
+  <a href="/images/personal/stratigraphy-dating-and-past-environments/stratigraphic-section.webp" title="Open full size image"><img src="/images/personal/stratigraphy-dating-and-past-environments/stratigraphic-section.webp" width="1600" height="1068" loading="lazy" decoding="async" alt="Exposed archaeological stratigraphic section at Keramikos in Athens showing superimposed earth and masonry layers." /></a>
+  <figcaption>Exposed archaeological stratigraphy at Keramikos, Athens, showing how superimposed earth layers preserve relative sequence. Photograph by Giovanni Dall'Orto, <a href="https://commons.wikimedia.org/wiki/File:1555_-_Keramikos_archaeological_area,_Athens_-_Stratigraphy_-_Photo_by_Giovanni_Dall%27Orto,_Nov_12_2009.jpg">Wikimedia Commons</a>, Attribution.</figcaption>
+</figure>
+
 A potsherd brought down from floor A into fill C was made before the filling event. Later roots or animal burrows can introduce younger material into older deposits. The former is residual material; the latter is intrusive. Both separate the statement that an object was found in a deposit from the claim that its age dates the deposit's formation.
 
 Where two features have no direct relationship of superposition or cutting, their order may remain unresolved. Floors at the same depth need not have been laid simultaneously. Similar pottery in two pits may establish only a broadly comparable phase. Leaving an uncertain relationship unresolved prevents a subsequent chronological model from acquiring a sequence that was never observed.
@@ -72,6 +77,11 @@ Such work requires sustained laboratory provision. Peking University's School of
 ## Radiocarbon measures carbon in a sample
 
 Carbon fourteen is a radioactive isotope of carbon. Plants acquire carbon through photosynthesis, and animals acquire it through food. After a living system stops exchanging carbon, its radiocarbon progressively decays. Measuring the remaining proportion, with an appropriate model, allows an estimate of the time since that carbon left biological exchange. [The American Chemical Society's explanation](https://www.acs.org/education/whatischemistry/landmarks/radiocarbon-dating.html) describes the reasoning.
+
+<figure>
+  <a href="/images/personal/stratigraphy-dating-and-past-environments/radiocarbon-ams.webp" title="Open full size image"><img src="/images/personal/stratigraphy-dating-and-past-environments/radiocarbon-ams.webp" width="800" height="530" loading="lazy" decoding="async" alt="A 1 MV accelerator mass spectrometer used in a laboratory to measure radiocarbon ratios in archaeological samples." /></a>
+  <figcaption>A 1 MV accelerator mass spectrometer used for radiocarbon dating small organic samples. Lawrence Livermore National Laboratory, <a href="https://commons.wikimedia.org/wiki/File:1_MV_accelerator_mass_spectrometer.jpg">Wikimedia Commons</a>, Public domain.</figcaption>
+</figure>
 
 If the target is a cooking event on floor A, a grain charred during that activity and preserved in place may be more closely associated with it than a large piece of charcoal of uncertain origin. Grain has a short growing life, but storage, movement, and mixing still require investigation. Charcoal might come from the interior of an old tree or a reused beam. The dated carbon can predate the fire: the familiar old wood effect.
 
@@ -121,6 +131,11 @@ Event boundaries often remain estimates. The latest dated sample can postdate ea
 ## Different environmental records cover different places
 
 Environmental reconstruction investigates past vegetation, water conditions, landforms, and climate, often through proxies: surviving materials or properties associated with particular environmental processes. Lake sediments, pollen, charcoal, and cave stalagmites supply evidence, but observations require a mechanism linking them to an interpretation. [NOAA's introduction to proxy data](https://www.ncei.noaa.gov/news/what-are-proxy-data) describes commonly used records.
+
+<figure>
+  <a href="/images/personal/stratigraphy-dating-and-past-environments/cave-flowstone.webp" title="Open full size image"><img src="/images/personal/stratigraphy-dating-and-past-environments/cave-flowstone.webp" width="1400" height="933" loading="lazy" decoding="async" alt="Layered calcium carbonate flowstone deposited along a limestone cave wall." /></a>
+  <figcaption>Layered calcium carbonate flowstone inside Mammoth Cave. Speleothems of this kind preserve isotopic and uranium series records of past climate. Photograph by National Park Service, <a href="https://commons.wikimedia.org/wiki/File:Flowstone_in_Mammoth_Cave,_KY.jpg">Wikimedia Commons</a>, Public domain.</figcaption>
+</figure>
 
 Pollen helps identify past vegetation. Plants differ in pollen production, dispersal, and preservation; the area supplying a lake also depends on lake size and surrounding topography. A decline in one tree's pollen percentage may reflect reduced woodland or an increase in pollen from other plants. A percentage plot is not a direct measure of forest cover. Concentrations, deposition, and other plant remains matter. [The environmental remains guidance](https://historicengland.org.uk/images-books/publications/environmental-archaeology-3rd/heag327c-environmental-archaeology-appdx2/) discusses pollen and related material.
 
