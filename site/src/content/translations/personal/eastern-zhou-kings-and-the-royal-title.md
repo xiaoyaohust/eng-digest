@@ -24,6 +24,11 @@ draft: false
 
 三年后，晋文公在城濮击败楚军。前632年五月，诸侯在践土会盟，襄王策命文公为侯伯，赐给他车服、弓矢和虎贲三百人。同年冬天，文公在温地会合诸侯，把襄王也召了过来。《春秋》只写了一句“天王狩于河阳”，《左传》引孔子的话解释说：“以臣召君，不可以训。”霸主已经能让天子随叫随到，仍要借他的册命来号令别国，史官也愿意替这份体面遮掩。
 
+<figure>
+  <img src="/images/personal/eastern-zhou-kings-and-the-royal-title/eastern-zhou-hegemony-map.webp" width="1400" height="1165" alt="东周王畿与春秋战国会盟决战地理格局图，标示洛邑王城、繻葛、葵丘、城濮、践土、马陵、滕州徐州、平山中山国以及秦、楚、齐、燕、韩、赵、魏诸国位置。" loading="lazy" decoding="async" />
+  <figcaption>东周王畿与诸侯格局地理图：偏居洛邑王城的周天子夹处中原列强之间，繻葛之战、葵丘与践土会盟、城濮与马陵之战、徐州相王与平山中山国皆在这张地理棋盘上展开。</figcaption>
+</figure>
+
 为什么没有哪个强国干脆取而代之？战国人把这笔账算得很直白。前316年，张仪主张攻韩逼周，挟天子以令天下，司马错反对说：“劫天子，恶名也，而未必利也。”按《史记》的记载，前281年楚国打算图谋周室，西周武公去见楚相昭子，说周地截长补短不过百里，“名为天下共主，裂其地不足以肥国，得其众不足以劲兵。虽无攻之，名为弑君”，又警告说“臣恐天下以器仇楚也”。楚国于是作罢。周地太小，打下来没有多少收益，动手的人却会给所有对手送上讨伐自己的理由。王室的弱小就这样成了护身符。
 
 司马光在《资治通鉴》开篇把周室长存归因于“徒以名分尚存故也”。名分确实重要，我觉得还应当加上列强之间的互相提防。《韩非子》里有个叫彭喜的人说得更露骨：“大国恶有天子，小国利之。”大国嫌天子碍事，又不肯让别的大国去当，周王就在这个僵局里一直坐了下去。
@@ -68,6 +73,11 @@ draft: false
 更硬的证据来自地下。河北平山出土的中山王方壶铸于前四世纪末，那时中山称王已有十来年。铭文谴责燕王哙让位给相国子之，说这会让篡位的臣子“上觐于天子之庙，而退与诸侯齿长于会同”，上逆于天，下不顺于人。铭文还得意地记下，中山伐燕有功，“天子不忘其有勋，使其老策赏仲父，诸侯皆贺”。中山国君已经是王，周天子的嘉奖仍然值得铸进青铜。李学勤、李零在考释中称这时的周天子“名存实亡”，他派人来策赏，依旧算一件体面事。
 
 <figure>
+  <img src="/images/personal/eastern-zhou-kings-and-the-royal-title/zhongshan-king-bronze-stand.webp" width="1400" height="1050" alt="河北平山战国中山王𰯼墓出土错金银四龙四凤铜方案座，展现称王后依然尊奉周天子名分的中山王室青铜礼器工艺。" loading="lazy" decoding="async" />
+  <figcaption>河北平山中山王墓出土的错金银四龙四凤方案座（前四世纪末），与铭文痛斥燕国篡臣「上觐于天子之庙」的中山王方壶同出一组王室墓葬，见证了战国诸王称王不废天子的礼制现实。摄影：Baomi，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+</figure>
+
+<figure>
   <a href="/images/personal/eastern-zhou-kings-and-the-royal-title/zeng-hou-yi-bells.webp" title="查看原尺寸图片"><img src="/images/personal/eastern-zhou-kings-and-the-royal-title/zeng-hou-yi-bells.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="湖北省博物馆藏战国早期曾侯乙编钟，三层木架上悬挂成套青铜礼乐器。" /></a>
   <figcaption>战国早期曾侯乙编钟，可见东周诸侯国依然在礼乐青铜器上投入庞大财力与规格。湖北省博物馆藏，Windmemories摄，<a href="https://commons.wikimedia.org/wiki/File:20230208_Chime_bells_of_Marquis_Yi_of_Zeng.jpg">Wikimedia Commons</a>，CC BY SA 4.0。</figcaption>
 </figure>
@@ -103,6 +113,11 @@ draft: false
 ## 王号贬值之后
 
 前221年，秦王政对大臣说：“今名号不更，无以称成功，传后世。”大臣们议上泰皇，他去掉泰字，留下皇字，加上上古帝号，定为皇帝。王这个称呼已经被用了一百多年，从七雄到中山、宋国都有人用过，再用它来称呼唯一的统治者，分量不够了。
+
+<figure>
+  <img src="/images/personal/eastern-zhou-kings-and-the-royal-title/eastern-zhou-gold-sword-hilt.webp" width="761" height="1300" alt="大英博物馆藏东周镂空蟠螭纹金剑柄，展现礼崩乐坏、列国竞逐时代的高等级贵族佩剑工艺。" loading="lazy" decoding="async" />
+  <figcaption>大英博物馆藏东周镂空金剑柄，折射出从繻葛之战（前 707 年）到秦统一（前 221 年）列国兼并时代的贵族尚武风气——王号在数百年间不断贬值，直至秦王政创立「皇帝」新名号。摄影：Zunkir，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+</figure>
 
 回头看繻葛的那一箭，它射掉了周王的军事威望，中原只认一个王的规矩却还在。这条规矩先保住了周王的位子，因为霸主要借它，列强又不许别人占有它。到了战国，各国需要的是平等相待的身份，便绕过天子互相授予，规矩也就失效了。赧王死后三十多年，没有人敢坐上那个空出来的位子。直到秦国打败了所有对手，才有人重新回答天下由谁做主，用的已经是另一个名号。
 
