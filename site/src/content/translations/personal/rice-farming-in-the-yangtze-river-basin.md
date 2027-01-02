@@ -77,6 +77,16 @@ draft: false
 
 中游的澧阳平原上，彭头山和八十垱距今约 9,000 至 8,000 年。彭头山的稻主要是掺在陶土里的壳，八十垱则出土了一万五千多粒稻米，在同时期的遗址里十分少见。**【史料/考古存在争议】** 这么多的稻，仍不足以说明它是哪一种稻。两处遗址都没有做过系统的断口统计，当年的研究者只说它是一种兼有野生稻、籼稻和粳稻特点的古老稻，二十多年来没有新的检验；邓振华等人比较米粒尺寸，认为它们更接近野生稻。这两处的人在用稻、很可能也在种稻，稻本身走到了哪一步还要等新的材料。[赵志军论新石器时代植物考古与农业起源](https://www.aisixiang.com/data/141530.html) · [邓振华等人论八里岗的早期稻作](https://doi.org/10.1371/journal.pone.0139885)
 
+<figure>
+  <img src="/images/personal/rice-farming-in-the-yangtze-river-basin/bashidang-bone-spade.webp" width="1400" height="771" alt="湖南澧县八十垱遗址（彭头山文化）出土的新石器时代早期骨铲，现藏湖南博物院。" loading="lazy" decoding="async" />
+  <figcaption>湖南澧县八十垱遗址（彭头山文化）出土骨铲（湖南博物院藏）。该遗址在饱水堆积中保存了一万五千余粒早期稻谷及配套木骨农具，是长江中游早期稻作的重要实证。摄影：Gary Lee Todd，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+</figure>
+
+<figure>
+  <img src="/images/personal/rice-farming-in-the-yangtze-river-basin/yangtze-rice-origins-map.webp" width="1400" height="1028" alt="长江流域与淮河上游早期稻作起源遗址分布图，标示中游澧阳平原的彭头山、八十垱与城头山，下游钱塘江—太湖区的上山、跨湖桥、河姆渡、田螺山、马家浜、草鞋山，以及淮河上游贾湖。" loading="lazy" decoding="async" />
+  <figcaption>长江中下游与淮河上游早期稻作驯化核心遗址分布图（约距今 1 万至 5500 年）：涵盖洞庭湖西北澧阳平原（彭头山、八十垱、城头山）、钱塘江与太湖低地（上山、跨湖桥、河姆渡、田螺山、草鞋山）及淮河上游贾湖。</figcaption>
+</figure>
+
 淮河上游和汉水流域更靠北，却拿出了比例很高的数字。**【史料/考古存在争议】** 河南舞阳贾湖距今约 9,000 至 8,700 年的一批断口里，驯化型接近七成；邓州八里岗距今约 8,700 至 8,300 年，能够辨认的断口中驯化型超过八成，可是米粒仍然瘦小。比湖西更早或相近的年代，数字却高出好几倍。各家的分类办法不统一，未成熟的断口归到哪一边都可能抬高比例；也有一种可能，野生稻越往北越少，种下的稻不容易与它们杂交，变化本来就快一些。几种解释目前都还不能排除。潘艳把这些数据放在一起时提醒读者，它们没有经过统一的标准，不宜直接排成先后。
 
 把这些地点连起来看，距今约 9,000 至 8,000 年，从钱塘江到洞庭湖，再到淮河，已经有好几群人在水边和稻打交道，做法有深有浅。谁先谁后，哪里是唯一的源头，现有材料回答不了。
@@ -104,6 +114,11 @@ draft: false
 米粒的大小比断口更早稳定下来，扇形植硅体则拖到最后。距今约 6,000 年以前，长江下游的稻可以称作“正在被栽培、还没有完全驯化”；到距今约 6,000 年，傅稻镰和秦岭认为驯化已经基本完成；马永超等人把所有指标都稳定下来的时间放得更晚，到距今约 4,600 至 4,300 年。不同的尺子有不同的终点，要给“稻作农业完成”找一个确定的年份，只能是人为画线。
 
 <figure>
+  <img src="/images/personal/rice-farming-in-the-yangtze-river-basin/oryza-sativa-mature-rice.webp" width="1400" height="928" alt="成熟期驯化亚洲栽培稻（Oryza sativa）稻穗特写，饱满稻粒紧密着生于穗轴而不易自然脱落。" loading="lazy" decoding="async" />
+  <figcaption>成熟期栽培稻（Oryza sativa）稻穗，籽粒饱满且成熟后不易自然落粒。在田螺山、河姆渡与马家浜漫长的数千年栽培史中，不落粒小穗基部性状系逐步演化定型。摄影：Augustus Binu，来源 Wikimedia Commons，CC BY-SA 3.0。</figcaption>
+</figure>
+
+<figure>
   <a href="/images/personal/rice-origins/curve-zh.svg" title="查看大图"><img src="/images/personal/rice-origins/curve-zh.svg" width="720" height="820" loading="lazy" decoding="async" alt="散点图，横轴为距今9000年到4000年，纵轴为驯化型断口所占百分比。长江下游：湖西9，跨湖桥21，田螺山早期28、晚期36，马家浜97，小兜里96，良渚时期四处遗址75至89。空心点为贾湖69和八里岗66，计算口径不同。下方用三段说明缓慢、加快和稳定。" /></a>
   <figcaption>图三　不落粒的稻用了多久才占到多数。实心点为长江下游，数字采自马永超等人 2018 年用同一算法的汇总；空心点为贾湖和八里岗，采自潘艳 2023 年的汇总，分类口径不同，只作对照。横向位置取各时期的中点。<br /><span lang="en">Figure 3. How long it took non shedding rice to become the majority. Solid points are Lower Yangtze sites, recalculated by one method in Ma and others 2018. Open points are Jiahu and Baligang, from the table in Pan 2023, where the counting rules differ; they are shown only for comparison. Each point sits at the middle of its period.</span></figcaption>
 </figure>
@@ -129,6 +144,11 @@ draft: false
 较早的办法是改动沼泽本身。跨湖桥距今约 7,700 年的沉积里，有大量炭屑，灌木丛被火清掉，稻和其他水生植物随后增多。宗永强等人推测，人们用火开出沼泽，又可能筑了矮堤来控制水的进出，前后维持了大约两百年，直到海水淹过来。**【史料/考古存在争议】** 证据来自一处剖面上的花粉和炭屑等微小遗存，没有挖到堤坝本身，傅稻镰和秦岭认为很难把它推广到整个地区。火烧过沼泽相当可靠，筑堤还只是推测。[宗永强等人论跨湖桥的火与水](https://doi.org/10.1038/nature06135)
 
 田螺山把这种办法用到了更大的规模。郑云飞等人在遗址周围钻探取土，发现距今约 7,000 至 6,400 年的稻田有六公顷多，之后的一期有七公顷多。早期的田就是一片芦苇沼泽：先放火烧，再用木铲和骨铲把土翻开，便撒种下去。田里很少有除草的痕迹，也没有找到引水的沟，杂草和稻长在一起。海面稍稍抬升，咸水就会漫进来；距今约 6,400 至 6,300 年前后有过一次，田被淹，土变咸，人们又多吃了一阵采来的东西。这种田靠近沼泽，也听命于沼泽。[郑云飞等人论中国东部的早期稻田](https://doi.org/10.1016/j.jas.2009.09.026) · [郑云飞等人论中全新世海面波动与稻作](https://doi.org/10.1007/s11434-011-4786-3)
+
+<figure>
+  <img src="/images/personal/rice-farming-in-the-yangtze-river-basin/hemudu-rattan-bound-bone-spade.webp" width="868" height="1300" alt="浙江余姚河姆渡遗址饱水层出土的带木柄藤条捆绑骨耜，直观展示长江下游湿地稻田翻土工具的装柄结构。" loading="lazy" decoding="async" />
+  <figcaption>浙江余姚河姆渡遗址出土的带木柄藤条绑缚骨耜：完整保存的捆扎方式直观展示了长江下游先民如何利用大型兽类肩胛骨翻垦松软湿地泥田。摄影：Siyuwj，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+</figure>
 
 翻土的工具在河姆渡文化的遗址里出了许多，是用水牛一类大型动物的肩胛骨做成的，后人用古书里的“耜”字叫它**骨耜**。这个名称很容易让人以为每一件都是锹。Xie 等人照样子复制了一批，拿去翻地、刮皮、处理植物，再比较磨痕，结论是出土的这类骨器里用来翻土的不超过一半，而且入土不深，也不耐用。骨耜能够证明有人在翻地，却不能单独证明河姆渡是一个以农为生的社会。[Xie 等人论河姆渡骨耜的功能](https://doi.org/10.1007/s10816-015-9271-x)
 
