@@ -24,6 +24,11 @@ draft: false
 
 少林也有这样的内外之分。都大锦是少林俗家弟子，下山做的是龙门镖局的生意。武当的情形又不同，张三丰是道人，宋远桥没有出家，在山上常穿道装，宋青书是他的儿子。张翠山更与殷素素成婚，生下张无忌。现实中，僧尼与在家信众本来就有受戒和生活方式上的区别。金庸借用了读者熟悉的分别，又往里添进武学、师承和亲缘。一个人可以在门内是弟子，在门外经营镖局或成家。少林的僧团、武当的道人和峨嵋的女尼提供了起点，各派由此伸向不同的江湖人家。 [第三回](https://dc.idushu.com/wx/yttl/3.htm)、[新修版第九回](https://yitian.5000yan.com/42019.html)、[《佛光大辞典》“出家”](https://www.fodizi.tw/f05/65901.html)
 
+<figure>
+  <img src="/images/personal/sects-and-sovereignty-in-yitian/shaolin-mount-song-temple.webp" width="1400" height="933" alt="河南登封嵩山少林寺初祖庵古建筑，展现武侠与历史中名刹僧俗秩序的真实建筑依托。" loading="lazy" decoding="async" />
+  <figcaption>河南登封嵩山少林寺初祖庵古建：金庸在《倚天屠龙记》中围绕峨嵋、少林与武当铺陈的出家与俗家门规差异，皆脱胎于中国传统佛道名山寺院的真实秩序。摄影：Windmemories，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+</figure>
+
 服装和道具容易把这层分别盖住。影视里的冠帽、宽袍、拂尘会让人想起道姑，单凭这些物件很难判定角色的宗教身份。拂尘起初可以拂尘驱虫，佛教律藏准许僧人用拂子驱蚊，禅宗后来也有住持持拂上堂说法的仪式。道教同样把拂尘用作法器。峨眉山自身也有两重记忆。它早见于道教洞天的记述，唐末至两宋间，普贤道场的名声渐盛，山中长期佛道并存。佛门祖师坐镇峨嵋，有山岳信仰可依，银幕上又很容易唤起另一重印象。 [国立台湾历史博物馆藏拂尘](https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2006.003.0161)、[《佛光大辞典》“拂子”](https://www.fodizi.tw/f05/70907.html)、[韩坤《峨眉山佛教源流考》](https://www.social.uestc.edu.cn/article/doi/1008-8105%282010%2904-0035-05?viewType=citedby-info)、[《峨眉山及普贤道场研究》](https://dlbs.liberal.ntu.edu.tw/DLMBS/search/search_detail.jsp?seq=161584)
 
 <figure>
@@ -66,6 +71,11 @@ draft: false
 </figure>
 
 史实里，朱元璋在应天经营自己的军队和官署，长期仍以龙凤纪年。1363年，张士诚部将吕珍围安丰，据《明史》记载，刘福通被杀，朱元璋亲自领兵击退吕珍，将韩林儿安置在滁州。《庚申外史》又提到一位与小明王同船遇难的“刘太保”，通常被解作刘福通，因而也有刘福通未在安丰死去的说法。可以确定的是，韩林儿离开安丰之后，政治处境已取决于奉他年号的人。 [《明史》韩林儿传](https://zh.wikisource.org/wiki/明史/卷122)、[《庚申外史》卷下](https://zh.wikisource.org/wiki/庚申外史/卷下)、[故宫博物院《洪武皇帝》](https://www.dpm.org.cn/court/lineage/226244.html)
+
+<figure>
+  <img src="/images/personal/sects-and-sovereignty-in-yitian/yitian-sects-and-red-turbans-map.webp" width="1400" height="1113" alt="《倚天屠龙记》名山门派与元末红巾军龙凤政权地理对照图，同图呈现少林（嵩山）、武当、峨嵋、华山与真实历史中的亳州（韩林儿称帝）、安丰（1363 年被围）、滁州、瓜步沉舟处、朱元璋应天大本营以及泉州草庵摩尼教遗址。" loading="lazy" decoding="async" />
+  <figcaption>《倚天屠龙记》门派名山与元末红巾军政治地理对照图：并列呈现少林、武当、峨嵋、华山等江湖名山，与真实历史上龙凤宋政权的亳州、安丰、滁州、瓜步、应天（南京）以及福建晋江草庵摩尼教遗址。</figcaption>
+</figure>
 
 龙凤十二年冬，朱元璋遣廖永忠自滁州迎韩林儿赴应天。旧历的年末通常随至正二十六年记为1366年，十二月换算为西历已是1367年1月。《明史》廖永忠传记船在瓜步倾覆，朱元璋归咎于廖。《庚申外史》写作瓜州渡，并记风浪覆舟。清人夏燮在《明通鉴》里援引明代朱权直书廖永忠沉韩林儿的说法，推想朱元璋已有去掉小明王之意。吴晗在《朱元璋传》中也按有意凿舟来写。韩林儿一死，朱元璋得以停用龙凤纪年，改称吴元年，1368年登基建明。谁从沉船得利可以辨明，现存记载仍不足以坐实谁下了命令。 [《明史》廖永忠传](https://zh.wikisource.org/wiki/明史/卷129)、[《明通鉴》卷三](https://zh.wikisource.org/wiki/明通鑑/卷003)、[吴晗《朱元璋传》](https://fanqienovel.com/reader/7313873925006429246)、[《剑桥中国明代史》明朝的兴起](https://www.cambridge.org/core/books/abs/cambridge-history-of-china/rise-of-the-ming-dynasty-13301367/D8227D9C62A49136D877034FB0715356)
 
