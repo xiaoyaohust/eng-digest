@@ -95,6 +95,11 @@ DNA 是可以携带遗传信息的分子。活细胞不断维护和修复它，�
 西伯利亚阿尔泰山区的丹尼索瓦洞，在地理上连接着中国境内材料与更广的欧亚讨论。2008 年发现的一小块指骨，后来提供了遗传材料。2010 年发表的基因组研究，识别出一个与尼安德特人和现代人关系不同的古老人群。这种认识没有等待一具具有完整外貌的骨架出现。[Reich 等人的原始研究](https://pmc.ncbi.nlm.nih.gov/articles/PMC4306417/)记录了这一转变。
 
 <figure>
+  <img src="/images/personal/fossils-ancient-dna-and-human-origins/denisovan-ancient-dna-map.webp" width="1400" height="1165" alt="亚洲古基因组与古蛋白核心遗址分布图，连接西伯利亚阿尔泰山丹尼索瓦洞、青藏高原东北缘白石崖溶洞（夏河）、黑龙江哈尔滨、北京田园洞与广西崇左溶洞。" loading="lazy" decoding="async" />
+  <figcaption>亚洲古基因组与古蛋白研究核心遗址分布图：从阿尔泰山丹尼索瓦洞，横跨青藏高原东北缘甘肃夏河、东北哈尔滨、华北北京田园洞至华南广西崇左溶洞，清晰呈现分子证据覆盖的地理尺度与取样空隙。</figcaption>
+</figure>
+
+<figure>
   <a href="/images/personal/fossils-ancient-dna-and-human-origins/denisova-cave-entrance.webp" title="查看原尺寸图片"><img src="/images/personal/fossils-ancient-dna-and-human-origins/denisova-cave-entrance.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="西伯利亚阿尔泰山丹尼索瓦洞洞口外景，丹尼索瓦人古DNA即在此洞出土指骨中测得。" /></a>
   <figcaption>俄罗斯阿尔泰山丹尼索瓦洞外景，古DNA研究正是在此洞出土的一节小指骨中首次识别出丹尼索瓦人。Демин Алексей Барнаул摄，<a href="https://commons.wikimedia.org/wiki/File:%D0%98%D0%B7%D0%B2%D0%B5%D1%81%D1%82%D0%BD%D0%B0%D1%8F_%D0%BD%D0%B0_%D0%B2%D0%B5%D1%81%D1%8C_%D0%9C%D0%B8%D1%80_%D0%94%D0%B5%D0%BD%D0%B8%D1%81%D0%BE%D0%B2%D0%B0_%D0%BF%D0%B5%D1%89%D0%B5%D1%80%D0%B0._01.jpg">Wikimedia Commons</a>，CC BY SA 4.0。</figcaption>
 </figure>
@@ -102,6 +107,11 @@ DNA 是可以携带遗传信息的分子。活细胞不断维护和修复它，�
 这使“丹尼索瓦人”最初主要成为一个通过分子证据识别的亲缘类别。它与某些先依据头骨形态划分、再寻找分子验证的名称，形成了不同的认识起点。后来发现的颌骨、牙齿或头骨，需要通过新的比较，才能与这个类别建立联系。不能因为形态尚不完全清楚，就给所有难以分类的亚洲化石都贴上这个名字。
 
 2018 年，Slon 等人对丹尼索瓦洞另一块骨片的分析，支持其所属个体的母亲为尼安德特人、父亲为丹尼索瓦人。这是双亲关系的具体证据，使不同古老人群发生过生育联系的判断更直接。[这项研究](https://www.nature.com/articles/s41586-018-0455-x)说明，分支之后仍可能有基因交流。
+
+<figure>
+  <img src="/images/personal/fossils-ancient-dna-and-human-origins/denisova-11-hybrid-bone.webp" width="682" height="640" alt="西伯利亚丹尼索瓦洞出土的微小碎骨标本 Denisova 11，经古蛋白筛选与古 DNA 分析确认其母亲为尼安德特人、父亲为丹尼索瓦人。" loading="lazy" decoding="async" />
+  <figcaption>丹尼索瓦洞出土的微小碎骨 Denisova 11：单凭外形完全无法辨认种属，却通过古基因测序证实其母亲是尼安德特人、父亲是丹尼索瓦人，直接证明不同古老人群之间发生过混血交流。图源：Buckley 等，Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+</figure>
 
 由此需要调整的，是把人类演化画成彼此永不相接的整齐枝条的习惯。分化与交流可以同时存在，但一个混合个体也不能给出所有地区的接触频率。由一个有明确双亲关系的个体，推到某两个人群在何地、何时、以多大规模反复交流，仍需要更多材料。
 
@@ -127,9 +137,19 @@ DNA 是可以携带遗传信息的分子。活细胞不断维护和修复它，�
 
 2024 年，洞内一件肋骨残片又经蛋白分析被归入丹尼索瓦人，相关层位年代约为 4.8 万至 3.2 万年前。[夏欢等人的研究](https://www.nature.com/articles/s41586-024-07612-9)因此增加了可与遗址背景对应的骨骼材料。来自同一洞穴的下颌骨、沉积物与肋骨，分别提供了不同时间和载体的证据；将它们连接起来，不等于已经补齐每一代人的连续历史。
 
+<figure>
+  <img src="/images/personal/fossils-ancient-dna-and-human-origins/baishiya-karst-cave-tools.webp" width="1213" height="1300" alt="甘肃夏河白石崖溶洞丹尼索瓦人文化层出土的石制品与骨器标本。" loading="lazy" decoding="async" />
+  <figcaption>甘肃夏河白石崖溶洞出土的石器与骨制品：连同夏河下颌骨、肋骨残片的古蛋白与沉积物 DNA，共同证明丹尼索瓦人曾在青藏高原高海拔洞穴中活动数万年。图源：夏欢等，Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+</figure>
+
 ## 哈尔滨头骨把形态名称与分子结果放在一起
 
 哈尔滨头骨相对完整，适合比较多项头骨特征。2021 年，季强、倪喜军等研究者依据形态组合提出龙人这一学名，即 Homo longi。这首先是一项分类主张：如何划定某组化石的共同特征，以及它与其他已命名材料的关系。名称发表以后，仍然需要接受其他证据的检验。
+
+<figure>
+  <img src="/images/personal/fossils-ancient-dna-and-human-origins/harbin-cranium-molecular-link.webp" width="909" height="987" alt="哈尔滨头骨化石标本，保存了完整颅骨与面部结构，2025 年古蛋白与牙结石线粒体 DNA 研究将其归入丹尼索瓦人支系。" loading="lazy" decoding="async" />
+  <figcaption>哈尔滨头骨标本：2021 年依形态被命名为「龙人」（Homo longi），2025 年古蛋白与牙结石线粒体 DNA 又将其与丹尼索瓦人相连，是形态分类与分子证据互相检验的经典案例。图源：Fu et al. (2025)，Wikimedia Commons，CC BY 4.0。</figcaption>
+</figure>
 
 2025 年的两项研究改变了可比较的材料。[发表于《Science》的古蛋白研究](https://doi.org/10.1126/science.adu9677)将哈尔滨个体与已知丹尼索瓦参照联系起来；[发表于《Cell》的研究](https://doi.org/10.1016/j.cell.2025.05.040)从牙结石取得线粒体 DNA，也支持丹尼索瓦亲缘。不同载体的结果方向一致，比只凭一项外形相似增加了判断依据。
 
@@ -157,6 +177,11 @@ DNA 是可以携带遗传信息的分子。活细胞不断维护和修复它，�
 分子研究的进展，容易使人以为地图上已经留下足够多的古基因组。实际能够取得的材料受到发现、保存、取样许可和实验成功率的共同影响。一个地区研究较多，可能只是留下的材料更合适，或者调查和实验投入更充分；另一个地区没有结果，也可能同时存在多种原因。
 
 现代人群的远古历史，同样需要具体古样本来检验。2013 年，傅巧妹等人发表北京田园洞约四万年前个体的 DNA 分析，研究取得线粒体与部分核 DNA 信息。[原始论文](https://doi.org/10.1073/pnas.1221359110)把一个有年代和地点的古代个体纳入比较。这比仅从现存人群向过去推算增加了直接参照，却仍然只是一个个体，不能代表同期整个中国境内的人群。
+
+<figure>
+  <img src="/images/personal/fossils-ancient-dna-and-human-origins/tianyuan-man-ivpp-fossil.webp" width="1400" height="922" alt="北京周口店田园洞出土的约 4 万年前早期现代人下颌骨与骨骼化石标本（古脊椎所展出）。" loading="lazy" decoding="async" />
+  <figcaption>北京房山田园洞出土的约 4 万年前早期现代人化石标本（古脊椎所展出），为中国内地首个完成古基因组测序的晚更新世人类个体。摄影：Jonathan Chen，来源 Wikimedia Commons，CC BY 4.0。</figcaption>
+</figure>
 
 统计分析中的“祖源成分”，也依赖选择了哪些参照和怎样的模型。若重要的古人群尚未取到样本，模型可能借用较接近的已有参照来表示它。图中一种颜色占多大比例，不等于过去存在一个名称、边界和比例都已完全确定的部落。颜色需要回到模型定义和材料范围中理解。
 
