@@ -18,6 +18,11 @@ draft: false
 
 《史记》写鸿门宴，刘邦见到项羽，说了一句“将军战河北，臣战河南”。他在解释两路兵马此前怎样分头攻秦。项羽渡过黄河去救赵，在巨鹿一带与秦军交战，刘邦那一路则由黄河以南向关中推进。司马迁笔下的这两个方位，靠的是双方都熟悉的一条大河。 [《史记·项羽本纪》](https://zh.wikisource.org/wiki/史記/卷007)
 
+<figure>
+  <img src="/images/personal/henan-hebei-and-the-yellow-river/julu-hongmen-river-banks-map.webp" width="1400" height="1090" alt="秦末反秦两路大军与黄河地理分界图：项羽渡河北上救巨鹿（「战河北」），刘邦沿黄河南岸经南阳、武关入咸阳与鸿门（「战河南」），并标注洛阳（项羽所封河南王及东汉河南尹治所）。" loading="lazy" decoding="async" />
+  <figcaption>鸿门宴「将军战河北，臣战河南」两路进军地理图：项羽破釜沉舟渡黄河北救巨鹿，刘邦则循黄河南岸经南阳、武关入关中，当时「河南」「河北」仍直接以黄河干流南北作地理方位指称。</figcaption>
+</figure>
+
 同一篇《项羽本纪》到了分封诸侯时，“河南”又有了具体的辖境。项羽封申阳为河南王，定都雒阳，也就是今天的洛阳。到了东汉，洛阳成为都城，朝廷在39年将河南郡改为河南尹，所辖包括洛阳、偃师、巩等县。这个以都城为中心的辖区，让“河南”有了可以逐县查考的范围。 [《史记·项羽本纪》](https://zh.wikisource.org/wiki/史記/卷007)、[《后汉书·郡国志》](https://zh.wikisource.org/wiki/後漢書/卷109)
 
 到了汉末，黄河两岸又是理解战局的线索。200年，袁绍以冀州为根基，率军渡河向南推进。曹操此前已迎汉献帝到许县，官渡就在袁军南下威胁许都的方向上。后人用“河北”概括袁绍的根据地，说的是他从哪里集结兵力、从哪个方向渡河。各州郡的辖境还要另查。 [《三国志·武帝纪》](https://zh.wikisource.org/wiki/三國志/卷01)、[《三国志·袁绍传》](https://zh.wikisource.org/wiki/三國志/卷06)
@@ -46,6 +51,11 @@ draft: false
 ## 黄河下游从哪里入海
 
 黄河进入下游平原后，坡度变缓，携带的泥沙逐渐沉积。堤防把水约束在河槽里，泥沙也会在槽内堆积。河床越高，一旦堤岸溃决，洪水越容易顺着低地另找出路。有的决口堵上以后，水还能回到旧河道。有的新河却越冲越宽，逐渐分走主流。史书上同样写一个“决”字，后来留下的地理后果可以很不一样。 [陈志清《历史时期黄河下游的淤积、决口改道及其与人类活动的关系》](https://www.progressingeography.com/CN/article/downloadArticleFile.do?attachType=PDF&id=12798)
+
+<figure>
+  <img src="/images/personal/henan-hebei-and-the-yellow-river/tongguan-yellow-river-bend.webp" width="1400" height="1050" alt="陕西潼关古城俯瞰黄河大拐弯实景：挟带大量黄土泥沙的黄河由此折而东流，奔向坡度趋缓、屡次决口改道的河南—河北下游平原。" loading="lazy" decoding="async" />
+  <figcaption>潼关古城俯瞰黄河大拐弯：挟带巨量黄土泥沙的黄河由此东出进入下游平原，泥沙淤积抬高河床，成为 1048、1128 与 1855 年大改道以及「河南」「河北」辖境错位的自然动力。摄影：MNXANL，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+</figure>
 
 1048年，黄河在澶州商胡埽决口，地点在今河南濮阳附近。新河向北进入今天的河北平原，后来北流、东流的河道又有分合。到了1128年，南宋东京留守杜充为了阻挡金军，命人掘开黄河堤坝，河水向南进入淮河水系。此后河道仍有反复，到明清时期，黄河长期借淮河下游经今苏北入海。主持治河的人要保堤，也要考虑大运河的通行，因为一处河工的成败可能影响另一条水道。 [张玲《河流、平原与国家》](https://www.cambridge.org/core/books/river-the-plain-and-the-state/ED09F46598B7065EAAD46BAE8A3A4C2C)、[《自然资源学报》北宋黄河北徙研究](https://www.jnr.ac.cn/EN/abstract/article/1000-3037/48965)、[钮仲勋《历史时期人类活动对黄河下游河道变迁的影响》](https://www.progressingeography.com/CN/article/downloadArticleFile.do?attachType=PDF&id=10299)
 
