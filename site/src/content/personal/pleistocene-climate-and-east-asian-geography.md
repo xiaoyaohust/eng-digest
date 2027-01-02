@@ -44,6 +44,11 @@ Before the Pleistocene began, East Asia already contained high mountains, an int
 
 The ocean supplies moisture, but that moisture does not reach every part of the continent equally. Mountains obstruct and direct airflow. Air crossing ranges may lose some of its moisture, while the penetration of moist air into the interior varies with the seasons. Elevation also affects temperature, snow, and growing seasons. Plateaus, basins, valleys, and coasts at the same latitude consequently need not develop similar environments under the same global cooling.
 
+<figure>
+  <img src="/images/personal/pleistocene-climate-and-east-asian-geography/east-asia-monsoon-topography-map.webp" width="1400" height="1078" alt="Map of East Asian topography and monsoon airflow showing the Tibetan Plateau, Qinling and Taihang ranges, Loess Plateau, and contrasting summer maritime and winter continental monsoon winds." loading="lazy" decoding="async" />
+  <figcaption>Major topographic barriers and seasonal monsoon airflow across East Asia: the Tibetan Plateau, Qinling Mountains, and Taihang range steer moisture from the Pacific and Indian Oceans while channeling cold winter winds from the continental interior.</figcaption>
+</figure>
+
 For people living by gathering and hunting, these differences shaped daily possibilities. The length of winter, the freezing of water, the ripening of edible plants, and the seasonal movements of animals all affected where and when people could stay. Mean annual temperature captures only part of those conditions. A place with a short summer and long winter might offer abundant resources during its warm season while presenting a different subsistence problem during the rest of the year.
 
 Mountains also played several roles. High ground could restrict movement, while valleys could allow people to travel along water sources. Vegetation zones at different elevations might provide resources at different seasons within a relatively small area. Representing an entire mountain region as an impassable wall, or a valley as a permanently open road, would erase these variations. The map below provides orientation using modern coasts and broad geographical regions. It does not represent the modern shoreline as a Pleistocene one.
@@ -84,6 +89,11 @@ Less rain also need not shrink every lake at the same rate. Lake water balances 
 
 In 2016, Cheng Hai, R. Lawrence Edwards, and colleagues extended a Chinese cave record across approximately 640,000 years, providing an important chronology for comparing monsoon changes with glacial terminations. Stalagmite oxygen isotopes also respond to moisture sources, rainfall along transport paths, and rainfall seasonality. They cannot simply be converted into annual millimeters of rain outside a cave. [Their study](https://www.nature.com/articles/nature18591) and [a comparison of East Asian runoff and cave records](https://pmc.ncbi.nlm.nih.gov/articles/PMC6105601/) help establish that distinction. An explanation of human life must eventually return to water and food in the region concerned.
 
+<figure>
+  <img src="/images/personal/pleistocene-climate-and-east-asian-geography/cave-stalagmite-record.webp" width="975" height="1300" alt="Limestone cave stalagmite formation illustrating carbonate speleothem deposits used for uranium-thorium dating and oxygen isotope paleomonsoon reconstructions." loading="lazy" decoding="async" />
+  <figcaption>Limestone cave stalagmite formation; continuous carbonate growth layers allow precise uranium-series dating and oxygen-isotope measurements that track long-term East Asian monsoon fluctuations across glacial cycles. Photo via Wikimedia Commons, CC BY-SA 3.0.</figcaption>
+</figure>
+
 ## Northern loess records changes in dust and vegetation
 
 Some of the fine material on the Loess Plateau arrived as windblown dust from drier regions. During certain intervals, dust inputs were greater and vegetation cover weaker. During others, relatively warm and moist conditions favored vegetation and soil development. Repeated processes left sequences of loess and ancient soils. A paleosol is not an automatically formed, tidy boundary marking every warm interval: winds, sediment sources, accumulation rates, and local soil formation all affect the record.
@@ -98,6 +108,11 @@ The work of Chinese Academy of Sciences geologists Liu Dongsheng, also published
 This provides a way to understand one constraint on northern populations. More dispersed water and food can change the costs of remaining in one place and of moving elsewhere. Greater dust accumulation cannot, by itself, establish that people immediately left. Valleys, springs, and local wetlands might retain conditions different from surrounding open ground. People might also alter the season or extent of their use of an area. These are possible responses to test against occupation evidence, rather than a single observed choice shared by every population.
 
 The Nihewan Basin offers a specific geographical reference. Its Early Pleistocene sites are associated with former lake and river deposits, showing that the basin surface visible today underwent changes in water bodies and deposition. [Ao Hong and colleagues](https://pmc.ncbi.nlm.nih.gov/articles/PMC3744199/) place the Shangshazui site at approximately 1.7 to 1.6 million years ago and discuss wider early human activity in the region. The example links human activity with environmental records. It cannot establish continuous occupation in every cold stage, or equate every sedimentary interruption with a population's disappearance.
+
+<figure>
+  <img src="/images/personal/pleistocene-climate-and-east-asian-geography/nihewan-basin-sediments.webp" width="1200" height="798" alt="Eroded Early Pleistocene fluvio-lacustrine terraces and sediment beds in the Nihewan Basin, northern Hebei." loading="lazy" decoding="async" />
+  <figcaption>Eroded fluvio-lacustrine sediment beds in the Nihewan Basin, Hebei; former Pleistocene lake and river deposits preserve paleomagnetic sequences alongside some of northern China's earliest stone-tool horizons. Photo by 黑夜有灯 via Wikimedia Commons, CC BY 3.0.</figcaption>
+</figure>
 
 ## Falling sea level changed the amount of exposed land
 
@@ -127,6 +142,11 @@ Retreating seawater did not leave a featureless plain without hydrological diffe
 
 The Sunda Shelf in Southeast Asia offers a comparatively clear example. Under lower sea levels, some regions now separated by shallow water could form connected land. [Voris's maps of Pleistocene Southeast Asia](https://onlinelibrary.wiley.com/doi/abs/10.1046/j.1365-2699.2000.00489.x), constructed from bathymetry and sea level information, also show possible former river systems. Such maps establish how changing shores could alter regional connections. The configuration of the Sunda Shelf cannot simply be extended across all East Asian seas.
 
+<figure>
+  <img src="/images/personal/pleistocene-climate-and-east-asian-geography/sunda-east-asia-shelves-map.webp" width="1400" height="1165" alt="Map comparing shallow continental shelves (Bohai, Yellow Sea, East China Sea, and Sunda Shelf) exposed during glacial lowstands with persistent deep-water channels such as the Okinawa Trough and Wallace Line." loading="lazy" decoding="async" />
+  <figcaption>Continental shelves and deep straits of East and Southeast Asia: glacial sea-level falls exposed broad lowlands across the Bohai, Yellow, East China, and Sunda shelves, while deep troughs and straits remained significant water barriers.</figcaption>
+</figure>
+
 Exposing shallow seabed does not automatically eliminate deep straits. Connections around Taiwan, between the Korean Peninsula and the Japanese archipelago, and elsewhere require separate examination of strait depths, local crustal changes, and particular intervals. Representing one global lowstand as a time when every East Asian island joined the continent exceeds the evidence. Even where a passable land connection existed, demonstrating its actual use by people requires remains of the corresponding age.
 
 The later drowning of land beyond today's coast also biases the archaeological distribution available to us. Scarcity of early sites along a modern shoreline may reflect a different former shoreline, burial, or erosion, rather than an absence of people. Preservation underwater is not uniformly better either. Marine erosion, sediment cover, survey methods, and sampling extent help determine what can be found today.
@@ -155,6 +175,11 @@ The Last Glacial Maximum commonly identifies an interval of large global land ic
 Large ice sheets in North America and parts of Europe influenced global sea level and circulation. Most East Asian lowlands did not acquire equivalent continental ice cover. Mountain glaciers, seasonal snow, frozen ground, and cold surfaces without ice sheets are different geographical states. Their effects on movement, water, and biological resources must be distinguished.
 
 The Tibetan Plateau particularly resists being colored as one uniform white block. Glacier growth requires sufficient snowfall as well as low temperature; colder but drier conditions need not produce more ice. Existing glacial landforms and dating do not support representing the plateau as covered throughout by one ice sheet at the Last Glacial Maximum. [Potential Refugia on the Tibetan Plateau during the Last Glacial Maximum](https://www.cambridge.org/core/journals/quaternary-research/article/potential-refugia-on-the-tibetan-plateau-during-the-last-glacial-maximum/92E451D57932778AA3A9B8AEB3C94192) compares glacier distributions and potentially suitable areas. Potential habitat does not itself establish human occupation.
+
+<figure>
+  <img src="/images/personal/pleistocene-climate-and-east-asian-geography/lgm-east-asia-zones-map.webp" width="1400" height="1061" alt="Map of Last Glacial Maximum environmental contrasts across East Asia, distinguishing mountain glaciers on the Tibetan Plateau margins, cold dry steppe in the north, and mosaic mountain-valley habitats in the south." loading="lazy" decoding="async" />
+  <figcaption>Regional environmental contrasts in East Asia during the Last Glacial Maximum (~26.5–19 ka): rather than a single continental ice sheet, mountain glaciers expanded selectively where snowfall permitted, northern basins grew colder and dustier, and southern highlands retained diverse valley microenvironments.</figcaption>
+</figure>
 
 Southern mountains also contained internal differences. Relatively low latitudes and varied terrain could preserve diverse local environments, but this does not establish that the entire south remained warm and wet, or that any population could move into it easily. Forests, open ground, valleys, and limestone regions offered different resources. Ways of living suited to one environment might require changes in another. Geographical proximity did not guarantee identical subsistence opportunities.
 
