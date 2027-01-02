@@ -36,6 +36,11 @@ draft: false
 抚远大将军则有另一份差事。青海罗卜藏丹津起事后，年羹尧以这个身份统领出征各路，甘肃提督岳钟琪等将领也在战事中受其节制。雍正二年（1724年），清军击破罗卜藏丹津部众，罗卜藏丹津本人逃脱。年羹尧以青海军功进一等公，又有雍正元年所加的太保衔。公爵和太保是赏给个人的爵位与荣衔。领兵跨越省界、调度各路将领，则有大将军的任命和印信作凭据。
 
 <figure>
+  <img src="/images/personal/nian-gengyao-and-the-hangzhou-general/nian-gengyao-northwest-to-hangzhou-map.webp" width="1400" height="1054" alt="雍正三年（1725 年）年羹尧调任杭州将军与清代驻防格局全图，直观展示年羹尧如何从坐镇西安、统筹川陕甘并督师青海前线的实权枢纽，被远调数千里外仅掌一城旗营的杭州，并对照江宁、荆州、盛京与宁古塔驻防。" loading="lazy" decoding="async" />
+  <figcaption>雍正三年（1725 年）年羹尧调任与清代驻防体系地理图：从坐镇西安、节制川陕甘三省兼督青海战局的实权中枢，调往千里之外仅管旗营不预省政的杭州将军，使朝廷在稳住西北交接（岳钟琪接任）后再逐级削爵拿问。</figcaption>
+</figure>
+
+<figure>
   <a href="/images/personal/nian-gengyao-and-the-hangzhou-general/qing-banner-cavalry.webp" title="查看原尺寸图片"><img src="/images/personal/nian-gengyao-and-the-hangzhou-general/qing-banner-cavalry.webp" width="1034" height="628" loading="lazy" decoding="async" alt="十八世纪清宫铜版战图，表现八旗骑兵在西北边疆作战的场景。" /></a>
   <figcaption>清代宫廷铜版画《呼尔满大捷图》（郎世宁等起稿），展现十八世纪清军八旗在西北疆场的作战风貌。<a href="https://commons.wikimedia.org/wiki/File:The_Great_Victory_at_Qurman.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
@@ -43,6 +48,11 @@ draft: false
 还有一重权力无法从官名上看出来。雍正一度准年羹尧对文武员缺提出人选，兵部、吏部照旨知悉或办理。董建中考证“年选”时指出，这种做法以皇帝放权为前提。年羹尧影响的不只是川陕的任用，连浙江台州副将和江南的绿营游击也有经他举荐的人选。任命仍须皇帝认可。只要雍正收回这份信任，他在官制之外取得的人事影响便没有可以凭借的条文。
 
 年羹尧接手的杭州旗营有自己的官兵、训练、旗籍与钱粮，要守的是东南重镇。他可以办理驻防所涉的旗务和案件，也能为驻防请饷。浙江一省的钱粮、州县官的考核、民人案件的常规审转和各地绿营，仍沿原有渠道办理。这个范围还要按当时的杭州看。《八旗通志初集》已记雍正六年筹设乍浦水师营衙署，雍正七年（1729年）才有杭州官兵移驻，乾隆朝谕旨也把水师满兵设立记在七年。年羹尧到任那年，他手里还没有这支旗兵水师。
+
+<figure>
+  <img src="/images/personal/nian-gengyao-and-the-hangzhou-general/hangzhou-west-lake-panorama.webp" width="1400" height="567" alt="杭州西湖与周边城区航拍全景，清代杭州八旗驻防满城即坐落于西湖东岸涌金门至钱塘门一带。" loading="lazy" decoding="async" />
+  <figcaption>杭州西湖与城区全景：清代杭州八旗满城紧依西湖东岸而建，杭州将军虽居正一品高位，职责却限于驻防旗务，无法调动浙江绿营与地方钱粮州县。摄影：Wanderingchina，来源 Wikimedia Commons，CC BY 4.0。</figcaption>
+</figure>
 
 <figure>
   <a href="/images/personal/nian-gengyao-and-the-hangzhou-general/hangzhou-west-lake-qing.webp" title="查看原尺寸图片"><img src="/images/personal/nian-gengyao-and-the-hangzhou-general/hangzhou-west-lake-qing.webp" width="900" height="584" loading="lazy" decoding="async" alt="清代十八世纪中期杭州西湖与城郭全景图。" /></a>
