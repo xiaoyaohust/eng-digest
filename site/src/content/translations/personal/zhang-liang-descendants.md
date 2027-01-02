@@ -33,7 +33,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/zhang-liang-descendants/han-bronze-horse-saddle.webp" width="1400" height="1279" alt="汉代青铜鞍马像，反映西汉开国功臣列侯与官宦世家的时代风貌。" loading="lazy" decoding="async" />
-  <figcaption>汉代青铜鞍马像。张良之子张不疑虽于文帝五年（前 175 年）获罪失侯国除，但留侯一脉并未绝嗣，百年后仍见六世孙张千秋以阳陵公乘身份受诏复家。摄影：PericlesofAthens，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+  <figcaption>汉代青铜鞍马像。张良之子张不疑虽于文帝五年（前 175 年）获罪失侯国除，但留侯一脉并未绝嗣，百年后仍见六世孙张千秋以阳陵公乘身份受诏复家。摄影：PericlesofAthens，来源 Wikimedia Commons，CC BY SA 4.0。</figcaption>
 </figure>
 
 《汉书》功臣表在张良名下还留着一行字：“六世，元康四年，良玄孙之子阳陵公乘千秋诏复家。”元康四年是公元前62年，距诛灭诸吕已有一百一十八年。公乘是二十等爵的第八级，复家是免除一家的赋役。当时宣帝翻查开国功臣的旧册，命人寻访他们的子孙，班固说他们“咸出庸保之中”，也就是从受雇做工的人里找出来的。张千秋住在长安附近的阳陵，早已没有侯府，朝廷仍然认他是张良的后人。文帝朝灭门的说法，到这里可以放下了。

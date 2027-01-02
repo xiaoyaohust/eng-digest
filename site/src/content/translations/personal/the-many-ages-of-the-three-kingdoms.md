@@ -107,7 +107,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/the-many-ages-of-the-three-kingdoms/yecheng-bronze-bird-terraces.webp" width="1400" height="933" alt="河北临漳邺城铜雀三台遗址实景。曹操实于公元 210 年冬始建铜雀台，晚于 208 年赤壁之战两年。" loading="lazy" decoding="async" />
-  <figcaption>河北临漳邺城铜雀三台遗址实景：史载曹操于建安十五年（210 年）冬方筑铜雀台，曹植登台作赋更在 212 年前后，小说中诸葛亮在 208 年赤壁战前背诵此赋遂成确凿的年代错位。摄影：Windmemories，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+  <figcaption>河北临漳邺城铜雀三台遗址实景：史载曹操于建安十五年（210 年）冬方筑铜雀台，曹植登台作赋更在 212 年前后，小说中诸葛亮在 208 年赤壁战前背诵此赋遂成确凿的年代错位。摄影：Windmemories，来源 Wikimedia Commons，CC BY SA 4.0。</figcaption>
 </figure>
 
 <figure>

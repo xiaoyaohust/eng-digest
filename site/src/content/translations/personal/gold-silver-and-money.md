@@ -67,7 +67,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/gold-silver-and-money/potosi-silver-mountain.webp" width="1400" height="1050" alt="玻利维亚安第斯山区的波托西银矿城与富饶山（Cerro Rico），西班牙殖民当局在此改造印加「米塔」劳役制开采海量白银。" loading="lazy" decoding="async" />
-  <figcaption>玻利维亚波托西与富饶山（Cerro Rico）银矿实景：西班牙殖民者改造安第斯古老的米塔劳役制度，源源不断开采出白银铸成八里亚尔银元，流入欧洲、马尼拉与明清中国市场。摄影：Dan Lundberg，来源 Wikimedia Commons，CC BY-SA 2.0。</figcaption>
+  <figcaption>玻利维亚波托西与富饶山（Cerro Rico）银矿实景：西班牙殖民者改造安第斯古老的米塔劳役制度，源源不断开采出白银铸成八里亚尔银元，流入欧洲、马尼拉与明清中国市场。摄影：Dan Lundberg，来源 Wikimedia Commons，CC BY SA 2.0。</figcaption>
 </figure>
 
 ## 明代的银两怎样进入税册
@@ -85,7 +85,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/gold-silver-and-money/global-silver-flows-16c-map.webp" width="1400" height="766" alt="十六至十七世纪全球白银贸易流向图，展示美洲波托西与墨西哥银矿经阿卡普尔科跨太平洋运抵马尼拉进入明代中国，同时日本白银跨海东来、另一路美洲白银横渡大西洋输往西班牙塞维利亚与欧洲。" loading="lazy" decoding="async" />
-  <figcaption>十六至十七世纪全球白银流动主干图：南美波托西与墨西哥出产的白银一路经阿卡普尔科—马尼拉跨太平洋流入明代中国，一路跨大西洋运往西班牙塞维利亚，同时日本白银亦大量输华，共同支撑起明代赋役折银与一条鞭法。</figcaption>
+  <figcaption>十六至十七世纪全球白银流动主干图：南美波托西与墨西哥出产的白银一路经阿卡普尔科、马尼拉跨太平洋流入明代中国，一路跨大西洋运往西班牙塞维利亚，同时日本白银亦大量输华，共同支撑起明代赋役折银与一条鞭法。</figcaption>
 </figure>
 
 <figure>

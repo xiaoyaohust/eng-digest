@@ -84,7 +84,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/ying-zheng-or-zhao-zheng/qin-bronze-chariot-mausoleum.webp" width="1400" height="987" alt="陕西西安秦始皇陵出土彩绘铜车马，直观呈现嬴姓赵氏秦王室延续数百年后的帝国仪仗。" loading="lazy" decoding="async" />
-  <figcaption>秦始皇陵出土彩绘铜车马：既展现始皇统御帝国的威仪，也呼应了《秦本纪》中秦、赵同源且因先祖造父善御车获封赵城而得「赵氏」的古老族谱记忆。摄影：Zossolino，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+  <figcaption>秦始皇陵出土彩绘铜车马：既展现始皇统御帝国的威仪，也呼应了《秦本纪》中秦、赵同源且因先祖造父善御车获封赵城而得「赵氏」的古老族谱记忆。摄影：Zossolino，来源 Wikimedia Commons，CC BY SA 4.0。</figcaption>
 </figure>
 
 <figure>

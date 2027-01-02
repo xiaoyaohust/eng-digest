@@ -148,7 +148,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/middle-pleistocene-hominin-diversity/penghu-1-denisovan-mandible.webp" width="1400" height="931" alt="澎湖海域海底打捞出土的澎湖1号古人类下颌骨化石，骨体粗壮、臼齿硕大，现藏台中自然科学博物馆。" loading="lazy" decoding="async" />
-  <figcaption>台湾海峡澎湖水道打捞出土的澎湖 1 号古人类下颌骨化石（台中自然科学博物馆藏）。结合广西崇左溶洞的新发现，华南与东南沿海在更新世同样存在着形态粗壮且谱系多样的古人类群体。摄影：TaichungJohnny，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+  <figcaption>台湾海峡澎湖水道打捞出土的澎湖 1 号古人类下颌骨化石（台中自然科学博物馆藏）。结合广西崇左溶洞的新发现，华南与东南沿海在更新世同样存在着形态粗壮且谱系多样的古人类群体。摄影：TaichungJohnny，来源 Wikimedia Commons，CC BY SA 4.0。</figcaption>
 </figure>
 
 将这个年代范围同许家窑的上部文化层比较，会遇到一段可能重合的时间。它支持直立人和丹尼索瓦人在东亚大陆各地的活动时段可能交叠。地层模型的区间并不等于人群连续在场的区间，更不能确认两个个体在同一谷地同一天见面。蛋白研究还提出，两支人群在更长时段里可能有遗传交流；有些变体被共用可以作为线索，究竟怎样传递、发生在哪里，仍无法从这些局部序列直接还原。[广西直立人的年代与比较](https://doi.org/10.1038/s41586-026-11271-3)、[许家窑测年](https://doi.org/10.1016/j.quascirev.2025.109742)、[直立人蛋白中的共有变体](https://doi.org/10.1038/s41586-026-10478-8)。

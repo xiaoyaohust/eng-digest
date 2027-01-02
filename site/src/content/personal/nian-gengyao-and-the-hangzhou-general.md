@@ -39,8 +39,8 @@ As governor general of Sichuan and Shaanxi, Nian oversaw civil and military busi
 His commission as General in Chief Who Pacifies the Distant Regions gave him different work. After Lobsang Danjin rose against the Qing in Qinghai, Nian directed its field forces, including commanders such as Yue Zhongqi, the provincial commander of Gansu. In 1724 the Qing army defeated Lobsang Danjin's forces, though he escaped. For his Qinghai service, Nian became a duke of the first class. He already held the honorary title of Grand Guardian, awarded in Yongzheng year one. The title and the dukedom belonged to him personally. The power to deploy troops across provincial lines and issue orders to senior commanders came with the commission and its seal.
 
 <figure>
-  <img src="/images/personal/nian-gengyao-and-the-hangzhou-general/nian-gengyao-northwest-to-hangzhou-map.webp" width="1400" height="1054" alt="Empire-wide map of Qing garrison politics and Nian Gengyao's 1725 transfer: Qinghai frontier campaign, Sichuan–Shaanxi Governor-General headquarters at Xi'an (covering Sichuan, Shaanxi, Gansu), Beijing court, and the long transfer southeast to the isolated Hangzhou Banner garrison, alongside Jiangning, Jingzhou, Shengjing, and Ningguta." loading="lazy" decoding="async" />
-  <figcaption>Imperial geography of Nian Gengyao's 1725 'promotion': transferring him from Xi'an—where he commanded the Qinghai frontier armies and civil administration of Sichuan, Shaanxi, and Gansu—nearly 1,400 kilometres southeast to the Hangzhou Banner garrison cleanly severed him from his military base before his arrest.</figcaption>
+  <img src="/images/personal/nian-gengyao-and-the-hangzhou-general/nian-gengyao-northwest-to-hangzhou-map.webp" width="1400" height="1054" alt="Empire wide map of Qing garrison politics and Nian Gengyao's 1725 transfer: Qinghai frontier campaign, Sichuan Shaanxi Governor General headquarters at Xi'an (covering Sichuan, Shaanxi, Gansu), Beijing court, and the long transfer southeast to the isolated Hangzhou Banner garrison, alongside Jiangning, Jingzhou, Shengjing, and Ningguta." loading="lazy" decoding="async" />
+  <figcaption>Imperial geography of Nian Gengyao's 1725 reassignment: transferring him from Xi'an, where he commanded the Qinghai frontier armies and civil administration of Sichuan, Shaanxi, and Gansu, nearly 1,400 kilometres southeast to the Hangzhou Banner garrison cleanly severed him from his military base before his arrest.</figcaption>
 </figure>
 
 <figure>
@@ -54,7 +54,7 @@ The Hangzhou garrison had its own officers, soldiers, drills, Banner registers a
 
 <figure>
   <img src="/images/personal/nian-gengyao-and-the-hangzhou-general/hangzhou-west-lake-panorama.webp" width="1400" height="567" alt="Aerial panorama of Hangzhou and West Lake, beside whose eastern shore the walled Qing Manchu Banner garrison stood." loading="lazy" decoding="async" />
-  <figcaption>Aerial view of Hangzhou and West Lake; the Qing Banner garrison walled off along the eastern shore of West Lake gave its General prestigious primary rank one standing, yet left Zhejiang's civil taxes, Green Standard armies, and courts firmly outside his control. Photo by Wanderingchina via Wikimedia Commons, CC BY 4.0.</figcaption>
+  <figcaption>Aerial view of Hangzhou and West Lake. The Qing Banner garrison walled off along the eastern shore of West Lake gave its General prestigious primary rank one standing, yet left Zhejiang's civil taxes, Green Standard armies, and courts firmly outside his control. Photo by Wanderingchina via Wikimedia Commons, CC BY 4.0.</figcaption>
 </figure>
 
 <figure>

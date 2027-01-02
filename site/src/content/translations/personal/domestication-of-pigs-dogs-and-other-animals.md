@@ -125,7 +125,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/domestication-of-pigs-dogs-and-other-animals/kuahuqiao-bone-tool-wetland.webp" width="1400" height="930" alt="杭州萧山跨湖桥遗址饱水堆积出土的新石器时代磨制骨匙。" loading="lazy" decoding="async" />
-  <figcaption>杭州萧山跨湖桥遗址饱水层出土骨器：正是这片缺氧湿泥完好保存了动物颌骨、牙结石与寄生虫卵，使研究者得以区分远方猎获的野猪与村边喂养的早期家猪。摄影：猫猫的日记本，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+  <figcaption>杭州萧山跨湖桥遗址饱水层出土骨器：正是这片缺氧湿泥完好保存了动物颌骨、牙结石与寄生虫卵，使研究者得以区分远方猎获的野猪与村边喂养的早期家猪。摄影：猫猫的日记本，来源 Wikimedia Commons，CC BY SA 4.0。</figcaption>
 </figure>
 
 更直白的证据是虫卵。三十二头猪里，有十六头的牙垢中夹着鞭虫卵，大小接近寄生在人身上的那一种。鞭虫靠粪便传播，这提示一些猪吃进了受粪便污染的东西，来源可能是人，也可能是村中其他携带寄生虫的动物。虫卵的尺寸不足以单独确定宿主。
@@ -158,7 +158,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/domestication-of-pigs-dogs-and-other-animals/water-buffalo-wetland.webp" width="1300" height="1300" alt="涉水于浅滩湿地的水牛，对照中国新石器时代遗址中主要为狩猎对象的本土野生圣水牛与后世引入的驯化水牛。" loading="lazy" decoding="async" />
-  <figcaption>湿地浅滩中的水牛。古 DNA 研究改写了旧有认识：河姆渡等新石器时代遗址出土的水牛骨骼主要属于现已灭绝的中国本土野生圣水牛（狩猎对象），驯化家水牛则是更晚时期才传入东亚。摄影：Basile Morin，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+  <figcaption>湿地浅滩中的水牛。古 DNA 研究改写了旧有认识：河姆渡等新石器时代遗址出土的水牛骨骼主要属于现已灭绝的中国本土野生圣水牛（狩猎对象），驯化家水牛则是更晚时期才传入东亚。摄影：Basile Morin，来源 Wikimedia Commons，CC BY SA 4.0。</figcaption>
 </figure>
 
 淮河流域的渠沟给了一个校验。渠沟猪群在骨形上有差异，猪骨的碳值却大多偏向 C3，和野生动物接近。那里的家猪即使受人管理，也未必能留下大地湾式的粟作信号。[渠沟遗址的猪骨同位素研究](https://www.sciengine.com/parse/pdf/1001-7410/1C6D7BA85EDF42CB955AD71743CB2D66.pdf)

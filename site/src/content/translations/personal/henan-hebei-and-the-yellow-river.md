@@ -53,8 +53,8 @@ draft: false
 黄河进入下游平原后，坡度变缓，携带的泥沙逐渐沉积。堤防把水约束在河槽里，泥沙也会在槽内堆积。河床越高，一旦堤岸溃决，洪水越容易顺着低地另找出路。有的决口堵上以后，水还能回到旧河道。有的新河却越冲越宽，逐渐分走主流。史书上同样写一个“决”字，后来留下的地理后果可以很不一样。 [陈志清《历史时期黄河下游的淤积、决口改道及其与人类活动的关系》](https://www.progressingeography.com/CN/article/downloadArticleFile.do?attachType=PDF&id=12798)
 
 <figure>
-  <img src="/images/personal/henan-hebei-and-the-yellow-river/tongguan-yellow-river-bend.webp" width="1400" height="1050" alt="陕西潼关古城俯瞰黄河大拐弯实景：挟带大量黄土泥沙的黄河由此折而东流，奔向坡度趋缓、屡次决口改道的河南—河北下游平原。" loading="lazy" decoding="async" />
-  <figcaption>潼关古城俯瞰黄河大拐弯：挟带巨量黄土泥沙的黄河由此东出进入下游平原，泥沙淤积抬高河床，成为 1048、1128 与 1855 年大改道以及「河南」「河北」辖境错位的自然动力。摄影：MNXANL，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+  <img src="/images/personal/henan-hebei-and-the-yellow-river/tongguan-yellow-river-bend.webp" width="1400" height="1050" alt="陕西潼关古城俯瞰黄河大拐弯实景：挟带大量黄土泥沙的黄河由此折而东流，奔向坡度趋缓、屡次决口改道的河南、河北下游平原。" loading="lazy" decoding="async" />
+  <figcaption>潼关古城俯瞰黄河大拐弯：挟带巨量黄土泥沙的黄河由此东出进入下游平原，泥沙淤积抬高河床，成为 1048、1128 与 1855 年大改道以及「河南」「河北」辖境错位的自然动力。摄影：MNXANL，来源 Wikimedia Commons，CC BY SA 4.0。</figcaption>
 </figure>
 
 1048年，黄河在澶州商胡埽决口，地点在今河南濮阳附近。新河向北进入今天的河北平原，后来北流、东流的河道又有分合。到了1128年，南宋东京留守杜充为了阻挡金军，命人掘开黄河堤坝，河水向南进入淮河水系。此后河道仍有反复，到明清时期，黄河长期借淮河下游经今苏北入海。主持治河的人要保堤，也要考虑大运河的通行，因为一处河工的成败可能影响另一条水道。 [张玲《河流、平原与国家》](https://www.cambridge.org/core/books/river-the-plain-and-the-state/ED09F46598B7065EAAD46BAE8A3A4C2C)、[《自然资源学报》北宋黄河北徙研究](https://www.jnr.ac.cn/EN/abstract/article/1000-3037/48965)、[钮仲勋《历史时期人类活动对黄河下游河道变迁的影响》](https://www.progressingeography.com/CN/article/downloadArticleFile.do?attachType=PDF&id=10299)

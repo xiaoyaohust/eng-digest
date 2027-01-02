@@ -21,7 +21,7 @@ draft: false
 建文朝着手削藩，先后处分几位藩王，并调派官员到北平约束燕府。1399 年，朱棣以清除皇帝身边的齐泰、黄子澄等人为名起兵。战事拖了数年，最终打到都城。1402 年，谷王朱橞和将领李景隆打开城门，放燕军进城，宫中起火。朱棣即位后，原来由皇太孙继承的安排失效。两年后，他立自己的长子朱高炽为太子。能否再掌皇位，从此与朱标的子孙能否活下来成了两个问题。 [《明史》卷四](https://zh.wikisource.org/wiki/明史/卷4) · [《明史》卷一百一十八](https://zh.wikisource.org/wiki/明史/卷118)
 
 <figure>
-  <img src="/images/personal/zhu-biao-descendants/jingnan-and-zhu-biao-exile-map.webp" width="1400" height="1165" alt="靖难之役与朱标后裔流散地理图：标示朱棣自北平南下攻破南京（1399—1402 年）、朱允熥/朱允熞/朱文圭被幽禁的安徽凤阳高墙，以及 1935 年《莱阳县志》所载山东莱阳朱家夼传说迁徙地。" loading="lazy" decoding="async" />
+  <img src="/images/personal/zhu-biao-descendants/jingnan-and-zhu-biao-exile-map.webp" width="1400" height="1165" alt="靖难之役与朱标后裔流散地理图：标示朱棣自北平南下攻破南京（1399至1402 年）、朱允熥/朱允熞/朱文圭被幽禁的安徽凤阳高墙，以及 1935 年《莱阳县志》所载山东莱阳朱家夼传说迁徙地。" loading="lazy" decoding="async" />
   <figcaption>靖难之役与朱标一房去向地理图：朱棣自北平南下攻克南京后，朱允熥、朱允熞与建文幼子朱文圭长期幽禁于安徽凤阳高墙，而 1935 年《莱阳县志》则记述了远赴山东莱阳避祸的民间谱系传说。</figcaption>
 </figure>
 

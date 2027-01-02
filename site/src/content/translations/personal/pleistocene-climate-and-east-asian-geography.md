@@ -82,7 +82,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/pleistocene-climate-and-east-asian-geography/cave-stalagmite-record.webp" width="975" height="1300" alt="溶洞中层层沉积生长的石灰岩石笋，其碳酸盐年层可用于铀系测年与氧同位素古季风重建。" loading="lazy" decoding="async" />
-  <figcaption>溶洞中的石灰岩石笋沉积。石笋连续生长的碳酸盐微层支持高精度铀系定年与氧同位素分析，成为追踪几十万年尺度东亚季风演变的关键档案。来源：Wikimedia Commons，CC BY-SA 3.0。</figcaption>
+  <figcaption>溶洞中的石灰岩石笋沉积。石笋连续生长的碳酸盐微层支持高精度铀系定年与氧同位素分析，成为追踪几十万年尺度东亚季风演变的关键档案。来源：Wikimedia Commons，CC BY SA 3.0。</figcaption>
 </figure>
 
 ## 北方黄土记录了风尘与植被之间的变化

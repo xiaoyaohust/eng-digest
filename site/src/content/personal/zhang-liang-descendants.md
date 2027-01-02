@@ -36,7 +36,7 @@ The heir to the title was another son, Zhang Buyi. The table of meritorious mini
 
 <figure>
   <img src="/images/personal/zhang-liang-descendants/han-bronze-horse-saddle.webp" width="1400" height="1279" alt="Han dynasty bronze horse with saddle sculpture, reflecting the aristocratic culture of Western Han marquises and imperial officials." loading="lazy" decoding="async" />
-  <figcaption>Han dynasty bronze horse with saddle; even after Zhang Buyi forfeited the Marquisate of Liu in 175 BCE by commuting a death sentence into penal labor, the family survived as untitled commoners and lower-rank holders in Guanzhong. Photo by PericlesofAthens via Wikimedia Commons, CC BY-SA 4.0.</figcaption>
+  <figcaption>Han dynasty bronze horse with saddle. even after Zhang Buyi forfeited the Marquisate of Liu in 175 BCE by commuting a death sentence into penal labor, the family survived as untitled commoners and lower rank holders in Guanzhong. Photo by PericlesofAthens via Wikimedia Commons, CC BY SA 4.0.</figcaption>
 </figure>
 
 Under Zhang Liang's name the table in the *Book of Han* keeps one more line: "Sixth generation. In the fourth year of Yuankang, Qianqiu of Yangling, of the rank gongcheng, son of Liang's great great grandson, had his household exempted by edict." That year was 62 BCE, 118 years after the fall of the Lü clan. Gongcheng was the eighth of twenty ranks of honor, and the exemption covered taxes and labor service. Emperor Xuan was searching the old registers of the founding ministers and having their descendants traced. Ban Gu says that these people "all came from among hired laborers." Zhang Qianqiu lived at Yangling, near Chang'an. The marquis's mansion was long gone, and the court still recognized him as a descendant of Zhang Liang. The story that the family was wiped out under Emperor Wen can be set aside here.
@@ -54,7 +54,7 @@ The Qing scholar He Zhuo stopped at this passage and set it against the line on 
 
 <figure>
   <img src="/images/personal/zhang-liang-descendants/zhang-liang-descendants-geography-map.webp" width="1400" height="898" alt="Map of the distant regions separating Zhang Liang's recorded line from Zhang Yi and Zhang Lu: Liu (Zhang Liang's fief) and Feng in Pei (Zhang Lu's ancestral home), Yangling near Chang'an (Zhang Qianqiu), Wuyang in Qianwei/Sichuan (Zhang Hao and Zhang Yi), Mount Heming/Qingcheng (Zhang Daoling), and Hanzhong (Zhang Lu's domain)." loading="lazy" decoding="async" />
-  <figcaption>Geographic distances behind the genealogical doubts: Zhang Liang's documented sixth-generation descendant Zhang Qianqiu lived at Yangling near Chang'an (62 BCE), whereas Zhang Hao and Zhang Yi hailed from Wuyang in Sichuan, and Zhang Daoling and Zhang Lu originated from Feng in Pei before moving to Shu and Hanzhong.</figcaption>
+  <figcaption>Geographic distances behind the genealogical doubts: Zhang Liang's documented sixth generation descendant Zhang Qianqiu lived at Yangling near Chang'an (62 BCE), whereas Zhang Hao and Zhang Yi hailed from Wuyang in Sichuan, and Zhang Daoling and Zhang Lu originated from Feng in Pei before moving to Shu and Hanzhong.</figcaption>
 </figure>
 
 I tried one more sum. Zhang Liang's father died in 250 BCE, so Zhang Liang was born around then at the latest, and nearly three hundred years passed before the birth of Zhang Hao. With only six generations between them, each would have to average close to fifty years. One or two late births are ordinary. Six in a row are a strain.

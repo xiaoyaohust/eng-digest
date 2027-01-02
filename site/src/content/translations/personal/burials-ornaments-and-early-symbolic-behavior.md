@@ -80,7 +80,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/burials-ornaments-and-early-symbolic-behavior/upper-cave-zhoukoudian-site.webp" width="1280" height="960" alt="北京周口店龙骨山山顶洞遗址现场，20世纪30年代裴文中在此发掘出人类骨骼、红色赭石粉、穿孔兽牙、骨针与海蚶壳饰物。" loading="lazy" decoding="async" />
-  <figcaption>北京周口店龙骨山山顶洞遗址。20 世纪 30 年代发掘中，洞内下室及周边出土了多具早期现代人头骨、红色铁氧化物粉末、穿孔兽牙、海蚶壳饰物与磨制骨针。摄影：Mutt，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+  <figcaption>北京周口店龙骨山山顶洞遗址。20 世纪 30 年代发掘中，洞内下室及周边出土了多具早期现代人头骨、红色铁氧化物粉末、穿孔兽牙、海蚶壳饰物与磨制骨针。摄影：Mutt，来源 Wikimedia Commons，CC BY SA 4.0。</figcaption>
 </figure>
 
 <figure>

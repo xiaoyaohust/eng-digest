@@ -24,7 +24,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/why-fragile-human-infants-survived/lucy-bipedal-pelvis-skeleton.webp" width="1400" height="933" alt="距今约 320 万年前南方古猿「露西」化石骨架模型（日内瓦自然史博物馆藏），清晰可见适应直立行走而改形的短宽骨盆。" loading="lazy" decoding="async" />
-  <figcaption>约 320 万年前南方古猿「露西」化石骨架模型（日内瓦自然史博物馆藏）：清晰呈现人类祖先为直立行走而显著改形的骨盆，正是「产科困境」与人类新生儿晚熟演化讨论的解剖起点。摄影：Rama，来源 Wikimedia Commons，CC BY-SA 3.0 fr。</figcaption>
+  <figcaption>约 320 万年前南方古猿「露西」化石骨架模型（日内瓦自然史博物馆藏）：清晰呈现人类祖先为直立行走而显著改形的骨盆，正是「产科困境」与人类新生儿晚熟演化讨论的解剖起点。摄影：Rama，来源 Wikimedia Commons，CC BY SA 3.0 fr。</figcaption>
 </figure>
 
 <figure>

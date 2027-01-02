@@ -31,8 +31,8 @@ draft: false
 周口店位于今天北京西南的房山一带。它靠近山地与平原的过渡地带，石灰岩中的裂隙和洞穴，为骨骼与沉积物提供了能够积存的空间。第一地点最初是一处洞穴系统的一部分，后来洞顶坍塌、沉积暴露，今天看到的遗址面貌，与古人类活动时并不相同。
 
 <figure>
-  <img src="/images/personal/zhoukoudian-peking-man-and-homo-erectus/zhoukoudian-mountain-plain-map.webp" width="1400" height="1137" alt="北京西南房山周口店地理区位图，展示龙骨山位于太行山—西山石灰岩山地与华北平原过渡带的空间位置。" loading="lazy" decoding="async" />
-  <figcaption>周口店（龙骨山）地理区位图：遗址位于北京西南房山，正处太行山—西山石灰岩丘陵与华北冲积平原交界处，山地洞穴与平原水源、动植物资源皆在活动范围之内。</figcaption>
+  <img src="/images/personal/zhoukoudian-peking-man-and-homo-erectus/zhoukoudian-mountain-plain-map.webp" width="1400" height="1137" alt="北京西南房山周口店地理区位图，展示龙骨山位于太行山、西山石灰岩山地与华北平原过渡带的空间位置。" loading="lazy" decoding="async" />
+  <figcaption>周口店（龙骨山）地理区位图：遗址位于北京西南房山，正处太行山、西山石灰岩丘陵与华北冲积平原交界处，山地洞穴与平原水源、动植物资源皆在活动范围之内。</figcaption>
 </figure>
 
 这种地理位置关系到资源，也关系到记录的形成。周围不同地形可以提供石料、动物与植物资源，洞穴则可能被人和其他动物在不同时期利用。山地、平原和水系相互接近，使环境具有多样性，但并不表示每个时期的气候、植被和水源都与今天一样。解释具体活动，还要回到相应层位。
@@ -125,7 +125,7 @@ Goldberg、Weiner 等人 2001 年的[遗址形成过程研究](https://doi.org/1
 
 <figure>
   <img src="/images/personal/zhoukoudian-peking-man-and-homo-erectus/giant-hyena-pachycrocuta.webp" width="975" height="1300" alt="更新世硕鬣狗（中国短吻硕鬣狗）头骨化石标本，现藏安徽博物院。" loading="lazy" decoding="async" />
-  <figcaption>更新世硕鬣狗（中国短吻硕鬣狗）头骨化石，现藏安徽博物院。周口店第一地点的埋藏学研究表明，除人类活动外，大型硕鬣狗也曾利用洞穴并啃咬骨骼。摄影：Dlyj0604，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+  <figcaption>更新世硕鬣狗（中国短吻硕鬣狗）头骨化石，现藏安徽博物院。周口店第一地点的埋藏学研究表明，除人类活动外，大型硕鬣狗也曾利用洞穴并啃咬骨骼。摄影：Dlyj0604，来源 Wikimedia Commons，CC BY SA 4.0。</figcaption>
 </figure>
 
 【史料存在争议】不同研究对人、食肉动物及自然搬运各占多大作用，提出过不同解释。食肉动物处理过骨头，不能消除同一遗址中的人工石器；存在人工石器，也不能让全部兽骨都变成人类猎获物。更合理的工作方式，是在具体层位和具体材料上检验不同过程能否同时存在。
@@ -145,7 +145,7 @@ Goldberg、Weiner 等人 2001 年的[遗址形成过程研究](https://doi.org/1
 
 <figure>
   <img src="/images/personal/zhoukoudian-peking-man-and-homo-erectus/zhoukoudian-stone-scraper.webp" width="1400" height="933" alt="北京周口店遗址出土的旧石器时代早期打制石刮削器。" loading="lazy" decoding="async" />
-  <figcaption>北京周口店遗址出土的旧石器时代早期石刮削器，边缘可见清晰修理痕迹，代表了第一地点大量以脉石英、燧石制作的石片石器组合。摄影：Editor at Large，来源 Wikimedia Commons，CC BY-SA 2.5。</figcaption>
+  <figcaption>北京周口店遗址出土的旧石器时代早期石刮削器，边缘可见清晰修理痕迹，代表了第一地点大量以脉石英、燧石制作的石片石器组合。摄影：Editor at Large，来源 Wikimedia Commons，CC BY SA 2.5。</figcaption>
 </figure>
 
 这里的技术讨论要保留实际任务。一个形状不规则的石片，可能已经足以切割或刮削，不必加工成现代人觉得整齐的形状。石料本身的破裂性质也影响成品。不能简单把“看起来粗糙”换成“完全不会计划”，更不能假定每种形状都只有一种固定用途。

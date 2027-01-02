@@ -21,8 +21,8 @@ draft: false
 《世说新语》成于五世纪的南朝刘宋，通常归于临川王刘义庆编撰。它收录的故事主要涉及东汉后期到东晋的人物。《宋书》记载，刘义庆身边聚集过袁淑、鲍照等文士。至于哪些人参加了这部书的编写，各自做了什么，缺少能把工作落实到个人的材料。可以确定的是，刘宋的书写者在回望一个已经过去的时代，离东晋尚近，离曹氏兄弟则远得多。 [《宋书》卷五十一](https://zh.wikisource.org/zh-hant/宋書/卷51)、[密歇根大学出版社的英译本介绍](https://press.umich.edu/Books/S/Shih-shuo-Hsin-yue)
 
 <figure>
-  <img src="/images/personal/reading-the-shishuo-xinyu-as-history/six-dynasties-celadon-tripod.webp" width="1287" height="1300" alt="南朝青瓷三足温酒器（公元 500—580 年，维多利亚与阿尔伯特博物馆藏），直观呈现刘宋至萧梁士族宴饮清谈的物质生活。" loading="lazy" decoding="async" />
-  <figcaption>南朝青瓷三足温酒器（维多利亚与阿尔伯特博物馆藏）：直观映照出五至六世纪南朝士族饮酒赋诗、清谈品评人物的日常雅集生活。摄影：Osama Shukir Muhammed Amin，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+  <img src="/images/personal/reading-the-shishuo-xinyu-as-history/six-dynasties-celadon-tripod.webp" width="1287" height="1300" alt="南朝青瓷三足温酒器（公元 500至580 年，维多利亚与阿尔伯特博物馆藏），直观呈现刘宋至萧梁士族宴饮清谈的物质生活。" loading="lazy" decoding="async" />
+  <figcaption>南朝青瓷三足温酒器（维多利亚与阿尔伯特博物馆藏）：直观映照出五至六世纪南朝士族饮酒赋诗、清谈品评人物的日常雅集生活。摄影：Osama Shukir Muhammed Amin，来源 Wikimedia Commons，CC BY SA 4.0。</figcaption>
 </figure>
 
 人物在书中反复出现，故事却按〈德行〉〈言语〉〈雅量〉〈任诞〉等题目归在一起。同一个人在一篇中显得从容，在另一篇中可能脾气很坏。编者经常省去来龙去脉，只留下能让在场人重新评价他的那句话、那个动作。〈雅量〉里的王戎看见路旁李树果实累累，别人争先去摘，他留在原地。他猜，长在路边还能剩这么多果子，味道大概不好。果子尝起来果然是苦的。一棵树、一群孩子和一个反应，已经够写一段人物小传了。 [《世说新语·雅量》](https://www.shidianguji.com/zh/book/SK2013/chapter/1l9og0bx6xkj7)
@@ -38,7 +38,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/reading-the-shishuo-xinyu-as-history/shishuo-jiangnan-geography-map.webp" width="1400" height="1165" alt="《世说新语》东晋江南地理图，标示淝水战场（383 年）、建康朝廷（谢安弈棋与王导府邸）以及王徽之雪夜自山阴（绍兴）乘舟溯剡溪访戴逵于剡地（嵊州）的真实水道距离。" loading="lazy" decoding="async" />
-  <figcaption>《世说新语》核心故事地理图：捷报自淮上淝水送抵建康谢安案前，而王徽之「雪夜访戴」则实有可考水道——自会稽山阴（今绍兴）乘小舟连夜南溯曹娥江（剡溪）至剡地（今嵊州）。</figcaption>
+  <figcaption>《世说新语》核心故事地理图：捷报自淮上淝水送抵建康谢安案前，而王徽之「雪夜访戴」则实有可考水道、自会稽山阴（今绍兴）乘小舟连夜南溯曹娥江（剡溪）至剡地（今嵊州）。</figcaption>
 </figure>
 
 故事有地名，也有人物。《晋书》能补上王徽之的家世和官历，传里同样收了这一段。两处文字相近，究竟各自取自什么旧材料，还要另外查。今天能把山阴和剡地标在地图上，却很难核实王徽之在哪一夜登舟、有谁掌船，甚至难以确定这番话的原貌。故事把漫长、费力的出行留在正文里，恰好能让最后一句显出分量。至于那位船夫如何看这趟差事，书里没有他的声音。 [《晋书》卷八十](https://zh.wikisource.org/wiki/晉書/卷080)

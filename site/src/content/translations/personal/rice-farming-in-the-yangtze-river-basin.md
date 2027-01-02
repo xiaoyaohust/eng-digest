@@ -79,11 +79,11 @@ draft: false
 
 <figure>
   <img src="/images/personal/rice-farming-in-the-yangtze-river-basin/bashidang-bone-spade.webp" width="1400" height="771" alt="湖南澧县八十垱遗址（彭头山文化）出土的新石器时代早期骨铲，现藏湖南博物院。" loading="lazy" decoding="async" />
-  <figcaption>湖南澧县八十垱遗址（彭头山文化）出土骨铲（湖南博物院藏）。该遗址在饱水堆积中保存了一万五千余粒早期稻谷及配套木骨农具，是长江中游早期稻作的重要实证。摄影：Gary Lee Todd，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+  <figcaption>湖南澧县八十垱遗址（彭头山文化）出土骨铲（湖南博物院藏）。该遗址在饱水堆积中保存了一万五千余粒早期稻谷及配套木骨农具，是长江中游早期稻作的重要实证。摄影：Gary Lee Todd，来源 Wikimedia Commons，CC BY SA 4.0。</figcaption>
 </figure>
 
 <figure>
-  <img src="/images/personal/rice-farming-in-the-yangtze-river-basin/yangtze-rice-origins-map.webp" width="1400" height="1028" alt="长江流域与淮河上游早期稻作起源遗址分布图，标示中游澧阳平原的彭头山、八十垱与城头山，下游钱塘江—太湖区的上山、跨湖桥、河姆渡、田螺山、马家浜、草鞋山，以及淮河上游贾湖。" loading="lazy" decoding="async" />
+  <img src="/images/personal/rice-farming-in-the-yangtze-river-basin/yangtze-rice-origins-map.webp" width="1400" height="1028" alt="长江流域与淮河上游早期稻作起源遗址分布图，标示中游澧阳平原的彭头山、八十垱与城头山，下游钱塘江、太湖区的上山、跨湖桥、河姆渡、田螺山、马家浜、草鞋山，以及淮河上游贾湖。" loading="lazy" decoding="async" />
   <figcaption>长江中下游与淮河上游早期稻作驯化核心遗址分布图（约距今 1 万至 5500 年）：涵盖洞庭湖西北澧阳平原（彭头山、八十垱、城头山）、钱塘江与太湖低地（上山、跨湖桥、河姆渡、田螺山、草鞋山）及淮河上游贾湖。</figcaption>
 </figure>
 
@@ -115,7 +115,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/rice-farming-in-the-yangtze-river-basin/oryza-sativa-mature-rice.webp" width="1400" height="928" alt="成熟期驯化亚洲栽培稻（Oryza sativa）稻穗特写，饱满稻粒紧密着生于穗轴而不易自然脱落。" loading="lazy" decoding="async" />
-  <figcaption>成熟期栽培稻（Oryza sativa）稻穗，籽粒饱满且成熟后不易自然落粒。在田螺山、河姆渡与马家浜漫长的数千年栽培史中，不落粒小穗基部性状系逐步演化定型。摄影：Augustus Binu，来源 Wikimedia Commons，CC BY-SA 3.0。</figcaption>
+  <figcaption>成熟期栽培稻（Oryza sativa）稻穗，籽粒饱满且成熟后不易自然落粒。在田螺山、河姆渡与马家浜漫长的数千年栽培史中，不落粒小穗基部性状系逐步演化定型。摄影：Augustus Binu，来源 Wikimedia Commons，CC BY SA 3.0。</figcaption>
 </figure>
 
 <figure>
@@ -147,7 +147,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/rice-farming-in-the-yangtze-river-basin/hemudu-rattan-bound-bone-spade.webp" width="868" height="1300" alt="浙江余姚河姆渡遗址饱水层出土的带木柄藤条捆绑骨耜，直观展示长江下游湿地稻田翻土工具的装柄结构。" loading="lazy" decoding="async" />
-  <figcaption>浙江余姚河姆渡遗址出土的带木柄藤条绑缚骨耜：完整保存的捆扎方式直观展示了长江下游先民如何利用大型兽类肩胛骨翻垦松软湿地泥田。摄影：Siyuwj，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+  <figcaption>浙江余姚河姆渡遗址出土的带木柄藤条绑缚骨耜：完整保存的捆扎方式直观展示了长江下游先民如何利用大型兽类肩胛骨翻垦松软湿地泥田。摄影：Siyuwj，来源 Wikimedia Commons，CC BY SA 4.0。</figcaption>
 </figure>
 
 翻土的工具在河姆渡文化的遗址里出了许多，是用水牛一类大型动物的肩胛骨做成的，后人用古书里的“耜”字叫它**骨耜**。这个名称很容易让人以为每一件都是锹。Xie 等人照样子复制了一批，拿去翻地、刮皮、处理植物，再比较磨痕，结论是出土的这类骨器里用来翻土的不超过一半，而且入土不深，也不耐用。骨耜能够证明有人在翻地，却不能单独证明河姆渡是一个以农为生的社会。[Xie 等人论河姆渡骨耜的功能](https://doi.org/10.1007/s10816-015-9271-x)

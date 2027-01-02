@@ -26,7 +26,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/sea-peoples/bronze-age-east-med-network-map.webp" width="1400" height="1165" alt="公元前 1200 年前后东地中海青铜时代晚期剧变地理图，标示安纳托利亚的哈图沙与戈尔迪翁、爱琴海迈锡尼、卢卡、塞浦路斯（阿拉西亚）、乌加里特、卡迭石、亚实基伦（非利士古 DNA 采样点）以及埃及尼罗河三角洲、卡尔纳克与麦地那哈布神庙。" loading="lazy" decoding="async" />
-  <figcaption>公元前 1200 年前后东地中海青铜时代危机地理图：塞浦路斯（阿拉西亚）、乌加里特与赫梯都城哈图沙（邻近戈尔迪翁树轮显示严重干旱）由海陆粮铜贸易相连；埃及卡尔纳克与麦地那哈布神庙记录了战事，南黎凡特港口亚实基伦则出土了含南欧祖源信号的铁器早期婴儿古 DNA。</figcaption>
+  <figcaption>公元前 1200 年前后东地中海青铜时代危机地理图：塞浦路斯（阿拉西亚）、乌加里特与赫梯都城哈图沙（邻近戈尔迪翁树轮显示严重干旱）由海陆粮铜贸易相连，埃及卡尔纳克与麦地那哈布神庙记录了战事，南黎凡特港口亚实基伦则出土了含南欧祖源信号的铁器早期婴儿古 DNA。</figcaption>
 </figure>
 
 国王在信里交代自家人马去了哪里，颇能看出这座城市的处境。乌加里特是赫梯的属国，王室的统治得到赫梯大王承认，也得向他进贡。平日里，国王可以把船和人派到很远的地方。等到沿岸城镇起火，这些远在外地的人手一时回不来，要弄清海面上的动静，他还得跟对岸通消息。
@@ -57,7 +57,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/sea-peoples/medinet-habu-temple-courtyard.webp" width="1400" height="990" alt="埃及卢克索拉美西斯三世麦地那哈布神庙庭院与石刻壁画墙体，正是记述「海上民族」名单与水陆大战的 monumental 碑刻所在。" loading="lazy" decoding="async" />
-  <figcaption>埃及卢克索拉美西斯三世麦地那哈布神庙庭院：神庙外壁镌刻着拉美西斯三世第八年抗击佩莱塞特、舍克莱什等海上联军的铭文与宏大浮雕。摄影：Marc Ryckaert，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+  <figcaption>埃及卢克索拉美西斯三世麦地那哈布神庙庭院：神庙外壁镌刻着拉美西斯三世第八年抗击佩莱塞特、舍克莱什等海上联军的铭文与宏大浮雕。摄影：Marc Ryckaert，来源 Wikimedia Commons，CC BY SA 4.0。</figcaption>
 </figure>
 
 <figure>
@@ -82,7 +82,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/sea-peoples/hattusa-hittite-ruins.webp" width="1400" height="928" alt="安纳托利亚内陆赫梯帝国都城哈图沙石砌遗址全景，该城在公元前 1200 年前后与乌加里特同期陷入废弃。" loading="lazy" decoding="async" />
-  <figcaption>赫梯帝国都城哈图沙遗址（今土耳其安纳托利亚中部）：公元前 1200 年前后在连年严重干旱与沿海属国补给中断的多重压力下遭废弃。摄影：Carole Raddato，来源 Wikimedia Commons，CC BY-SA 2.0。</figcaption>
+  <figcaption>赫梯帝国都城哈图沙遗址（今土耳其安纳托利亚中部）：公元前 1200 年前后在连年严重干旱与沿海属国补给中断的多重压力下遭废弃。摄影：Carole Raddato，来源 Wikimedia Commons，CC BY SA 2.0。</figcaption>
 </figure>
 
 <figure>

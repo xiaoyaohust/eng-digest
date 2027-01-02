@@ -117,8 +117,8 @@ Denisovans consequently began primarily as a population recognized through molec
 In 2018, Slon and colleagues' analysis of another bone fragment from Denisova Cave supported an individual with a Neanderthal mother and a Denisovan father. This supplied specific evidence of parentage, making reproductive contact between different archaic populations more directly observable. [The study](https://www.nature.com/articles/s41586-018-0455-x) demonstrates the possibility of gene flow after divergence.
 
 <figure>
-  <img src="/images/personal/fossils-ancient-dna-and-human-origins/denisova-11-hybrid-bone.webp" width="682" height="640" alt="The tiny bone fragment Denisova 11 from Denisova Cave, Siberia, identified via collagen screening and ancient DNA as a first-generation offspring of a Neanderthal mother and Denisovan father." loading="lazy" decoding="async" />
-  <figcaption>The tiny bone fragment Denisova 11 from Denisova Cave—unidentifiable by shape alone—which ancient DNA showed belonged to an individual with a Neanderthal mother and a Denisovan father, proving reproductive contact between archaic lineages. Photo by Buckley et al. via Wikimedia Commons, CC BY-SA 4.0.</figcaption>
+  <img src="/images/personal/fossils-ancient-dna-and-human-origins/denisova-11-hybrid-bone.webp" width="682" height="640" alt="The tiny bone fragment Denisova 11 from Denisova Cave, Siberia, identified via collagen screening and ancient DNA as a first generation offspring of a Neanderthal mother and Denisovan father." loading="lazy" decoding="async" />
+  <figcaption>The tiny bone fragment Denisova 11 from Denisova Cave, unidentifiable by shape alone, which ancient DNA showed belonged to an individual with a Neanderthal mother and a Denisovan father, proving reproductive contact between archaic lineages. Photo by Buckley et al. via Wikimedia Commons, CC BY SA 4.0.</figcaption>
 </figure>
 
 The finding challenges diagrams of human evolution whose branches separate and never reconnect. Divergence and exchange can coexist. One individual of mixed parentage, however, cannot establish contact rates in every region. Moving from that individual's parentage to the locations, dates, and scale of repeated exchange between populations requires more material.
@@ -146,8 +146,8 @@ In 2020, Denisovan mitochondrial DNA from cave sediments added a different sourc
 In 2024, protein analysis assigned a rib fragment from the cave to Denisovans, with its layer dated to approximately 48,000 to 32,000 years ago. [Xia Huan and colleagues' study](https://www.nature.com/articles/s41586-024-07612-9) added skeletal evidence that could be related to archaeological context. The mandible, sedimentary DNA, and rib supply evidence from different times and materials. Connecting them does not fill every generation in a continuous population history.
 
 <figure>
-  <img src="/images/personal/fossils-ancient-dna-and-human-origins/baishiya-karst-cave-tools.webp" width="1213" height="1300" alt="Stone and bone artifacts excavated from Denisovan-bearing layers in Baishiya Karst Cave, Xiahe, Gansu on the northeastern Tibetan Plateau." loading="lazy" decoding="async" />
-  <figcaption>Artifacts excavated from Baishiya Karst Cave in Xiahe, Gansu, where ancient proteins on the Xiahe mandible and rib fragment, together with sediment DNA, document Denisovan presence at high altitude across tens of thousands of years. Photo by Huan Xia et al. via Wikimedia Commons, CC BY-SA 4.0.</figcaption>
+  <img src="/images/personal/fossils-ancient-dna-and-human-origins/baishiya-karst-cave-tools.webp" width="1213" height="1300" alt="Stone and bone artifacts excavated from Denisovan bearing layers in Baishiya Karst Cave, Xiahe, Gansu on the northeastern Tibetan Plateau." loading="lazy" decoding="async" />
+  <figcaption>Artifacts excavated from Baishiya Karst Cave in Xiahe, Gansu, where ancient proteins on the Xiahe mandible and rib fragment, together with sediment DNA, document Denisovan presence at high altitude across tens of thousands of years. Photo by Huan Xia et al. via Wikimedia Commons, CC BY SA 4.0.</figcaption>
 </figure>
 
 ## Harbin brought a morphological name into comparison with molecular results
@@ -156,7 +156,7 @@ The relatively complete Harbin cranium permits comparison of many cranial featur
 
 <figure>
   <img src="/images/personal/fossils-ancient-dna-and-human-origins/harbin-cranium-molecular-link.webp" width="909" height="987" alt="The Harbin cranium (Homo longi holotype), showing complete cranial vault, brow ridge, orbits, and upper jaw examined in 2025 ancient protein and calculus mtDNA studies." loading="lazy" decoding="async" />
-  <figcaption>The Harbin cranium, named Homo longi in 2021 on morphological grounds and linked to Denisovans in 2025 through ancient proteins and dental-calculus mitochondrial DNA—illustrating how skeletal morphology and molecular evidence test one another. Image from Fu et al. (2025) via Wikimedia Commons, CC BY 4.0.</figcaption>
+  <figcaption>The Harbin cranium, named Homo longi in 2021 on morphological grounds and linked to Denisovans in 2025 through ancient proteins and dental calculus mitochondrial DNA, illustrating how skeletal morphology and molecular evidence test one another. Image from Fu et al. (2025) via Wikimedia Commons, CC BY 4.0.</figcaption>
 </figure>
 
 Two studies in 2025 changed the available comparisons. [Ancient proteins reported in Science](https://doi.org/10.1126/science.adu9677) linked the Harbin individual with known Denisovan reference material. [Research published in Cell](https://doi.org/10.1016/j.cell.2025.05.040) recovered mitochondrial DNA from dental calculus, also supporting Denisovan affinity. Agreement between different molecular sources added support beyond an isolated morphological resemblance.
@@ -187,8 +187,8 @@ Progress in molecular research can give the impression that ancient genomes alre
 The deep history of modern humans also requires ancient specimens for testing. In 2013, Fu Qiaomei and colleagues published DNA analysis of an approximately 40,000 year old individual from Tianyuan Cave near Beijing, recovering mitochondrial and partial nuclear information. [The original paper](https://doi.org/10.1073/pnas.1221359110) introduced an ancient person with a location and age into the comparison. This supplied a direct reference beyond inferences from living populations. It remained one individual, rather than a representative of everyone then living within China.
 
 <figure>
-  <img src="/images/personal/fossils-ancient-dna-and-human-origins/tianyuan-man-ivpp-fossil.webp" width="1400" height="922" alt="Fossil mandible and skeletal remains of the ~40,000-year-old early modern human from Tianyuan Cave, Beijing, displayed at the IVPP." loading="lazy" decoding="async" />
-  <figcaption>Fossil remains of the ~40,000-year-old early modern human from Tianyuan Cave near Beijing (IVPP), the first Late Pleistocene human genome sequenced from mainland East Asia. Photo by Jonathan Chen via Wikimedia Commons, CC BY 4.0.</figcaption>
+  <img src="/images/personal/fossils-ancient-dna-and-human-origins/tianyuan-man-ivpp-fossil.webp" width="1400" height="922" alt="Fossil mandible and skeletal remains of the ~40,000 year old early modern human from Tianyuan Cave, Beijing, displayed at the IVPP." loading="lazy" decoding="async" />
+  <figcaption>Fossil remains of the ~40,000 year old early modern human from Tianyuan Cave near Beijing (IVPP), the first Late Pleistocene human genome sequenced from mainland East Asia. Photo by Jonathan Chen via Wikimedia Commons, CC BY 4.0.</figcaption>
 </figure>
 
 Ancestry components in statistical analyses also depend on the references and models chosen. If an important ancient population has not been sampled, a model may use a relatively close available reference to represent it. The colored proportions in a figure need not correspond to a past tribe whose name, boundaries, and composition are independently known. Colors must be interpreted through model definitions and the scope of the material.

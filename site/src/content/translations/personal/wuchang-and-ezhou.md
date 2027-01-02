@@ -22,7 +22,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/wuchang-and-ezhou/sun-quan-yangtze-corridor-map.webp" width="1400" height="845" alt="孙吴长江中下游政治地理走廊图，标示公安（荆州）、汉水入江处的夏口（今武汉武昌）、孙权称帝之武昌（古鄂县/今鄂州）、梁子湖（武昌鱼产地）以及下游建业（今南京）。" loading="lazy" decoding="async" />
-  <figcaption>孙吴长江中下游枢纽地理图（221—229 年）：古鄂县（孙权改名武昌、今鄂州）扼守长江中腰，西控新得荆州公安、东接江东建业（南京），紧邻汉口夏口城（今武汉武昌）与南侧梁子湖（团头鲂产地）。</figcaption>
+  <figcaption>孙吴长江中下游枢纽地理图（221至229 年）：古鄂县（孙权改名武昌、今鄂州）扼守长江中腰，西控新得荆州公安、东接江东建业（南京），紧邻汉口夏口城（今武汉武昌）与南侧梁子湖（团头鲂产地）。</figcaption>
 </figure>
 
 <figure style="max-width: 440px; margin-inline: auto;">
@@ -34,7 +34,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/wuchang-and-ezhou/yellow-crane-tower-snake-hill.webp" width="1400" height="1051" alt="耸立于武汉武昌蛇山之巅的黄鹤楼，其所在正是公元 223 年孙吴筑夏口城俯瞰江汉交汇处的战略制高点。" loading="lazy" decoding="async" />
-  <figcaption>武汉武昌蛇山黄鹤楼实景：223 年孙吴在此营建扼守汉水入江口的夏口城，隋唐以后称鄂州、元明清设为武昌府治，最终演变为今日武汉的武昌。摄影：Josep Panadero，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+  <figcaption>武汉武昌蛇山黄鹤楼实景：223 年孙吴在此营建扼守汉水入江口的夏口城，隋唐以后称鄂州、元明清设为武昌府治，最终演变为今日武汉的武昌。摄影：Josep Panadero，来源 Wikimedia Commons，CC BY SA 4.0。</figcaption>
 </figure>
 
 229年，孙权在武昌称帝，当年又把都城迁到建业，也就是今天的南京。他留下陆逊辅佐太子孙登，处理武昌方面的事务。武昌因迁都失去了皇帝常驻的地位，仍有人负责当地的军政。几十年后，孙皓在265年听取西陵督步阐的建议，将都城搬回武昌，并派丁固、诸葛靓留守建业，次年又移回建业。同一个地方在不同时期承担过不同的任务，武昌县的名称则继续沿用。 [《三国志·吴主传》](https://zh.wikisource.org/wiki/三國志/卷47)、[《三国志·三嗣主传》](https://zh.wikisource.org/wiki/三國志/卷48)

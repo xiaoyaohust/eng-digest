@@ -24,7 +24,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/huan-wen-and-xie-an/eastern-jin-huan-wen-campaigns-map.webp" width="1400" height="823" alt="东晋荆扬对峙与桓温、谢安战略地理图，标示桓温大本营荆州（江陵）、347 年灭成汉入成都、三次北伐目标长安/洛阳与枋头、建康（新亭）、谢安隐居地会稽东山以及 383 年淝水战场。" loading="lazy" decoding="async" />
-  <figcaption>东晋荆扬格局与桓温、谢安战局地理图：桓温坐镇长江上游荆州（江陵），西灭成都成汉（347 年）并三次北伐直指关中、洛阳与枋头；谢安则自会稽东山入朝，依托建康—新亭朝廷中枢周旋，并于 383 年筹划淝水大捷。</figcaption>
+  <figcaption>东晋荆扬格局与桓温、谢安战局地理图：桓温坐镇长江上游荆州（江陵），西灭成都成汉（347 年）并三次北伐直指关中、洛阳与枋头，谢安则自会稽东山入朝，依托建康、新亭朝廷中枢周旋，并于 383 年筹划淝水大捷。</figcaption>
 </figure>
 
 桓温能在士族的圈子里行动自如。郗超参与他的机密，王坦之做过他的长史，王羲之曾致书殷浩，劝他顾全内外的关系。〈言语〉还写桓温与刘惔一同听讲《礼记》，讲起自己的玄学体会，刘惔当场挑剔。谢安在东山有了名声，弟弟谢万兵败被废后，他应桓温之聘做了司马。后来他与王坦之共扶幼主。谢安从桓温的幕府走到与他相持的朝廷，正好说明门第、名望、幕府资历和官职如何交织。 [《世说新语·言语》](https://zh.wikisource.org/wiki/世說新語/言語)、[《世说新语·方正》](https://zh.wikisource.org/wiki/世說新語/方正)、[《晋书》谢安传](https://zh.wikisource.org/wiki/晉書/卷079)、[《晋书》王羲之传](https://zh.wikisource.org/wiki/晉書/卷080)
@@ -64,7 +64,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/huan-wen-and-xie-an/eastern-jin-celadon-ewer.webp" width="1300" height="1300" alt="东晋黑釉鸡首壶，为《世说新语》所处江南士族宴饮与礼仪生活最具代表性的瓷器器物之一。" loading="lazy" decoding="async" />
-  <figcaption>东晋黑釉鸡首壶，江南士族宴集与礼仪生活中极具时代辨识度的代表酒器，直观映照出《世说新语》新亭置酒、从容清谈的建康贵族器物世界。摄影：Editor at Large，来源 Wikimedia Commons，CC BY-SA 2.5。</figcaption>
+  <figcaption>东晋黑釉鸡首壶，江南士族宴集与礼仪生活中极具时代辨识度的代表酒器，直观映照出《世说新语》新亭置酒、从容清谈的建康贵族器物世界。摄影：Editor at Large，来源 Wikimedia Commons，CC BY SA 2.5。</figcaption>
 </figure>
 
 再往里是很难找到独立旁证的细节。〈言语〉的桓温在金城见旧柳，说“木犹如此，人何以堪”，攀枝落泪。〈贤媛〉正文称南康长公主持刃去见的是李势的妹妹，听了她的话便惭愧退去。刘注引《妒记》称她是李势的女儿，公主抛刀相抱，说“我见汝亦怜，何况老奴”，后来凝成了“我见犹怜”。同一场相见，连身份与收尾都变了。淝水捷报也有一个极传神的收尾。《世说》停在棋盘旁，折屐在《晋书》谢安传。木屐替谢安泄露了压下去的喜悦，正因写得好，更容易随传记流传。 [《世说新语·言语》](https://zh.wikisource.org/wiki/世說新語/言語)、[《世说新语·贤媛》](https://zh.wikisource.org/wiki/世說新語/賢媛)、[《世说新语·雅量》](https://zh.wikisource.org/wiki/世說新語/雅量)、[《晋书》谢安传](https://zh.wikisource.org/wiki/晉書/卷079)、[把《世说新语》放回历史里](/zh/personal/history-talks/reading-the-shishuo-xinyu-as-history/)

@@ -26,7 +26,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/sects-and-sovereignty-in-yitian/shaolin-mount-song-temple.webp" width="1400" height="933" alt="河南登封嵩山少林寺初祖庵古建筑，展现武侠与历史中名刹僧俗秩序的真实建筑依托。" loading="lazy" decoding="async" />
-  <figcaption>河南登封嵩山少林寺初祖庵古建：金庸在《倚天屠龙记》中围绕峨嵋、少林与武当铺陈的出家与俗家门规差异，皆脱胎于中国传统佛道名山寺院的真实秩序。摄影：Windmemories，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+  <figcaption>河南登封嵩山少林寺初祖庵古建：金庸在《倚天屠龙记》中围绕峨嵋、少林与武当铺陈的出家与俗家门规差异，皆脱胎于中国传统佛道名山寺院的真实秩序。摄影：Windmemories，来源 Wikimedia Commons，CC BY SA 4.0。</figcaption>
 </figure>
 
 服装和道具容易把这层分别盖住。影视里的冠帽、宽袍、拂尘会让人想起道姑，单凭这些物件很难判定角色的宗教身份。拂尘起初可以拂尘驱虫，佛教律藏准许僧人用拂子驱蚊，禅宗后来也有住持持拂上堂说法的仪式。道教同样把拂尘用作法器。峨眉山自身也有两重记忆。它早见于道教洞天的记述，唐末至两宋间，普贤道场的名声渐盛，山中长期佛道并存。佛门祖师坐镇峨嵋，有山岳信仰可依，银幕上又很容易唤起另一重印象。 [国立台湾历史博物馆藏拂尘](https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2006.003.0161)、[《佛光大辞典》“拂子”](https://www.fodizi.tw/f05/70907.html)、[韩坤《峨眉山佛教源流考》](https://www.social.uestc.edu.cn/article/doi/1008-8105%282010%2904-0035-05?viewType=citedby-info)、[《峨眉山及普贤道场研究》](https://dlbs.liberal.ntu.edu.tw/DLMBS/search/search_detail.jsp?seq=161584)

@@ -24,7 +24,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/gao-huan-and-yuwen-tai/eastern-western-wei-corridor-map.webp" width="1400" height="1165" alt="高欢（东魏/北齐）与宇文泰（西魏/北周）军事政治地理对峙图，标示六镇与平城、信都起兵、韩陵决战（532 年）、高欢双核心邺城与晋阳，对峙宇文泰关陇长安及沙苑、玉壁、邙山要冲，以及西魏南取巴蜀与江陵的战略扩展。" loading="lazy" decoding="async" />
-  <figcaption>东西魏对峙与高欢、宇文泰战略地理图：高欢自六镇起家，信都起兵、韩陵破敌后以邺城（朝廷）与晋阳（霸府）控扼关东与河东；宇文泰据长安重整关陇府兵，在沙苑、玉壁、邙山反复拉锯之余，率先南下攻取巴蜀与江陵扭转体量。</figcaption>
+  <figcaption>东西魏对峙与高欢、宇文泰战略地理图：高欢自六镇起家，信都起兵、韩陵破敌后以邺城（朝廷）与晋阳（霸府）控扼关东与河东，宇文泰据长安重整关陇府兵，在沙苑、玉壁、邙山反复拉锯之余，率先南下攻取巴蜀与江陵扭转体量。</figcaption>
 </figure>
 
 <figure>

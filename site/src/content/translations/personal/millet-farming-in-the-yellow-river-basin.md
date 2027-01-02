@@ -132,7 +132,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/millet-farming-in-the-yellow-river-basin/cishan-stone-quern-roller.webp" width="1400" height="933" alt="河北武安磁山文化四足石磨盘与石磨棒，用于加工粟黍谷物与橡果等植物食物。" loading="lazy" decoding="async" />
-  <figcaption>河北武安磁山文化石磨盘与石磨棒：与太行山东麓高台上的八十余座储粮窖穴相伴，直观展现八千年前华北早期粟黍种植与加工的技术装备。摄影：Windmemories，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+  <figcaption>河北武安磁山文化石磨盘与石磨棒：与太行山东麓高台上的八十余座储粮窖穴相伴，直观展现八千年前华北早期粟黍种植与加工的技术装备。摄影：Windmemories，来源 Wikimedia Commons，CC BY SA 4.0。</figcaption>
 </figure>
 
 **【史料/考古存在争议】** 磁山的年代更棘手。吕厚远等人测得的结果，把黍的储藏提前到距今约 10,300 至 8,700 年；早年发掘者用木炭测出的年代，要比这晚一千年以上。批评者的理由很具体：样品取自早已暴露的坑壁，没有经过按层位进行的发掘，粮食灰与坑的关系需要重新确认。赵志军认为这组新年代十分可疑，科恩（David Cohen）也主张先做地层和微形态研究再下结论。吕厚远等人自己也承认，这批材料里看不出从采集到栽培、从野生到驯化的过渡。眼下比较稳当的说法是，磁山人在距今约八千年前后已经大量储存黍，更早的部分有待新的发掘来检验。至于“一万年前的粮仓”和坑里原有多少万斤粮食，都不宜当作事实引用。[吕厚远等人论磁山的早期黍](https://doi.org/10.1073/pnas.0900158106) · [赵志军论中国农业起源的新材料](https://doi.org/10.1086/659308) · [科恩论中国农业的开端](https://doi.org/10.1086/659965)
@@ -147,7 +147,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/millet-farming-in-the-yellow-river-basin/xinglongwa-jar-millet-north.webp" width="634" height="994" alt="西辽河流域兴隆洼文化筒形平底陶罐，外壁饰压印几何纹饰。" loading="lazy" decoding="async" />
-  <figcaption>西辽河流域兴隆洼文化筒形陶罐。与同属该系统的内蒙古赤峰兴隆沟遗址（约距今 7650 年、浮选出逾 1400 粒炭化小米）年代相近，展现黄河流域以北另一处独立早期粟黍中心。摄影：Gary Lee Todd，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+  <figcaption>西辽河流域兴隆洼文化筒形陶罐。与同属该系统的内蒙古赤峰兴隆沟遗址（约距今 7650 年、浮选出逾 1400 粒炭化小米）年代相近，展现黄河流域以北另一处独立早期粟黍中心。摄影：Gary Lee Todd，来源 Wikimedia Commons，CC BY SA 4.0。</figcaption>
 </figure>
 
 数量说明了这些谷粒在生活里的分量。大地湾较早的地层里，考古队淘洗了一万二千多升土，只得到四十一粒黍。朱寨的坚果壳重约八克，所有种子加起来还不到两克。这时候的人知道黍，也收黍、存黍，很可能还种黍，可是他们的饭食主要还得靠坚果、野生植物和打猎捕鱼。[李海明等人论大地湾小米的直接测年](https://doi.org/10.1016/j.fmre.2025.12.013) · [Bestel 等人论朱寨的早期粟黍](https://doi.org/10.1177/0959683617721328)

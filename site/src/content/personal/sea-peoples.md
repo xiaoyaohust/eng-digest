@@ -63,7 +63,7 @@ Early in the twelfth century BCE, in the eighth year of Ramesses III, a temple i
 
 <figure>
   <img src="/images/personal/sea-peoples/medinet-habu-temple-courtyard.webp" width="1400" height="990" alt="Inscribed stone columns and carved walls of the mortuary temple of Ramesses III at Medinet Habu, Luxor, Egypt." loading="lazy" decoding="async" />
-  <figcaption>The mortuary temple of Ramesses III at Medinet Habu in Luxor, whose monumental exterior walls carry the Year 8 inscriptions and reliefs naming the Peleset, Shekelesh, Tjeker, Denyen, and Weshesh. Photo by Marc Ryckaert via Wikimedia Commons, CC BY-SA 4.0.</figcaption>
+  <figcaption>The mortuary temple of Ramesses III at Medinet Habu in Luxor, whose monumental exterior walls carry the Year 8 inscriptions and reliefs naming the Peleset, Shekelesh, Tjeker, Denyen, and Weshesh. Photo by Marc Ryckaert via Wikimedia Commons, CC BY SA 4.0.</figcaption>
 </figure>
 
 <figure>
@@ -88,7 +88,7 @@ One reason the idea of a single expedition has proved so attractive is that a su
 
 <figure>
   <img src="/images/personal/sea-peoples/hattusa-hittite-ruins.webp" width="1400" height="928" alt="Monumental stone ruins of Hattusa, the Hittite imperial capital in central Anatolia (modern Boğazkale, Turkey), abandoned around 1200 BCE." loading="lazy" decoding="async" />
-  <figcaption>Ruins of Hattusa, the inland Anatolian capital of the Hittite Empire, abandoned during the crisis around 1200 BCE amid multi-year drought and collapsing grain shipments from coastal vassals like Ugarit. Photo by Carole Raddato via Wikimedia Commons, CC BY-SA 2.0.</figcaption>
+  <figcaption>Ruins of Hattusa, the inland Anatolian capital of the Hittite Empire, abandoned during the crisis around 1200 BCE amid multi year drought and collapsing grain shipments from coastal vassals like Ugarit. Photo by Carole Raddato via Wikimedia Commons, CC BY SA 2.0.</figcaption>
 </figure>
 
 <figure>

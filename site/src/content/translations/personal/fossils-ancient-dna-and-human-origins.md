@@ -110,7 +110,7 @@ DNA 是可以携带遗传信息的分子。活细胞不断维护和修复它，�
 
 <figure>
   <img src="/images/personal/fossils-ancient-dna-and-human-origins/denisova-11-hybrid-bone.webp" width="682" height="640" alt="西伯利亚丹尼索瓦洞出土的微小碎骨标本 Denisova 11，经古蛋白筛选与古 DNA 分析确认其母亲为尼安德特人、父亲为丹尼索瓦人。" loading="lazy" decoding="async" />
-  <figcaption>丹尼索瓦洞出土的微小碎骨 Denisova 11：单凭外形完全无法辨认种属，却通过古基因测序证实其母亲是尼安德特人、父亲是丹尼索瓦人，直接证明不同古老人群之间发生过混血交流。图源：Buckley 等，Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+  <figcaption>丹尼索瓦洞出土的微小碎骨 Denisova 11：单凭外形完全无法辨认种属，却通过古基因测序证实其母亲是尼安德特人、父亲是丹尼索瓦人，直接证明不同古老人群之间发生过混血交流。图源：Buckley 等，Wikimedia Commons，CC BY SA 4.0。</figcaption>
 </figure>
 
 由此需要调整的，是把人类演化画成彼此永不相接的整齐枝条的习惯。分化与交流可以同时存在，但一个混合个体也不能给出所有地区的接触频率。由一个有明确双亲关系的个体，推到某两个人群在何地、何时、以多大规模反复交流，仍需要更多材料。
@@ -139,7 +139,7 @@ DNA 是可以携带遗传信息的分子。活细胞不断维护和修复它，�
 
 <figure>
   <img src="/images/personal/fossils-ancient-dna-and-human-origins/baishiya-karst-cave-tools.webp" width="1213" height="1300" alt="甘肃夏河白石崖溶洞丹尼索瓦人文化层出土的石制品与骨器标本。" loading="lazy" decoding="async" />
-  <figcaption>甘肃夏河白石崖溶洞出土的石器与骨制品：连同夏河下颌骨、肋骨残片的古蛋白与沉积物 DNA，共同证明丹尼索瓦人曾在青藏高原高海拔洞穴中活动数万年。图源：夏欢等，Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+  <figcaption>甘肃夏河白石崖溶洞出土的石器与骨制品：连同夏河下颌骨、肋骨残片的古蛋白与沉积物 DNA，共同证明丹尼索瓦人曾在青藏高原高海拔洞穴中活动数万年。图源：夏欢等，Wikimedia Commons，CC BY SA 4.0。</figcaption>
 </figure>
 
 ## 哈尔滨头骨把形态名称与分子结果放在一起

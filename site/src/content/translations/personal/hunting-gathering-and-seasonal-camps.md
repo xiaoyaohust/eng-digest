@@ -104,7 +104,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/hunting-gathering-and-seasonal-camps/southern-karst-cave-terrain.webp" width="1400" height="548" alt="华南喀斯特石灰岩峰林与河谷地貌景观，直观展现南方洞穴营地周边山地猎场与溪涧湿地交错的资源环境。" loading="lazy" decoding="async" />
-  <figcaption>华南喀斯特石灰岩峰林与河谷景观。与风大寒冷的华北旷野不同，南方喀斯特地貌提供了天然洞穴庇护所，洞外即可兼顾山地林间狩猎与溪涧湿地采集捕捞。摄影：Chensiyuan，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+  <figcaption>华南喀斯特石灰岩峰林与河谷景观。与风大寒冷的华北旷野不同，南方喀斯特地貌提供了天然洞穴庇护所，洞外即可兼顾山地林间狩猎与溪涧湿地采集捕捞。摄影：Chensiyuan，来源 Wikimedia Commons，CC BY SA 4.0。</figcaption>
 </figure>
 
 贵州桐梓马鞍山提供了同一地点的长时段比较。1986 和 1990 年进行过发掘，较新的研究把上文化单元约束在约 36,000 至 15,000 年前。这个跨度包含冰盛期前后，层位之间还有沉积间断的证据。动物考古组比较骨骼部位、切痕和死亡年龄，发现较晚的猎获以中型有蹄类为主，小动物的利用也比早期更显眼。环境改变、动物分布与人的取食习惯都有可能影响这个变化，洞前一次次留下的骨头样本只覆盖部分时段。这里可以谈猎物组成和处理方式的转变，证据还不足以给每一层都指定同一种季节用途。[马鞍山年代和地层复核](https://doi.org/10.16359/j.1000-3193/AAS.2021.0080) · [马鞍山动物考古](https://doi.org/10.1016/j.jas.2010.03.012)
@@ -124,7 +124,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/hunting-gathering-and-seasonal-camps/ohalo-ii-composite-sickles.webp" width="937" height="1300" alt="距今约 2.3 万年前西亚加利利湖畔奥哈洛二号遗址出土的收割野生谷物用复合镰刀石片标本，与晋西柿子滩形成跨大陆对照。" loading="lazy" decoding="async" />
-  <figcaption>距今约 2.3 万年前西亚加利利湖畔奥哈洛二号遗址出土的野生谷物收割复合石片镰刃：与末次冰盛期晋西柿子滩的野生禾草研磨相互印证，说明冰期采集者已开始密集利用野生植物。图源：Groman-Yaroslavski 等，Wikimedia Commons，CC BY 4.0。</figcaption>
+  <figcaption>距今约 2.3 万年前西亚加利利湖畔奥哈洛二号遗址出土的野生谷物收割复合石片镰刃：与末次冰盛期晋西柿子滩的野生禾草研磨相互印证，说明冰期采集者已开始密集利用野生植物。图源：Groman Yaroslavski 等，Wikimedia Commons，CC BY 4.0。</figcaption>
 </figure>
 
 冰期退去以后，东亚的水陆边界和动物、植物的季节分布继续变动。留下器物下次用、从固定落脚点出行、在一起处理大批食物，都是可在采集狩猎中逐步实践的办法。水洞沟第 12 地点常被放进这段历史，但它有一笔需要说明的年代修订。早期测年把它放在约 12,000 至 11,000 年前，后来的研究依据新测的骨样等，把主要文化层放到约 10,500 至 10,200 年前，已在全新世初。研究者把同层细石叶制品与磨石、骨器、野兔和原羚等遗存合起来看，提出基地营地与继续外出取物并存的解释。早年抢救性发掘未能为每一件遗物记录三维位置，分辨占用次数和持续多久有实际困难。[水洞沟第 12 地点年代与营地性质再研究](https://doi.org/10.15184/aqy.2021.9)

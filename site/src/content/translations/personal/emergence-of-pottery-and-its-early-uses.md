@@ -55,7 +55,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/emergence-of-pottery-and-its-early-uses/xianrendong-early-pottery-vessel.webp" width="1400" height="933" alt="江西万年仙人洞遗址出土的早期夹砂绳纹圆底陶罐，现藏中国国家博物馆。" loading="lazy" decoding="async" />
-  <figcaption>江西万年仙人洞遗址出土的早期夹砂绳纹陶器（中国国家博物馆藏）：厚壁与大量粗粒石英砂羼和料有助于无窑平地堆烧的陶器承受火塘反复受热而不易开裂。摄影：Zhangzhugang，来源 Wikimedia Commons，CC BY-SA 3.0。</figcaption>
+  <figcaption>江西万年仙人洞遗址出土的早期夹砂绳纹陶器（中国国家博物馆藏）：厚壁与大量粗粒石英砂羼和料有助于无窑平地堆烧的陶器承受火塘反复受热而不易开裂。摄影：Zhangzhugang，来源 Wikimedia Commons，CC BY SA 3.0。</figcaption>
 </figure>
 
 <figure>

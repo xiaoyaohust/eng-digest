@@ -51,7 +51,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/prehistory-sites-and-archaeological-evidence/yangshao-painted-vessel.webp" width="1400" height="1105" alt="仰韶文化彩陶双耳钵，施红黑两色矿物颜料纹饰，现藏维多利亚与阿尔伯特博物馆。" loading="lazy" decoding="async" />
-  <figcaption>仰韶系统彩陶双耳钵，以红黑矿物颜料绘出几何纹带，直观呈现近代中国史前考古最早识别出的彩陶遗存面貌。摄影：Osama Shukir Muhammed Amin，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+  <figcaption>仰韶系统彩陶双耳钵，以红黑矿物颜料绘出几何纹带，直观呈现近代中国史前考古最早识别出的彩陶遗存面貌。摄影：Osama Shukir Muhammed Amin，来源 Wikimedia Commons，CC BY SA 4.0。</figcaption>
 </figure>
 
 “仰韶文化”这个名称，后来成为考古学的分类名称。这里的文化，是研究者根据一定时空范围内反复出现的器物组合、制作习惯和遗迹特征建立的分析单位。它并不直接等于一个有明确国名的政权，也不能凭名称就认定属于某个古代民族。
@@ -99,7 +99,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/prehistory-sites-and-archaeological-evidence/longshan-eggshell-black-pottery.webp" width="600" height="800" alt="山东龙山文化蛋壳黑陶高柄杯，胎壁极薄、表面乌黑发亮。" loading="lazy" decoding="async" />
-  <figcaption>山东龙山文化蛋壳黑陶高柄杯，胎薄如壳、通体乌黑光亮，代表了城子崖发掘后进入视野的龙山黑陶传统。来源：Wikimedia Commons，CC BY-SA 3.0。</figcaption>
+  <figcaption>山东龙山文化蛋壳黑陶高柄杯，胎薄如壳、通体乌黑光亮，代表了城子崖发掘后进入视野的龙山黑陶传统。来源：Wikimedia Commons，CC BY SA 3.0。</figcaption>
 </figure>
 
 梁思永在这个问题上发挥了重要作用。他是梁启超之子，在哈佛接受过考古学训练，回国后进入史语所工作。他所掌握的田野方法，能够把器物比较放回具体的地层关系中。
@@ -134,7 +134,7 @@ flowchart TB
 
 <figure>
   <img src="/images/personal/prehistory-sites-and-archaeological-evidence/xianrendong-early-pottery.webp" width="1400" height="933" alt="江西万年仙人洞遗址出土的早期夹砂绳纹陶器，现藏中国国家博物馆。" loading="lazy" decoding="async" />
-  <figcaption>江西万年仙人洞遗址出土的早期夹砂绳纹陶器，现藏中国国家博物馆。仙人洞测年表明，陶器早在农耕与长期定居普及之前便已出现。摄影：Zhangzhugang，来源 Wikimedia Commons，CC BY-SA 3.0。</figcaption>
+  <figcaption>江西万年仙人洞遗址出土的早期夹砂绳纹陶器，现藏中国国家博物馆。仙人洞测年表明，陶器早在农耕与长期定居普及之前便已出现。摄影：Zhangzhugang，来源 Wikimedia Commons，CC BY SA 3.0。</figcaption>
 </figure>
 
 ## 河姆渡让食物和环境进入叙事
@@ -143,7 +143,7 @@ flowchart TB
 
 <figure>
   <img src="/images/personal/prehistory-sites-and-archaeological-evidence/hemudu-black-pottery-cauldron.webp" width="1027" height="1300" alt="浙江余姚河姆渡遗址出土的夹炭黑陶釜，圆底绳纹，用于炊煮。" loading="lazy" decoding="async" />
-  <figcaption>浙江余姚河姆渡文化夹炭黑陶釜，与大量木构建筑构件、骨器及稻谷遗存一同保存于长江下游水湿堆积之中。摄影：Editor at Large，来源 Wikimedia Commons，CC BY-SA 2.5。</figcaption>
+  <figcaption>浙江余姚河姆渡文化夹炭黑陶釜，与大量木构建筑构件、骨器及稻谷遗存一同保存于长江下游水湿堆积之中。摄影：Editor at Large，来源 Wikimedia Commons，CC BY SA 2.5。</figcaption>
 </figure>
 
 这里的地理条件同时影响生活与今天的知识。低地居民需要应对积水和潮湿，建筑方式与之有关；水湿堆积又使后来的研究者看见更多有机材料。一个地区留下木器，另一个地区主要留下石器，不能据此判定后者从来不会使用木材。保存差异必须先从历史差异中分辨出来。
@@ -169,7 +169,7 @@ flowchart TB
 
 <figure>
   <img src="/images/personal/prehistory-sites-and-archaeological-evidence/liangzhu-jade-cong-king.webp" width="1400" height="935" alt="浙江余杭反山12号墓出土的良渚文化「玉琮王」，外壁精雕神人兽面纹。" loading="lazy" decoding="async" />
-  <figcaption>浙江良渚古城反山12号墓出土的「玉琮王」，器表精雕神人兽面纹，与城墙、水利工程和等级墓地共同构成探讨良渚社会组织的核心实证。摄影：Siyuwj，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+  <figcaption>浙江良渚古城反山12号墓出土的「玉琮王」，器表精雕神人兽面纹，与城墙、水利工程和等级墓地共同构成探讨良渚社会组织的核心实证。摄影：Siyuwj，来源 Wikimedia Commons，CC BY SA 4.0。</figcaption>
 </figure>
 
 大型工程需要持续投入劳动，还要处理工程位置、施工顺序、材料和维护。它们使研究者能够讨论超出单个家庭的组织能力。墓葬规模与随葬品分布不均，又为社会差异提供另一类材料。把这些现象放在同一个年代与空间范围中比较，比单凭器物华美判断“文明程度”更有解释力。

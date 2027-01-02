@@ -155,8 +155,8 @@ draft: false
 把湖底钻取的沉积柱分段取样，可以观察材料随深度的变化。只有若干位置有可靠日期时，中间各层的年龄还需要估计，这就是年龄深度模型要处理的问题。若默认均匀沉积，就默认了单位厚度代表相近时间，而实际可能存在加速沉积、侵蚀或缺失。[Blaauw与Christen关于沉积年代模型的研究](https://pure.qub.ac.uk/en/publications/flexible-paleoclimate-age-depth-models-using-an-autoregressive-ga/)说明了沉积速度的假设怎样参与年代估计。
 
 <figure>
-  <img src="/images/personal/stratigraphy-dating-and-past-environments/sediment-core-sampling.webp" width="1040" height="1300" alt="钻取出的分层沉积岩心柱标本，清晰可见随深度变化的色带与岩性层次，用于分段取样与建立年龄—深度模型。" loading="lazy" decoding="async" />
-  <figcaption>准备分段取样的沉积柱标本。颜色与颗粒变化记录了不同时期的沉积环境，将柱芯深度换算为真实时间需要依托多个可靠测年点建立年龄—深度模型。摄影：Paaver，来源 Wikimedia Commons，CC BY 4.0。</figcaption>
+  <img src="/images/personal/stratigraphy-dating-and-past-environments/sediment-core-sampling.webp" width="1040" height="1300" alt="钻取出的分层沉积岩心柱标本，清晰可见随深度变化的色带与岩性层次，用于分段取样与建立年龄、深度模型。" loading="lazy" decoding="async" />
+  <figcaption>准备分段取样的沉积柱标本。颜色与颗粒变化记录了不同时期的沉积环境，将柱芯深度换算为真实时间需要依托多个可靠测年点建立年龄、深度模型。摄影：Paaver，来源 Wikimedia Commons，CC BY 4.0。</figcaption>
 </figure>
 
 在教学假设中，湖芯每厘米取样一次，不能因此宣布“每厘米等于十年”。一次洪水可能迅速沉下几厘米，一段缺失却不占厚度。若这些情况没有进入模型，花粉变化与聚落废弃之间看似准确的对应，可能来自插值方式。图上相邻的两条曲线，需要连同各自时间误差一起阅读。
@@ -171,7 +171,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/stratigraphy-dating-and-past-environments/liangzhu-lowland-site.webp" width="1400" height="933" alt="浙江杭州良渚古城遗址实景，展现古城所处的山麓与湿地低地过渡环境。" loading="lazy" decoding="async" />
-  <figcaption>浙江良渚古城遗址实景，城址坐落于周边丘陵与长江下游湿地低地交界处，正是探讨约 4300 年前异常降雨与海侵争议的真实地理舞台。摄影：Siyuwj，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+  <figcaption>浙江良渚古城遗址实景，城址坐落于周边丘陵与长江下游湿地低地交界处，正是探讨约 4300 年前异常降雨与海侵争议的真实地理舞台。摄影：Siyuwj，来源 Wikimedia Commons，CC BY SA 4.0。</figcaption>
 </figure>
 
 2021年，张海伟、程海等人的研究，将洞穴石笋记录与考古资料相比较，认为约4300年前的一段异常湿润时期支持洪水淹没与良渚古城废弃有关的解释。研究中的洞穴位于遗址之外，关联依靠年代和区域水文意义建立。[原始研究](https://pmc.ncbi.nlm.nih.gov/articles/PMC8626068/)提出的是需要多类材料共同支持的气候与社会解释。

@@ -111,14 +111,14 @@ draft: false
 
 <figure>
   <img src="/images/personal/farming-population-and-settlement-in-neolithic-china/jiangzhai-settlement-model.webp" width="1400" height="933" alt="陕西临潼姜寨遗址（仰韶文化）环壕聚落复原模型，清晰展示环壕内部围绕中心广场分组排列的房屋、以及壕沟外围的陶窑与公共墓地。" loading="lazy" decoding="async" />
-  <figcaption>陕西临潼姜寨遗址（约 7000–6000 cal BP）环壕聚落复原模型：环壕之内数群房屋面向中心广场布局，窖穴环绕房旁，陶窑与公共墓地分置壕外，展现了农业扩展后高度组织化的定居村落形态。摄影：Gary Lee Todd，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+  <figcaption>陕西临潼姜寨遗址（约 7000至6000 cal BP）环壕聚落复原模型：环壕之内数群房屋面向中心广场布局，窖穴环绕房旁，陶窑与公共墓地分置壕外，展现了农业扩展后高度组织化的定居村落形态。摄影：Gary Lee Todd，来源 Wikimedia Commons，CC BY SA 4.0。</figcaption>
 </figure>
 
 南方的水边是另一套做法。河姆渡和田螺山的人在湿软的地里打下成排木桩，把居住面架到地面以上，隔开潮气和涨水。地下水把许多木柱保存到了今天。黄土里的人往下挖，水边的人往上架，两种房子都要砍树、备料、多人合力，也都要不断修补。 [田螺山的木柱与建筑](https://doi.org/10.3208/jgssp.v08.c60)
 
 <figure>
   <img src="/images/personal/farming-population-and-settlement-in-neolithic-china/hemudu-stilt-houses-reconstruction.webp" width="1400" height="935" alt="浙江余姚河姆渡遗址博物馆复原的干栏式木构架空房屋，展现南方水边先民打桩架屋以避潮湿与涨水的营造智慧。" loading="lazy" decoding="async" />
-  <figcaption>浙江余姚河姆渡遗址博物馆复原的干栏式木构建筑。与北方黄土台地向下深挖的半地穴房屋相反，南方水边先民打下成排木桩将居住面架空，以抵御潮湿与季节涨水。摄影：Siyuwj，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+  <figcaption>浙江余姚河姆渡遗址博物馆复原的干栏式木构建筑。与北方黄土台地向下深挖的半地穴房屋相反，南方水边先民打下成排木桩将居住面架空，以抵御潮湿与季节涨水。摄影：Siyuwj，来源 Wikimedia Commons，CC BY SA 4.0。</figcaption>
 </figure>
 
 姜寨的窖穴大多就在房屋附近，有的房址旁边一组好几个。一年的收成分批放进去，盖好，等到开春再取。粮食藏在地下，人就要守在旁边，既要防潮防鼠，也要在下一个播种季之前留够种子。房屋、窖穴和空地的位置还说明了一件事：每组房子各有自己的储藏，大家又共同对着中央的广场。比较各组房屋的遗物，可以看出有的多存了些粮食，有的多做了些手工，彼此并不完全一样。这些差别怎样变成身份和权力，留到第七章再谈。 [姜寨的社会与经济组织](https://doi.org/10.1016/j.jaa.2012.01.007)
@@ -159,8 +159,8 @@ draft: false
 向西的路最清楚。粟黍农人沿渭河上游和黄河支流进入甘肃、青海东部，约 5200 cal BP 以后，青藏高原东北缘的河谷里出现了成批村落。约 4800 cal BP，使用彩陶、种植粟黍的人住进了河西走廊。几百年以后，麦类和羊才从西边进来，帮助人们长年住到更高的地方。另一支沿高原东缘南下，约 5400 cal BP 粟黍已到四川西部。 [农业与青藏高原的定居](https://doi.org/10.1126/science.1259172) · [河西走廊的作物与人群](https://doi.org/10.1177/0959683617735585) · [北方遗址数量与粟作传播](https://doi.org/10.1126/sciadv.aax6225)
 
 <figure>
-  <img src="/images/personal/farming-population-and-settlement-in-neolithic-china/neolithic-farming-expansion-routes-map.webp" width="1400" height="1165" alt="新石器时代中国粟作与稻作农业扩散路线图（约距今 7000 至 4000 年）：粟作自黄河中游西进甘青高原边缘及川西、东北交汇辽西红山带；稻作自长江流域翻越南岭进入岭南、东南沿海与台湾海峡。" loading="lazy" decoding="async" />
-  <figcaption>中国新石器时代粟作与稻作扩散主干通道图（约 7000–4000 cal BP）：北方粟作沿渭河—黄河上游西进甘青与青藏高原东缘，并与西辽河红山人群在长城地带交汇；南方稻作则翻越南岭与武夷山向岭南、闽台及东南亚扩展。</figcaption>
+  <img src="/images/personal/farming-population-and-settlement-in-neolithic-china/neolithic-farming-expansion-routes-map.webp" width="1400" height="1165" alt="新石器时代中国粟作与稻作农业扩散路线图（约距今 7000 至 4000 年）：粟作自黄河中游西进甘青高原边缘及川西、东北交汇辽西红山带，稻作自长江流域翻越南岭进入岭南、东南沿海与台湾海峡。" loading="lazy" decoding="async" />
+  <figcaption>中国新石器时代粟作与稻作扩散主干通道图（约 7000至4000 cal BP）：北方粟作沿渭河、黄河上游西进甘青与青藏高原东缘，并与西辽河红山人群在长城地带交汇，南方稻作则翻越南岭与武夷山向岭南、闽台及东南亚扩展。</figcaption>
 </figure>
 
 向北和向东北，情形更复杂。辽西很早就有自己的粟黍，兴隆洼的居民并不需要等黄河的农人送来种子。后来河北和辽宁的红山文化人群中，出现了与仰韶农人有关的血统，两边的人在长城地带相遇、通婚。粟黍也从东北继续东去，到了朝鲜半岛和俄罗斯远东。 [红山文化人群的古基因组](https://doi.org/10.1093/molbev/msaf139) · [粟黍进入俄罗斯远东](https://doi.org/10.1016/j.ara.2020.100177)

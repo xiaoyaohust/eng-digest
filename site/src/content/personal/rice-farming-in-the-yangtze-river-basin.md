@@ -84,12 +84,12 @@ On the Liyang Plain in the middle reaches, Pengtoushan and Bashidang date to abo
 
 <figure>
   <img src="/images/personal/rice-farming-in-the-yangtze-river-basin/bashidang-bone-spade.webp" width="1400" height="771" alt="Early Neolithic bone spade excavated at the Bashidang site (Pengtoushan culture) in Li County, Hunan, displayed at the Hunan Museum." loading="lazy" decoding="async" />
-  <figcaption>Bone spade from the Bashidang site of the Pengtoushan culture on the Liyang Plain (Hunan Museum), where waterlogged ditches preserved over 15,000 rice grains alongside wooden and bone wetland tools. Photo by Prof. Gary Lee Todd via Wikimedia Commons, CC BY-SA 4.0.</figcaption>
+  <figcaption>Bone spade from the Bashidang site of the Pengtoushan culture on the Liyang Plain (Hunan Museum), where waterlogged ditches preserved over 15,000 rice grains alongside wooden and bone wetland tools. Photo by Prof. Gary Lee Todd via Wikimedia Commons, CC BY SA 4.0.</figcaption>
 </figure>
 
 <figure>
-  <img src="/images/personal/rice-farming-in-the-yangtze-river-basin/yangtze-rice-origins-map.webp" width="1400" height="1028" alt="Map of early Yangtze and Huai rice domestication sites: Pengtoushan, Bashidang, and Chengtoushan on the Liyang Plain (middle Yangtze); Shangshan, Kuahuqiao, Hemudu, Tianluoshan, Majiabang, and Caoxieshan (lower Yangtze); and Jiahu on the upper Huai." loading="lazy" decoding="async" />
-  <figcaption>Major early rice-cultivation sites across the middle and lower Yangtze and upper Huai basins (~10,000–5,500 BP), linking Liyang Plain marshes (Pengtoushan, Bashidang, Chengtoushan) with the Qiantang–Taihu lowlands (Shangshan, Kuahuqiao, Tianluoshan, Hemudu, Caoxieshan) and Jiahu.</figcaption>
+  <img src="/images/personal/rice-farming-in-the-yangtze-river-basin/yangtze-rice-origins-map.webp" width="1400" height="1028" alt="Map of early Yangtze and Huai rice domestication sites: Pengtoushan, Bashidang, and Chengtoushan on the Liyang Plain (middle Yangtze). Shangshan, Kuahuqiao, Hemudu, Tianluoshan, Majiabang, and Caoxieshan (lower Yangtze). and Jiahu on the upper Huai." loading="lazy" decoding="async" />
+  <figcaption>Major early rice cultivation sites across the middle and lower Yangtze and upper Huai basins (~10,000 to 5,500 BP), linking Liyang Plain marshes (Pengtoushan, Bashidang, Chengtoushan) with the Qiantang Taihu lowlands (Shangshan, Kuahuqiao, Tianluoshan, Hemudu, Caoxieshan) and Jiahu.</figcaption>
 </figure>
 
 The upper Huai and the Han River basin lie further north, yet they have produced some very high figures. **[Disputed evidence]** In one group of scars from Jiahu, in Wuyang, Henan, dated to about 9,000 to 8,700 years ago, nearly seventy per cent were of the domesticated type. At Baligang, in Dengzhou, dated to about 8,700 to 8,300 years ago, the figure passes eighty per cent among scars that could be identified, though the grains were still thin. These are as old as Huxi or older, and their figures are several times higher. The studies do not share one way of classifying scars, and moving the immature ones from one class to another can raise the result. It is also possible that wild rice grew scarcer towards the north, so that sown rice crossed with it less often and changed faster. None of these explanations can yet be ruled out. When Pan set the figures side by side, the warning attached was that they follow no common standard, so they should not be read as a simple sequence.
@@ -119,8 +119,8 @@ After that, the pace picked up. **[Disputed evidence]** Between about 6,500 and 
 Grain size settled earlier than the scars did, and the fan shaped phytoliths took the longest. Before about 6,000 years ago, rice on the lower Yangtze can be called cultivated but not yet fully domesticated. By about 6,000 years ago, in the view of Fuller and Qin, domestication was essentially complete. Ma and colleagues put the point at which every indicator is stable much later, at about 4,600 to 4,300 years ago. Different measures have different end points, and any single year chosen for the completion of rice farming would be a line drawn by hand.
 
 <figure>
-  <img src="/images/personal/rice-farming-in-the-yangtze-river-basin/oryza-sativa-mature-rice.webp" width="1400" height="928" alt="Ripening panicles of domesticated Asian rice (Oryza sativa) with full non-shattering spikelets attached to the stalks." loading="lazy" decoding="async" />
-  <figcaption>Mature panicles of domesticated Asian rice (Oryza sativa) retaining non-shattering grains on the stalk—a trait that took millennia of unconscious selection at Tianluoshan, Hemudu, and Majiabang to become dominant. Photo by Augustus Binu via Wikimedia Commons, CC BY-SA 3.0.</figcaption>
+  <img src="/images/personal/rice-farming-in-the-yangtze-river-basin/oryza-sativa-mature-rice.webp" width="1400" height="928" alt="Ripening panicles of domesticated Asian rice (Oryza sativa) with full non shattering spikelets attached to the stalks." loading="lazy" decoding="async" />
+  <figcaption>Mature panicles of domesticated Asian rice (Oryza sativa) retaining non shattering grains on the stalk, a trait that took millennia of unconscious selection at Tianluoshan, Hemudu, and Majiabang to become dominant. Photo by Augustus Binu via Wikimedia Commons, CC BY SA 3.0.</figcaption>
 </figure>
 
 <figure>
@@ -152,7 +152,7 @@ Tianluoshan used this method on a larger scale. By drilling around the site, Zhe
 
 <figure>
   <img src="/images/personal/rice-farming-in-the-yangtze-river-basin/hemudu-rattan-bound-bone-spade.webp" width="868" height="1300" alt="Bone spade (gusi) with preserved wooden handle and rattan lashing excavated from waterlogged layers at the Hemudu Site, Yuyao, Zhejiang." loading="lazy" decoding="async" />
-  <figcaption>Bone spade (gusi) with surviving wooden shaft and rattan lashing from Hemudu, Yuyao, Zhejiang, demonstrating how lower Yangtze rice farmers hafted scapula blades to turn soft waterlogged paddy mud. Photo by Siyuwj via Wikimedia Commons, CC BY-SA 4.0.</figcaption>
+  <figcaption>Bone spade (gusi) with surviving wooden shaft and rattan lashing from Hemudu, Yuyao, Zhejiang, demonstrating how lower Yangtze rice farmers hafted scapula blades to turn soft waterlogged paddy mud. Photo by Siyuwj via Wikimedia Commons, CC BY SA 4.0.</figcaption>
 </figure>
 
 Many digging tools have come from sites of the Hemudu culture. They were made from the shoulder blades of large animals such as water buffalo, and modern scholars named them **bone spades**, or *gusi*, using an old word for a digging tool. The name makes it easy to assume that every one of them was a spade. Xie and colleagues made copies, used them to dig soil, scrape hides, and work plants, and compared the wear. They concluded that no more than half of the excavated pieces had been used to turn soil, and that the tools did not go in deep or last long. Bone spades can show that some people were turning soil. They cannot show by themselves that Hemudu was a society living from farming. [Xie and others on the function of Hemudu bone spades](https://doi.org/10.1007/s10816-015-9271-x)

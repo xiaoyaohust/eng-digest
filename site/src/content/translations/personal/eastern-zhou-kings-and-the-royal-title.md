@@ -74,7 +74,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/eastern-zhou-kings-and-the-royal-title/zhongshan-king-bronze-stand.webp" width="1400" height="1050" alt="河北平山战国中山王𰯼墓出土错金银四龙四凤铜方案座，展现称王后依然尊奉周天子名分的中山王室青铜礼器工艺。" loading="lazy" decoding="async" />
-  <figcaption>河北平山中山王墓出土的错金银四龙四凤方案座（前四世纪末），与铭文痛斥燕国篡臣「上觐于天子之庙」的中山王方壶同出一组王室墓葬，见证了战国诸王称王不废天子的礼制现实。摄影：Baomi，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+  <figcaption>河北平山中山王墓出土的错金银四龙四凤方案座（前四世纪末），与铭文痛斥燕国篡臣「上觐于天子之庙」的中山王方壶同出一组王室墓葬，见证了战国诸王称王不废天子的礼制现实。摄影：Baomi，来源 Wikimedia Commons，CC BY SA 4.0。</figcaption>
 </figure>
 
 <figure>
@@ -116,7 +116,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/eastern-zhou-kings-and-the-royal-title/eastern-zhou-gold-sword-hilt.webp" width="761" height="1300" alt="大英博物馆藏东周镂空蟠螭纹金剑柄，展现礼崩乐坏、列国竞逐时代的高等级贵族佩剑工艺。" loading="lazy" decoding="async" />
-  <figcaption>大英博物馆藏东周镂空金剑柄，折射出从繻葛之战（前 707 年）到秦统一（前 221 年）列国兼并时代的贵族尚武风气——王号在数百年间不断贬值，直至秦王政创立「皇帝」新名号。摄影：Zunkir，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+  <figcaption>大英博物馆藏东周镂空金剑柄，折射出从繻葛之战（前 707 年）到秦统一（前 221 年）列国兼并时代的贵族尚武风气、王号在数百年间不断贬值，直至秦王政创立「皇帝」新名号。摄影：Zunkir，来源 Wikimedia Commons，CC BY SA 4.0。</figcaption>
 </figure>
 
 回头看繻葛的那一箭，它射掉了周王的军事威望，中原只认一个王的规矩却还在。这条规矩先保住了周王的位子，因为霸主要借它，列强又不许别人占有它。到了战国，各国需要的是平等相待的身份，便绕过天子互相授予，规矩也就失效了。赧王死后三十多年，没有人敢坐上那个空出来的位子。直到秦国打败了所有对手，才有人重新回答天下由谁做主，用的已经是另一个名号。

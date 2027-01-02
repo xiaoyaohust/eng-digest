@@ -41,7 +41,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/early-holocene-settlements-and-mobility/early-holocene-settlements-china-map.webp" width="1400" height="1165" alt="中国全新世早期（约距今 1.17 万至 8 千年）居住与流动性遗址全图，涵盖北方四台、东胡林、南庄头、李家沟，长江下游上山、小黄山、桥头、跨湖桥、井头山，以及东南沿海奇和洞、亮岛与华南桂林甑皮岩。" loading="lazy" decoding="async" />
-  <figcaption>中国全新世早期（约距今 1.17 万至 8 千年）居住遗址全图：呈现南北截然不同的定居路径——北方有草原半地穴房址（四台）与河畔窝棚（李家沟），长江下游兴起环壕高台聚落（上山、小黄山、跨湖桥）与沿海贝丘（井头山），华南则长期沿用洞穴季节性驻留（甑皮岩、奇和洞）。</figcaption>
+  <figcaption>中国全新世早期（约距今 1.17 万至 8 千年）居住遗址全图：呈现南北截然不同的定居路径、北方有草原半地穴房址（四台）与河畔窝棚（李家沟），长江下游兴起环壕高台聚落（上山、小黄山、跨湖桥）与沿海贝丘（井头山），华南则长期沿用洞穴季节性驻留（甑皮岩、奇和洞）。</figcaption>
 </figure>
 
 这些数字背后，是河流下游、湖泊和草滩成片地消失。冰期的猎人如果在今天的黄海海底追过野马，他们的后代就只能沿着后退的岸线、沿着黄河和长江的古河谷，往地势更高的地方去。河谷在这里格外要紧。它有水，有燃料，方向明确，顺着走不会迷路，走过一次的人下一年还能走回来。黄河中游的支流、太行山东麓的冲积扇、钱塘江上游的盆地、漓江边的石灰岩孤峰，后来都出现了人们反复停留的地点。
@@ -122,7 +122,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/early-holocene-settlements-and-mobility/kuahuqiao-museum-pottery.webp" width="1400" height="930" alt="杭州跨湖桥遗址博物馆展出的早新石器时代陶器组合，展现长江下游早期定居聚落日趋成熟的生活用器。" loading="lazy" decoding="async" />
-  <figcaption>杭州跨湖桥遗址博物馆展出的早期陶器群。随着长江下游人群在盆地稳定台地上开挖环壕、营建木构房屋与窖穴，成套且厚重多样的生活陶器随之大量出现。摄影：猫猫的日记本，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+  <figcaption>杭州跨湖桥遗址博物馆展出的早期陶器群。随着长江下游人群在盆地稳定台地上开挖环壕、营建木构房屋与窖穴，成套且厚重多样的生活陶器随之大量出现。摄影：猫猫的日记本，来源 Wikimedia Commons，CC BY SA 4.0。</figcaption>
 </figure>
 
 **【史料/考古存在争议】** 桥头本身是什么地方，也有不同看法。台地上有墓葬、成坑的精美陶器和一组带石柱础的柱洞，磨盘和收割工具却很少。王佳静等人认为它是举行葬仪和宴饮的场所，平时没有人住；浙江的上山文化陈列资料则在台地南部标出一座半地穴房址，认为那一片可能是居住区。如果前一种看法成立，它说明的是另一种停留：住在别处的人，会为了死者和聚会回到同一个地方。[上山文化基本陈列资料](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3609/site/attach/0/e320be221f7f4f1d8fe9f5eed0e0f01e.pdf)
@@ -138,7 +138,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/early-holocene-settlements-and-mobility/zengpiyan-excavated-remains.webp" width="1400" height="933" alt="广西桂林甑皮岩遗址博物馆内保存的洞穴文化层与考古遗存实景，记录了跨越数千年的季节性回访与螺蚌、陶器、屈肢葬堆积。" loading="lazy" decoding="async" />
-  <figcaption>广西桂林甑皮岩洞穴遗址发掘区实景：数千年的季节性往返留下了厚实的螺蚌堆积、早期陶器与二十余座屈肢墓葬，却并未走向华北式的旷野定居村落。摄影：Zhangzhugang，来源 Wikimedia Commons，CC BY-SA 3.0。</figcaption>
+  <figcaption>广西桂林甑皮岩洞穴遗址发掘区实景：数千年的季节性往返留下了厚实的螺蚌堆积、早期陶器与二十余座屈肢墓葬，却并未走向华北式的旷野定居村落。摄影：Zhangzhugang，来源 Wikimedia Commons，CC BY SA 3.0。</figcaption>
 </figure>
 
 用了五千年，很容易让人想到一个延续五千年的村子。主持发掘的傅宪国和付永旭却明确说，他们不认为甑皮岩人自从来到这里便一直住着。按照他们的看法，这群人耗尽附近的资源以后就离开，多数人的活动范围没有超出桂林盆地，等螺蚌和猎物恢复，再回到原来的山洞。桂林一带年代相近的洞穴遗址有上百处，为这种轮转提供了条件。华南的“住得久”，于是有了另一层意思：一个地方的主人可以常常不在家，却始终知道它在哪里，还把死去的亲人留在那里。[傅宪国与付永旭论甑皮岩的狩猎采集生活](http://hrczh.cass.cn/lszg/lszg_wscl/202502/t20250218_5846851.shtml) · [洪晓纯等人论华南与东南亚的屈肢葬](https://doi.org/10.1073/pnas.2515103122)
@@ -165,7 +165,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/early-holocene-settlements-and-mobility/natufian-ppn-stone-mortars.webp" width="1400" height="1050" alt="黎凡特纳图夫与前陶新石器时代大型石臼与石磨群（以色列达贡博物馆藏），反映西亚早期定居聚落难以随身携带的固定加工设备。" loading="lazy" decoding="async" />
-  <figcaption>西亚纳图夫与前陶新石器时代重型石臼与磨盘（达贡博物馆藏）：这些沉重的固定加工器具与石砌圆屋相伴，体现了约旦河谷早期聚落比同期东亚更早步入固定村落生活。摄影：Hanay，来源 Wikimedia Commons，CC BY-SA 3.0。</figcaption>
+  <figcaption>西亚纳图夫与前陶新石器时代重型石臼与磨盘（达贡博物馆藏）：这些沉重的固定加工器具与石砌圆屋相伴，体现了约旦河谷早期聚落比同期东亚更早步入固定村落生活。摄影：Hanay，来源 Wikimedia Commons，CC BY SA 3.0。</figcaption>
 </figure>
 
 ## “人群流动”能说到哪一步

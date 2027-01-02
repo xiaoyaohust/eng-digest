@@ -41,7 +41,7 @@ draft: false
 出了峡口，长江进入江汉平原，汉水从北面流来。以枝江和宜都为例，山前河阶和开阔低地衔接，离开高处，脚下便是较容易积水的平地。更往东，汉水与长江之间的低洼地及旧河道，给聚落留下的选择又与宜昌一带不同。江南的洞庭湖平原是另一片连着河湖的低地，本节所说的城头山在洞庭湖西北的澧阳平原，汤家岗在更偏东的安乡，理解它们的位置，须看古河道，不能只按今日洞庭湖的岸线。沉积钻探与遗址分布显示，史前湖盆的形态和水面范围都经历过变化。今天看似处于腹地的小岗，当时可能离水路很近。今天图上的一片湖面，当时也可能有露出的低地。 [江汉与洞庭湖盆演变][basin] · [洞庭湖岸线与聚落分布][lake]
 
 <figure>
-  <img src="/images/personal/daxi-and-the-middle-yangtze/middle-yangtze-daxi-sites-map.webp" width="1400" height="1080" alt="长江中游大溪文化与江汉—洞庭湖区遗址分布图，标示三峡巫山大溪、中堡岛，鄂西枝江关庙山与宜都红花套，澧阳平原城头山、彭头山、八十垱与汤家岗，以及汉水以东的屈家岭与油子岭。" loading="lazy" decoding="async" />
+  <img src="/images/personal/daxi-and-the-middle-yangtze/middle-yangtze-daxi-sites-map.webp" width="1400" height="1080" alt="长江中游大溪文化与江汉、洞庭湖区遗址分布图，标示三峡巫山大溪、中堡岛，鄂西枝江关庙山与宜都红花套，澧阳平原城头山、彭头山、八十垱与汤家岗，以及汉水以东的屈家岭与油子岭。" loading="lazy" decoding="async" />
   <figcaption>长江中游大溪文化及前后序列聚落分布图：西起三峡巫山大溪与中堡岛，出峡口经枝江关庙山、宜都红花套进入江汉平原与湘北澧阳平原（城头山、彭头山、八十垱、汤家岗），东接汉水以东的油子岭与屈家岭。</figcaption>
 </figure>
 
@@ -58,7 +58,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/daxi-and-the-middle-yangtze/pengtoushan-pottery-jar.webp" width="989" height="1300" alt="湖南博物院藏彭头山文化绳纹陶罐，代表早于大溪文化的澧阳平原早期稻作陶器传统。" loading="lazy" decoding="async" />
-  <figcaption>湖南博物院藏彭头山文化绳纹陶罐（约 9000–7900 cal BP），代表澧阳平原早于汤家岗与大溪文化的早期稻作与制陶传统。摄影：Gary Lee Todd，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+  <figcaption>湖南博物院藏彭头山文化绳纹陶罐（约 9000至7900 cal BP），代表澧阳平原早于汤家岗与大溪文化的早期稻作与制陶传统。摄影：Gary Lee Todd，来源 Wikimedia Commons，CC BY SA 4.0。</figcaption>
 </figure>
 
 辨认这种承接，得看考古队怎样给泥土分层。所谓地层分期，先从一个坑、一段墙、一处地面谁压住谁做起，再拿其中的器物去和别处能够定先后的组合比较。关庙山一期常见的釜、圈足碗与钵，可以在三峡和洞庭的早期大溪堆积中找到相似做法。城头山东北墙一带的探方 T1620 至 T1622，第十四、十五层落在早期壕沟的填土里，里面同见釜、曲颈罐、圈足碗和几种钵。一组器物同时出现，比后来在地面捡到一块相似的陶片更有用。土层给了器物落下去的地点和相对先后，器物则帮助对照别处的土层。要把两处归到同一期，最好让这两样证据互相检验。 [关庙山一期与城头山东北墙出土组合][types]

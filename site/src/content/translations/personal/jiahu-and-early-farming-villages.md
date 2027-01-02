@@ -78,8 +78,8 @@ draft: false
 2001 年的发掘换了做法。考古队从各处坑和房址里取土，共一百二十五份，倒进水里搅动，炭化的种子浮上来，用细网接住，这叫**植物浮选法**。以往靠眼睛捡，只能捡到大的和显眼的，浮选能看到一份土里到底有些什么。结果得到四百多粒炭化稻米。它们只在百分之十五左右的土样中出现，菱角见于约百分之二十七，橡子和野大豆也都在两成上下。主持分析的赵志军由此判断，贾湖人主要靠渔猎和采集过活，种稻和养畜是补充。 [贾湖等遗址的浮选研究](https://doi.org/10.1007/s12520-010-0028-x)
 
 <figure>
-  <img src="/images/personal/jiahu-and-early-farming-villages/jiahu-quern-and-roller.webp" width="1400" height="735" alt="裴李岗—贾湖系统新石器时代早期石磨盘与石磨棒，用于研磨橡子、野生籽实与谷物。" loading="lazy" decoding="async" />
-  <figcaption>裴李岗—贾湖系统石磨盘与石磨棒：2001 年植物浮选揭示，贾湖村民的日常食谱中橡子、野果、菱角与鲤科鱼类占据极大比重，早期稻作仍只是复合生计中的一部分。摄影：Editor at Large，来源 Wikimedia Commons，CC BY-SA 2.5。</figcaption>
+  <img src="/images/personal/jiahu-and-early-farming-villages/jiahu-quern-and-roller.webp" width="1400" height="735" alt="裴李岗、贾湖系统新石器时代早期石磨盘与石磨棒，用于研磨橡子、野生籽实与谷物。" loading="lazy" decoding="async" />
+  <figcaption>裴李岗、贾湖系统石磨盘与石磨棒：2001 年植物浮选揭示，贾湖村民的日常食谱中橡子、野果、菱角与鲤科鱼类占据极大比重，早期稻作仍只是复合生计中的一部分。摄影：Editor at Large，来源 Wikimedia Commons，CC BY SA 2.5。</figcaption>
 </figure>
 
 水里的收获更大。几乎每个垃圾坑里都有鱼骨。2001 年的土样中单是鲤科鱼的咽喉齿就捡出一千一百多件，辨认出十一个种属，有几种今天只见于南方。骨镖、箭头和网坠说明他们用几种办法取鱼。有研究量过鲤鱼的大小，提出第三期前后有人把鱼圈在水道里养。这个说法[前一章介绍过](/zh/personal/china-history/mixed-subsistence-in-neolithic-china/)，养鱼的设施至今没有找到。 [贾湖分期与鲤科鱼骨](https://html.rhhz.net/DSJYJ/20150118.htm) · [贾湖的鲤鱼管理](https://doi.org/10.1038/s41559-019-0974-3)
@@ -148,7 +148,7 @@ M282 里那支完好的笛子编号 M282:20，长 23.6 厘米。第二、三、�
 
 <figure>
   <img src="/images/personal/jiahu-and-early-farming-villages/jiahu-inscribed-tortoise-shell.webp" width="976" height="1300" alt="河南舞阳贾湖遗址出土的契刻符号龟腹甲，清晰可见类似「目」字的刻画符号，现藏河南博物院。" loading="lazy" decoding="async" />
-  <figcaption>河南舞阳贾湖遗址出土刻符龟腹甲（河南博物院藏）：腹甲上清晰的「目」形刻痕引发了胡厚宣、李学勤、裘锡圭等学者关于原始记号与汉字渊源的长期讨论。摄影：Kcx36，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+  <figcaption>河南舞阳贾湖遗址出土刻符龟腹甲（河南博物院藏）：腹甲上清晰的「目」形刻痕引发了胡厚宣、李学勤、裘锡圭等学者关于原始记号与汉字渊源的长期讨论。摄影：Kcx36，来源 Wikimedia Commons，CC BY SA 4.0。</figcaption>
 </figure>
 
 **【史料/考古存在争议】** 当年张居中带着三片龟甲到北京请教，得到三种答复。甲骨文专家胡厚宣认为是文字；李学勤认为带有原始文字的性质；裘锡圭认为只是记号。三十多年过去，这个问题仍没有定论，反对直接称作文字的理由则越来越清楚。符号太少，大多单个出现，看不到连成句子的例子。没有办法证明某个符号对应某个词、某个读音。字形相像也容易误导，一只眼睛画出来总像眼睛，画太阳的人都会画圆圈和光芒。研究商代历史的吉德炜提醒，两者隔着约五千年，要说有联系，需要更扎实的证明。 [贾湖发掘四十年](https://www.chinanews.com.cn/cul/2022/10-19/9875919.shtml) · [中国新石器时代的符号](https://en.wikipedia.org/wiki/Neolithic_symbols_in_China)

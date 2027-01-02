@@ -63,7 +63,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/blades-microblades-and-late-paleolithic-tools/prehistoric-obsidian-tool.webp" width="1195" height="1300" alt="史前打制火山黑曜岩制品（考古对比标本），可见玻璃质贝壳状断口与极锋利刃缘。" loading="lazy" decoding="async" />
-  <figcaption>史前打制黑曜岩制品（对比标本）：火山玻璃具有极佳的剥片性能与独特地球化学指纹，山西峙峪出土的黑曜岩制品借此被溯源至八百至一千公里外的东北火山产地。摄影：Kafkasmurat，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+  <figcaption>史前打制黑曜岩制品（对比标本）：火山玻璃具有极佳的剥片性能与独特地球化学指纹，山西峙峪出土的黑曜岩制品借此被溯源至八百至一千公里外的东北火山产地。摄影：Kafkasmurat，来源 Wikimedia Commons，CC BY SA 4.0。</figcaption>
 </figure>
 
 石料的起点和终点有了，发生在中间的事仍有几种可能。某些人走过很长一段路，也可能是材料经过多次交接，还可能是原料先被加工，后来才随着工具被带到峙峪。直线距离只能帮助估计空间尺度，无法还原实际路线、出行用时或由谁携带。年代和器物相似性足以把峙峪放进更大的北方比较范围。要确定来者的身份，仍得结合人骨或其他证据。上一篇谈到的田园洞可以帮助定位华北同时期智人的存在，那里的人骨与峙峪石器之间，暂时缺少能落实到制作人身份的联系。[峙峪研究](https://doi.org/10.1038/s41559-023-02294-4) · [上一节 现代人与东亚人群历史](/zh/personal/china-history/modern-humans-and-early-east-asian-populations/)
@@ -91,7 +91,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/blades-microblades-and-late-paleolithic-tools/microblade-core-and-blades.webp" width="1400" height="259" alt="日本福井洞穴出土的晚更新世细石叶序列，呈极窄且规整的平行边薄片形态，用于嵌装复合工具。" loading="lazy" decoding="async" />
-  <figcaption>东亚晚更新世规整细石叶对比标本（日本福井洞穴出土）：从预制细石核上连续剥取的窄薄石片，便于嵌装在骨柄或木柄凹槽中组成复合工具，损坏后可单片更换。摄影：Epachamo，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+  <figcaption>东亚晚更新世规整细石叶对比标本（日本福井洞穴出土）：从预制细石核上连续剥取的窄薄石片，便于嵌装在骨柄或木柄凹槽中组成复合工具，损坏后可单片更换。摄影：Epachamo，来源 Wikimedia Commons，CC BY SA 4.0。</figcaption>
 </figure>
 
 <figure>

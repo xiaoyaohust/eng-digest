@@ -25,7 +25,7 @@ Across Hangzhou Bay to the north, villages around Lake Tai grew rice too. Red co
 
 <figure>
   <img src="/images/personal/hemudu-majiabang-and-the-lower-yangtze/hangzhou-bay-hemudu-majiabang-map.webp" width="1400" height="1165" alt="Detailed geographic map of Hangzhou Bay, the Ningshao Plain, and the Taihu Basin showing Hemudu, Tianluoshan, Jingtoushan, Kuahuqiao, and Xiaoshan on the south shore versus Majiabang, Luojiajiao, Caoxieshan, Chuodun, Weidun, Songze, and Liangzhu around Lake Tai." loading="lazy" decoding="async" />
-  <figcaption>Two shores of Hangzhou Bay (~7,000–5,000 BP): Hemudu and Tianluoshan on the southern Ningshao lowlands facing Majiabang, Luojiajiao, Caoxieshan, Chuodun, Weidun, and Songze around Lake Tai, bridged by contact sites near Xiaoshan.</figcaption>
+  <figcaption>Two shores of Hangzhou Bay (~7,000 to 5,000 BP): Hemudu and Tianluoshan on the southern Ningshao lowlands facing Majiabang, Luojiajiao, Caoxieshan, Chuodun, Weidun, and Songze around Lake Tai, bridged by contact sites near Xiaoshan.</figcaption>
 </figure>
 
 <details>
@@ -63,8 +63,8 @@ Carpenters at Hemudu faced a problem that was especially awkward at the water's 
 A mortise is a hole or recess cut into wood. A tenon is the projection shaped on another piece of wood to fit it. Hemudu yielded dovetail tenons as well as planks that interlocked along their long edges. A dovetail widens at its outer end. Once fitted into its matching recess, it resists being pulled out through the narrower opening. Interlocking plank edges fit together and can help keep a surface even when the wood swells or shrinks slightly. Holes near the tops of posts could take pins, and tenons on beams joined timbers that carried the load. Where each device belonged depends on the individual piece, and excavated wood had sometimes moved. At Tianluoshan, both rows of piles and worked timbers with mortises and tenons survived, so each kind of evidence can help make sense of the other. [The Hemudu excavation report][hemudu] · [Timber fittings at the National Museum of China][museum] · [Excavation and sampling at Tianluoshan][fuller]
 
 <figure>
-  <img src="/images/personal/hemudu-majiabang-and-the-lower-yangtze/hemudu-stilt-timber-architecture.webp" width="1400" height="935" alt="Reconstructed Hemudu raised-floor timber stilt house at the Hemudu Site Museum in Yuyao, Zhejiang, demonstrating pile-supported architecture." loading="lazy" decoding="async" />
-  <figcaption>Reconstructed raised-floor stilt architecture at the Hemudu Site Museum, Yuyao, Zhejiang; waterlogged Layer 4 preserved rows of timber piles, dovetail tenons, and tongue-and-groove floorboards designed to keep living floors above seasonal mud and water. Photo by Siyuwj via Wikimedia Commons, CC BY-SA 4.0.</figcaption>
+  <img src="/images/personal/hemudu-majiabang-and-the-lower-yangtze/hemudu-stilt-timber-architecture.webp" width="1400" height="935" alt="Reconstructed Hemudu raised floor timber stilt house at the Hemudu Site Museum in Yuyao, Zhejiang, demonstrating pile supported architecture." loading="lazy" decoding="async" />
+  <figcaption>Reconstructed raised floor stilt architecture at the Hemudu Site Museum, Yuyao, Zhejiang. waterlogged Layer 4 preserved rows of timber piles, dovetail tenons, and tongue and groove floorboards designed to keep living floors above seasonal mud and water. Photo by Siyuwj via Wikimedia Commons, CC BY SA 4.0.</figcaption>
 </figure>
 
 **[Disputed evidence]** The rows of piles support an interpretation as buildings with raised floors. Roof pitch, wall height, and how many bays belonged to a single long building still depend on reconstruction. A row may include repairs made at different times, and fallen wood can shift. A complete building at a museum helps explain how pieces might have gone together. The excavation plan records the posts, the worked timbers, and their positions relative to one another in the ground. Connecting the two means working out how each possible wall line fits with the supports that could have carried it. [The Hemudu excavation report][hemudu] · [Timber fittings at the National Museum of China][museum]
@@ -101,7 +101,7 @@ A hafted bone spade shows how much the firmness of the mud mattered. A worker se
 
 <figure>
   <img src="/images/personal/hemudu-majiabang-and-the-lower-yangtze/hemudu-hafted-bone-spade.webp" width="868" height="1300" alt="Hemudu culture bone spade (gusi) lashed to a wooden shaft with rattan bindings, excavated at Hemudu, Yuyao, Zhejiang." loading="lazy" decoding="async" />
-  <figcaption>Hafted bone spade (gusi) with preserved rattan bindings from Hemudu, Yuyao, Zhejiang—shaped from a large animal scapula with drilled holes and grooves to lock the blade tightly to its wooden handle for turning soft wetland mud. Photo by Siyuwj via Wikimedia Commons, CC BY-SA 4.0.</figcaption>
+  <figcaption>Hafted bone spade (gusi) with preserved rattan bindings from Hemudu, Yuyao, Zhejiang, shaped from a large animal scapula with drilled holes and grooves to lock the blade tightly to its wooden handle for turning soft wetland mud. Photo by Siyuwj via Wikimedia Commons, CC BY SA 4.0.</figcaption>
 </figure>
 
 The buried ground outside the dwellings at Tianluoshan offers another line of evidence. Researchers compared rice phytoliths and weed remains in waterlogged layers and looked for changes in the soil and possible marks of cultivation. Phytoliths are tiny silica particles from plant tissues that can outlast the rest of a plant. In combination with husks, field weeds, and the shape of the layers, they can help identify wet ground that people used to grow rice. Excavators interpreted the early Tianluoshan fields as worked lowland. The area exposed so far yielded no complete network of banks and ditches. Nearby Shiao shows another approach. Its early field deposits, about 6700 to 6300 cal BP, preserve evidence that people divided the fields with banks. [Excavations of early fields in eastern China][fields] · [The ancient fields at Shiao][shiao]
@@ -125,7 +125,7 @@ A characteristic Lake Tai vessel was the flanged cooking pot, or fu. A broad she
 
 <figure>
   <img src="/images/personal/hemudu-majiabang-and-the-lower-yangtze/majiabang-red-pottery-suzhou.webp" width="1400" height="933" alt="Majiabang culture red pottery vessel unearthed at Caoxieshan in the Lake Tai basin, displayed at the Suzhou Museum." loading="lazy" decoding="async" />
-  <figcaption>Majiabang-culture red earthenware excavated at Caoxieshan near Lake Tai (Suzhou Museum), contrasting with the charcoal-tempered black pottery cooking pots typical of Hemudu across Hangzhou Bay. Photo by Zhangzhugang via Wikimedia Commons, CC BY-SA 3.0.</figcaption>
+  <figcaption>Majiabang culture red earthenware excavated at Caoxieshan near Lake Tai (Suzhou Museum), contrasting with the charcoal tempered black pottery cooking pots typical of Hemudu across Hangzhou Bay. Photo by Zhangzhugang via Wikimedia Commons, CC BY SA 3.0.</figcaption>
 </figure>
 
 <figure>
@@ -140,8 +140,8 @@ Burial grounds around Lake Tai preserve evidence that can be read across a whole
 At Majiabang itself some graves contained jade jue. The deposits assigned to the Majiabang phase at the Songze site also yielded jade jue. These are small rings with a slit, interpreted as ear ornaments when found near the head. Selecting the stone, cutting the slit, and polishing the piece took work. Bone jue could be made using a comparable sequence. Curved pendants known as huang are easier to trace in later Songze graves. The Majiabang finds give little grounds to imagine every person buried with a pair of jade jue and a huang. The south shore also had ornaments of jade and other stone. The more revealing comparison is which objects went together in graves and how much of a place communities made for jade there. Xinglongwa in the north also has jade jue. A similar slit in a ring on its own provides no route of transmission between the regions. [The Majiabang excavation report][majiabang] · [Graves and jade at the Songze site][songsite] · [Water management in early rice fields][water]
 
 <figure>
-  <img src="/images/personal/hemudu-majiabang-and-the-lower-yangtze/majiabang-site-landscape.webp" width="1400" height="935" alt="View of the Majiabang archaeological site park in Jiaxing, Zhejiang, situated on the flat water-laced plain of the Taihu Basin." loading="lazy" decoding="async" />
-  <figcaption>The Majiabang type site in Jiaxing, Zhejiang, on the flat Hangjiahu plain south of Lake Tai—where early burials with jade slit rings (jue) and lowland rice paddies laid foundations for the later Songze and Liangzhu societies. Photo by Siyuwj via Wikimedia Commons, CC BY-SA 4.0.</figcaption>
+  <img src="/images/personal/hemudu-majiabang-and-the-lower-yangtze/majiabang-site-landscape.webp" width="1400" height="935" alt="View of the Majiabang archaeological site park in Jiaxing, Zhejiang, situated on the flat water laced plain of the Taihu Basin." loading="lazy" decoding="async" />
+  <figcaption>The Majiabang type site in Jiaxing, Zhejiang, on the flat Hangjiahu plain south of Lake Tai, where early burials with jade slit rings (jue) and lowland rice paddies laid foundations for the later Songze and Liangzhu societies. Photo by Siyuwj via Wikimedia Commons, CC BY SA 4.0.</figcaption>
 </figure>
 
 <figure>

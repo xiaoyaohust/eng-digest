@@ -31,14 +31,14 @@ draft: false
 
 <figure>
   <img src="/images/personal/spacetime-and-higher-dimensions/galileo-atomic-clock-maser.webp" width="1400" height="908" alt="导航卫星搭载的被动氢脉泽原子钟实物，卫星导航系统须实时校正狭义与广义相对论引起的时钟快慢差异。" loading="lazy" decoding="async" />
-  <figcaption>欧洲伽利略导航卫星搭载的被动氢脉泽原子钟实物：无论是地面实验室铝离子钟还是绕地飞行的 GPS 与伽利略卫星钟，都直接检验并日常应用了四维时空的相对论时间修正。摄影：SkywalkerPL，来源 Wikimedia Commons，CC BY 3.0。</figcaption>
+  <figcaption>伽利略导航卫星被动氢脉泽原子钟。SkywalkerPL摄，Wikimedia Commons，CC BY 3.0。</figcaption>
 </figure>
 
 2015 年，激光干涉引力波天文台（LIGO）的两座探测器记录到双黑洞并合发出的信号 GW150914。团队在 2016 年公布了这次首次直接探测。探测器用激光量到两条臂的相对长度发生变化，信号的波形符合广义相对论对并合的计算。水星的轨道、经过太阳的光、原子钟的节拍和传播中的引力波各自测量不同对象，却落在同一套四维时空几何里。观测显示时空至少有三维空间和一维时间。假如额外维度在这些实验的尺度上留下的效应足够小，这些成功依然成立。
 
 <figure>
   <img src="/images/personal/spacetime-and-higher-dimensions/ligo-hanford-observatory.webp" width="1400" height="933" alt="美国华盛顿州 LIGO 汉福德引力波天文台航拍图，两条相互垂直的 4 公里长激光干涉真空臂清晰伸向荒漠，曾直接捕捉双黑洞并合引力波 GW150914。" loading="lazy" decoding="async" />
-  <figcaption>美国华盛顿州 LIGO 汉福德天文台航拍图：两条相互垂直的 4 公里激光干涉臂在 2015 年首次直接测得双黑洞并合引力波 GW150914，其后更通过 2017 年双中子星并合 GW170817 检验引力是否向高维泄漏。摄影：LIGO 实验室，来源 Wikimedia Commons，公有领域。</figcaption>
+  <figcaption>LIGO 汉福德引力波天文台航拍图。LIGO 实验室，Wikimedia Commons，公有领域。</figcaption>
 </figure>
 
 ## 方程为什么要添维度

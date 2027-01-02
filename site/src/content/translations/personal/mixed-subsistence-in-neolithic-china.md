@@ -96,7 +96,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/mixed-subsistence-in-neolithic-china/weidun-wooden-paddle.webp" width="1400" height="788" alt="江苏常州圩墩遗址（马家浜文化）饱水层出土的木桨，展现长江下游水网聚落深入湖沼采集菱角、芡实与捕鱼的交通工具。" loading="lazy" decoding="async" />
-  <figcaption>江苏常州圩墩遗址（马家浜文化）出土的木桨：独木舟与木桨使长江下游水网居民能便捷穿梭于浅湖与河汊之间，采摘菱角、芡实并捕捞淡水鱼贝。摄影：Cangminzho，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+  <figcaption>江苏常州圩墩遗址（马家浜文化）出土的木桨：独木舟与木桨使长江下游水网居民能便捷穿梭于浅湖与河汊之间，采摘菱角、芡实并捕捞淡水鱼贝。摄影：Cangminzho，来源 Wikimedia Commons，CC BY SA 4.0。</figcaption>
 </figure>
 
 水里的蛋白质同样有分量。田螺山许多层位以乌鳢和鲫鱼为常见鱼类，另有鲤以及可能来自河口水域的花鲈。不同地方丢进去的骨头并不一样：鱼骨坑 H1 以鲫为主，同遗址一些地层里的乌鳢更多。至于林缘和草地，田螺山已鉴定的哺乳动物标本中，梅花鹿在三个阶段分别占 36.7%、38.3% 和 43.4%，还见到麂类。三个分母都限于各阶段可鉴定的哺乳动物标本，鱼没有算进去。梅花鹿的重要性因此有了比「发现过鹿骨」更扎实的依据，鹿肉在整桌食物中的重量仍无从照这个数推算。 [田螺山鱼骨分布](https://discovery.ucl.ac.uk/id/eprint/1473389/1/Zhang_Ying_thesis_2015.pdf#page=157) · [田螺山梅花鹿标本，图三](https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2021.812910/full)
@@ -149,7 +149,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/mixed-subsistence-in-neolithic-china/cishan-bone-harpoons.webp" width="1400" height="934" alt="河北磁山文化出土的带倒刺新石器时代骨鱼镖，反映早期农耕村落同时保持活跃的水域渔猎活动。" loading="lazy" decoding="async" />
-  <figcaption>磁山文化出土的带倒刺骨鱼镖：渔猎工具与石磨盘、石镰共出于同一聚落层位，直观印证早期农业村庄在一年四季中统筹耕种、捕鱼与狩猎的复合生计策略。摄影：Windmemories，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+  <figcaption>磁山文化出土的带倒刺骨鱼镖：渔猎工具与石磨盘、石镰共出于同一聚落层位，直观印证早期农业村庄在一年四季中统筹耕种、捕鱼与狩猎的复合生计策略。摄影：Windmemories，来源 Wikimedia Commons，CC BY SA 4.0。</figcaption>
 </figure>
 
 混合生计能不能分摊风险，要看两项收成会不会一起坏掉。坡地一场旱，粟谷结不饱，深水河段仍可能有鱼，成熟期较晚的树果也还有机会。一场大水淹了稻田，却也可能冲走渔具，淹到村边窖口。连年干旱时，果实、鱼和谷物也可能同时变少。这时才看得出不同地势、不同成熟期和隔年存粮有何用处。和大举扩大播种面积相比，多守几处采食点、多掌握几种加工办法需要日常维持，有时换来的却是灾年还能吃到东西。有储藏、有退路的村庄，才更敢把一季劳动先押在尚未结粒的谷物上。

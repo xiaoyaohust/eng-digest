@@ -50,7 +50,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/adrift-in-space/iss-eva-safer-tether.webp" width="865" height="1300" alt="NASA 宇航员里克·马斯特拉基奥在国际空间站外执行出舱任务，身上清晰可见安全系绳与背部 SAFER 紧急自救喷气背包。" loading="lazy" decoding="async" />
-  <figcaption>NASA 宇航员在国际空间站外进行太空行走（STS-131）：清晰展示连接气闸舱的自动收放长绳、扶手短绳与背部 SAFER 氮气自救喷气背包三层防护。摄影：NASA，来源 Wikimedia Commons，公有领域。</figcaption>
+  <figcaption>NASA 宇航员在国际空间站外进行太空行走（STS 131）：清晰展示连接气闸舱的自动收放长绳、扶手短绳与背部 SAFER 氮气自救喷气背包三层防护。摄影：NASA，来源 Wikimedia Commons，公有领域。</figcaption>
 </figure>
 
 <figure>
@@ -72,8 +72,8 @@ draft: false
 如果没有人接到他，剩下的事就交给空气。400公里的高空仍有极稀薄的大气，日夜不停地拖慢轨道上的东西。这件事有过实物演示。2006年2月3日，空间站的乘员把一件报废的俄制宇航服塞满旧衣物，装上无线电，推了出去。照片上活像一个被抛弃的人。它转了七个月，9月7日坠入大气层烧毁。2008年11月，一名宇航员失手漂走的工具包也只撑了八个多月。真人比一套旧衣服重，下降会慢一些，但NASA的估计是，600公里以下的碎片通常几年之内就会掉回来。
 
 <figure>
-  <img src="/images/personal/adrift-in-space/suitsat-1-orlan-orbit.webp" width="1400" height="923" alt="2006 年 2 月 3 日被国际空间站宇航员推入轨道的报废俄制奥兰宇航服「SuitSat-1」实拍照片，七个月后受稀薄大气阻力坠入大气层烧毁。" loading="lazy" decoding="async" />
-  <figcaption>2006 年 2 月 3 日国际空间站实拍的「SuitSat-1」：这件装满旧衣物与无线电发射器的报废俄制宇航服被推入 400 公里轨道后，受极稀薄大气持续拖曳，约七个月后坠入大气层化作流星。摄影：NASA，来源 Wikimedia Commons，公有领域。</figcaption>
+  <img src="/images/personal/adrift-in-space/suitsat-1-orlan-orbit.webp" width="1400" height="923" alt="2006 年 2 月 3 日被国际空间站宇航员推入轨道的报废俄制奥兰宇航服「SuitSat 1」实拍照片，七个月后受稀薄大气阻力坠入大气层烧毁。" loading="lazy" decoding="async" />
+  <figcaption>2006 年 2 月 3 日国际空间站实拍的「SuitSat 1」：这件装满旧衣物与无线电发射器的报废俄制宇航服被推入 400 公里轨道后，受极稀薄大气持续拖曳，约七个月后坠入大气层化作流星。摄影：NASA，来源 Wikimedia Commons，公有领域。</figcaption>
 </figure>
 
 所以从空间站漂走的人，尸骨很难永留宇宙。他最后的样子，更可能是一道流星。

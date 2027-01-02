@@ -41,8 +41,8 @@ draft: false
 裴李岗文化的村庄多在嵩山周围和它东面的黄淮平原边缘。山前有黄土岗地，岗下有小河，河边有湿地，林子里长着栎树。一天之内可以走到田边、水边和山坡，食物的种类多，每一种都不必存得太多。磁山在太行山东麓，村子建在南洺河北岸的台地上，背后是山，面前是华北平原的西缘。这里土层厚，台面高出河床，干燥的黄土可以直着往下挖好几米而不塌。兴隆洼文化分布在燕山以北，西辽河与大凌河的上游。丘陵低缓，冬天长而冷，生长季比中原短，山上有栎树和胡桃楸，河里有鱼，鹿是主要的肉食。
 
 <figure>
-  <img src="/images/personal/peiligang-cishan-and-xinglongwa-cultures/northern-early-neolithic-cultures-map.webp" width="1400" height="1165" alt="距今约八千年前中国北方早期新石器文化地理分布图，清晰标示裴李岗（嵩山东麓双洎河）、磁山（太行山东麓）、兴隆洼与查海（西辽河—大凌河流域），以及周邻老官台/大地湾、后李与贾湖。" loading="lazy" decoding="async" />
-  <figcaption>距今约 8500 至 7000 年中国北方早期新石器文化地理格局图：裴李岗环绕嵩山与黄淮边缘，磁山踞太行山东麓高台，兴隆洼—查海扎根辽西大凌河与西辽河山地，并与渭河老官台、山东后李及淮河贾湖相望。</figcaption>
+  <img src="/images/personal/peiligang-cishan-and-xinglongwa-cultures/northern-early-neolithic-cultures-map.webp" width="1400" height="1165" alt="距今约八千年前中国北方早期新石器文化地理分布图，清晰标示裴李岗（嵩山东麓双洎河）、磁山（太行山东麓）、兴隆洼与查海（西辽河、大凌河流域），以及周邻老官台/大地湾、后李与贾湖。" loading="lazy" decoding="async" />
+  <figcaption>距今约 8500 至 7000 年中国北方早期新石器文化地理格局图：裴李岗环绕嵩山与黄淮边缘，磁山踞太行山东麓高台，兴隆洼、查海扎根辽西大凌河与西辽河山地，并与渭河老官台、山东后李及淮河贾湖相望。</figcaption>
 </figure>
 
 考古学家把这三处分别叫作三支考古学文化。**考古学文化**是一个工作用的名称：同一时期、同一片地区里，若干遗址反复出现同一组陶器、石器、房屋和墓葬，就用最先发现或最典型的地点给它们命名。它不等于一个国家，也不等于一个民族，更不能说明那里的人讲不讲同一种话。划分文化主要靠陶器。陶器容易碎，做得多，样式变得快，碎片又不会烂掉。把陶器按形状、陶土、纹饰排队，看哪些总是一起出现，哪些先有哪些后有，这种办法叫**陶器类型学**。裴李岗的双耳壶和三足钵，磁山的直壁盂和支脚，兴隆洼的筒形罐，就是这样认出来的。 [裴李岗时代的文化谱系](https://www.cssn.cn/kgxc/kgxc_lbt/202210/t20221031_5557256.shtml)
@@ -60,7 +60,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/peiligang-cishan-and-xinglongwa-cultures/peiligang-quern-sickle-toolkit.webp" width="1400" height="1065" alt="河南裴李岗文化标志性的四足鞋底形砂岩石磨盘与圆柱形石磨棒。" loading="lazy" decoding="async" />
-  <figcaption>裴李岗文化四足砂岩石磨盘与石磨棒：常见于聚落墓葬随葬品中，且在石固、莪沟等墓地呈现与石铲、石斧明显分置的性别随葬规律。摄影：用心阁，来源 Wikimedia Commons，CC BY-SA 3.0。</figcaption>
+  <figcaption>裴李岗文化四足砂岩石磨盘与石磨棒：常见于聚落墓葬随葬品中，且在石固、莪沟等墓地呈现与石铲、石斧明显分置的性别随葬规律。摄影：用心阁，来源 Wikimedia Commons，CC BY SA 3.0。</figcaption>
 </figure>
 
 后来有人去看磨盘表面的细缝。植物里的淀粉会结成微小的颗粒，不同植物的颗粒大小、形状和表面纹路各不相同，碾磨时嵌进石头的孔隙，几千年后还能洗出来放到显微镜下辨认。这叫**淀粉粒分析**。草叶和谷壳的细胞里还会积下玻璃一样的硅质，植物腐烂以后硅质留在土里，保持着细胞的模样，这叫**植硅体**。两种办法合用，可以查出一件工具碰过哪些植物。
@@ -159,7 +159,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/peiligang-cishan-and-xinglongwa-cultures/hongshan-liaoxi-jade-lineage.webp" width="1400" height="934" alt="西辽河流域红山文化玉猪龙（软玉雕刻），展现发端于兴隆洼玉玦与匕形器的东北软玉加工传统。" loading="lazy" decoding="async" />
-  <figcaption>西辽河流域红山文化玉猪龙：在兴隆洼文化率先成熟运用透闪石软玉制作玉玦与玉匕的基础上，辽西地区发展出绵延数千年的史前治玉传统。来源：Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+  <figcaption>西辽河流域红山文化玉猪龙：在兴隆洼文化率先成熟运用透闪石软玉制作玉玦与玉匕的基础上，辽西地区发展出绵延数千年的史前治玉传统。来源：Wikimedia Commons，CC BY SA 4.0。</figcaption>
 </figure>
 
 旧书常说兴隆洼玉器是中国最早的玉器，这句话现在要改。黑龙江饶河小南山出土了约九千年前的玉器，其中也有玉玦，比兴隆洼早了将近一千年。兴隆洼的玉器仍是西辽河一带已知最早的一批，做玉的手艺可能与更北、更东的人群有关。 [小南山遗址的早期玉器](https://wlt.hlj.gov.cn/wlt/c114161/202005/c00_31102128.shtml)

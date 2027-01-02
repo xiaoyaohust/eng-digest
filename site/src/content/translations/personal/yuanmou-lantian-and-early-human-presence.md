@@ -149,8 +149,8 @@ draft: false
 蓝田地区的研究后来又出现变化。2018 年，朱照宇等人发表上陈遗址的石器序列，把当地早期人类活动的线索延伸到约二百一十二万年前。遗址位于黄土与古土壤序列中，论文报告的含石器层分布在很长的时间跨度内。[上陈研究](https://www.nature.com/articles/s41586-018-0299-4)使这个地区的意义超出了单件头骨的年代。
 
 <figure>
-  <img src="/images/personal/yuanmou-lantian-and-early-human-presence/qinling-wei-han-sites-map.webp" width="1400" height="1165" alt="秦岭南北早更新世遗址细部地图，标示秦岭北麓灞河—渭河谷地的公王岭、陈家窝与上陈，黄河大拐弯处的西侯度，以及秦岭南麓汉水谷地的郧县学堂梁子。" loading="lazy" decoding="async" />
-  <figcaption>秦岭南北早更新世遗址细部地理图：公王岭、陈家窝与上陈分布于秦岭北麓渭河—灞河黄土台地，西侯度位于黄河大拐弯附近，郧县学堂梁子则隔秦岭位于南麓汉水谷地。</figcaption>
+  <img src="/images/personal/yuanmou-lantian-and-early-human-presence/qinling-wei-han-sites-map.webp" width="1400" height="1165" alt="秦岭南北早更新世遗址细部地图，标示秦岭北麓灞河、渭河谷地的公王岭、陈家窝与上陈，黄河大拐弯处的西侯度，以及秦岭南麓汉水谷地的郧县学堂梁子。" loading="lazy" decoding="async" />
+  <figcaption>秦岭南北早更新世遗址细部地理图：公王岭、陈家窝与上陈分布于秦岭北麓渭河、灞河黄土台地，西侯度位于黄河大拐弯附近，郧县学堂梁子则隔秦岭位于南麓汉水谷地。</figcaption>
 </figure>
 
 上陈的证据类型是石制品。研究者通过打击台面、剥片痕迹和出土背景等判断人工加工，再将含遗物层位纳入年代序列。这个结果支持早期人类曾在当地活动，却没有同时提供相应年龄的头骨或牙齿。不能把公王岭的人体形态向前搬移几十万年，直接说成上陈制作者的形态。
@@ -212,7 +212,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/yuanmou-lantian-and-early-human-presence/dmanisi-cranium-comparison.webp" width="1029" height="1300" alt="格鲁吉亚德马尼西遗址出土的早更新世古人类头骨 D2280 复制件，年代约距今 180 万年。" loading="lazy" decoding="async" />
-  <figcaption>格鲁吉亚德马尼西遗址出土的约 180 万年前古人类头骨 D2280 复制件。将西亚的德马尼西与东亚上陈、元谋、公王岭及郧县并置比较，是检验早期人类走出非洲并扩散至欧亚大陆模型的关键。摄影：Gerbil，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+  <figcaption>格鲁吉亚德马尼西遗址出土的约 180 万年前古人类头骨 D2280 复制件。将西亚的德马尼西与东亚上陈、元谋、公王岭及郧县并置比较，是检验早期人类走出非洲并扩散至欧亚大陆模型的关键。摄影：Gerbil，来源 Wikimedia Commons，CC BY SA 4.0。</figcaption>
 </figure>
 
 同样，早期人类活动的存在，不能直接延长成后来的农业、文明或国家历史。元谋到仰韶之间相隔的时间，需要由许多不同的人群与社会变化填入。早期发现让中国通史的地理背景具有更深的时间维度，后来的政治共同体却仍有自己的形成过程。把不同时代的证据各放在合适位置，才有可能解释长期变化。

@@ -64,7 +64,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/plant-resources-and-grain-processing/plant-processing-sites-map.webp" width="1400" height="1165" alt="中国冰期尾声至全新世早期植物加工遗址分布图，标示北方野生禾草与磨盘遗址（柿子滩、龙王辿、东胡林、南庄头、李家沟）及南方稻作、橡果与块茎利用遗址（上山、跨湖桥、甑皮岩）。" loading="lazy" decoding="async" />
-  <figcaption>中国早期植物加工与谷物利用遗址分布图：北方集中于黄河中游与华北平原边缘（柿子滩、龙王辿、东胡林、南庄头、李家沟），以石磨盘加工野生粟黍与小麦族籽粒；南方则在上山、跨湖桥与甑皮岩呈现稻谷、橡果与根茎块茎利用。</figcaption>
+  <figcaption>中国早期植物加工与谷物利用遗址分布图：北方集中于黄河中游与华北平原边缘（柿子滩、龙王辿、东胡林、南庄头、李家沟），以石磨盘加工野生粟黍与小麦族籽粒，南方则在上山、跨湖桥与甑皮岩呈现稻谷、橡果与根茎块茎利用。</figcaption>
 </figure>
 
 目前最早的线索来自第 29 地点。刘莉等人检测了那里的磨石和石片，发现最下层的两件磨石上已有小麦族和黍族禾草的淀粉粒，年代可到距今约 2.8 万年。到距今约 2.4 万年，也就是冰盛期，人们已经在成规模地收割和加工野生黍类。小麦族是包括小麦、大麦在内的一大类禾草，华北本地至今生长着冰草、披碱草等野生种；黍族则包括狗尾草，它正是粟的野生祖先。[刘莉等人论柿子滩野生谷物的收割与加工](https://doi.org/10.15184/aqy.2018.36)
@@ -72,8 +72,8 @@ draft: false
 开篇提到的第 14 地点，把当时的植物清单摊得更开。三件砂岩磨石的年代约为距今 2.3 万至 1.95 万年，一百三十六颗淀粉粒中，小麦族约占三分之一，山药一类的薯蓣约占 18%，豆类约占 15%，黍族约占 13%，栝楼根约占 11%。栝楼根是一种肥大的块根，今天主要入药。明初朱橚编的《救荒本草》记下了荒年吃它的办法：去皮切片，用水浸泡四五天，每天换水，再捣磨滤成细粉。冰期的人未必照这个步骤做，但这条记录说明，要把它当粮食吃，浸泡和研磨都省不掉。[刘莉等人对柿子滩第 14 地点磨石的研究](https://doi.org/10.1073/pnas.1217864110) · [刘莉论黄河中游通向农业的漫长过程](https://journals.lib.washington.edu/index.php/JIPA/article/view/14727)
 
 <figure>
-  <img src="/images/personal/plant-resources-and-grain-processing/jobs-tears-coix-grains.webp" width="1400" height="933" alt="薏苡（Coix lacryma-jobi）种子标本，这种具坚硬外壳的禾本科野生植物淀粉粒屡见于中国旧石器末期至新石器早期磨盘表面。" loading="lazy" decoding="async" />
-  <figcaption>薏苡（Coix lacryma-jobi）坚硬种实标本（图卢兹自然史博物馆藏）。从柿子滩等遗址石磨盘微孔中提取的小麦族、薏苡、山药及后来增加的粟黍与橡果淀粉粒，揭示了史前采集者精细加工多样野生植物的历史。摄影：Roger Culos，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+  <img src="/images/personal/plant-resources-and-grain-processing/jobs-tears-coix-grains.webp" width="1400" height="933" alt="薏苡（Coix lacryma jobi）种子标本，这种具坚硬外壳的禾本科野生植物淀粉粒屡见于中国旧石器末期至新石器早期磨盘表面。" loading="lazy" decoding="async" />
+  <figcaption>薏苡（Coix lacryma jobi）坚硬种实标本（图卢兹自然史博物馆藏）。从柿子滩等遗址石磨盘微孔中提取的小麦族、薏苡、山药及后来增加的粟黍与橡果淀粉粒，揭示了史前采集者精细加工多样野生植物的历史。摄影：Roger Culos，来源 Wikimedia Commons，CC BY SA 4.0。</figcaption>
 </figure>
 
 一万年后，清单出现了变化。第 9 地点四件距今约 1.27 万至 1.16 万年的磨具上，黍亚科淀粉升到近四成，橡子第一次出现，占四分之一左右。花粉记录显示，栎树正是在气候回暖时扩展到这一带的，人们很快就开始利用这种新来的坚果。刘莉推测，处理栝楼根时积累的研磨和浸泡经验，帮了他们一把。同一地点距今约 1.38 万至 1.16 万年的地层里，浮选还得到少量炭化的狗尾草属、稗属和藜属种子，全部是野生形态。[Bestel 等人对第 9 地点炭化种子的研究](https://doi.org/10.1177/0959683613518595)
@@ -119,7 +119,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/plant-resources-and-grain-processing/taro-colocasia-south-china.webp" width="1400" height="995" alt="生长于湿润亚热带环境的芋（Colocasia esculenta）植株，代表华南地区在谷物普及前备受关注的根茎块茎类植物资源。" loading="lazy" decoding="async" />
-  <figcaption>芋（Colocasia esculenta）植株。在秦岭—淮河以南的华南与岭南地区，芋头、山药等富含淀粉的块茎植物一直是探讨早期食物结构的核心，不过极微小的芋类淀粉粒在显微镜鉴定上仍须审慎辨析。摄影：Wildfeuer，来源 Wikimedia Commons，CC BY 2.5。</figcaption>
+  <figcaption>芋（Colocasia esculenta）植株。在秦岭、淮河以南的华南与岭南地区，芋头、山药等富含淀粉的块茎植物一直是探讨早期食物结构的核心，不过极微小的芋类淀粉粒在显微镜鉴定上仍须审慎辨析。摄影：Wildfeuer，来源 Wikimedia Commons，CC BY 2.5。</figcaption>
 </figure>
 
 ## 上山：稻壳进了陶土

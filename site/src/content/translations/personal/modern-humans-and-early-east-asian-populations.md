@@ -30,7 +30,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/modern-humans-and-early-east-asian-populations/jebel-irhoud-skull.webp" width="1222" height="1300" alt="摩洛哥杰贝尔·伊尔胡德 1 号早期智人头骨复制件（约距今 31.5 万年），展现现代型面部与较长颅穹的组合特征。" loading="lazy" decoding="async" />
-  <figcaption>摩洛哥杰贝尔·伊尔胡德 1 号早期智人头骨模型（史密森尼自然史博物馆藏，约 31.5 万年前），呈现较接近现代人的面部轮廓与相对拉长的脑颅形态，是非洲早期智人起源的关键标尺。摄影：Jonathan Chen，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+  <figcaption>摩洛哥杰贝尔·伊尔胡德 1 号早期智人头骨模型（史密森尼自然史博物馆藏，约 31.5 万年前），呈现较接近现代人的面部轮廓与相对拉长的脑颅形态，是非洲早期智人起源的关键标尺。摄影：Jonathan Chen，来源 Wikimedia Commons，CC BY SA 4.0。</figcaption>
 </figure>
 
 [上一节](/zh/personal/china-history/early-stone-tools-and-activity-regions/)讨论了中国境内更早的石器。它们表明，东亚早已有其他古人类在不同环境里生活。把这段更久远的历史带进来，有助于理解智人的扩散。新来者可能经过过去有人活动的河谷，利用当地已有的石料和水源，也可能与先前到达的群体发生接触。后来在智人基因组中识别出的古老祖源，确实说明一部分人群留下了共同后代。至于一次相遇发生在哪条河边，一种工具是自己学会的还是从邻近群体传来的，就需要当地的材料支持。[早期东亚基因组中的古老祖源](https://doi.org/10.1126/science.abc1166)。
@@ -106,8 +106,8 @@ draft: false
 同一项研究还有个值得留意的细节。田园洞人与比利时戈耶洞一位约三万五千年前的人，彼此共享的遗传变异比他与若干其他古欧洲样本更多。可能的解释包括更早形成的人群结构，或后来某些群体间的基因交流。这项统计比较估计的是祖先关系。两地的样本分别在不同时间点上保存了其中一部分。若要画出行走路径，要有更细密的地理样本和时间序列。[田园洞与戈耶样本的比较](https://doi.org/10.1016/j.cub.2017.09.030)。
 
 <figure>
-  <img src="/images/personal/modern-humans-and-early-east-asian-populations/eurasian-modern-human-ancestry-map.webp" width="1400" height="766" alt="欧亚非早期现代人化石与古基因组对照地图，标示摩洛哥杰贝尔·伊尔胡德、比利时戈耶洞、蒙古萨尔希特、黑龙江—阿穆尔流域、北京田园洞与山顶洞、湖南福岩洞、广西柳江及老挝丹帕林洞。" loading="lazy" decoding="async" />
-  <figcaption>跨欧亚非尺度的早期现代人化石与古基因组空间对照：连接非洲摩洛哥杰贝尔·伊尔胡德、欧洲比利时戈耶洞与东亚北部的萨尔希特、黑龙江—阿穆尔河流域、北京田园洞及华南—东南亚诸洞穴。</figcaption>
+  <img src="/images/personal/modern-humans-and-early-east-asian-populations/eurasian-modern-human-ancestry-map.webp" width="1400" height="766" alt="欧亚非早期现代人化石与古基因组对照地图，标示摩洛哥杰贝尔·伊尔胡德、比利时戈耶洞、蒙古萨尔希特、黑龙江、阿穆尔流域、北京田园洞与山顶洞、湖南福岩洞、广西柳江及老挝丹帕林洞。" loading="lazy" decoding="async" />
+  <figcaption>跨欧亚非尺度的早期现代人化石与古基因组空间对照：连接非洲摩洛哥杰贝尔·伊尔胡德、欧洲比利时戈耶洞与东亚北部的萨尔希特、黑龙江、阿穆尔河流域、北京田园洞及华南、东南亚诸洞穴。</figcaption>
 </figure>
 
 蒙古东北部萨尔希特的一块头盖骨，把这种亲缘关系放到了更近的地理范围内。2019 年公布的直接测年把她放在约三万四千年前。后续基因组比较显示，她与田园洞人所属的东欧亚人群有亲缘关系，同时也有与古代西伯利亚人有关的祖源。这让人看到，即使远早于农业和定居村落的时期，北方的采猎人群之间也能发生跨区域的人口接触。两份基因组还保留了丹尼索瓦人祖源片段。片段的存在说明共同后代确实留下了遗传痕迹，至于这些关系在哪一带形成，不能由两具遗骨的发现地点反推。[萨尔希特测年](https://doi.org/10.1038/s41467-018-08018-8)、[萨尔希特与田园洞的祖源比较](https://doi.org/10.1126/science.abc1166)。

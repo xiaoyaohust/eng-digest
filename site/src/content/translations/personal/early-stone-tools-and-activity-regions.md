@@ -107,7 +107,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/early-stone-tools-and-activity-regions/pebble-chopper-tool.webp" width="1400" height="1162" alt="以河滩砾石单面打制而成的旧石器时代早期砍砸器（chopper），展示砾石石核打制技术。" loading="lazy" decoding="async" />
-  <figcaption>以河滩砾石打制而成的旧石器时代早期砍砸器标本（埃塞俄比亚梅尔卡昆图雷对比标本），直观展现莫维斯二十世纪中叶划分旧石器工业时与两面手斧相对照的砾石砍砸器传统。摄影：Didier Descouens，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+  <figcaption>以河滩砾石打制而成的旧石器时代早期砍砸器标本（埃塞俄比亚梅尔卡昆图雷对比标本），直观展现莫维斯二十世纪中叶划分旧石器工业时与两面手斧相对照的砾石砍砸器传统。摄影：Didier Descouens，来源 Wikimedia Commons，CC BY SA 4.0。</figcaption>
 </figure>
 
 【史料存在争议】百色的两面器能否代表阿舍利技术向东传播，除了器形，还要有跨地区的制作顺序、年代与中间地点的证据。不同人面对类似的砾石和任务，都可能从两边修刃。人群接触后也可能在本地用不同石料做出变化了的器形。现在可以确证百色有人制作大型两面器。传播了什么、从哪里传来、当地是否另外发展了近似方法，证据还不足以在这些解释之间作出唯一选择。[百色早期论文](https://doi.org/10.1126/science.287.5458.1566)、[百色盆地那赖地点的补充测年](https://www.sciencedirect.com/science/article/pii/S0047248421000051)。
@@ -140,7 +140,7 @@ draft: false
 
 <figure>
   <img src="/images/personal/early-stone-tools-and-activity-regions/levallois-prepared-core-point.webp" width="1400" height="871" alt="经典勒瓦娄哇预制石核剥取的尖状石片标本，可见修整台面与预设背面棱脊（法国图卢兹自然史博物馆对比藏品）。" loading="lazy" decoding="async" />
-  <figcaption>经典勒瓦娄哇预制石核尖状石片对比标本（图卢兹自然史博物馆藏）：此类技术的核心在于预先修整石核剥片面与台面，以控制最终石片形态——正是观音洞石制品学术争议的判断标准所在。摄影：Didier Descouens，来源 Wikimedia Commons，CC BY-SA 3.0。</figcaption>
+  <figcaption>经典勒瓦娄哇预制石核尖状石片对比标本（图卢兹自然史博物馆藏）：此类技术的核心在于预先修整石核剥片面与台面，以控制最终石片形态、正是观音洞石制品学术争议的判断标准所在。摄影：Didier Descouens，来源 Wikimedia Commons，CC BY SA 3.0。</figcaption>
 </figure>
 
 【史料存在争议】李锋等人复核了技术标准和旧发掘材料的地层对应，认为一些石制品的加工顺序与典型勒瓦娄哇不符，并质疑用于测年的沉积和部分石器之间的对应有多可靠。胡越团队随后回应，认为判断应看特征怎样组合，并补充说明了石核表面结构与地层的推断。两边讨论的实质可以分成两个问题：一件旧藏器物究竟属于哪种做法，它又究竟与哪一段有测年结果的沉积相连。解决其中一个，另一个仍要由对应材料检验。[李锋等人的质疑](https://doi.org/10.1093/nsr/nwz115)、[胡越等人的答复](https://doi.org/10.1093/nsr/nwz192)。
