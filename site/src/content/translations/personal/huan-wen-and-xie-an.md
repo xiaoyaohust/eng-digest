@@ -22,6 +22,11 @@ draft: false
 
 桓温的军政根基在长江上游的荆州。347年，他攻灭据蜀的成汉。朝廷倚重扬州刺史殷浩来牵制他，殷浩北伐受挫，桓温上表将他废为庶人。桓温本人在354年、356年和369年三次北伐，有过收复洛阳的战果，也有枋头撤军之后的大败。边地的战果关系到建康的权力分配。能出兵的人可以用战功加重自己的分量，也可以借竞争者的败绩改动朝廷的人事。 [《晋书》桓温传](https://zh.wikisource.org/wiki/晉書/卷098)、[田余庆《东晋门阀政治》](https://detail.youzan.com/show/goods?alias=3nwnerw1ljkcfpn&from_source=gbox_seo)
 
+<figure>
+  <img src="/images/personal/huan-wen-and-xie-an/eastern-jin-huan-wen-campaigns-map.webp" width="1400" height="823" alt="东晋荆扬对峙与桓温、谢安战略地理图，标示桓温大本营荆州（江陵）、347 年灭成汉入成都、三次北伐目标长安/洛阳与枋头、建康（新亭）、谢安隐居地会稽东山以及 383 年淝水战场。" loading="lazy" decoding="async" />
+  <figcaption>东晋荆扬格局与桓温、谢安战局地理图：桓温坐镇长江上游荆州（江陵），西灭成都成汉（347 年）并三次北伐直指关中、洛阳与枋头；谢安则自会稽东山入朝，依托建康—新亭朝廷中枢周旋，并于 383 年筹划淝水大捷。</figcaption>
+</figure>
+
 桓温能在士族的圈子里行动自如。郗超参与他的机密，王坦之做过他的长史，王羲之曾致书殷浩，劝他顾全内外的关系。〈言语〉还写桓温与刘惔一同听讲《礼记》，讲起自己的玄学体会，刘惔当场挑剔。谢安在东山有了名声，弟弟谢万兵败被废后，他应桓温之聘做了司马。后来他与王坦之共扶幼主。谢安从桓温的幕府走到与他相持的朝廷，正好说明门第、名望、幕府资历和官职如何交织。 [《世说新语·言语》](https://zh.wikisource.org/wiki/世說新語/言語)、[《世说新语·方正》](https://zh.wikisource.org/wiki/世說新語/方正)、[《晋书》谢安传](https://zh.wikisource.org/wiki/晉書/卷079)、[《晋书》王羲之传](https://zh.wikisource.org/wiki/晉書/卷080)
 
 <figure>
@@ -56,6 +61,11 @@ draft: false
 最容易落实的是有任官、战事和朝廷处分可对照的部分。平蜀、北伐、殷浩被废、孝武帝即位和九锡未成，都有可追的制度或战事后果。383年淝水之战，谢安居朝中筹划，谢玄等人在淝水领兵交战。把两人的职分分清，才能看出朝中所作的决定怎样传到前线。 [《晋书》桓温传](https://zh.wikisource.org/wiki/晉書/卷098)、[《晋书》谢安传](https://zh.wikisource.org/wiki/晉書/卷079)、[《资治通鉴》卷一〇五](https://zh.wikisource.org/wiki/資治通鑑/卷105)
 
 新亭居中。〈雅量〉正文写桓温伏甲置酒、谢安吟诗，正文没交代地点。刘注引《晋安帝纪》，以遗诏引起的猜忌解释朝士的恐惧，把杀王、谢留在传闻里。注引《宋明帝文章志》则明指新亭，写王坦之倒执手版、谢安当面诘问壁间为何布置卫士。《晋书》谢安传大体沿着后一幕写，接入正文里谢安赴会前的话。桓温本传也记新亭奉迎，却把杀王、谢写成有人如此传说。可以把迎接、陈兵的压力和皇位继承争端合在一起理解。席间是否已有杀人的命令，诗声和诘问是否都曾响起，几种文本给不了同样的把握。 [《世说新语·雅量》](https://zh.wikisource.org/wiki/世說新語/雅量)、[《晋书》谢安传](https://zh.wikisource.org/wiki/晉書/卷079)、[《晋书》桓温传](https://zh.wikisource.org/wiki/晉書/卷098)
+
+<figure>
+  <img src="/images/personal/huan-wen-and-xie-an/eastern-jin-celadon-ewer.webp" width="1300" height="1300" alt="东晋黑釉鸡首壶，为《世说新语》所处江南士族宴饮与礼仪生活最具代表性的瓷器器物之一。" loading="lazy" decoding="async" />
+  <figcaption>东晋黑釉鸡首壶，江南士族宴集与礼仪生活中极具时代辨识度的代表酒器，直观映照出《世说新语》新亭置酒、从容清谈的建康贵族器物世界。摄影：Editor at Large，来源 Wikimedia Commons，CC BY-SA 2.5。</figcaption>
+</figure>
 
 再往里是很难找到独立旁证的细节。〈言语〉的桓温在金城见旧柳，说“木犹如此，人何以堪”，攀枝落泪。〈贤媛〉正文称南康长公主持刃去见的是李势的妹妹，听了她的话便惭愧退去。刘注引《妒记》称她是李势的女儿，公主抛刀相抱，说“我见汝亦怜，何况老奴”，后来凝成了“我见犹怜”。同一场相见，连身份与收尾都变了。淝水捷报也有一个极传神的收尾。《世说》停在棋盘旁，折屐在《晋书》谢安传。木屐替谢安泄露了压下去的喜悦，正因写得好，更容易随传记流传。 [《世说新语·言语》](https://zh.wikisource.org/wiki/世說新語/言語)、[《世说新语·贤媛》](https://zh.wikisource.org/wiki/世說新語/賢媛)、[《世说新语·雅量》](https://zh.wikisource.org/wiki/世說新語/雅量)、[《晋书》谢安传](https://zh.wikisource.org/wiki/晉書/卷079)、[把《世说新语》放回历史里](/zh/personal/history-talks/reading-the-shishuo-xinyu-as-history/)
 
