@@ -47,6 +47,11 @@ The evidence on the internet is more scattered. In a paper of 2021, Sabina Mihel
 
 Does distance lead a remote society to govern itself? The thirteen colonies of North America are the case people cite most. From the founding of Jamestown to the Declaration of Independence in 1776 is 169 years. In 1775 Edmund Burke told the House of Commons: "Three thousand miles of ocean lie between you and them." Seas roll and months pass, he went on, between an order and its execution. News of the Boston Massacre of March 5, 1770 reached London on April 22, almost seven weeks one way.
 
+<figure>
+  <img src="/images/personal/technology-and-political-order/atlantic-empires-distance-map.webp" width="1400" height="871" alt="Atlantic historical geography map showing Britain and the 3,000-mile ocean to the Thirteen Colonies (Jamestown 1607, Boston), Jamaica (remaining British), Haiti (1791–1804 slave revolution), the 1494 Treaty of Tordesillas line, and Venice & Berlin in Europe." loading="lazy" decoding="async" />
+  <figcaption>Atlantic geography of distance and political divergence: the same ocean separated London from both the rebellious Thirteen Colonies (Jamestown, Boston) and loyalist Jamaica—proving that distance alone never determined self-rule or abolition without local institutions, taxes, debt, and resistance.</figcaption>
+</figure>
+
 The ocean had always been that wide, and the break came after the Seven Years' War. The British national debt rose from 75 million pounds in 1756 to 133 million in 1763, and ten thousand troops stayed in North America after the war, so Parliament wanted the colonies to share the cost. The colonies had long had assemblies of their own. Elected burgesses in Virginia had met as early as 1619. In 1765 delegates from colonies opposed to the Stamp Act declared that only their own legislatures could tax them. The next year Parliament passed the Declaratory Act, claiming power to bind the colonies in all cases whatsoever. The dispute was over who had the final say. Once war began, the alliance with France in 1778 gave the side of independence vital outside help.
 
 <figure>
@@ -98,6 +103,11 @@ Behind these changes were uprisings, wars, social movements, and laws, and machi
 There is a common scenario for the space age. States and companies open up new worlds together, the colonies break away one by one, they form a union like the European Union, and in the end they reach a federation. The path is plausible. It is also conjecture, and the history each step borrows cannot bear much weight.
 
 The charter the Dutch East India Company received in 1602 let it build forts, maintain armies, and make treaties with Asian rulers. The English East India Company's charter of 1600 mainly gave it a trade monopoly for fifteen years, with weaker authority over war and diplomacy than its Dutch rival. Space companies today have no such powers. Under the Outer Space Treaty their activities need the authorization and continuing supervision of a state, and the state bears the responsibility. The European Union rests on treaties signed by its members. It has a common market and a common court, while national security remains the sole responsibility of each member state and decisions on foreign policy usually require unanimity. Britain's departure in 2020 also shows that such a union can move backward.
+
+<figure>
+  <img src="/images/personal/technology-and-political-order/voc-charter-plaque-hoorn.webp" width="1400" height="932" alt="Seventeenth-century carved stone plaque commemorating the Dutch East India Company (VOC) in Hoorn, Netherlands." loading="lazy" decoding="async" />
+  <figcaption>Seventeenth-century stone plaque of the Dutch East India Company (VOC) in Hoorn, Netherlands—a historical reminder that chartered companies wielded sovereign war-and-treaty powers only because European states explicitly delegated them, a weak analogy for modern private spaceflight firms. Photo by Stephencdickson via Wikimedia Commons, CC BY-SA 4.0.</figcaption>
+</figure>
 
 If a society in space ever exists, I think a few old questions will remain. Who controls transport and supplies? Who may tax? Who provides security? Where do the people living there think they belong? These questions may push settlements toward union, or leave them divided and wary of one another for a long time. Regression is possible too, since whoever holds the air and water could use new technology to rebuild old forms of coercion. Even the thirteen colonies, after they had joined together, came to civil war in 1861.
 
