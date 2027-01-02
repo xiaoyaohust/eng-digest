@@ -33,9 +33,19 @@ draft: false
 
 从1834年起，普鲁士主导的德意志关税同盟逐步撤掉成员之间的关税，并对同盟外商品实行共同关税。奥地利留在同盟之外。对商人而言，加入同盟意味着货物经过几个邦时少过几道税关。扩大销路也使厂商更有理由投资产量较大的设备。各邦仍有不同的政府，商贸联系却能先一步扩大。关税改变了哪些贸易流向，经济史学家仍在研究。可以确定的是，1871年以前，帝国未来的许多成员已经在共同的关税区里交易。[德国历史博物馆的关税同盟资料](https://www.dhm.de/lemo/kapitel/reaktionszeit/wirtschaft/zollverein)、[经济史研究《关税同盟与市场一体化》](https://spot.colorado.edu/~kellerw/Zollverein.pdf)。
 
+<figure>
+  <img src="/images/personal/germany-and-italy-after-unification/zollverein-ruhr-coal-mine.webp" width="1400" height="933" alt="德国鲁尔区埃森关税同盟煤矿工业区（Zeche Zollverein）标志性井架，直接见证普鲁士主导的德意志关税同盟与本土煤钢工业基础。" loading="lazy" decoding="async" />
+  <figcaption>德国埃森关税同盟煤矿建筑群（Zeche Zollverein）：其名称直接取自德意志关税同盟，直观呈现使德国在 1913 年粗钢产量领先意大利 18 倍的本土煤炭与统一市场根基。摄影：Avda，来源 Wikimedia Commons，CC BY-SA 3.0。</figcaption>
+</figure>
+
 铁路让这个市场更容易使用。煤矿可以供应更远的工厂，工厂能从更远的地方接订单。铺轨和造机车本身又给钢铁厂和机械厂带来需求。铁路与重工业在统一之前就已相互拉动。帝国成立后，统一货币等措施进一步减少了跨邦交易的手续。这些安排之所以很快派上用场，是因为商人和工厂已有跨地区经营的渠道。[莱纳·弗雷姆德林的德国铁路研究](https://www.cambridge.org/core/journals/journal-of-economic-history/article/abs/railroads-and-german-economic-growth-a-leading-sector-analysis-with-a-comparison-to-the-united-states-and-great-britain/F5E2255E2F14D51E83B84A0F1CABD87F)、[德国历史博物馆的统一制度资料](https://www.dhm.de/lemo/kapitel/kaiserreich/industrie-und-wirtschaft/vereinheitlichungen)。
 
 意大利也可以用全国性的制度降低贸易成本，但生产放在哪里，仍要看燃料、交通和工人从哪里来。鲁尔、萨尔和上西里西亚的煤为德国的重工业提供了本土能源。意大利缺少可比的煤炭资源，依赖进口。沿海工厂可以从港口接货，内陆工厂还得付运费。阿尔卑斯山区的水力后来为北部工业提供了电力，但炼铁用的焦炭仍要另行解决。燃料的价格和运输方式，逐渐影响了两国能够发展到多大规模的重工业。[德国工业发展资料](https://www.dhm.de/lemo/kapitel/kaiserreich/industrie)、[意大利煤炭运输成本研究](https://doi.org/10.1007/s11698-022-00256-7)。
+
+<figure>
+  <img src="/images/personal/germany-and-italy-after-unification/germany-italy-industrial-geography-map.webp" width="1400" height="1165" alt="统一后德意工业地理与 1866 年战局对比图，清晰对照德国三大本土煤钢区（鲁尔/埃森、萨尔、上西里西亚）与克尼格雷茨、柏林，以及意大利缺煤的西北工业三角（都灵—米兰—热那亚）、库斯托扎/利萨、罗马、特尔尼与南方西西里。" loading="lazy" decoding="async" />
+  <figcaption>统一后德意能源与工业地理对比图（1866—1913 年）：德国坐拥鲁尔、萨尔与上西里西亚三大本土煤田支撑钢铁与铁路跃进；意大利缺乏本土煤矿，制造业高度集中于西北部都灵—米兰—热那亚三角区，与南方农业区落差悬殊。</figcaption>
+</figure>
 
 <figure>
   <img src="/images/personal/germany-italy/krupp-essen.webp" width="913" height="584" loading="lazy" decoding="async" alt="老明信片上的埃森克虏伯工厂，厂房之间布满冒烟的烟囱。" />
