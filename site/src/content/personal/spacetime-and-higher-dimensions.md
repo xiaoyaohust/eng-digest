@@ -32,7 +32,17 @@ Mercury supplied an old problem with a known answer. Each time the planet passes
 
 Experiments with atomic clocks brought relativity down to Earth. The US National Institute of Standards and Technology used aluminum ion clocks to measure the effects of height and motion on their ticking rates. The atomic clocks on Global Positioning System (GPS) satellites move faster than clocks at Earth's surface. Motion alone would make them tick more slowly. At orbital altitude, a higher gravitational potential makes them tick faster, and that effect wins out on GPS orbits. The net difference for an uncompensated satellite clock is about 38 microseconds per day. Because positioning depends on signal travel times, the system has to account for that rate difference.
 
+<figure>
+  <img src="/images/personal/spacetime-and-higher-dimensions/galileo-atomic-clock-maser.webp" width="1400" height="908" alt="Space-qualified Passive Hydrogen Maser atomic clock used in navigation satellites to maintain precision under special and general relativistic time dilation." loading="lazy" decoding="async" />
+  <figcaption>Space-qualified Passive Hydrogen Maser atomic clock used on navigation satellites (ESA Galileo); global navigation systems like GPS and Galileo must continually compensate for both special-relativistic velocity slowing and general-relativistic gravitational speed-up. Photo by SkywalkerPL via Wikimedia Commons, CC BY 3.0.</figcaption>
+</figure>
+
 In 2015, the two detectors of the Laser Interferometer Gravitational Wave Observatory (LIGO) recorded GW150914, the signal from two merging black holes. The collaboration announced the first direct detection in 2016. The detectors used lasers to measure a change in the relative lengths of their two arms, and the waveform matched calculations of the merger in general relativity. Mercury's orbit, starlight passing the Sun, atomic clocks, and gravitational waves all probe different things. They fit the same four dimensional spacetime geometry. The observations establish at least three dimensions of space and one of time. Any additional dimensions with sufficiently small effects at the scales of these experiments would be compatible with those results.
+
+<figure>
+  <img src="/images/personal/spacetime-and-higher-dimensions/ligo-hanford-observatory.webp" width="1400" height="933" alt="Aerial view of the LIGO Hanford Observatory in Washington State showing its two perpendicular four-kilometer vacuum laser interferometer arms stretching across the desert." loading="lazy" decoding="async" />
+  <figcaption>Aerial view of the LIGO Hanford Observatory in Washington State, whose twin four-kilometer perpendicular laser arms detected the spacetime ripples of GW150914 (2015) and later helped constrain extra spatial dimensions using the 2017 neutron-star merger GW170817. Photo by LIGO Laboratory via Wikimedia Commons, Public Domain.</figcaption>
+</figure>
 
 ## Why equations acquired extra dimensions
 
