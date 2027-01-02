@@ -26,12 +26,22 @@ Near the end of the Eastern Han, Sun Quan and Liu Bei had joined forces against 
 
 From E County, the river westward led to the Jingzhou territory Sun Quan had recently gained. From the same point, he could move downstream to the lands his family had long held in Jiangdong. The position helps explain why Wuchang was a suitable seat for him during the war. A Song geographical work says that the name expressed a wish to flourish through military strength. Chen Shou records the renaming and leaves its reason unstated. [Records of the Three Kingdoms, Annals of Sun Quan](https://zh.wikisource.org/wiki/三國志/卷47), [Zhu Mu, Geographical Survey, volume 28](https://zh.wikisource.org/wiki/方輿勝覽_(四庫全書本)/卷28)
 
+<figure>
+  <img src="/images/personal/wuchang-and-ezhou/sun-quan-yangtze-corridor-map.webp" width="1400" height="845" alt="Strategic Yangtze River corridor map of Eastern Wu showing Gong'an (Jingzhou), Xiakou (modern Wuhan Wuchang at the Han River mouth), Sun Quan's Wuchang (E County / modern Ezhou), Liangzi Lake (Wuchang bream habitat), and Jianye (Nanjing) downstream." loading="lazy" decoding="async" />
+  <figcaption>Sun Quan's strategic Yangtze corridor (221–229 CE): positioned between newly captured Jingzhou (Gong'an) upstream and Wu's heartland at Jianye (Nanjing) downstream, E County (renamed Wuchang, today's Ezhou) sat just east of Xiakou (today's Wuhan Wuchang) and north of Liangzi Lake.</figcaption>
+</figure>
+
 <figure style="max-width: 440px; margin-inline: auto;">
   <a href="/images/personal/wuchang-ezhou/sun-quan.webp" title="Open full size image"><img src="/images/personal/wuchang-ezhou/sun-quan.webp" width="720" height="977" loading="lazy" decoding="async" alt="Detail of the Thirteen Emperors Scroll depicting Sun Quan with two attendants." /></a>
   <figcaption>Sun Quan as depicted in the <em>Thirteen Emperors Scroll</em>, a later work traditionally attributed to Yan Liben. The scroll is held by the Museum of Fine Arts, Boston. <a href="https://scrolls.uchicago.edu/node/61">University of Chicago scroll archive</a>, <a href="https://commons.wikimedia.org/wiki/File:Sun_Quan_Tang.jpg">Wikimedia Commons</a>.</figcaption>
 </figure>
 
 The part of Wuhan now called Wuchang had a connection to Eastern Wu of its own. The Wuchang District Archives dates the fortified city of Xiakou near Snake Hill to 223. Xiakou stood near the mouth of the Han River. Sun Quan’s seat at Wuchang lay farther east along the Yangtze. Xiakou was the name of a city, which explains how it could appear alongside Wuchang in accounts from the same period. [Wuchang District Archives on the old city wall](https://zrzyhcxjs.wuhan.gov.cn/wcqzrzyhcxjsj/ztzl_101640/fjys_101633/202509/t20250918_2649236.shtml), [Records of the Three Kingdoms, Annals of Sun Quan](https://zh.wikisource.org/wiki/三國志/卷47)
+
+<figure>
+  <img src="/images/personal/wuchang-and-ezhou/yellow-crane-tower-snake-hill.webp" width="1400" height="1051" alt="Yellow Crane Tower standing atop Snake Hill in Wuhan's Wuchang District, the site of Sun Quan's 223 CE Xiakou fortress overlooking the Yangtze and Han River confluence." loading="lazy" decoding="async" />
+  <figcaption>Yellow Crane Tower atop Snake Hill in modern Wuhan's Wuchang District—where Sun Quan built the river fortress of Xiakou in 223 CE, later becoming the seat of Sui–Tang Ezhou, Yuan–Qing Wuchang Prefecture, and the 1911 Wuchang Uprising. Photo by Josep Panadero via Wikimedia Commons, CC BY-SA 4.0.</figcaption>
+</figure>
 
 In 229, Sun Quan took the imperial title at Wuchang and moved the capital to Jianye, now Nanjing, later that year. He left Lu Xun to assist the crown prince, Sun Deng, in handling affairs at Wuchang. The emperor now lived elsewhere, and Wuchang still had officials responsible for military and civil affairs. Decades later, in 265, Sun Hao took the advice of Bu Chan, the commander at Xiling, and moved the capital back to Wuchang, leaving Ding Gu and Zhuge Jing to guard Jianye. He returned to Jianye the following year. The city’s duties changed and the county kept its name. [Records of the Three Kingdoms, Annals of Sun Quan](https://zh.wikisource.org/wiki/三國志/卷47), [Annals of the Three Successors](https://zh.wikisource.org/wiki/三國志/卷48)
 

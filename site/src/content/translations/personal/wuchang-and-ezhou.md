@@ -20,12 +20,22 @@ draft: false
 
 从鄂县沿江向西，可以联络新得的荆州地盘。顺流向东，则能回到孙氏经营多年的江东。这个位置能解释武昌为什么适合孙权在战争中设治。至于为什么选了“武昌”两个字，宋代地志记有“以武而昌”的说法，陈寿只记了改名，未交代缘由。 [《三国志·吴主传》](https://zh.wikisource.org/wiki/三國志/卷47)、[祝穆《方舆胜览》卷二十八](https://zh.wikisource.org/wiki/方輿勝覽_(四庫全書本)/卷28)
 
+<figure>
+  <img src="/images/personal/wuchang-and-ezhou/sun-quan-yangtze-corridor-map.webp" width="1400" height="845" alt="孙吴长江中下游政治地理走廊图，标示公安（荆州）、汉水入江处的夏口（今武汉武昌）、孙权称帝之武昌（古鄂县/今鄂州）、梁子湖（武昌鱼产地）以及下游建业（今南京）。" loading="lazy" decoding="async" />
+  <figcaption>孙吴长江中下游枢纽地理图（221—229 年）：古鄂县（孙权改名武昌、今鄂州）扼守长江中腰，西控新得荆州公安、东接江东建业（南京），紧邻汉口夏口城（今武汉武昌）与南侧梁子湖（团头鲂产地）。</figcaption>
+</figure>
+
 <figure style="max-width: 440px; margin-inline: auto;">
   <a href="/images/personal/wuchang-ezhou/sun-quan.webp" title="查看原尺寸图片"><img src="/images/personal/wuchang-ezhou/sun-quan.webp" width="720" height="977" loading="lazy" decoding="async" alt="传阎立本《历代帝王图》里的孙权像，旁有两名侍从。" /></a>
   <figcaption>《历代帝王图》中的孙权。此卷传为阎立本所作，画中形象出自后世，原卷现藏波士顿美术博物馆。<a href="https://scrolls.uchicago.edu/node/61">芝加哥大学图卷档案</a>，<a href="https://commons.wikimedia.org/wiki/File:Sun_Quan_Tang.jpg">Wikimedia Commons</a>。</figcaption>
 </figure>
 
 此时，今天的武汉武昌另有一座与孙吴有关的城。武昌区档案馆将蛇山一带的夏口城追溯到223年。夏口靠近汉水入江处，沿长江继续向东才到孙权设治的武昌。把夏口当作城名，便容易理解为什么同一段三国史里能同时出现两处。 [武昌区档案馆《武昌古城城墙》](https://zrzyhcxjs.wuhan.gov.cn/wcqzrzyhcxjsj/ztzl_101640/fjys_101633/202509/t20250918_2649236.shtml)、[《三国志·吴主传》](https://zh.wikisource.org/wiki/三國志/卷47)
+
+<figure>
+  <img src="/images/personal/wuchang-and-ezhou/yellow-crane-tower-snake-hill.webp" width="1400" height="1051" alt="耸立于武汉武昌蛇山之巅的黄鹤楼，其所在正是公元 223 年孙吴筑夏口城俯瞰江汉交汇处的战略制高点。" loading="lazy" decoding="async" />
+  <figcaption>武汉武昌蛇山黄鹤楼实景：223 年孙吴在此营建扼守汉水入江口的夏口城，隋唐以后称鄂州、元明清设为武昌府治，最终演变为今日武汉的武昌。摄影：Josep Panadero，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+</figure>
 
 229年，孙权在武昌称帝，当年又把都城迁到建业，也就是今天的南京。他留下陆逊辅佐太子孙登，处理武昌方面的事务。武昌因迁都失去了皇帝常驻的地位，仍有人负责当地的军政。几十年后，孙皓在265年听取西陵督步阐的建议，将都城搬回武昌，并派丁固、诸葛靓留守建业，次年又移回建业。同一个地方在不同时期承担过不同的任务，武昌县的名称则继续沿用。 [《三国志·吴主传》](https://zh.wikisource.org/wiki/三國志/卷47)、[《三国志·三嗣主传》](https://zh.wikisource.org/wiki/三國志/卷48)
 
