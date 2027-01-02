@@ -20,6 +20,11 @@ draft: false
 
 压铸工位的机械臂有明确的起点和终点。零件从固定位置出现，机器在规定时机取件，工装把工件摆成便于抓取的姿态。出问题时，工人可以停机查找偏差。把周围的条件安排好，原本危险或重复的体力活就能拆成一组可反复执行的动作。工厂因此成了机械臂最早派上用场的地方之一。
 
+<figure>
+  <img src="/images/personal/ai-and-household-robots/factory-welding-robot-workcell.webp" width="1400" height="1050" alt="高度结构化汽车产线上的六轴工业焊接机械臂阵列，每个工件均由夹具精确固定位置与姿态。" loading="lazy" decoding="async" />
+  <figcaption>高度结构化汽车生产线上的六轴工业机械臂阵列：夹具与工装预先锁定了每个零件的位置与姿态，使工业自动化能把复杂任务拆解为精确可重复的轨迹。摄影：Phasmatisnox，来源 Wikimedia Commons，CC BY 3.0。</figcaption>
+</figure>
+
 研究人员也很早就试着让机器人自己决定怎么动。1966 年至 1972 年，斯坦福研究所开发了轮式机器人 Shakey。研究人员可以给它一个目标，例如把木块推离平台。计算机根据摄像头和传感器提供的信息制定行动计划，再指挥它移动。实验场地有相通的房间、斜坡和可识别的木块，研究团队能控制场地的变化。即便在这里，走到目标面前和认出那个目标，也是系统要分别解决的问题。 [斯坦福研究所技术报告](https://www.sri.com/publication/artificial-intelligence-pubs/shakey-the-robot-pub/) · [计算机历史博物馆的 Shakey 展览档案](https://www.computerhistory.org/revolution/artificial-intelligence-robotics/13/289)
 
 <figure style="max-width: 430px; margin-inline: auto;">
@@ -61,6 +66,11 @@ draft: false
 </figure>
 
 到了交付阶段，这个差别仍然存在。一项软件功能能经网络送到已有电脑上，增加用户主要需要算力和服务支持。每多交付一台机器人，就要再造一套硬件，安排运输和维修。在工厂，两条相似的产线可以沿用同一种工装。家庭里，柜门的开合方向、杯子的位置乃至有没有人在旁边，都可能改变动作。同样是演示过一次的能力，做到每天可靠运行，还要花不同的工夫。
+
+<figure>
+  <img src="/images/personal/ai-and-household-robots/roomba-home-floor-robot.webp" width="1400" height="935" alt="家用地面清洁机器人 iRobot Roomba 实物，展示消费级家用机器人须逐台制造、运输并适应多样化真实家居环境的硬件门槛。" loading="lazy" decoding="async" />
+  <figcaption>家用扫地机器人（iRobot Roomba）：不同于可经互联网瞬间触达亿万终端的纯软件，面向家庭的机器人不仅要逐台制造与维护实体硬件，还须面对千差万别的非标准化家居环境。摄影：Kārlis Dambrāns，来源 Wikimedia Commons，CC BY 2.0。</figcaption>
+</figure>
 
 ## 看懂指令以后，还得让手跟上
 

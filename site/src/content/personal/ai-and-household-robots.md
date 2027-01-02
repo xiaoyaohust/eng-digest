@@ -27,6 +27,11 @@ Decades later, models that generate programs have reached users over the network
 
 A robot arm at a die casting station has a known starting point and destination. A part emerges in a predictable spot, the arm picks it up at a set time, and fixtures hold it in a position that is easy to grip. If something goes wrong, a worker can stop the line and investigate. Once the surroundings are arranged, hazardous or repetitive work can be broken into motions a machine can perform again and again. Factories were therefore among the first places where robot arms proved useful.
 
+<figure>
+  <img src="/images/personal/ai-and-household-robots/factory-welding-robot-workcell.webp" width="1400" height="1050" alt="Row of six-axis industrial welding robot arms operating inside a rigidly jigged automotive factory line." loading="lazy" decoding="async" />
+  <figcaption>Six-axis industrial robot arms operating inside a structured factory production line: fixtures hold every workpiece at known coordinates and tolerances, eliminating the unpredictable clutter that stalls general-purpose home robots. Photo by Phasmatisnox via Wikimedia Commons, CC BY 3.0.</figcaption>
+</figure>
+
 Researchers also set out early to give machines some freedom to decide how to move. From 1966 to 1972, Stanford Research Institute built a wheeled robot called Shakey. Researchers could give it a goal such as pushing a block off a platform. A computer used information from its camera and other sensors to plan the action and direct the robot. The experimental rooms had ramps and recognizable blocks. The team could control what changed in that setting. Even there, reaching an object and recognizing it were two separate problems for the system to solve. [Stanford Research Institute technical report](https://www.sri.com/publication/artificial-intelligence-pubs/shakey-the-robot-pub/) · [Computer History Museum exhibit on Shakey](https://www.computerhistory.org/revolution/artificial-intelligence-robotics/13/289)
 
 <figure style="max-width: 430px; margin-inline: auto;">
@@ -68,6 +73,11 @@ A failed trial with a real robot changes the scene. If the gripper picks up the 
 </figure>
 
 The difference carries through to delivery. Software can reach computers already in use over a network. Adding customers mainly requires more computing capacity and support. Delivering another robot takes another set of hardware, shipping, and a way to maintain it. Two similar factory lines can use the same fixtures. In a home, the way a cupboard opens, the position of a cup, and the presence of a person nearby can all change the required motion. The work needed to turn a single demonstration into dependable daily service varies with those conditions.
+
+<figure>
+  <img src="/images/personal/ai-and-household-robots/roomba-home-floor-robot.webp" width="1400" height="935" alt="An autonomous iRobot Roomba floor-cleaning robot navigating a domestic floor, illustrating the specialized hardware constraints of consumer household robotics." loading="lazy" decoding="async" />
+  <figcaption>A consumer floor-cleaning robot (iRobot Roomba); unlike pure software distributed instantaneously over the network, domestic robotics requires physical hardware manufacturing, maintenance, and reliable operation across millions of unstandardized rooms. Photo by Kārlis Dambrāns via Wikimedia Commons, CC BY 2.0.</figcaption>
+</figure>
 
 ## Understanding the instruction is one part of the motion
 
