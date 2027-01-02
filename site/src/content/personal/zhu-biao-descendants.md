@@ -27,6 +27,11 @@ Zhu Biao was the eldest son of Zhu Yuanzhang, the founder of the Ming. He became
 
 The Jianwen court moved to curtail the princes' power. It took action against several of them and sent officials to Beiping to constrain the Yan household. In 1399, Zhu Di raised troops, claiming that he sought to remove ministers around the emperor, including Qi Tai and Huang Zicheng. The fighting went on for years and ended at the capital. In 1402, the Prince of Gu, Zhu Hui, and the commander Li Jinglong admitted the Yan army into Nanjing, and fire broke out in the palace. Zhu Di took the throne. Two years later he made his own eldest son, Zhu Gaochi, crown prince. From then on, the succession and the survival of Zhu Biao's family had separate histories. [History of the Ming, chapters 4](https://zh.wikisource.org/wiki/明史/卷4) and [118](https://zh.wikisource.org/wiki/明史/卷118)
 
+<figure>
+  <img src="/images/personal/zhu-biao-descendants/jingnan-and-zhu-biao-exile-map.webp" width="1400" height="1165" alt="Map of the Jingnan Campaign and the dispersal of Zhu Biao's descendants: Zhu Di's march south from Beiping (Beijing) to Nanjing (1399–1402), the High Wall confinement of Zhu Yuntong, Zhu Yunjian, and Zhu Wengui in Fengyang (Anhui), and the claimed refuge in Laiyang (Shandong) from the 1935 county gazetteer." loading="lazy" decoding="async" />
+  <figcaption>Geography of Zhu Biao's branch after 1402: Zhu Di marched south from Beiping to take Nanjing; Zhu Biao's surviving sons and grandson Zhu Wengui were confined for decades inside the imperial high walls of Fengyang, Anhui, while a 1935 local gazetteer claimed a secret flight north to Laiyang in Shandong.</figcaption>
+</figure>
+
 <figure style="max-width: 450px; margin-inline: auto;">
   <a href="/images/personal/zhu-biao-descendants/yongle-portrait.webp"><img src="/images/personal/zhu-biao-descendants/yongle-portrait.webp" width="937" height="1360" loading="lazy" decoding="async" alt="Seated portrait of the Yongle emperor Zhu Di in yellow imperial robes." /></a>
   <figcaption>Zhu Di, the Yongle emperor. After taking Nanjing and assuming the throne, he named his eldest son Zhu Gaochi heir. <a href="https://digitalarchive.npm.gov.tw/Collection/Detail/1874?dep=P">National Palace Museum, Taipei</a>, <a href="https://commons.wikimedia.org/wiki/File:Portrait_assis_de_l%27empereur_Ming_Chengzu.jpg">public domain reproduction</a>, resized and converted to WebP.</figcaption>
@@ -35,6 +40,11 @@ The Jianwen court moved to curtail the princes' power. It took action against se
 ## The family after the fall of Nanjing
 
 Zhu Biao had five sons. His eldest, Zhu Xiongying, died in childhood during the Hongwu reign, long before the Jingnan Campaign. The second son, Zhu Yunwen, became the Jianwen emperor. The *History of the Ming* says his fate was unknown after fire broke out in the palace. It then records that the Prince of Yan had bodies identified as the emperor and empress removed from the fire. The account leaves open how they were identified. Jianwen's elder son, Crown Prince Zhu Wenkui, also disappeared from the record at the fall of the capital. The gaps gave later escape stories room to grow and made them hard to verify. [History of the Ming, chapters 4](https://zh.wikisource.org/wiki/明史/卷4) and [118](https://zh.wikisource.org/wiki/明史/卷118)
+
+<figure>
+  <img src="/images/personal/zhu-biao-descendants/nanjing-ming-city-wall.webp" width="1400" height="1050" alt="Massive brick ramparts of the Ming-dynasty Nanjing City Wall built under Zhu Yuanzhang, whose gates were opened to Zhu Di's army in 1402." loading="lazy" decoding="async" />
+  <figcaption>Brick ramparts of the Ming-dynasty City Wall of Nanjing built under Hongwu—designed to safeguard Zhu Yuanzhang's capital for his eldest son Zhu Biao and grandson Zhu Yunwen, before Jinchuan Gate was opened to Zhu Di in 1402. Photo by Chainwit via Wikimedia Commons, CC BY 4.0.</figcaption>
+</figure>
 
 The other three sons are easier to follow. Zhu Yuntong, the third son, had been Prince of Wu. Zhu Yunjian, the fourth, had been Prince of Heng. Both men were demoted, then stripped of their titles and confined at Fengyang. Zhu Yuntong lived until 1417. Zhu Yunxi, the youngest, had been Prince of Xu. After his demotion he lived with his mother, Lady Lü, near Zhu Biao's tomb. He later received the title Prince of Ouning and was charged with tending his father's rites. He died suddenly when his residence caught fire. The account gives no cause for the fire. The court dealt with different members of the family in different ways. Some lost their titles for life. Yunxi retained a lesser title for a time and performed rites for his father. [History of the Ming, chapter 118](https://zh.wikisource.org/wiki/明史/卷118)
 

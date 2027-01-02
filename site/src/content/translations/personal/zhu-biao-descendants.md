@@ -20,6 +20,11 @@ draft: false
 
 建文朝着手削藩，先后处分几位藩王，并调派官员到北平约束燕府。1399 年，朱棣以清除皇帝身边的齐泰、黄子澄等人为名起兵。战事拖了数年，最终打到都城。1402 年，谷王朱橞和将领李景隆打开城门，放燕军进城，宫中起火。朱棣即位后，原来由皇太孙继承的安排失效。两年后，他立自己的长子朱高炽为太子。能否再掌皇位，从此与朱标的子孙能否活下来成了两个问题。 [《明史》卷四](https://zh.wikisource.org/wiki/明史/卷4) · [《明史》卷一百一十八](https://zh.wikisource.org/wiki/明史/卷118)
 
+<figure>
+  <img src="/images/personal/zhu-biao-descendants/jingnan-and-zhu-biao-exile-map.webp" width="1400" height="1165" alt="靖难之役与朱标后裔流散地理图：标示朱棣自北平南下攻破南京（1399—1402 年）、朱允熥/朱允熞/朱文圭被幽禁的安徽凤阳高墙，以及 1935 年《莱阳县志》所载山东莱阳朱家夼传说迁徙地。" loading="lazy" decoding="async" />
+  <figcaption>靖难之役与朱标一房去向地理图：朱棣自北平南下攻克南京后，朱允熥、朱允熞与建文幼子朱文圭长期幽禁于安徽凤阳高墙，而 1935 年《莱阳县志》则记述了远赴山东莱阳避祸的民间谱系传说。</figcaption>
+</figure>
+
 <figure style="max-width: 450px; margin-inline: auto;">
   <a href="/images/personal/zhu-biao-descendants/yongle-portrait.webp"><img src="/images/personal/zhu-biao-descendants/yongle-portrait.webp" width="937" height="1360" loading="lazy" decoding="async" alt="明成祖朱棣身穿黄色龙袍的坐像。" /></a>
   <figcaption>明成祖朱棣坐像。燕王攻入南京后即位，随后立长子朱高炽为太子。<a href="https://digitalarchive.npm.gov.tw/Collection/Detail/1874?dep=P">台北国立故宫博物院藏</a>，<a href="https://commons.wikimedia.org/wiki/File:Portrait_assis_de_l%27empereur_Ming_Chengzu.jpg">公有领域图像</a>，缩放并转为 WebP。</figcaption>
@@ -28,6 +33,11 @@ draft: false
 ## 南京城破后，各人有各人的去处
 
 朱标共有五个儿子。长子朱雄英在洪武年间夭折，早于靖难之役。次子朱允炆就是建文帝。《明史》写宫中火起后无人知道他的下落，紧接着又记燕王派人从火中取出被当作帝后遗体的尸身。记载留下了辨认上的疑问。建文长子朱文奎已经立为太子，城破以后同样去向不明。失踪给后来各种逃亡传闻留下了余地，也让这些说法难以查实。 [《明史》卷四](https://zh.wikisource.org/wiki/明史/卷4) · [《明史》卷一百一十八](https://zh.wikisource.org/wiki/明史/卷118)
+
+<figure>
+  <img src="/images/personal/zhu-biao-descendants/nanjing-ming-city-wall.webp" width="1400" height="1050" alt="明代南京城墙巍峨砖石墙体实景，1402 年金川门开、燕军入城，建文朝随之倾覆。" loading="lazy" decoding="async" />
+  <figcaption>明代南京城墙遗存：朱元璋倾全国之力营建的都城坚壁，本为守护太子朱标与皇太孙朱允炆一脉，最终在 1402 年金川门洞开之际改换门庭。摄影：Chainwit，来源 Wikimedia Commons，CC BY 4.0。</figcaption>
+</figure>
 
 另外三个儿子的去处有较明确的记录。三子朱允熥原封吴王，四子朱允熞原封衡王，两人先被降封，随后被削去爵位，幽禁凤阳。朱允熥到 1417 年才去世。幼子朱允熙原封徐王，降封后随母亲吕氏住在朱标陵园一带，后来改封瓯宁王，负责奉祀父亲。他在王邸失火时突然去世，史书没有交代起火缘由。同属朱标一房，有人终身失爵，有人一度保有较低的王号和祭祀职责，朝廷的处置随人而异。 [《明史》卷一百一十八](https://zh.wikisource.org/wiki/明史/卷118)
 
