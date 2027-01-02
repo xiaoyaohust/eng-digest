@@ -20,6 +20,11 @@ In 1921, excavations at Yangshao village in Mianchi, Henan, brought painted pott
 
 Subsequent work at Zhoukoudian extended the timescale to hundreds of thousands of years. Layers at Hougang helped establish the sequence of different remains. Hemudu and Liangzhu brought rice cultivation, settlements, and large construction projects into the study of early society. Each discovery supported new interpretations and exposed limits in earlier ones. Together, they reveal how prehistory is reconstructed: material survives, researchers document its relationships, and different methods test the resulting explanations.
 
+<figure>
+  <img src="/images/personal/prehistory-sites-and-archaeological-evidence/landmark-prehistory-sites-map.webp" width="1400" height="1165" alt="Map of landmark prehistoric archaeological sites in China discussed in this essay, spanning the Yellow River and Yangtze River basins from Zhoukoudian and Yangshao to Hemudu, Liangzhu, and Erlitou." loading="lazy" decoding="async" />
+  <figcaption>Geographic distribution of the landmark prehistoric sites discussed in this essay across the Yellow River and Yangtze River basins, showing how discoveries expanded Chinese prehistory from the loess terraces of western Henan to northern caves and lower Yangtze lowlands.</figcaption>
+</figure>
+
 “Within China” refers here to a modern geographical area of study. Prehistoric communities did not inhabit the borders or ethnic classifications of modern states. This essay concerns the past preserved in these places and the methods through which it has become knowable.
 
 <details>
@@ -52,6 +57,11 @@ In the early twentieth century, geological surveying in China involved the study
 Johan Gunnar Andersson was a Swedish geologist employed by the Chinese government. Yuan Fuli had trained in geology and possessed skills in surveying and field observation. Both participated in the 1921 excavation at Yangshao. The village lies in western Henan, among loess terraces, gullies, and water sources that shaped the setting of the site. Its pottery and tools did not appear automatically on a research map. Local knowledge, survey leads, and institutional support helped turn them into a discovery. [Tsinghua University's account of Yuan Fuli](https://www.tsinghua.edu.cn/info/1925/75835.htm) records his involvement.
 
 Yangshao mattered because a place of prehistoric habitation became an object of sustained inquiry. Pottery of different functions, stone tools, and other remains pointed to patterns of past life. Selecting objects solely for their beauty would have obscured those patterns. Ordinary things, broken and discarded after use, could also reveal human activity.
+
+<figure>
+  <img src="/images/personal/prehistory-sites-and-archaeological-evidence/yangshao-painted-vessel.webp" width="1400" height="1105" alt="Neolithic Yangshao culture painted earthenware vessel with red and black mineral pigment bands and ring handles, Victoria and Albert Museum." loading="lazy" decoding="async" />
+  <figcaption>Yangshao-tradition painted earthenware vessel decorated with black and red mineral pigments, illustrating the painted pottery assemblages that anchored modern prehistoric archaeology in China. Photo by Osama Shukir Muhammed Amin via Wikimedia Commons, CC BY-SA 4.0.</figcaption>
+</figure>
 
 The term “Yangshao culture” subsequently became an archaeological classification. In this usage, a culture is an analytical grouping based on recurring combinations of artifacts, production practices, and features within a particular span of time and space. The name alone cannot identify a polity with a known state name or establish an ancient ethnic identity.
 
@@ -96,6 +106,11 @@ Discovering sites with different characteristics still left the problem of chron
 
 In 1928, Wu Jinding discovered Chengziya at Zhangqiu, Shandong. The site became an important starting point for research on Longshan culture. Excavations in 1930 and 1931 developed knowledge of its black pottery and other material. More discoveries also made it more important to establish their relationship to the already known Yangshao remains. [Shandong's local historical records](https://shandong-chorography.org/database/f063/section/31/article/95/) describe the discovery and excavations.
 
+<figure>
+  <img src="/images/personal/prehistory-sites-and-archaeological-evidence/longshan-eggshell-black-pottery.webp" width="600" height="800" alt="Shandong Longshan culture eggshell-thin black pottery stemmed cup with polished dark surface and slender stem." loading="lazy" decoding="async" />
+  <figcaption>Eggshell-thin black pottery stemmed cup of the Shandong Longshan culture, demonstrating the wheel-thrown black-ware tradition first brought into focus by the Chengziya excavations. Source: Wikimedia Commons, CC BY-SA 3.0.</figcaption>
+</figure>
+
 Liang Siyong played an important role in this problem. A son of Liang Qichao, he had studied archaeology at Harvard before joining the Institute of History and Philology. His field training helped place comparisons between objects within documented stratigraphic relationships.
 
 Work at Hougang, near Anyang in Henan, provided clues in the spring of 1931. Excavation that autumn clearly identified superimposed remains: Xiaotun material associated with the Shang period above, Longshan material in the middle, and Yangshao material below. Hougang supplied relationships within one locality that constrained their chronological order. [The Institute of History and Philology museum's account of the three layers](https://museum.sinica.edu.tw/en/knowledge-base/item/92/) distinguishes the spring indications from the autumn confirmation.
@@ -126,9 +141,19 @@ In this literature, BP conventionally counts back from 1950 CE, regardless of wh
 
 Dating can also alter the assumed order of changes in daily life. A study published in 2012 estimated an age of about 20,000 years for early pottery from Xianrendong Cave in Jiangxi. This example cautions against imposing a universal sequence on pottery production, crop cultivation, and sustained settlement. Pottery requires interpretation alongside use traces, animal and plant remains, and environmental evidence. [The paper's abstract](https://pubmed.ncbi.nlm.nih.gov/22745428/) describes its dating evidence.
 
+<figure>
+  <img src="/images/personal/prehistory-sites-and-archaeological-evidence/xianrendong-early-pottery.webp" width="1400" height="933" alt="Early coarse-ware cord-marked pottery vessel from Xianrendong Cave, Wannian, Jiangxi, displayed at the National Museum of China." loading="lazy" decoding="async" />
+  <figcaption>Early coarse-ware pottery vessel from Xianrendong Cave in Wannian, Jiangxi, displayed at the National Museum of China; radiocarbon dating of Xianrendong layers showed that pottery emerged millennia before settled farming. Photo by Zhangzhugang via Wikimedia Commons, CC BY-SA 3.0.</figcaption>
+</figure>
+
 ## Hemudu brings food and environment into the account
 
 Hemudu, in present day Yuyao, Zhejiang, was discovered and first excavated in 1973. The wet lowlands of the lower Yangtze preserved material differently from the loess terraces of western Henan. Wooden structural elements and plant remains survived in conditions where they would often have decayed elsewhere. Researchers could study houses, plant use, and production tools together. The [National Museum of China's account of rice remains from Hemudu](https://www.chnmuseum.cn/zp/zpml/kgfjp/202008/t20200824_247227.shtml) describes rice, wooden structures, and bone tools among the finds.
+
+<figure>
+  <img src="/images/personal/prehistory-sites-and-archaeological-evidence/hemudu-black-pottery-cauldron.webp" width="1027" height="1300" alt="Hemudu culture charcoal-tempered black pottery cooking cauldron (fu) with cord-marked rounded base from Yuyao, Zhejiang." loading="lazy" decoding="async" />
+  <figcaption>Charcoal-tempered black pottery cooking cauldron (fu) from the Hemudu culture of Yuyao, Zhejiang, preserved alongside wooden architecture, bone tools, and rice remains in the lower Yangtze waterlogged deposits. Photo by Editor at Large via Wikimedia Commons, CC BY-SA 2.5.</figcaption>
+</figure>
 
 Geography influenced both ancient life and modern knowledge. Lowland residents dealt with standing water and damp conditions, which affected building practices. Waterlogged deposits also allow researchers to recover more organic material. Finding wood in one region and mainly stone in another cannot establish that the second region never used timber. Differences in preservation must first be separated from differences in past behaviour.
 
@@ -151,6 +176,11 @@ In 1936, Shi Xingeng, who worked at the West Lake Museum, began investigating an
 
 Liangzhu remains are generally placed within the period from about 3300 to 2300 BCE. The area lies in the lower Yangtze lowlands, where hills, rivers, and plains meet. Water provided resources and transport but also created problems requiring management. Understanding this society consequently requires examining the spatial relationships between settlements and waterways as well as individual jade objects. [UNESCO's account of the Archaeological Ruins of Liangzhu City](https://whc.unesco.org/en/list/1592/) identifies the linked evidence of the city, water management system, and cemeteries.
 
+<figure>
+  <img src="/images/personal/prehistory-sites-and-archaeological-evidence/liangzhu-jade-cong-king.webp" width="1400" height="935" alt="The Liangzhu 'Jade Cong King' excavated from Tomb M12 at Fanshan, Yuhang, Zhejiang, carved with fine deity-and-animal-mask emblems." loading="lazy" decoding="async" />
+  <figcaption>The 'Jade Cong King' excavated from Fanshan Tomb M12 in the Liangzhu Archaeological Ruins, Zhejiang, carved with intricate deity-and-beast emblems that accompany the walled city and hydraulic dams as evidence of complex social organization. Photo by Siyuwj via Wikimedia Commons, CC BY-SA 4.0.</figcaption>
+</figure>
+
 Large construction projects required sustained labour, decisions about location and sequence, supplies of materials, and maintenance. They allow researchers to discuss organization extending beyond a single household. Unequal burial sizes and distributions of grave goods provide another body of evidence for social differences. Comparing such patterns within an established chronological and geographical setting explains more than judging a society's development by the beauty of its artifacts.
 
 Yet an engineering project cannot directly supply the names of administrative offices. Communities can organize collective work in different ways. Burial differences also require examination alongside age, sex, chronology, and funerary practices. Interpretations of Liangzhu as an early regional society or state with complex organization rest on relationships among several kinds of material. They cannot provide rulers' names, a list of officials, or a complete legal code.
@@ -172,6 +202,11 @@ flowchart LR
 ## What a site can establish
 
 Xu Xusheng discovered Erlitou during a survey in western Henan in 1959. Subsequent work revealed large buildings, roads, workshops, and high status remains, considerably enriching the study of early urban centres. Identifying a settlement with a central role and assigning it to a dynasty named in transmitted texts nevertheless remain separate judgments. [A research account marking the sixtieth anniversary of Erlitou's discovery](https://cssn.cn/kgxc/kgxc_kgsb/202207/t20220728_5431258.shtml) discusses the finds and their interpretation.
+
+<figure>
+  <img src="/images/personal/prehistory-sites-and-archaeological-evidence/erlitou-turquoise-bronze-plaque.webp" width="910" height="1300" alt="Erlitou culture bronze plaque inlaid with hundreds of tiny turquoise pieces forming a stylized animal mask, Arthur M. Sackler Museum." loading="lazy" decoding="async" />
+  <figcaption>Erlitou-culture bronze plaque inlaid with mosaic turquoise forming a stylized animal mask, reflecting the specialized bronze metallurgy and elite craft workshops revealed at the Erlitou urban center in western Henan. Photo by Daderot via Wikimedia Commons, CC0.</figcaption>
+</figure>
 
 **[Historical evidence remains disputed]** Relating Erlitou to the Xia and Shang of transmitted accounts involves chronology, geography, cultural phases, and interpretation of the texts. Associating the principal Erlitou remains with Xia is an influential scholarly position. It should not be presented as an identification already confirmed by contemporary writing naming that dynasty at the site. Recognizing this limit does not diminish the material evidence for a large settlement and substantial social organization. The dispute concerns the connection between that evidence and a historical name. [An interview with scholars working on these questions](https://m.thepaper.cn/yidian_promDetail.jsp?contid=5218758&from=yidian) helps distinguish the issues.
 

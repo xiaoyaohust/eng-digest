@@ -11,6 +11,11 @@ draft: false
 
 此后，周口店把研究的时间尺度推向数十万年前，后冈地层帮助排列不同遗存的先后，河姆渡与良渚又让稻作、聚落和大型工程成为理解早期社会的重要材料。每次发现都会带来新的判断，也会暴露旧判断的局限。把这些发现连起来，才能看清史前史的重建过程：材料被保存下来，研究者记录它们的关系，再用不同方法检验解释。
 
+<figure>
+  <img src="/images/personal/prehistory-sites-and-archaeological-evidence/landmark-prehistory-sites-map.webp" width="1400" height="1165" alt="本文讨论的中国史前考古代表性遗址分布图，涵盖黄河与长江流域的周口店、仰韶、西阴、后冈、城子崖、二里头、仙人洞、河姆渡与良渚。" loading="lazy" decoding="async" />
+  <figcaption>本文所涉中国史前考古代表性遗址分布图：遗址横跨黄河与长江流域，展示百年来史前研究如何从豫西黄土台地扩展到华北洞穴、山东丘陵与长江下游湿地。</figcaption>
+</figure>
+
 这里所说的“中国境内”是今天的地理研究范围。史前人群并不生活在现代国界和民族分类之中。本篇讨论的是这些地方留下的历史，以及近代以来人们如何认识它。
 
 <details>
@@ -43,6 +48,11 @@ draft: false
 安特生是一位受聘于中国政府的瑞典地质学者。袁复礼接受过地质学训练，也具备测量和野外观察的经验。1921年，两人参与仰韶村的发掘。村庄位于豫西地区，黄土覆盖的台地、沟谷和水源，为考察遗址所在环境提供了条件。这里的陶片和石器不是在一张地图上自动显现的，地方居民的认识、调查线索与机构支持都参与了发现过程。[清华大学的袁复礼资料](https://www.tsinghua.edu.cn/info/1925/75835.htm)保存了他参与这项工作的记录。
 
 仰韶发现的重要性，在于一处史前生活地点成为可以反复讨论的对象。人们看到的材料包括不同用途的陶器、石器及其他遗存。它们共同指向一套过去的生活方式，不能只按古董的精美程度取舍。日常使用、破碎后被丢弃的东西，也能够说明人的活动。
+
+<figure>
+  <img src="/images/personal/prehistory-sites-and-archaeological-evidence/yangshao-painted-vessel.webp" width="1400" height="1105" alt="仰韶文化彩陶双耳钵，施红黑两色矿物颜料纹饰，现藏维多利亚与阿尔伯特博物馆。" loading="lazy" decoding="async" />
+  <figcaption>仰韶系统彩陶双耳钵，以红黑矿物颜料绘出几何纹带，直观呈现近代中国史前考古最早识别出的彩陶遗存面貌。摄影：Osama Shukir Muhammed Amin，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+</figure>
 
 “仰韶文化”这个名称，后来成为考古学的分类名称。这里的文化，是研究者根据一定时空范围内反复出现的器物组合、制作习惯和遗迹特征建立的分析单位。它并不直接等于一个有明确国名的政权，也不能凭名称就认定属于某个古代民族。
 
@@ -87,6 +97,11 @@ draft: false
 
 1928年，吴金鼎在山东章丘发现城子崖遗址，后来这里成为龙山文化研究的重要起点。1930年、1931年的发掘，使黑陶等材料得到进一步认识。但新材料越多，越需要确定它们与已经知道的仰韶遗存是什么关系。[山东地方史志资料](https://shandong-chorography.org/database/f063/section/31/article/95/)记载了城子崖的发现与发掘。
 
+<figure>
+  <img src="/images/personal/prehistory-sites-and-archaeological-evidence/longshan-eggshell-black-pottery.webp" width="600" height="800" alt="山东龙山文化蛋壳黑陶高柄杯，胎壁极薄、表面乌黑发亮。" loading="lazy" decoding="async" />
+  <figcaption>山东龙山文化蛋壳黑陶高柄杯，胎薄如壳、通体乌黑光亮，代表了城子崖发掘后进入视野的龙山黑陶传统。来源：Wikimedia Commons，CC BY-SA 3.0。</figcaption>
+</figure>
+
 梁思永在这个问题上发挥了重要作用。他是梁启超之子，在哈佛接受过考古学训练，回国后进入史语所工作。他所掌握的田野方法，能够把器物比较放回具体的地层关系中。
 
 1931年春，河南安阳后冈的工作已经提供线索；同年秋季的发掘，清楚辨认出上下叠压的遗存：上部是小屯即商代相关遗存，中部是龙山相关遗存，下部是仰韶相关遗存。后冈的关键，是在同一地点找到了能够约束先后的堆积关系。[史语所历史文物陈列馆对后冈三叠层的介绍](https://museum.sinica.edu.tw/en/knowledge-base/item/92/)明确区分了春季线索和秋季确认的过程。
@@ -117,9 +132,19 @@ flowchart TB
 
 年代还会改变我们对生活变化的排列。江西仙人洞的研究在2012年把相关早期陶器的年代估计到约两万年前。这个例子提示，制陶、种植作物和长期定居之间，不能预先规定一套处处适用的顺序。陶器需要结合使用痕迹、动植物遗存和环境一起解释。[相关论文摘要](https://pubmed.ncbi.nlm.nih.gov/22745428/)介绍了测年依据。
 
+<figure>
+  <img src="/images/personal/prehistory-sites-and-archaeological-evidence/xianrendong-early-pottery.webp" width="1400" height="933" alt="江西万年仙人洞遗址出土的早期夹砂绳纹陶器，现藏中国国家博物馆。" loading="lazy" decoding="async" />
+  <figcaption>江西万年仙人洞遗址出土的早期夹砂绳纹陶器，现藏中国国家博物馆。仙人洞测年表明，陶器早在农耕与长期定居普及之前便已出现。摄影：Zhangzhugang，来源 Wikimedia Commons，CC BY-SA 3.0。</figcaption>
+</figure>
+
 ## 河姆渡让食物和环境进入叙事
 
 1973年发现并开始发掘的河姆渡，位于今天浙江余姚一带。长江下游的湿润低地，与豫西黄土台地的保存条件不同。水湿环境中，一些在其他地点容易腐烂的木构件和植物遗存得以保存。研究者因此能够把房屋结构、植物利用和生产工具放在一起讨论。[中国国家博物馆对河姆渡稻谷遗存的介绍](https://www.chnmuseum.cn/zp/zpml/kgfjp/202008/t20200824_247227.shtml)列举了稻谷、木构建筑和骨制工具等材料。
+
+<figure>
+  <img src="/images/personal/prehistory-sites-and-archaeological-evidence/hemudu-black-pottery-cauldron.webp" width="1027" height="1300" alt="浙江余姚河姆渡遗址出土的夹炭黑陶釜，圆底绳纹，用于炊煮。" loading="lazy" decoding="async" />
+  <figcaption>浙江余姚河姆渡文化夹炭黑陶釜，与大量木构建筑构件、骨器及稻谷遗存一同保存于长江下游水湿堆积之中。摄影：Editor at Large，来源 Wikimedia Commons，CC BY-SA 2.5。</figcaption>
+</figure>
 
 这里的地理条件同时影响生活与今天的知识。低地居民需要应对积水和潮湿，建筑方式与之有关；水湿堆积又使后来的研究者看见更多有机材料。一个地区留下木器，另一个地区主要留下石器，不能据此判定后者从来不会使用木材。保存差异必须先从历史差异中分辨出来。
 
@@ -142,6 +167,11 @@ flowchart TB
 
 良渚相关遗存通常置于约公元前3300年至公元前2300年的范围。这里地处长江下游低地，山地、河流和平原相接。水提供资源和交通条件，也带来需要管理的问题。讨论这个地区的社会，因而不能只盯住一件玉器，还要看聚落与水系之间的空间关系。[联合国教科文组织的良渚古城遗址介绍](https://whc.unesco.org/en/list/1592/)列出了城址、水利系统和墓地等相互关联的证据。
 
+<figure>
+  <img src="/images/personal/prehistory-sites-and-archaeological-evidence/liangzhu-jade-cong-king.webp" width="1400" height="935" alt="浙江余杭反山12号墓出土的良渚文化「玉琮王」，外壁精雕神人兽面纹。" loading="lazy" decoding="async" />
+  <figcaption>浙江良渚古城反山12号墓出土的「玉琮王」，器表精雕神人兽面纹，与城墙、水利工程和等级墓地共同构成探讨良渚社会组织的核心实证。摄影：Siyuwj，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+</figure>
+
 大型工程需要持续投入劳动，还要处理工程位置、施工顺序、材料和维护。它们使研究者能够讨论超出单个家庭的组织能力。墓葬规模与随葬品分布不均，又为社会差异提供另一类材料。把这些现象放在同一个年代与空间范围中比较，比单凭器物华美判断“文明程度”更有解释力。
 
 不过，工程存在并不能直接复原行政机构的名称。多人协作的方式可能不同，墓葬中的差异也要结合年龄、性别、使用年代和葬俗理解。相关研究把良渚讨论为具有复杂组织的早期区域性社会或国家时，依据的是一组材料的联系；由此仍然无法写出统治者姓名、官员名单或一套完整法令。
@@ -163,6 +193,11 @@ flowchart LR
 ## 遗址能够回答到哪里
 
 1959年，徐旭生在豫西调查中发现二里头遗址。后续工作揭示了大型建筑、道路、作坊和高等级遗存，使早期都邑研究拥有更丰富的材料。但辨认一座具有中心地位的聚落，与确认它对应哪一个传世王朝，仍然是两项不同的判断。[有关二里头发现六十周年的研究介绍](https://cssn.cn/kgxc/kgxc_kgsb/202207/t20220728_5431258.shtml)呈现了这些发现与讨论。
+
+<figure>
+  <img src="/images/personal/prehistory-sites-and-archaeological-evidence/erlitou-turquoise-bronze-plaque.webp" width="910" height="1300" alt="二里头文化镶嵌绿松石兽面纹铜牌饰，以细密绿松石片拼出兽面轮廓。" loading="lazy" decoding="async" />
+  <figcaption>二里头文化嵌绿松石兽面纹铜牌饰，展现豫西二里头中心都邑高度专业化的青铜铸造与高等级礼仪手工业。摄影：Daderot，来源 Wikimedia Commons，CC0。</figcaption>
+</figure>
 
 **【史料存在争议】** 二里头遗存如何与文献中的夏、商对应，涉及年代、地望、文化分期及文献解释。将二里头主体与夏联系起来，是有影响的研究判断，但不能写成遗址已经出土了可以直接确认这一王朝名称的同时代文字。指出这一点，也不等于否认已经发现的大型聚落与社会组织。争议针对的是材料与历史名称之间如何建立联系。[相关学者访谈](https://m.thepaper.cn/yidian_promDetail.jsp?contid=5218758&from=yidian)可以帮助分清这些问题。
 
