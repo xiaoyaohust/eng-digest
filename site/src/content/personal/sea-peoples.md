@@ -30,6 +30,11 @@ With ships in one account and names in the other, it is tempting to fill in the 
 
 Ugarit lay on the Mediterranean coast of what is now Syria. A sheltered harbor lay to the west. To the east a pass through the mountains led merchants into the Syrian interior. Traders from Cyprus brought copper ingots. Wheat from the plains of northern Syria went into storage here on its way to the Hittite court. Scholars generally place Alashiya, the kingdom of the letter’s recipient, on Cyprus itself.
 
+<figure>
+  <img src="/images/personal/sea-peoples/bronze-age-east-med-network-map.webp" width="1400" height="1165" alt="Map of the Late Bronze Age eastern Mediterranean (~1200 BCE) showing Hattusa and Gordion in Anatolia, Mycenae in the Aegean, Lukka, Alashiya (Cyprus), Ugarit, Kadesh, Ashkelon (Philistine ancient DNA site), and the Nile Delta, Karnak, and Medinet Habu in Egypt." loading="lazy" decoding="async" />
+  <figcaption>Geographic arena of the Late Bronze Age crisis (~1200 BCE): copper and grain routes linked Alashiya (Cyprus), Ugarit, and Hittite Hattusa (where Gordion tree rings record severe drought), while Egyptian monuments at Karnak and Medinet Habu recorded clashes in the Levant and Delta and Ashkelon preserved southern European genetic ancestry in Early Iron Age infants.</figcaption>
+</figure>
+
 The king’s account of his missing forces gives a sense of his position. As a vassal of the Hittite king, he owed tribute to a ruler who in turn recognized his dynasty’s right to the throne. In ordinary times he could send ships and men far from home. When his coastal towns caught fire, those men were a long way from being able to help. For news of movements at sea, he had reason to turn to his neighbor across the water.
 
 <figure>
@@ -57,6 +62,11 @@ Compress several generations into a table and it can look as though a single com
 Early in the twelfth century BCE, in the eighth year of Ramesses III, a temple inscription at Medinet Habu names another alliance. The Shekelesh appear again, this time alongside the Peleset, Tjeker, Denyen, and Weshesh. The Sherden are absent from those five names. Yet a caption beside a captive in the reliefs for the same year mentions them. Even on a single monument, the list changes if you take the trouble to read the small print beside the figures.
 
 <figure>
+  <img src="/images/personal/sea-peoples/medinet-habu-temple-courtyard.webp" width="1400" height="990" alt="Inscribed stone columns and carved walls of the mortuary temple of Ramesses III at Medinet Habu, Luxor, Egypt." loading="lazy" decoding="async" />
+  <figcaption>The mortuary temple of Ramesses III at Medinet Habu in Luxor, whose monumental exterior walls carry the Year 8 inscriptions and reliefs naming the Peleset, Shekelesh, Tjeker, Denyen, and Weshesh. Photo by Marc Ryckaert via Wikimedia Commons, CC BY-SA 4.0.</figcaption>
+</figure>
+
+<figure>
   <a href="/images/personal/sea-peoples/captives.webp" title="Open full size image"><img src="/images/personal/sea-peoples/captives.webp" width="1450" height="1089" loading="lazy" decoding="async" alt="A line of captives in profile at Medinet Habu. The man on the right wears a tall upright headdress." /></a>
   <figcaption>Traces of paint survive on these figures at Medinet Habu. The tall headdress at the far right is often used to identify depictions of the Peleset. <a href="https://commons.wikimedia.org/wiki/File:Medinet_Habu_Ramses_III._Tempel_Erster_Hof_39.jpg">Olaf Tausch</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, resized and converted to WebP.</figcaption>
 </figure>
@@ -75,6 +85,11 @@ The naval scene at Medinet Habu rewards a closer look. The pharaoh has much of t
 In a separate scene of battle on land, oxen pull heavy carts carrying women and children. Some scholars see families on the move. It would be hard to explain why people setting out for a quick raid would take their families and baggage along. A considerable gap still separates the children in those carts from the seven ships off Ugarit. The relief cannot tell us whether the two groups traveled together or even whether the events took place in the same year.
 
 One reason the idea of a single expedition has proved so attractive is that a succession of palaces did fall or stand abandoned in this period. The archives of Ugarit fall silent. Inland in Anatolia, the Hittite capital of Hattusa was abandoned. Draw an arrow on a map from one ruin to the next and you have supplied a sequence and a culprit. The dates we have for many of the sites leave too wide a margin for an itinerary that precise.
+
+<figure>
+  <img src="/images/personal/sea-peoples/hattusa-hittite-ruins.webp" width="1400" height="928" alt="Monumental stone ruins of Hattusa, the Hittite imperial capital in central Anatolia (modern Boğazkale, Turkey), abandoned around 1200 BCE." loading="lazy" decoding="async" />
+  <figcaption>Ruins of Hattusa, the inland Anatolian capital of the Hittite Empire, abandoned during the crisis around 1200 BCE amid multi-year drought and collapsing grain shipments from coastal vassals like Ugarit. Photo by Carole Raddato via Wikimedia Commons, CC BY-SA 2.0.</figcaption>
+</figure>
 
 <figure>
   <a href="/images/personal/sea-peoples/grain-jars.webp" title="Open full size image"><img src="/images/personal/sea-peoples/grain-jars.webp" width="1450" height="983" loading="lazy" decoding="async" alt="Large pottery jars for grain storage stand side by side among the ruins of Hattusa." /></a>

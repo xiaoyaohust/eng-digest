@@ -24,6 +24,11 @@ draft: false
 
 乌加里特在今天叙利亚的地中海沿岸。城西有良港，往东翻过山口，商旅就能进入叙利亚腹地。从塞浦路斯来的商人带来铜锭，叙利亚北部平原上收获的小麦也在这里储存，等候转运到赫梯王廷。收信人统治的阿拉西亚，通常就被定位在塞浦路斯岛上。
 
+<figure>
+  <img src="/images/personal/sea-peoples/bronze-age-east-med-network-map.webp" width="1400" height="1165" alt="公元前 1200 年前后东地中海青铜时代晚期剧变地理图，标示安纳托利亚的哈图沙与戈尔迪翁、爱琴海迈锡尼、卢卡、塞浦路斯（阿拉西亚）、乌加里特、卡迭石、亚实基伦（非利士古 DNA 采样点）以及埃及尼罗河三角洲、卡尔纳克与麦地那哈布神庙。" loading="lazy" decoding="async" />
+  <figcaption>公元前 1200 年前后东地中海青铜时代危机地理图：塞浦路斯（阿拉西亚）、乌加里特与赫梯都城哈图沙（邻近戈尔迪翁树轮显示严重干旱）由海陆粮铜贸易相连；埃及卡尔纳克与麦地那哈布神庙记录了战事，南黎凡特港口亚实基伦则出土了含南欧祖源信号的铁器早期婴儿古 DNA。</figcaption>
+</figure>
+
 国王在信里交代自家人马去了哪里，颇能看出这座城市的处境。乌加里特是赫梯的属国，王室的统治得到赫梯大王承认，也得向他进贡。平日里，国王可以把船和人派到很远的地方。等到沿岸城镇起火，这些远在外地的人手一时回不来，要弄清海面上的动静，他还得跟对岸通消息。
 
 <figure>
@@ -51,6 +56,11 @@ draft: false
 到了公元前12世纪初，拉美西斯三世在位第八年，麦地那哈布神庙的一段铭文又列举了一批结盟的敌人。舍克莱什人再次出现，同列的还有佩莱塞特人、特杰克人、丹延人和韦谢什人。舍尔登人没有列在这五个名字里，却又出现在这组浮雕的俘虏题记中。只读长篇铭文和逐一看完画旁的小字，抄出来的名单都会有出入。
 
 <figure>
+  <img src="/images/personal/sea-peoples/medinet-habu-temple-courtyard.webp" width="1400" height="990" alt="埃及卢克索拉美西斯三世麦地那哈布神庙庭院与石刻壁画墙体，正是记述「海上民族」名单与水陆大战的 monumental 碑刻所在。" loading="lazy" decoding="async" />
+  <figcaption>埃及卢克索拉美西斯三世麦地那哈布神庙庭院：神庙外壁镌刻着拉美西斯三世第八年抗击佩莱塞特、舍克莱什等海上联军的铭文与宏大浮雕。摄影：Marc Ryckaert，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+</figure>
+
+<figure>
   <a href="/images/personal/sea-peoples/captives.webp" title="查看原图"><img src="/images/personal/sea-peoples/captives.webp" width="1450" height="1089" loading="lazy" decoding="async" alt="麦地那哈布神庙墙上的一列俘虏侧面像，最右侧人物戴着直立的冠饰。" /></a>
   <figcaption>麦地那哈布的俘虏像还留着颜色。最右边的人物头戴一排高高竖起的饰物，常被用来辨认佩莱塞特人的形象。 <a href="https://commons.wikimedia.org/wiki/File:Medinet_Habu_Ramses_III._Tempel_Erster_Hof_39.jpg">Olaf Tausch</a>，<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>，缩放并转为 WebP。</figcaption>
 </figure>
@@ -69,6 +79,11 @@ draft: false
 另有一幅陆战图，牛拉着沉重的车，车上坐着妇女和孩子。人们据此提出，队伍中可能有举家迁移的人。如果参加战斗的人只打算劫掠一番就回家，带着家眷和行李出行便很难解释。可从车上的孩子到乌加里特海面上的七艘船，中间还隔着好几件无从查考的事。车上的人和船上的人是否同行，甚至两件事是否发生在同一年，画面都交代不了。
 
 人们之所以愿意把这些场景串成一次远征，还因为那段时期确有一批王宫相继毁坏或废弃。乌加里特的档案断了，安纳托利亚内陆的赫梯都城哈图沙也被放弃。倘若沿着地图从一处废墟向下一处画箭头，箭头就替我们排出了先后，还指定了行凶者。许多遗址的年代只能定到一段时期，排不出这么细的行程。
+
+<figure>
+  <img src="/images/personal/sea-peoples/hattusa-hittite-ruins.webp" width="1400" height="928" alt="安纳托利亚内陆赫梯帝国都城哈图沙石砌遗址全景，该城在公元前 1200 年前后与乌加里特同期陷入废弃。" loading="lazy" decoding="async" />
+  <figcaption>赫梯帝国都城哈图沙遗址（今土耳其安纳托利亚中部）：公元前 1200 年前后在连年严重干旱与沿海属国补给中断的多重压力下遭废弃。摄影：Carole Raddato，来源 Wikimedia Commons，CC BY-SA 2.0。</figcaption>
+</figure>
 
 <figure>
   <a href="/images/personal/sea-peoples/grain-jars.webp" title="查看原图"><img src="/images/personal/sea-peoples/grain-jars.webp" width="1450" height="983" loading="lazy" decoding="async" alt="哈图沙遗址中并排放置的大型陶质粮瓮，部分瓮壁保存至今。" /></a>
