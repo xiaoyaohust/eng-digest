@@ -39,6 +39,11 @@ These discoveries help establish that early humans reached different parts of wh
 
 Yuanmou and Lantian first need to be placed geographically. Yuanmou is a basin in Yunnan near the southeastern margin of the Tibetan Plateau. Lantian lies along the northern foothills of the Qinling Mountains in Shaanxi, at the southern end of the loess region. Far apart, they have different environments and different processes of sediment accumulation. Comparing them helps establish the geographical extent of early human presence without presuming a known route between their inhabitants.
 
+<figure>
+  <img src="/images/personal/yuanmou-lantian-and-early-human-presence/early-pleistocene-china-map.webp" width="1400" height="1165" alt="Map of Early Pleistocene hominin and stone-tool sites across China: Yuanmou in Yunnan, Lantian and Shangchen in Shaanxi, Xihoudu in Shanxi, Yunxian in Hubei, and the Nihewan Basin in Hebei." loading="lazy" decoding="async" />
+  <figcaption>Geographic distribution of China's major Early Pleistocene hominin and lithic sites across vastly different terrains—from the Yuanmou Basin on the southeastern Tibetan Plateau margin to the Qinling foothills, Han River valley, and northern Nihewan Basin.</figcaption>
+</figure>
+
 Water mattered practically. Drinking, finding plants, and encountering animal resources all depended partly on its distribution. Rivers, lake margins, and foothills could bring different resources within reach. The archaeological distribution visible today also reflects preservation. Sediments buried teeth, bones, and tools; later erosion exposed layers that geological surveyors could investigate.
 
 A valley rich in finds consequently involves at least two sets of processes. One concerns how people used their surroundings. The other concerns how objects were buried, transported, exposed, and discovered. The first shaped human life; the second shaped the record available for study. Conflating them can turn a place with good preservation into a supposed center of population.
@@ -113,6 +118,11 @@ Lantian provides more material than Yuanmou, but its place name can merge distin
 
 [A study of the chronology of Chinese hominin sites](https://www.anthropol.ac.cn/EN/article/downloadArticleFile.do?attachType=PDF&id=1022) distinguishes the localities. Chenjiawo is generally placed within a later Middle Pleistocene framework, while Gongwangling's revised chronology places it in the Early Pleistocene. Saying only that Lantian Man lived approximately 1.63 million years ago can incorrectly give the Chenjiawo mandible the same age. The specific locality matters.
 
+<figure>
+  <img src="/images/personal/yuanmou-lantian-and-early-human-presence/lantian-chenjiawo-gongwangling-fossils.webp" width="1343" height="1300" alt="Lantian Homo erectus fossil specimens displayed at the Institute of Vertebrate Paleontology and Paleoanthropology (IVPP), Beijing." loading="lazy" decoding="async" />
+  <figcaption>Lantian Homo erectus fossil specimens displayed at the IVPP in Beijing; although grouped under one county name, the Chenjiawo mandible (1963) and the much older Gongwangling cranium (1964) belong to separate localities and eras. Photo by Jonathan Chen via Wikimedia Commons, CC BY 4.0.</figcaption>
+</figure>
+
 The Gongwangling cranium provides more cranial structures for comparison, although preservation is imperfect. Deformation and erosion after burial altered some measurable features. Treating a reconstructed outline as an unmodified original can overstate measurement certainty. Classification requires distinguishing directly preserved structures from those compared after physical assembly or digital processing.
 
 In 2022, Lei Pan, Song Xing, Wu Liu, and collaborators used micro CT and three dimensional methods to investigate Gongwangling teeth. Internal structures, including the junction between enamel and dentine, contributed further evidence for comparison within broadly defined Homo erectus. [The dental study](https://pubmed.ncbi.nlm.nih.gov/35688108/) shows how an existing specimen can yield new information without another skull being discovered.
@@ -147,7 +157,17 @@ The revision changes the fossil's place in comparisons without establishing it a
 
 Research in the Lantian area changed again in 2018. Zhu Zhaoyu and colleagues published the Shangchen stone tool sequence, extending evidence of local hominin activity to approximately 2.12 million years ago. Artifact horizons occurred across a long interval within loess and paleosols. [The Shangchen study](https://www.nature.com/articles/s41586-018-0299-4) expanded the area's significance beyond the age of one cranium.
 
+<figure>
+  <img src="/images/personal/yuanmou-lantian-and-early-human-presence/qinling-wei-han-sites-map.webp" width="1400" height="1165" alt="Detailed topographic map of the Qinling Mountains divide showing Gongwangling, Chenjiawo, and Shangchen on the northern foothills along the Ba and Wei Rivers, Xihoudu near the Yellow River bend, and Yunxian across the mountains in the Han River valley." loading="lazy" decoding="async" />
+  <figcaption>Detailed geography around the Qinling Mountains divide: Gongwangling, Chenjiawo, and Shangchen cluster along the northern foothills in the Wei–Ba River loess zone, Xihoudu sits near the Yellow River bend, and Yunxian lies south of the range in the Han River valley.</figcaption>
+</figure>
+
 Shangchen's evidence consists of stone artifacts. Researchers evaluate striking platforms, flake scars, and context when assessing manufacture, then place artifact horizons within a chronology. Such evidence supports human activity without providing a skull or teeth of the corresponding age. Gongwangling's anatomical form cannot simply be projected hundreds of thousands of years earlier onto the Shangchen toolmakers.
+
+<figure>
+  <img src="/images/personal/yuanmou-lantian-and-early-human-presence/shaanxi-paleolithic-stone-tools.webp" width="1400" height="933" alt="Flaked Paleolithic stone artifacts from Shaanxi Province showing struck edges, platforms, and flake scars, displayed in museum collection." loading="lazy" decoding="async" />
+  <figcaption>Flaked Paleolithic stone artifacts from Shaanxi Province; lithic assemblages like those at Shangchen and Nihewan document tool manufacture through striking platforms and flake scars even where no hominin skeletons survive. Photo by Gary Todd via Wikimedia Commons, CC0.</figcaption>
+</figure>
 
 A long interval between the earliest and latest tools also does not establish uninterrupted residence by one population. Different layers may record activity separated by many generations. Intervals without artifacts may reflect absence, failed preservation, or incomplete discovery. A long sequence widens the window of observation without filling all the missing details of life within it.
 
@@ -192,7 +212,17 @@ The discoveries changed understanding through a traceable sequence. Field survey
 
 Points on a map do not establish migration routes. Yunnan, Shaanxi, Hebei, and Hubei preserve remains from potentially different periods, activities, and populations. Connecting them requires material from intervening areas, comparable dates, and sufficient anatomical or technological evidence. Tools at two sites bring both into the human activity record without deciding who moved from one place to the other.
 
+<figure>
+  <img src="/images/personal/yuanmou-lantian-and-early-human-presence/eurasian-early-hominin-sites-map.webp" width="1400" height="766" alt="Continental map of Eurasia comparing Early Pleistocene sites from Dmanisi in Georgia to Shangchen, Yuanmou, Gongwangling, Yunxian, and Nihewan in China." loading="lazy" decoding="async" />
+  <figcaption>Eurasian scale of Early Pleistocene hominin evidence: connecting Dmanisi in the Caucasus with East Asian localities spanning Yunnan to Hebei shows the vast continental distances that dispersal models must account for without assuming a single known route.</figcaption>
+</figure>
+
 Other Eurasian sites, including Dmanisi, provide a larger scale for comparison. Dmanisi in Georgia shows how different layers and human fossils can document repeated use of a locality. [Ferring and colleagues' study](https://doi.org/10.1073/pnas.1106638108) supplies a reference for early Eurasian dispersal. Comparing East Asian evidence with it tests timing and conditions without placing distant individuals in a known family.
+
+<figure>
+  <img src="/images/personal/yuanmou-lantian-and-early-human-presence/dmanisi-cranium-comparison.webp" width="1029" height="1300" alt="Replica of Early Pleistocene Homo cranium D2280 excavated at Dmanisi, Georgia, dated to approximately 1.8 million years ago." loading="lazy" decoding="async" />
+  <figcaption>Replica of Early Pleistocene Homo cranium D2280 from Dmanisi, Georgia (~1.8 Ma); comparing western Eurasian sites like Dmanisi with East Asian localities such as Shangchen, Yuanmou, Gongwangling, and Yunxian tests models of early Eurasian dispersal. Photo by Gerbil via Wikimedia Commons, CC BY-SA 4.0.</figcaption>
+</figure>
 
 Early human presence cannot automatically be extended into a continuous history of agriculture, civilization, or states. The interval between Yuanmou and Yangshao includes numerous population and social changes that require their own evidence. Early discoveries give the geographical setting of Chinese history greater temporal depth. Later political communities still have particular histories of formation. Keeping evidence within its appropriate period makes long term change explicable.
 
