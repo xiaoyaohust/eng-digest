@@ -61,7 +61,17 @@ draft: false
 
 冰消期因此出现了几次剧烈的转折。**海因里希冷期一**（Heinrich Stadial 1，简称 HS1）大致在距今 1.75 万至 1.47 万年之间。“海因里希事件”得名于德国海洋地质学家 Hartmut Heinrich，他在北大西洋海底沉积中发现了一层层由冰山搬运来的粗颗粒碎屑，说明当时曾有大批冰山从北美冰盖崩解漂出。这一阶段北大西洋环流偏弱，东亚夏季风也长期低迷。
 
+<figure>
+  <img src="/images/personal/environmental-change-after-the-last-glacial-maximum/north-atlantic-monsoon-teleconnection-map.webp" width="1400" height="766" alt="北半球气候遥相关示意图，展示北大西洋融水脉冲（海因里希冷期一与新仙女木期）削弱大西洋经向翻转环流，经西风带与热带雨带南移影响东亚夏季风（由南京葫芦洞、贵州董哥洞石笋记录）。" loading="lazy" decoding="async" />
+  <figcaption>末次冰消期北半球气候遥相关示意图：北大西洋冰川融水注入削弱大西洋经向翻转环流（AMOC），在格陵兰冰芯中留下骤冷信号，并经大气环流与热带雨带南移显著削弱东亚夏季风（清晰记录于葫芦洞、董哥洞等石笋中）。</figcaption>
+</figure>
+
 紧接着是**博令与阿勒罗德暖期**（Bølling and Allerød）。格陵兰冰芯显示，距今约 1.47 万年前，格陵兰的气温在几十年内大幅上升。国际学界整合格陵兰三根冰芯，建立了一套统一的冷暖事件年代框架，这一暖期的起点就以它为准。北大西洋环流重新加强，东亚夏季风迅速回升，雨带北移，森林和湖沼向北扩展。这一暖期持续了大约一千八百年，期间也有几次短暂的小幅回冷。[Rasmussen 等人整合格陵兰冰芯的事件框架](https://doi.org/10.1016/j.quascirev.2014.09.007)
+
+<figure>
+  <img src="/images/personal/environmental-change-after-the-last-glacial-maximum/ice-core-air-bubbles.webp" width="1400" height="958" alt="极地冰芯切面特写，清晰可见封存于古老冰层中的古代大气微气泡，可用于高精度重建气温与温室气体骤变。" loading="lazy" decoding="async" />
+  <figcaption>极地冰芯切面与封存其中的古代大气气泡。格陵兰冰芯的年层与氧同位素记录揭示了距今约 1.47 万年前博令—阿勒罗德暖期的数十年骤暖，以及随后新仙女木期的突然回冷。摄影：CSIRO，来源 Wikimedia Commons，CC BY 3.0。</figcaption>
+</figure>
 
 然后是**新仙女木事件**（Younger Dryas，简称 YD）。这个名字来自北欧湖泊沉积里一种喜寒的高山植物仙女木，它的花粉在暖期之后再度大量出现，说明气候重新变冷。程海等人综合多地石笋与冰芯，把北大西洋地区新仙女木的开始放在距今约 12,870 年（误差约三十年），亚洲季风区几乎同时进入冷干状态；结束则在距今约 11,700 至 11,610 年之间。新仙女木前后持续一千二百多年。它为什么会发生，目前最常见的解释仍是北美冰盖融水改道流入北大西洋、削弱了环流，也有学者提出过小天体撞击等其他假说，目前尚无定论。【史料/考古存在争议】[程海等人论新仙女木的年代与结构](https://doi.org/10.1073/pnas.2007869117)
 
@@ -110,6 +120,11 @@ draft: false
 ## 秦岭淮河两侧：南北不同的应对
 
 冰消期的气候信号落到中国南北，结果各不相同。这条分界线大致就是今天的秦岭和淮河一线。
+
+<figure>
+  <img src="/images/personal/environmental-change-after-the-last-glacial-maximum/qinling-huai-north-south-map.webp" width="1400" height="1165" alt="中国秦岭—淮河生态分界线地图，清晰对比北方黄河流域旱作野生禾草区与南方长江流域季风湿地野生稻区，以及葫芦洞、三宝洞、董哥洞古气候记录点。" loading="lazy" decoding="async" />
+  <figcaption>冰消期转暖背景下的秦岭—淮河生态分界图：线北黄河流域在季风恢复后利于耐旱野生粟黍草本扩展；线南长江流域则孕育广袤湿地、野生稻、橡果与菱角等水陆资源。</figcaption>
+</figure>
 
 <figure>
   <a href="/images/personal/environmental-change-after-the-last-glacial-maximum/yellow-river-delta-nasa.webp" title="查看原尺寸图片"><img src="/images/personal/environmental-change-after-the-last-glacial-maximum/yellow-river-delta-nasa.webp" width="1600" height="1334" loading="lazy" decoding="async" alt="卫星遥感拍摄的黄河三角洲入海口泥沙淤积地貌。" /></a>
