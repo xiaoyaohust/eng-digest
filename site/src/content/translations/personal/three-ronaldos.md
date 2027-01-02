@@ -27,6 +27,11 @@ draft: false
 1999 年，另一位名叫 Ronaldo 的球员进入巴西国家队。他的全名是 Ronaldo de Assis Moreira，来自巴西南部的南里奥格兰德州。在巴西，*gaúcho* 可以指这个州的人。当时已经有一位成名的 Ronaldo，新人便以 Ronaldinho Gaúcho 为人所知，听起来就是“南里奥格兰德来的小罗”。到 2002 年，两位同在一支队里，一个常用 Ronaldo，一个常用 Ronaldinho，名单和转播都能把他们分开。 [巴塞罗那俱乐部球员档案](https://players.fcbarcelona.com/en/player/763-ronaldinho-ronaldo-assis-moreira) · [贝洛斯对 Gaúcho 称呼的记述](https://www.theguardian.com/football/2002/jun/20/worldcupfootball2002.sport7)
 
 <figure>
+  <img src="/images/personal/three-ronaldos/three-ronaldos-geography-map.webp" width="1400" height="1165" alt="葡语世界「三位罗纳尔多」出身地与命名地理图，标示里约热内卢（大罗）、巴西南里奥格兰德州阿雷格里港（小罗，Gaúcho 即该州地域称呼）以及葡萄牙马德拉岛丰沙尔（C 罗），并标示欧洲里斯本、马德里与米兰。" loading="lazy" decoding="async" />
+  <figcaption>跨大西洋葡语世界「三位罗纳尔多」地理坐标图：大罗出身里约热内卢，小罗的巴西称呼「Gaúcho（高乔人）」直接来自家乡巴西南里奥格兰德州（阿雷格里港），C 罗则生于葡萄牙大西洋上的马德拉岛丰沙尔。</figcaption>
+</figure>
+
+<figure>
   <a href="/images/personal/three-ronaldos/ronaldinho-corner.webp"><img src="/images/personal/three-ronaldos/ronaldinho-corner.webp" width="716" height="534" loading="lazy" decoding="async" alt="身穿巴西队黄色十号球衣的罗纳尔迪尼奥在角旗旁开球。" /></a>
   <figcaption>2006 年世界杯，小罗走到角旗旁，球衣背后印着 Ronaldinho。这张照片也用于本文分享图。<a href="https://commons.wikimedia.org/wiki/File:Ronaldinho_corner_brazil.jpg">whistlebettyboop 摄</a>，<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>，转为 WebP，分享图裁切。</figcaption>
 </figure>
@@ -67,6 +72,11 @@ CR7 又是另一种缩写。CR 取两个个人名的首字母，7 来自球衣�
 ## 巴西与葡萄牙，各有各的叫法
 
 巴西队的经典名单把几种称呼摆在了同一页。贝利的全名是 Edson Arantes do Nascimento，Pelé 是昵称。内马尔的全名是 Neymar da Silva Santos，Neymar 直接来自个人名。罗纳尔迪尼奥又是个人名变成小称的例子。这些名字流传下来的原因各异。共同点在于，队友、解说和球迷可以沿用球员平时被叫惯的名字，比赛名单也容得下这种选择。 [国际足联的贝利纪念文](https://inside.fifa.com/organisation/president/news/fifa-president-pays-tribute-to-pele-one-year-on-from-his-passing) · [巴塞罗那俱乐部的球员姓名说明](https://www.fcbarcelona.com/en/football/first-team/news/1103960/fc-barcelona-squad-names-explained)
+
+<figure>
+  <img src="/images/personal/three-ronaldos/maracana-rio-stadium.webp" width="1400" height="933" alt="巴西里约热内卢马拉卡纳球场俯瞰实景，见证巴西足球以单名、昵称、小称（-inho）与大称（-ão）作为正式球衣参赛名的悠久传统。" loading="lazy" decoding="async" />
+  <figcaption>巴西里约热内卢马拉卡纳球场：在巴西与葡语足球文化中，单名、亲昵小称（-inho）、大称（-ão）与童年昵称（如贝利、卡卡、小罗）均可直接成为官方注册与球衣用名。摄影：Diego Baravelli，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+</figure>
 
 葡萄牙也有纳尼和德科这样的比赛用名，也有用姓的菲戈。德科出生于巴西，后来代表葡萄牙参赛。跨国流动让简单的国别归类变得不太好用。西班牙的哈维又提供了另一个常见例子，Xavi 是 Xavier 的简称，他也常被写作 Xavi Hernández，把简称和姓连用。要判断各国球员多常使用昵称，需要同一赛事、同一时期的名单和一致的分类。仅凭我们最熟悉的几位明星，只能看出赛场允许好几种叫法。 [欧洲足联的德科生涯回顾](https://www.uefa.com/news/0252-0cd3991e3b1b-5811fc90cbba-1000--former-portugal-midfielder-deco-retires/) · [欧洲足联比赛名单](https://www.uefa.com/newsfiles/461350.pdf)
 

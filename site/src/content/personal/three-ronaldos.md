@@ -32,6 +32,11 @@ Once the teenager made his name in Europe, Ronaldo was enough to tell people who
 In 1999, another player named Ronaldo joined Brazil's national team. His full name was Ronaldo de Assis Moreira, and he came from Rio Grande do Sul in southern Brazil. In Brazil, a *gaúcho* can mean someone from that state. With one Ronaldo already famous, the newcomer became known as Ronaldinho Gaúcho, “Little Ronaldo from Rio Grande do Sul.” By 2002 they were on the same team, and the familiar forms Ronaldo and Ronaldinho kept them apart on team sheets and in commentary. [FC Barcelona's player archive](https://players.fcbarcelona.com/en/player/763-ronaldinho-ronaldo-assis-moreira) · [Bellos on the use of Gaúcho](https://www.theguardian.com/football/2002/jun/20/worldcupfootball2002.sport7)
 
 <figure>
+  <img src="/images/personal/three-ronaldos/three-ronaldos-geography-map.webp" width="1400" height="1165" alt="Trans-Atlantic geography map of the Lusophone naming world of the three Ronaldos: Rio de Janeiro (Ronaldo Nazário), Porto Alegre in Rio Grande do Sul (Ronaldinho Gaúcho), Funchal on Madeira Island (Cristiano Ronaldo dos Santos Aveiro), plus Lisbon, Milan, and Madrid." loading="lazy" decoding="async" />
+  <figcaption>Trans-Atlantic geography of the three Ronaldos: Ronaldo Nazário grew up in Rio de Janeiro, Ronaldinho's Brazilian nickname 'Gaúcho' points directly to his home state of Rio Grande do Sul (Porto Alegre), and Cristiano Ronaldo dos Santos Aveiro hails from Madeira Island in the Portuguese Atlantic.</figcaption>
+</figure>
+
+<figure>
   <a href="/images/personal/three-ronaldos/ronaldinho-corner.webp"><img src="/images/personal/three-ronaldos/ronaldinho-corner.webp" width="716" height="534" loading="lazy" decoding="async" alt="Ronaldinho in Brazil's yellow number 10 shirt taking a corner." /></a>
   <figcaption>Ronaldinho approaches the corner flag at the 2006 World Cup, his name across the back of his shirt. This photograph also appears on the article's share card. <a href="https://commons.wikimedia.org/wiki/File:Ronaldinho_corner_brazil.jpg">Photograph by whistlebettyboop</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, converted to WebP and cropped for the card.</figcaption>
 </figure>
@@ -72,6 +77,11 @@ These names can appear in official competition. Article 11 of UEFA's 2024 Equipm
 ## The choices in Brazil and Portugal
 
 Familiar Brazilian team sheets put several kinds of names on the same page. Pelé was the nickname of Edson Arantes do Nascimento. Neymar comes straight from the given name in Neymar da Silva Santos. Ronaldinho illustrates the use of a diminutive. Their origins vary. Teammates, commentators, and spectators could all use the names the players were already known by, and team sheets made room for those choices. [FIFA on Pelé](https://inside.fifa.com/organisation/president/news/fifa-president-pays-tribute-to-pele-one-year-on-from-his-passing) · [FC Barcelona's guide to player names](https://www.fcbarcelona.com/en/football/first-team/news/1103960/fc-barcelona-squad-names-explained)
+
+<figure>
+  <img src="/images/personal/three-ronaldos/maracana-rio-stadium.webp" width="1400" height="933" alt="Aerial view of the Maracanã Stadium in Rio de Janeiro, Brazil, iconic venue of Brazilian football culture where players are universally known by mononyms, diminutives, and nicknames." loading="lazy" decoding="async" />
+  <figcaption>Estádio do Maracanã in Rio de Janeiro—the spiritual home of Brazilian football culture, where single given names, diminutives (-inho), augmentatives (-ão), and childhood nicknames like Pelé, Kaká, and Ronaldinho serve as official match names. Photo by Diego Baravelli via Wikimedia Commons, CC BY-SA 4.0.</figcaption>
+</figure>
 
 Portugal has had players known as Nani and Deco, as well as Figo, who used a surname. Deco was born in Brazil and went on to play for Portugal. Players' careers across borders complicate any tidy division by country. Spain provides another familiar example. Xavi is short for Xavier, and Xavi Hernández combines that short form with a surname. Measuring the frequency of nicknames by country would take comparable rosters, from the same competitions and periods, and a consistent way to classify the names. The most familiar players show the variety of forms the game accepts. [UEFA on Deco](https://www.uefa.com/news/0252-0cd3991e3b1b-5811fc90cbba-1000--former-portugal-midfielder-deco-retires/) · [UEFA competition rosters](https://www.uefa.com/newsfiles/461350.pdf)
 
