@@ -65,6 +65,11 @@ draft: false
 
 往南看，印加国家征调人力的一项主要办法是米塔，也就是要求所属社区按期派人服役。出人修路和交出一笔银，在管理上是两种安排。前者直接动员了工地需要的人手，国家还得组织供应。安第斯各地也有集市与物品交换，考古学家仍在讨论某些遗址具体承担过怎样的交易或记账功能。能确认的是，印加金匠已经掌握复杂的金属加工，国家仍可以靠劳役等办法完成大型公共工程。 [史密森尼国家美洲印第安人博物馆《印加大道》](https://americanindian.si.edu/inkaroad/inkauniverse/inkaroadexpansion/building-road.html)、[秘鲁皮斯科河谷的记账与交换研究](https://www.cambridge.org/core/journals/antiquity/article/indigenous-accounting-and-exchange-at-monte-sierpe-band-of-holes-in-the-pisco-valley-peru/41D83389D230D99CFF18194CF274A9A3)
 
+<figure>
+  <img src="/images/personal/gold-silver-and-money/potosi-silver-mountain.webp" width="1400" height="1050" alt="玻利维亚安第斯山区的波托西银矿城与富饶山（Cerro Rico），西班牙殖民当局在此改造印加「米塔」劳役制开采海量白银。" loading="lazy" decoding="async" />
+  <figcaption>玻利维亚波托西与富饶山（Cerro Rico）银矿实景：西班牙殖民者改造安第斯古老的米塔劳役制度，源源不断开采出白银铸成八里亚尔银元，流入欧洲、马尼拉与明清中国市场。摄影：Dan Lundberg，来源 Wikimedia Commons，CC BY-SA 2.0。</figcaption>
+</figure>
+
 ## 明代的银两怎样进入税册
 
 明初官府征粮、征实物，也发行宝钞。到了十五世纪，白银在民间交易中的地位上升，官府陆续允许部分原来交粮的赋税折成白银。十六世纪的一条鞭法又把州县多项赋税和徭役归并，许多项目按银征收。对官府而言，银能减少转运实物的麻烦，也方便把钱拨给不同用途。对需要交银的农户而言，义务变化发生在另一头：若手里拿的是粮食，就要设法把收成变成所需的银。因地而异的征收方式和折算条件，会影响这一变化落到各家头上的负担。 [《明史·食货志》](https://zh.wikisource.org/zh-hans/明史/卷78)、[万志英《白银经济的确立》](https://www.cambridge.org/core/books/abs/rise-and-demise-of-paper-money-in-imperial-china/triumph-of-the-silver-economy/F9C43A4D537537BE3829F03DB0640406)
@@ -79,11 +84,21 @@ draft: false
 十六世纪以后，日本与西属美洲出产的银为中国市场增加了供给。马尼拉的贸易把跨太平洋运来的白银与中国丝货等商品联系起来，东亚海上贸易也把日本银带进中国。两处来源的比重会随时间变化，学者的估算并不一致。可以从时间先后确认的是，明代民间用银和赋税折银先已展开，海外供给随后扩充了一个已经有需求的市场。后来一枚西属美洲银币可以跨海流通，到了中国，有时按银料估价，也有些币种逐渐取得按枚结算的地位。 [万志英关于拉美白银与中国经济的研究](https://www.cambridge.org/core/journals/revista-de-historia-economica-journal-of-iberian-and-latin-american-economic-history/article/changing-significance-of-latin-american-silver-in-the-chinese-economy-16th19th-centuries/D3045EA55D654DCDCDCB3874E481A0B4)
 
 <figure>
+  <img src="/images/personal/gold-silver-and-money/global-silver-flows-16c-map.webp" width="1400" height="766" alt="十六至十七世纪全球白银贸易流向图，展示美洲波托西与墨西哥银矿经阿卡普尔科跨太平洋运抵马尼拉进入明代中国，同时日本白银跨海东来、另一路美洲白银横渡大西洋输往西班牙塞维利亚与欧洲。" loading="lazy" decoding="async" />
+  <figcaption>十六至十七世纪全球白银流动主干图：南美波托西与墨西哥出产的白银一路经阿卡普尔科—马尼拉跨太平洋流入明代中国，一路跨大西洋运往西班牙塞维利亚，同时日本白银亦大量输华，共同支撑起明代赋役折银与一条鞭法。</figcaption>
+</figure>
+
+<figure>
   <a href="/images/personal/gold-silver-money/potosi-eight-reales.webp" title="查看原尺寸图片"><img src="/images/personal/gold-silver-money/potosi-eight-reales.webp" width="1140" height="558" loading="lazy" decoding="async" alt="波托西八里亚尔银币的两面，钱币边缘不规则，近边缘有穿孔。" /></a>
   <figcaption>一枚1651年在波托西铸造的八里亚尔银币，呈现了西属美洲银币在十七世纪的一种形制。柏林国立博物馆钱币馆藏，Reinhard Saczewski 摄，<a href="https://commons.wikimedia.org/wiki/File:8_reales_de_1651_(Potos%C3%AD)_-_anverso.jpg">正面</a>、<a href="https://commons.wikimedia.org/wiki/File:8_reales_de_1651_(Potos%C3%AD)_-_reverso.jpg">背面</a>，<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>。</figcaption>
 </figure>
 
 这类银币也提醒人们，用“中国重银，欧洲重金”来划分两边，容易漏掉实际的流通。中世纪英格兰长期铸用银便士。佛罗伦萨在1252年开始发行金币，佛罗林既可支付，也为画手抄本插图的工匠提供了金料。西班牙王室在美洲发行的银币也能跨洲支付。买卖双方认某一币种，或者当场按重量与成色估算，取决于他们平常怎么记账、想着把钱花到哪里。 [菲茨威廉博物馆《以金作画》](https://fitzmuseum.cam.ac.uk/plan-your-visit/exhibitions/painting-with-gold)、[《中世纪英格兰的铸币厂与货币》](https://www.cambridge.org/core/books/mints-and-money-in-medieval-england/1FE1ED1ADA12A01D0F6B2D1BDAAC2A61)、[万志英关于拉美白银与中国经济的研究](https://www.cambridge.org/core/journals/revista-de-historia-economica-journal-of-iberian-and-latin-american-economic-history/article/changing-significance-of-latin-american-silver-in-the-chinese-economy-16th19th-centuries/D3045EA55D654DCDCDCB3874E481A0B4)
+
+<figure>
+  <img src="/images/personal/gold-silver-and-money/florentine-gold-florin.webp" width="1300" height="1300" alt="佛罗伦萨共和国自 1252 年起铸造的佛罗林金币（法国国家图书馆藏），展示中世纪欧洲金银并用的真实货币流通格局。" loading="lazy" decoding="async" />
+  <figcaption>佛罗伦萨共和国佛罗林金币（1252 年起铸造，法国国家图书馆藏）：直观说明欧洲同样长期并行使用银币与金币，历史上的货币选择远比「中国重银、欧洲重金」复杂。来源：Wikimedia Commons，公有领域。</figcaption>
+</figure>
 
 如果几个彼此隔绝的社会各自再走一遍这段历史，有金源、又能锤炼金属的地方，很可能还会有人看中它的颜色和耐久。至于市集上用什么找零，得看当地什么东西能数清，拿到下一家也有人愿收。回到那笔草料欠款，记账的人既能用比索，也知道剩下的差额可以在纸上数到一粒可可豆。要看一种材料什么时候成了钱，可以从这种最小的支付往回找，看它还能交给谁，又能抵掉哪笔账。
 
