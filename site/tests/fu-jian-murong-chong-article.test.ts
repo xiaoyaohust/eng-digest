@@ -57,7 +57,7 @@ describe("History Talks: Fu Jian and Murong Chong", () => {
       assert.match(svg, new RegExp(`width="${width}" height="${height}" viewBox="0 0 ${width} ${height}"`));
       assert.doesNotMatch(svg, /<text/);
     }
-    for (const text of [en, zh]) assert.equal((text.match(/<figcaption>/g) ?? []).length, 6);
+    for (const text of [en, zh]) assert.equal((text.match(/<figcaption>/g) ?? []).length, 8);
     const cover = metadata(en).socialCover;
     assert.equal(cover.src, enFigures[1][3]);
     assert.ok(existsSync(new URL("../scripts/illustrations/fu-jian-murong-chong/generate.py", import.meta.url)));

@@ -59,7 +59,7 @@ describe("History Talks: Cao Cao, Jiangling, and Red Cliffs", () => {
       assert.doesNotMatch(svg, /<text/);
     }
     for (const text of [en, zh]) {
-      assert.equal((text.match(/<figcaption>/g) ?? []).length, 6);
+      assert.equal((text.match(/<figcaption>/g) ?? []).length, 8);
       for (const caption of text.matchAll(/<figcaption>([^<]+)<\/figcaption>/g)) assert.doesNotMatch(caption[1], /[—–;；]|-/);
     }
     // Each figure follows the same section in both languages.

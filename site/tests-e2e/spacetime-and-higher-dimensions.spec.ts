@@ -44,8 +44,8 @@ for (const width of [390, 1280]) {
         })).toBe(true);
       }
       const photos = page.locator(`.prose figure img[src^="${assets}/"][src$=".webp"]`);
-      await expect(photos).toHaveCount(3);
-      for (const name of ["hermann-minkowski", "cern-cms-detector", "tesseract-projection"]) {
+      await expect(photos).toHaveCount(5);
+      for (const name of ["hermann-minkowski", "galileo-atomic-clock-maser", "ligo-hanford-observatory", "cern-cms-detector", "tesseract-projection"]) {
         const photo = page.locator(`.prose figure img[src="${assets}/${name}.webp"]`);
         await expect(photo).toHaveCount(1);
         await photo.scrollIntoViewIfNeeded();

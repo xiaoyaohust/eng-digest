@@ -49,7 +49,7 @@ it("publishes the two editions in History Talks with matching sections, citation
 
 it("supplies three localized outlined SVGs and a 1200 by 630 PNG preview for each edition", () => {
   for (const { metadata, markdown, language } of [en, zh]) {
-    const images = [...markdown.matchAll(figures)];
+    const images = [...markdown.matchAll(figures)].filter(([, path]) => path.endsWith(".svg"));
     assert.deepEqual(images.map(([, path]) => path), diagrams.map((name) => `${assetRoot}/${name}-${language}.svg`));
     for (const [, path, width, height, alt, caption] of images) {
       assert.ok(alt.trim() && caption.trim());

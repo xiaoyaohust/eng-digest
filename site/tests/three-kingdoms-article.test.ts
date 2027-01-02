@@ -78,7 +78,7 @@ describe("the Three Kingdoms essay", () => {
         article.illustrations.filter((src) => src.endsWith(".svg")),
         figures.map((name) => `${prefix}${name}-${lang}.svg`),
       );
-      assert.equal(article.illustrations.filter((src) => src.endsWith(".webp")).length, 3);
+      assert.equal(article.illustrations.filter((src) => src.endsWith(".webp")).length, 7);
       for (const name of figures) {
         const svg = readFileSync(new URL(`${name}-${lang}.svg`, assets), "utf8");
         assert.match(svg, /<svg\b[^>]*viewBox="0 0 960 720"/);

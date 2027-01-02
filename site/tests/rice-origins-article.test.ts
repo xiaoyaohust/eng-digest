@@ -75,7 +75,7 @@ describe("Volume I, Chapter 5, Section 2: rice farming in the Yangtze River basi
       assert.doesNotMatch(svg, /<text/);
     }
     for (const text of [en, zh]) {
-      assert.equal((text.match(/<figcaption>/g) ?? []).length, 8);
+      assert.equal((text.match(/<figcaption>/g) ?? []).length, 12);
       const image = metadata(text).socialImage;
       assert.equal(image.width, 1200);
       assert.equal(image.height, 630);

@@ -56,7 +56,7 @@ describe("History Talks: Huan Wen and Xie An", () => {
     }));
     assert.deepEqual(outline(en), outline(zh));
     assert.equal(outline(en).filter(block => block.type === "heading").length, 6);
-    assert.equal(outline(en).filter(block => block.type === "figure").length, 5);
+    assert.equal(outline(en).filter(block => block.type === "figure").length, 7);
   });
 
   it("ships three corresponding outlined SVGs in each language", () => {

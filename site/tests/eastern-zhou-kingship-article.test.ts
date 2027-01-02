@@ -63,7 +63,7 @@ describe("History Talks: the Zhou kings and the royal title", () => {
     }
     const positions = (text: string) => body(text).split(/\n## /).map(section => (section.match(/<figure>/g) ?? []).length);
     assert.deepEqual(positions(en), positions(zh));
-    for (const text of [en, zh]) assert.equal(captions(text).length, 3);
+    for (const text of [en, zh]) assert.equal(captions(text).length, 6);
     // One crop serves both share cards, so the cover figure needs the same height in both languages.
     assert.equal(metadata(en).socialCover.src, enFigures[1].src);
     assert.equal(enFigures[1].height, zhFigures[1].height);

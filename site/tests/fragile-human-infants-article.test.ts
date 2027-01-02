@@ -47,7 +47,7 @@ describe("History Talks: how fragile human infants survived", () => {
 
   it("ships three localized responsive illustrations and a matching share card per language", () => {
     for (const { body, data, locale, suffix, socialSuffix } of articles) {
-      const illustrations = [...body.matchAll(/<figure>\s*<img src="([^"]+)" width="(\d+)" height="(\d+)" alt="([^"]+)"[^>]*>\s*<figcaption>([^<]+)<\/figcaption>\s*<\/figure>/g)];
+      const illustrations = [...body.matchAll(/<figure>\s*<img src="([^"]+\.svg)" width="(\d+)" height="(\d+)" alt="([^"]+)"[^>]*>\s*<figcaption>([^<]+)<\/figcaption>\s*<\/figure>/g)];
       assert.deepEqual(illustrations.map(match => match[1]),
         figures.map(name => `${folder}/${name}-${suffix}.svg`));
       for (const [, src, width, height] of illustrations) {

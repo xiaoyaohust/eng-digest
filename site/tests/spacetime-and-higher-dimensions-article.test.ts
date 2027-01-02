@@ -59,7 +59,7 @@ describe("History Talks: spacetime and higher dimensions", () => {
     assert.equal(personalArticleHref({ id: slug, data: english.data }), `/personal/history-talks/${slug}/`);
     assert.equal(chinese.data.lang, "zh-CN");
     for (const edition of editions) assert.equal(edition.data.draft, false);
-    const article = visibleBody(chinese.body.split("## 参考资料")[0].replace(/ (?:alt|aria-label)="[^"]+"/g, ""));
+    const article = visibleBody(chinese.body.split("## 参考资料")[0].replace(/<figure>[\s\S]*?<\/figure>/g, "").replace(/ (?:alt|aria-label)="[^"]+"/g, ""));
     const characters = (article.match(/\p{Script=Han}/gu) ?? []).length;
     assert.ok(characters >= 2500 && characters <= 3800, `Chinese length: ${characters}`);
   });
@@ -82,7 +82,7 @@ describe("History Talks: spacetime and higher dimensions", () => {
       assert.deepEqual(imageTags.map(m => [m[1], Number(m[2])]), figures.map(([name, height]) => [
         `${imageRoot}/${name}-${lang}.svg`, height,
       ]));
-      assert.equal(Array.from(body.matchAll(/<figcaption>[^<]+<\/figcaption>/g)).length, figures.length);
+      assert.equal(Array.from(body.matchAll(/<figcaption>[^<]+<\/figcaption>/g)).length, figures.length + 2);
       for (const [, path, height] of imageTags) {
         const svg = publicFile(path).toString("utf8");
         assert.match(svg, new RegExp(`width="960" height="${height}" viewBox="0 0 960 ${height}"`));

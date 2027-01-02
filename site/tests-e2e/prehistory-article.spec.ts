@@ -74,13 +74,20 @@ test("history figures load without overflow on a phone in both languages", async
     await page.goto(`${path}?lang=${lang}`);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
     const pane = page.locator(`.prose [data-lang-pane="${lang === "en" ? "primary" : "alt"}"]`);
-    for (const [index, image] of (await pane.locator("figure img").all()).entries()) {
+    for (const [index, image] of (await pane.locator('figure img[src^="/images/personal/prehistory/"]').all()).entries()) {
       await image.scrollIntoViewIfNeeded();
       await expect.poll(() => image.evaluate((element: HTMLImageElement) => element.complete && element.naturalWidth === 1536)).toBe(true);
       await expect(image).toHaveAttribute("width", "1536");
       await expect(image).toHaveAttribute("height", "1024");
       expect(await image.evaluate(element => element.getBoundingClientRect().right)).toBeLessThanOrEqual(390);
       if (process.env.E2E_SCREENSHOTS === "1") await image.locator("..").screenshot({ path: `test-results/prehistory-${lang}-illustration-${index}.png`, style: ".navbar { visibility: hidden !important; }" });
+    }
+    const addedImages = pane.locator('figure img[src^="/images/personal/prehistory-sites-and-archaeological-evidence/"]');
+    await expect(addedImages).toHaveCount(7);
+    for (const image of await addedImages.all()) {
+      await image.scrollIntoViewIfNeeded();
+      await expect.poll(() => image.evaluate((element: HTMLImageElement) => element.complete && element.naturalWidth > 0)).toBe(true);
+      expect(await image.evaluate(element => element.getBoundingClientRect().right)).toBeLessThanOrEqual(390);
     }
     for (const [index, diagram] of (await pane.locator(".mermaid-diagram").all()).entries()) {
       expect(await diagram.evaluate(element => element.getBoundingClientRect().height)).toBeLessThan(1200);
@@ -99,7 +106,7 @@ test("English history text and static diagrams remain readable without JavaScrip
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(enTitle);
     await expect(page.locator("[data-lang-toggle]:visible")).toHaveCount(0);
     await expect(page.locator(".prose .mermaid-diagram svg:visible")).toHaveCount(2);
-    await expect(page.locator(".prose figure img:visible")).toHaveCount(2);
+    await expect(page.locator(".prose figure img:visible")).toHaveCount(9);
     await expect(page.getByRole("heading", { name: "A chronology of discovery and research", exact: true })).toBeVisible();
     await page.getByRole("navigation", { name: "Breadcrumb", exact: true }).getByRole("link", { name: topic, exact: true }).click();
     await expect(page.locator(".personal-topic:target").getByRole("heading", { name: topic, exact: true })).toBeVisible();

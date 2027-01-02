@@ -69,7 +69,7 @@ describe("History Talks: the descendants of Zhang Liang", () => {
     }
     const positions = (text: string) => body(text).split(/\n## /).map(section => (section.match(/<figure>/g) ?? []).length);
     assert.deepEqual(positions(en), positions(zh));
-    for (const text of [en, zh]) assert.equal(captions(text).length, 3);
+    for (const text of [en, zh]) assert.equal(captions(text).length, 5);
     assert.ok(existsSync(new URL("../scripts/illustrations/zhang-liang-descendants/generate.py", import.meta.url)));
   });
 

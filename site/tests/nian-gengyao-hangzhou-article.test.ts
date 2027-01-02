@@ -62,8 +62,8 @@ describe("History Talks: Nian Gengyao and the Hangzhou general", () => {
         figures.map(figure => figure.src),
         ["ranks", "authority", "timeline"].map(name => folder + "/" + name + "-" + lang + ".svg"),
       );
-      assert.equal(photos.length, 3);
-      assert.equal(descriptions.length, 9);
+      assert.equal(photos.length, 5);
+      assert.equal(descriptions.length, 13);
       for (const { src, width, height } of figures) {
         const svg = read("../public" + src);
         assert.ok(svg.includes('width="' + width + '" height="' + height + '" viewBox="0 0 ' + width + " " + height + '"'));

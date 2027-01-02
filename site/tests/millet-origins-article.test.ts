@@ -76,7 +76,7 @@ describe("Volume I, Chapter 5, Section 1: millet farming in the Yellow River bas
       assert.doesNotMatch(svg, /<text/);
     }
     for (const text of [en, zh]) {
-      assert.equal((text.match(/<figcaption>/g) ?? []).length, 8);
+      assert.equal((text.match(/<figcaption>/g) ?? []).length, 11);
       const image = metadata(text).socialImage;
       assert.equal(image.width, 1200);
       assert.equal(image.height, 630);
