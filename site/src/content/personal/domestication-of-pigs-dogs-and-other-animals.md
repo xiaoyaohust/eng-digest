@@ -117,11 +117,21 @@ One earlier claim has lost its footing. At Zengpiyan in Guilin, Guangxi, young a
 
 Northern China was an independent centre of pig domestication. The case rests on the genetic relationship between local boar and early pigs, and on changes in pig populations across settlement layers. Greger Larson and colleagues found some ancient East Asian maternal types among modern domestic pigs. Xiang Hai and colleagues pushed the sampling earlier and found types now common in Chinese pigs at Jiahu and Cishan. More recent nuclear genomes support independent domestication in northern China, and trace ancient pigs from the southwest to northern domestic stock. Southwest Asia had its own early process of domestication. There is evidence of local pig management in the lower Yangtze. Direct sequencing is needed to determine how much those pigs contributed to later domestic stocks. [Larson and colleagues on East Asian pig domestication and dispersal](https://doi.org/10.1073/pnas.0912264107) · [Xiang and colleagues on early northern pigs](https://doi.org/10.1038/s41598-017-06056-8) · [Ancient nuclear genomes of East Asian domestic pigs](https://doi.org/10.1093/molbev/msaf214)
 
+<figure>
+  <img src="/images/personal/domestication-of-pigs-dogs-and-other-animals/animal-domestication-sites-map.webp" width="1400" height="1165" alt="Map of key Neolithic animal-domestication sites across China: Nanzhuangtou (earliest dog debate), Cishan, Jiahu, Guanjia, Xinglongwa (M118 pig burial), Dadiwan (millet-fed dogs and pigs), Kuahuqiao, Jingtoushan, Hemudu, Tianluoshan, and Qugou." loading="lazy" decoding="async" />
+  <figcaption>Key Neolithic sites for early dog and pig domestication in China: millet-fed pigs and dogs across the northern loess and Huai–Yellow River plains (Dadiwan, Guanjia, Cishan, Jiahu, Xinglongwa, Nanzhuangtou) versus wetland-foraging pigs in the lower Yangtze (Kuahuqiao, Jingtoushan, Hemudu, Tianluoshan).</figcaption>
+</figure>
+
 ## Why wild boar stayed
 
 Two sites in Zhejiang give us a look at the middle of this process.
 
 Waterlogged deposits at Jingtoushan in Yuyao and Kuahuqiao in Xiaoshan, Hangzhou, preserved organic material unusually well. The samples from Jingtoushan date to about 8,300 to 7,800 years ago, those from Kuahuqiao to about 8,200 to 7,000 years ago. Jiajing Wang and colleagues scraped hardened plaque from the teeth of 32 pigs and examined the tiny remains under a microscope. Calculus builds up like scale in a kettle, sealing traces of meals into successive layers. The researchers found starch from acorns, rice and yams. Sixteen specimens also held starch that had gelatinised with heat. The grains had swollen and lost the cross visible in polarised light, features found in boiled or steamed starch. The calculus leaves open how the cooked food got to the animals. [Wang and colleagues on early pigs in the lower Yangtze](https://doi.org/10.1073/pnas.2507123122)
+
+<figure>
+  <img src="/images/personal/domestication-of-pigs-dogs-and-other-animals/kuahuqiao-bone-tool-wetland.webp" width="1400" height="930" alt="Polished Neolithic bone spoon excavated from waterlogged layers at the Kuahuqiao Site in Xiaoshan, Hangzhou." loading="lazy" decoding="async" />
+  <figcaption>Polished bone artifact from waterlogged layers at Kuahuqiao, Hangzhou (~8,200–7,000 BP); the same anaerobic mud preserved animal jaws, dental calculus, and parasite eggs that let researchers distinguish hunted wild boar from village-fed pigs. Photo by 猫猫的日记本 via Wikimedia Commons, CC BY-SA 4.0.</figcaption>
+</figure>
 
 The eggs provide a more direct clue. Sixteen of the 32 pigs had whipworm eggs in their calculus, close in size to a species that infects humans. Whipworm spreads through faeces. Some pigs had ingested contaminated food or water, potentially from people or other animals carrying parasites in the settlement. Size alone cannot establish the host.
 
@@ -150,6 +160,11 @@ Villages on the loess grew foxtail and broomcorn millet. The harvest could last 
 The pigs at Dadiwan went the same way later. They were eating substantial amounts of millet by about 5,900 years ago, after the millet eating dogs of the site's first phase.
 
 Lower Yangtze villages had water chestnuts, fox nuts and fish in their wetlands, acorns on higher ground and plentiful boar and deer. Pigs let out to range could find food for themselves where there was water and woodland fruit. Large and small pig teeth occur together in the material from around Kuahuqiao, Hemudu and Tianluoshan. Continued hunting, loose management and interbreeding could all help produce that distribution. At Hemudu nearly half the pigs whose ages could be estimated were over two. At Xipo, deaths clustered before that age. Dong Ningning and Yuan Jing found that people in the Central Plains managed pigs more intensively over time, while pigs long remained a supplement to wild meat in the lower Yangtze. The same animal found a different place in each setting. [Dong and Yuan on pigs in the Central Plains and the lower Yangtze](https://doi.org/10.15184/aqy.2020.122) · [Hongo and colleagues on early pig management in northern and southern China](https://doi.org/10.1093/af/vfab021)
+
+<figure>
+  <img src="/images/personal/domestication-of-pigs-dogs-and-other-animals/water-buffalo-wetland.webp" width="1300" height="1300" alt="Domestic water buffalo standing in a shallow wetland pond, illustrating the later arrival of domesticated Bubalus versus hunted indigenous wild water buffalo (Bubalus mephistopheles) in Neolithic China." loading="lazy" decoding="async" />
+  <figcaption>Water buffalo in a shallow wetland; ancient DNA analyses overturned older assumptions that Neolithic water-buffalo bones from Hemudu and the lower Yangtze belonged to domestic plow animals, showing instead that early villagers hunted an extinct indigenous wild buffalo (Bubalus mephistopheles). Photo by Basile Morin via Wikimedia Commons, CC BY-SA 4.0.</figcaption>
+</figure>
 
 Qugou in the Huai basin gives a check on that reading. The pigs differed in bone shape, but most carbon values were consistent with a C3 diet close to that of wild animals. Even managed pigs at this site need not have left the kind of millet signal seen at Dadiwan. [The isotope study of pig bones from Qugou](https://www.sciengine.com/parse/pdf/1001-7410/1C6D7BA85EDF42CB955AD71743CB2D66.pdf)
 
