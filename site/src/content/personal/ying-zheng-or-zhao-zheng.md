@@ -45,6 +45,11 @@ These rules describe aristocratic records of the Spring and Autumn period, and t
 Excavated documents trace the change more closely. Qin wooden documents found at Liye in Longshan, Hunan, come mainly from the archives of Qianling County in Dongting Commandery, and most date from the First Emperor’s reign. One board from layer eight, numbered 1555, is a service record for a minor official. It gives his rank as shangzao, his home village, his days in office, and his age of thirty seven, and then reads “zu Wang shi.” Shangzao was the second of the twenty Qin ranks. Yuan, the county clerk named in the record, is unlikely to have descended from nobility.
 
 <figure>
+  <img src="/images/personal/ying-zheng-or-zhao-zheng/qin-han-slips-and-surnames-map.webp" width="1400" height="1165" alt="Map of the key historical places and excavated bamboo/wooden slip sites tracing the xing-shi transition: Zhaocheng (Shanxi), Handan (Hebei), Xianyang (Shaanxi), Feng/Pei (Jiangsu), Shuihudi (Hubei), Liye (Hunan), and Jianshui Jinguan (Jinta, Gansu)." loading="lazy" decoding="async" />
+  <figcaption>Geographic distribution of the historical locations and excavated Qin–Han administrative archives tracing the shift from aristocratic xing and shi to everyday surnames—from Zhaocheng, Handan, Xianyang, and Feng to the bamboo/wooden slip archives at Shuihudi, Liye, and Jianshui Jinguan.</figcaption>
+</figure>
+
+<figure>
   <a href="/images/personal/ying-zheng-or-zhao-zheng/liye-qin-slips.webp" title="Open full size image"><img src="/images/personal/ying-zheng-or-zhao-zheng/liye-qin-slips.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="Wooden administrative slips from the Qin county archive excavated at Liye in Longshan, Hunan." /></a>
   <figcaption>Qin wooden administrative slips from the Qianling County archive at Liye, Hunan, the same corpus preserving clerk records written in the “zu X shi” format. Photograph by Urga, <a href="https://commons.wikimedia.org/wiki/File:%E9%87%8C%E8%80%B6%E7%A7%A6%E7%B0%A1.jpg">Wikimedia Commons</a>, CC BY SA 4.0.</figcaption>
 </figure>
@@ -67,6 +72,11 @@ In Qi Meng’s reading, the word placed before a personal name in Qin and early 
 
 The wording changed by the middle Western Han. A slip from the Jianshui Jinguan pass site in Jinta, Gansu, numbered 73EJT28:63, describes a frontier officer named Hong, aged thirty six, as “xing Le shi.” It is dated to the second year of Ganlu under Emperor Xuan, 52 BCE. Records of officials in the northwestern Han documents commonly use “xing X shi,” and travel passes required the holder’s county, village, age, and xing. According to the *Book of Han*, when Emperor Xuan had portraits of meritorious officials painted in the Unicorn Pavilion in 51 BCE, the label for Huo Guang read “Grand Marshal, General in Chief, Marquis of Bolu, xing Huo shi.” Qi Meng concludes that xing X shi was in use by the reign of Emperor Wu at the latest and became a fixed formula in documents after Emperors Zhao and Xuan.
 
+<figure>
+  <img src="/images/personal/ying-zheng-or-zhao-zheng/warring-states-bamboo-slips.webp" width="1400" height="933" alt="Bound early Chinese bamboo slips written in brush ink, illustrating the documentary medium of pre-imperial and Qin-Han administrative registers and manuscripts." loading="lazy" decoding="async" />
+  <figcaption>Bound Warring States-style bamboo slips written in ink; manuscripts like the Peking University Han bamboo text 'Zhao Zheng Shu' and frontier registers from Jianshui Jinguan let historians date the transition from 'shi' to 'xing X shi' directly in contemporary documents. Photo by Gary Todd via Wikimedia Commons, CC0.</figcaption>
+</figure>
+
 Sima Qian wrote the *Shiji* in this period. He described earlier figures in the language of his own day. The First Emperor was “xing Zhao shi,” Liu Bang “xing Liu shi,” and the Xiang family “hence xing Xiang shi.” Even Qi, the founding ancestor of the Zhou, becomes “xing Ji shi.” In volume twenty three of the *Rizhilu*, Gu Yanwu objected: “The terms xing and shi were first merged into one by the Grand Historian. In the Basic Annals he says of the First Emperor ‘xing Zhao shi’ and of Emperor Gaozu ‘xing Liu shi.’” Qi Meng argues that Sima Qian should not take all the blame, since he followed the format of official documents in his time. She suggests that the Han switch from zu to xing may belong to the gradual abandonment of Qin institutions and the return to Zhou models around the reign of Emperor Wu, and says this needs further research.
 
 ## Three contemporaries, three genealogies
@@ -74,6 +84,11 @@ Sima Qian wrote the *Shiji* in this period. He described earlier figures in the 
 Return to the three men from the opening. The difference in how they are named comes mainly from how much of each family’s genealogy the histories preserved.
 
 The First Emperor came from a ruling house several centuries old. The *Basic Annals of Qin* traces it from remote ancestors to his father, so both the Ying xing and the Zhao shi are on record and later writers could always separate the two. The Xiang were a hereditary family of Chu generals. Sima Qian explains where the Xiang shi came from and says nothing about an ancient xing. Liu Bang had the thinnest family record. The *Basic Annals of Gaozu* does not even give his parents’ names, calling them only the Old Lord and Dame Liu. The Tang scholar Yan Shigu criticized Huangfu Mi and others for drawing on prophetic texts to invent names for Gaozu’s parents, which “are not found in the standard histories.”
+
+<figure>
+  <img src="/images/personal/ying-zheng-or-zhao-zheng/qin-bronze-chariot-mausoleum.webp" width="1400" height="987" alt="Half-scale painted bronze four-horse imperial chariot excavated near the Mausoleum of the First Emperor of Qin in Xi'an, Shaanxi." loading="lazy" decoding="async" />
+  <figcaption>Painted bronze chariot and horses from the Mausoleum of the First Emperor of Qin near Xi'an, echoing both the imperial majesty of King Zheng and the ancient Qin-Zhao clan tradition tracing back to the charioteer Zaofu. Photo by Zossolino via Wikimedia Commons, CC BY-SA 4.0.</figcaption>
+</figure>
 
 <figure>
   <a href="/images/personal/qin-surnames/contemporaries-en.svg"><img src="/images/personal/qin-surnames/contemporaries-en.svg" width="720" height="543" loading="lazy" decoding="async" alt="Comparison. The First Emperor, born 259 BCE, Qin royal house, described as named Zheng, xing Zhao shi, ancient xing Ying. Xiang Yu, born about 232 BCE, Chu family of generals, described as enfeoffed at Xiang, hence xing Xiang shi, ancient xing not recorded. Liu Bang, born 256 or 247 BCE, commoner from Feng in Pei, described as xing Liu shi, styled Ji, ancient xing not in the Shiji, later traced by Ban Gu to Liu Lei." /></a>

@@ -42,6 +42,11 @@ draft: false
 出土简牍把这一过程记得更细。湖南龙山里耶出土的秦代简牍，主要是洞庭郡迁陵县的文书档案，大部分属于秦始皇时期。其中第八层编号1555的一枚木牍是一名小吏的履历，写了他的爵位上造、籍贯、任职天数和年龄，接着写“族王氏”。上造是秦二十等爵里的第二级，这位名叫援的县吏，很难说是什么贵族后代。
 
 <figure>
+  <img src="/images/personal/ying-zheng-or-zhao-zheng/qin-han-slips-and-surnames-map.webp" width="1400" height="1165" alt="先秦至西汉姓氏演变地理与出土简牍分布图，标示造父封地赵城、秦始皇出生地邯郸、秦都咸阳、刘邦故里丰沛，以及云梦睡虎地、龙山里耶与甘肃金塔肩水金关简牍出土地。" loading="lazy" decoding="async" />
+  <figcaption>秦汉姓氏演变历史地望与简牍出土地图：涵盖造父封地赵城、始皇出生地邯郸、秦都咸阳、刘邦故乡丰沛，以及见证基层户籍与官吏称谓变迁的睡虎地秦简、里耶秦简与肩水金关汉简出土地。</figcaption>
+</figure>
+
+<figure>
   <a href="/images/personal/ying-zheng-or-zhao-zheng/liye-qin-slips.webp" title="查看原尺寸图片"><img src="/images/personal/ying-zheng-or-zhao-zheng/liye-qin-slips.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="湖南龙山里耶出土的秦代洞庭郡迁陵县木牍文书。" /></a>
   <figcaption>湖南龙山里耶出土秦代迁陵县木牍文书，与文中记载“族王氏”的小吏履历出自同一批档案。Urga摄，<a href="https://commons.wikimedia.org/wiki/File:%E9%87%8C%E8%80%B6%E7%A7%A6%E7%B0%A1.jpg">Wikimedia Commons</a>，CC BY SA 4.0。</figcaption>
 </figure>
@@ -64,6 +69,11 @@ draft: false
 
 到了西汉中期，写法变了。甘肃金塔肩水金关遗址出土的一枚汉简，编号73EJT28:63，记一名叫弘的边塞士吏，三十六岁，“姓乐氏”，时间是宣帝甘露二年，即前52年。西北汉简里这类记录官吏身份的文书多写“姓某氏”，出入关口用的传也要求注明“县里年姓”。据《汉书》，甘露三年宣帝在麒麟阁为功臣画像，霍光一像题作“大司马大将军博陆侯姓霍氏”。祁萌的结论是，“姓某氏”不晚于武帝时期已经行用，昭帝、宣帝以后成为文书的固定格式。
 
+<figure>
+  <img src="/images/personal/ying-zheng-or-zhao-zheng/warring-states-bamboo-slips.webp" width="1400" height="933" alt="编联成册的战国秦汉风格墨书竹简，展示《赵正书》、里耶户籍与边塞官吏履历所依托的原始书写载体。" loading="lazy" decoding="async" />
+  <figcaption>战国秦汉形制墨书竹简。正是北大西汉竹书《赵正书》、里耶户籍木牍以及肩水金关汉简这类第一手简牍文书，帮助今人还原「氏」过渡为「姓某氏」的真实时间线。摄影：Gary Todd，来源 Wikimedia Commons，CC0。</figcaption>
+</figure>
+
 司马迁正是在这个时候写《史记》。他用当时的语言追述古人，秦始皇“姓赵氏”，刘邦“姓刘氏”，项氏“故姓项氏”，连周人的始祖弃也写成“姓姬氏”。顾炎武在《日知录》卷二十三里批评：“姓氏之称，自太史公始混而为一。《本纪》于秦始皇则曰‘姓赵氏’，于汉高祖则曰‘姓刘氏’。”祁萌认为这笔账不能全算在司马迁头上，史家写的是当时官文书通行的格式。至于汉朝为何把“族”改称“姓”，她推测可能与武帝前后逐步变更秦制、重拾周道有关，并说明这一点还需要进一步研究。
 
 ## 同一代人，三种家谱
@@ -71,6 +81,11 @@ draft: false
 回到开头的三个人。他们称谓上的落差，主要来自各自家族在史书里留下的家谱长短不同。
 
 秦始皇出自延续数百年的诸侯王室，《秦本纪》从远祖一直写到他的父亲，嬴姓和赵氏都有文字可查，后人随时可以把两层身份拆开来讲。项氏是楚国的世代将门，司马迁交代了项这个氏的来历，没有写它出自哪个古姓。刘邦的家世最单薄，《高祖本纪》连他父母的名字都没有记，只称太公、刘媪。唐代颜师古批评皇甫谧等人引谶纬给高祖的父母编造名字，“皆非正史所说”。
+
+<figure>
+  <img src="/images/personal/ying-zheng-or-zhao-zheng/qin-bronze-chariot-mausoleum.webp" width="1400" height="987" alt="陕西西安秦始皇陵出土彩绘铜车马，直观呈现嬴姓赵氏秦王室延续数百年后的帝国仪仗。" loading="lazy" decoding="async" />
+  <figcaption>秦始皇陵出土彩绘铜车马：既展现始皇统御帝国的威仪，也呼应了《秦本纪》中秦、赵同源且因先祖造父善御车获封赵城而得「赵氏」的古老族谱记忆。摄影：Zossolino，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+</figure>
 
 <figure>
   <a href="/images/personal/qin-surnames/contemporaries-zh.svg"><img src="/images/personal/qin-surnames/contemporaries-zh.svg" width="720" height="497" loading="lazy" decoding="async" alt="对照表：秦始皇生于前259年，出自秦国王室，《史记》写名为政姓赵氏，古姓为嬴。项羽约生于前232年，出自楚国将门，《史记》写封于项故姓项氏，古姓未载。刘邦生于前256年或前247年，是沛县丰邑平民，《史记》写姓刘氏字季，古姓未载，《汉书》赞追溯至刘累。" /></a>
