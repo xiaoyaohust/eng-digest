@@ -23,6 +23,11 @@ draft: false
 1960年，谢伍德·沃什伯恩提出了后来被称为「产科困境」的经典解释。直立行走改变了骨盆，胎儿的头却随着脑的增大越来越难通过产道。按这个解释，有利于行走的骨盆与顺利分娩所需的空间之间存在取舍，较早结束胎儿期可以缓解冲突。胎头与产道的配合至今仍关系到分娩难度。争论在于，骨盆变宽究竟会给行走带来多大代价，以及这种取舍能解释多少出生时机的差异。[沃什伯恩原文](https://pubmed.ncbi.nlm.nih.gov/13843002/)、[产科困境再评估](https://pmc.ncbi.nlm.nih.gov/articles/PMC8518115/)。
 
 <figure>
+  <img src="/images/personal/why-fragile-human-infants-survived/lucy-bipedal-pelvis-skeleton.webp" width="1400" height="933" alt="距今约 320 万年前南方古猿「露西」化石骨架模型（日内瓦自然史博物馆藏），清晰可见适应直立行走而改形的短宽骨盆。" loading="lazy" decoding="async" />
+  <figcaption>约 320 万年前南方古猿「露西」化石骨架模型（日内瓦自然史博物馆藏）：清晰呈现人类祖先为直立行走而显著改形的骨盆，正是「产科困境」与人类新生儿晚熟演化讨论的解剖起点。摄影：Rama，来源 Wikimedia Commons，CC BY-SA 3.0 fr。</figcaption>
+</figure>
+
+<figure>
   <a href="/images/personal/why-fragile-human-infants-survived/primate-pelvis-infant-skull.webp" title="查看原尺寸图片"><img src="/images/personal/why-fragile-human-infants-survived/primate-pelvis-infant-skull.webp" width="1444" height="616" loading="lazy" decoding="async" alt="黑猩猩、早期人科化石与现代人的骨盆产道和新生儿颅骨尺寸解剖对比图。" /></a>
   <figcaption>多种灵长类与人类的骨盆产道及新生儿颅骨尺寸解剖对比，可见现代人类分娩时产道空间尤为紧促。ArchaeoMouse绘，<a href="https://commons.wikimedia.org/wiki/File:A_Visual_Comparison_of_the_Pelvis_and_Bony_Birth_Canal_Vs._the_Size_of_Infant_Skull_in_Primate_Species.png">Wikimedia Commons</a>，CC BY SA 4.0。</figcaption>
 </figure>
@@ -40,6 +45,11 @@ draft: false
 
 幼年依赖、大脑增大和照料方式在漫长的演化中相互影响。考古能留下石器、德国舍宁根的木矛、南非旺德韦克洞的灰烬和烧骨，却很少留下谁负责看孩子。人类能够省力地长距离行走，能快速而准确地投掷，也能用双手携带幼儿和工具。群居、警戒、示警、共享食物和后来可利用的火，让这些能力有了共同保护幼儿的用途。每种能力出现的时间不同，现有证据只给得出这幅图的一部分。[石器发现](https://eps.sas.rutgers.edu/images/3.3-million-year-old_stone_tools_from_Lomekwi_3_West_Turkana_Kenya.pdf)、[舍宁根木矛](https://eprints.whiterose.ac.uk/id/eprint/226567/)、[旺德韦克洞用火证据](https://pmc.ncbi.nlm.nih.gov/articles/PMC3356665/)、[行走研究](https://pmc.ncbi.nlm.nih.gov/articles/PMC1941460/)、[投掷研究](https://dash.harvard.edu/entities/publication/73120378-c781-6bd4-e053-0100007fdf3b)。
 
+<figure>
+  <img src="/images/personal/why-fragile-human-infants-survived/schoningen-paleolithic-wooden-spears.webp" width="1009" height="1300" alt="德国舍宁根出土的约 30 万年前旧石器时代云杉木投矛实物，展示早期人类依靠协同狩猎与远距投掷弥补体格劣势的物质实证。" loading="lazy" decoding="async" />
+  <figcaption>德国舍宁根出土的约 30 万年前云杉木矛实物：这些难得保存下来的木制远距投掷武器，印证了早期人类如何依靠群体协作、工具与用火在猛兽环伺的世界中护佑脆弱婴幼儿。摄影：Matthias Vogel，来源 Wikimedia Commons，CC BY 4.0。</figcaption>
+</figure>
+
 比较现存人群和大型类人猿，会发现一个看似矛盾的现象。采集狩猎人群的孩子常在约2至3岁断奶，早期综述给出平均生育间隔约3.7年。黑猩猩多在约4至5岁断奶，常见生育间隔约5至6年。红毛猩猩更久，分别约6至8岁和7至9年。这些是群体层面的典型值。一项采用统一口径的对照把幼崽早夭后较短的间隔也计入，黑猩猩与采集狩猎人群的平均间隔就成了4.2年与3.7年。间隔短意味着照料期可以重叠，总生育数还取决于母亲活多久、何时开始生育，以及孩子能不能长大。[人类生活史综述](https://pmc.ncbi.nlm.nih.gov/articles/PMC2409099/)、[童年发育综述](https://pmc.ncbi.nlm.nih.gov/articles/PMC5947556/)、[人口学对照](https://pmc.ncbi.nlm.nih.gov/articles/PMC6600907/)。
 
 <figure>
@@ -48,6 +58,11 @@ draft: false
 </figure>
 
 断奶只意味着不再吃母乳。一个刚断奶的孩子还吃不了成人找来的所有食物，也没法独自找够吃的。坦桑尼亚哈扎人的田野研究发现，母亲有了新生儿以后，祖母采集的食物能补上一部分断奶孩子所需。其他群体里，父亲、年长的兄姐、亲属和非亲属也会分担觅食、抱孩子或看护，实际分工因地而异。祖母假说进一步推测，这种帮助可能影响了人类长寿的演化。观察得到的是照料和供给，至于它们在史前多早出现、各有多大作用，证据还不足。[哈扎人田野研究](https://content.csbs.utah.edu/~hawkes/Hawkes_al97HadzaTimeAllocationGrams%20CA.pdf)、[合作育儿综述](https://www.annualreviews.org/content/journals/10.1146/annurev.anthro.012809.105054)。
+
+<figure>
+  <img src="/images/personal/why-fragile-human-infants-survived/human-childhood-evolution-sites-map.webp" width="1400" height="1165" alt="人类婴幼儿演化关键考古与民族志地点分布图，标示德国舍宁根（30 万年前木矛）、埃塞俄比亚哈达尔（露西骨盆）、坦桑尼亚北部哈扎人采集区以及南非旺德韦克洞（早期用火）与陶恩遗址（陶恩幼儿）。" loading="lazy" decoding="async" />
+  <figcaption>本文关键古人类学与民族志地点分布图：跨越德国舍宁根（约 30 万年前木矛）、埃塞俄比亚哈达尔（露西）、坦桑尼亚哈扎人（祖母协作供食）与南非旺德韦克洞（早期用火）、陶恩（陶恩幼儿化石）。</figcaption>
+</figure>
 
 <figure>
   <img src="/images/personal/why-fragile-human-infants-survived/care-zh.svg" width="900" height="680" alt="采集狩猎人群、黑猩猩和红毛猩猩的典型断奶年龄与生育间隔，以及人类照料期如何重叠。" loading="lazy" decoding="async">
