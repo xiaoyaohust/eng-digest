@@ -48,6 +48,11 @@ draft: false
 1931年，梁思永在安阳后冈的工作，为仰韶、龙山与小屯遗存的先后提供了重要地层证据。这位在哈佛学习考古、回国进入中央研究院历史语言研究所的研究者，将器物组合放回叠压关系中比较。这个结果确立的是当地所见的相对序列；不能据此假定各地同类遗存都在同一年开始或结束。[史语所文物馆保存的相关说明](https://museum.sinica.edu.tw/en/knowledge-base/item/92/)列出了这一发现的记录。
 
 <figure>
+  <img src="/images/personal/stratigraphy-dating-and-past-environments/dating-and-proxy-sites-map.webp" width="1400" height="1165" alt="本文所涉地层、测年与古环境案例遗址分布图：周口店、安阳后冈、湖北三宝洞与长江下游良渚古城。" loading="lazy" decoding="async" />
+  <figcaption>本文讨论的地层、测年与古环境关键案例分布图：安阳后冈对应地层相对顺序，周口店第一地点对应宇宙成因核素埋藏测年，长江下游良渚与周边洞穴记录则用于检验洪水假说。</figcaption>
+</figure>
+
+<figure>
   <div role="region" aria-label="假设聚落的地层剖面和事件先后" tabindex="0" style="overflow-x: auto;">
     <img src="/images/personal/stratigraphy/sequence-zh.svg" width="1200" height="760" loading="lazy" decoding="async" style="min-width: 640px;" alt="左侧为旧地面被坑切穿、填土再被新地面覆盖的剖面，右侧按旧地面、挖坑、填坑、新地面排列事件" />
   </div>
@@ -129,6 +134,11 @@ draft: false
 
 花粉可以帮助识别过去存在过的植物。不同植物产生、传播和保存花粉的能力不同，湖泊接受花粉的范围又受面积与周围地形影响。某种树的花粉占比下降，可以对应森林减少，也可能受其他植物花粉增加影响；百分比图本身不能直接读成森林覆盖率。应结合浓度、沉积条件和其他植物材料解释。[环境遗存采集与解释指南](https://historicengland.org.uk/images-books/publications/environmental-archaeology-3rd/heag327c-environmental-archaeology-appdx2/)讨论了花粉等材料。
 
+<figure>
+  <img src="/images/personal/stratigraphy-dating-and-past-environments/pollen-microscopy-proxy.webp" width="1000" height="1300" alt="明场、微分干涉与共聚焦显微镜下呈现的植物花粉与孢子微体形态。" loading="lazy" decoding="async" />
+  <figcaption>显微镜下用于孢粉学鉴定的植物花粉与孢子颗粒。不同植物的孢粉外壁形态各具特征，是重建古代植被变化的重要代用指标，解读时还需区分产量、传播距离与保存差异。图源：Carlos Jaramillo、Surangi W. Punyasena 等，Wikimedia Commons，CC BY 4.0。</figcaption>
+</figure>
+
 炭化种子与木炭常与人们选取、搬运和使用植物有关。屋内发现某种木炭，不能据此断定屋外全是这种树。它可能是特意选择的燃料。植硅体是植物组织内形成的微小硅质结构，具有另一种保存和传播特点。把这些材料与花粉放在一起，可比较植物在周围生长与被人带进聚落的不同可能。[植物考古研究介绍](https://historicengland.org.uk/research/methods/archaeology/archaeobotany/)说明了这些材料类别。
 
 沉积物的颗粒、结构与微体生物，可以帮助研究水流和水体条件；一层细泥仍可能来自不同过程。洪水会带来泥沙，湖泊扩张、坡面冲刷或较长期的静水沉积，也会留下需要区分的记录。观察沉积是否连续、颗粒如何排列、边界是否侵蚀旧层，以及其分布能否越出一个探方，比只认颜色更有用。
@@ -144,6 +154,11 @@ draft: false
 
 把湖底钻取的沉积柱分段取样，可以观察材料随深度的变化。只有若干位置有可靠日期时，中间各层的年龄还需要估计，这就是年龄深度模型要处理的问题。若默认均匀沉积，就默认了单位厚度代表相近时间，而实际可能存在加速沉积、侵蚀或缺失。[Blaauw与Christen关于沉积年代模型的研究](https://pure.qub.ac.uk/en/publications/flexible-paleoclimate-age-depth-models-using-an-autoregressive-ga/)说明了沉积速度的假设怎样参与年代估计。
 
+<figure>
+  <img src="/images/personal/stratigraphy-dating-and-past-environments/sediment-core-sampling.webp" width="1040" height="1300" alt="钻取出的分层沉积岩心柱标本，清晰可见随深度变化的色带与岩性层次，用于分段取样与建立年龄—深度模型。" loading="lazy" decoding="async" />
+  <figcaption>准备分段取样的沉积柱标本。颜色与颗粒变化记录了不同时期的沉积环境，将柱芯深度换算为真实时间需要依托多个可靠测年点建立年龄—深度模型。摄影：Paaver，来源 Wikimedia Commons，CC BY 4.0。</figcaption>
+</figure>
+
 在教学假设中，湖芯每厘米取样一次，不能因此宣布“每厘米等于十年”。一次洪水可能迅速沉下几厘米，一段缺失却不占厚度。若这些情况没有进入模型，花粉变化与聚落废弃之间看似准确的对应，可能来自插值方式。图上相邻的两条曲线，需要连同各自时间误差一起阅读。
 
 空间对应也要检验。远处洞穴的记录可以反映一定范围的水分变化，却不是聚落门前的雨量计。气流来源、降水季节、洞穴上方的水文过程，都可能影响石笋中的同位素信号。把区域记录用于解释一个村庄，必须检查地理位置、记录机制与当地沉积是否相容。
@@ -153,6 +168,11 @@ draft: false
 ## 良渚的水患假说，怎样接受证据检验
 
 良渚位于长江下游的低地环境，水源和湿地资源支持生活，排水困难与水位变化也可能影响居住和耕作。这里适合展示环境解释需要的几步联系。本节只讨论证据如何连接，不展开良渚政治组织与社会终结的完整历史。
+
+<figure>
+  <img src="/images/personal/stratigraphy-dating-and-past-environments/liangzhu-lowland-site.webp" width="1400" height="933" alt="浙江杭州良渚古城遗址实景，展现古城所处的山麓与湿地低地过渡环境。" loading="lazy" decoding="async" />
+  <figcaption>浙江良渚古城遗址实景，城址坐落于周边丘陵与长江下游湿地低地交界处，正是探讨约 4300 年前异常降雨与海侵争议的真实地理舞台。摄影：Siyuwj，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+</figure>
 
 2021年，张海伟、程海等人的研究，将洞穴石笋记录与考古资料相比较，认为约4300年前的一段异常湿润时期支持洪水淹没与良渚古城废弃有关的解释。研究中的洞穴位于遗址之外，关联依靠年代和区域水文意义建立。[原始研究](https://pmc.ncbi.nlm.nih.gov/articles/PMC8626068/)提出的是需要多类材料共同支持的气候与社会解释。
 
