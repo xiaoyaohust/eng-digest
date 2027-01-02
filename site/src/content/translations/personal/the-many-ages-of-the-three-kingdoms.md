@@ -84,7 +84,17 @@ draft: false
 
 第一回的铁匠给关羽打造青龙偃月刀。读者记住的是长柄上那片像半个月亮的大刃，下回上阵，仅凭兵器就认得出是谁。汉和三国的墓葬里，环形刀首与直身窄刃的刀留下了实物。北宋《武经总要》才有可直接比照的掩月刀图名。这个先后能说明关羽手里的具体样式何以令人起疑，无法据此认定他一生只用过哪一种兵器。《关羽传》写他策马刺颜良，未列所用器械。吕布的方天画戟也一样。汉人确有戟，有把刺锋与横出的刃合在一起的式样。把汉墓出土的戟和后世戏曲里两边舒展开的月牙形画戟一比，相似之处是名字和若干功能，形制尚有距离。第八十三回沙摩柯的铁蒺藜骨朵，名称同宋代兵书中的蒺藜骨朵相合。早期的人当然可能用锤击打，特定形制要有自己的证据。 [鄂州博物馆藏孙吴兵器](https://www.ezhou.gov.cn/zjez/ezrw/ezwy/201811/t20181121_176971.html) · [《武经总要》前集卷十三](https://skqs.dazhishi.com/show_qbdzaqrjym.html) · [《三国志·关羽传》](https://zh.wikisource.org/wiki/三國志/卷36) · [宋图掩月刀](https://www.mandarinmansion.com/glossary/yan-yuedao)
 
+<figure>
+  <img src="/images/personal/the-many-ages-of-the-three-kingdoms/han-iron-ring-pommel-dao.webp" width="1400" height="933" alt="汉代直身窄刃铁环首刀实物，与《三国演义》中取材自北宋以后长柄大刀的「青龙偃月刀」形成鲜明时代对照。" loading="lazy" decoding="async" />
+  <figcaption>汉代直身铁刀剑实物：汉末三国墓葬出土的是环形刀首、直身窄刃的环首刀，小说中关羽手持的长柄「青龙偃月刀」形制实晚至北宋《武经总要》方见记载。摄影：Gary Todd，来源 Wikimedia Commons，CC0。</figcaption>
+</figure>
+
 第九十回中的地雷则比兵器名称多了一层证据。故事明写火炮埋在谷中，点引火药后突起爆响，火烧藤甲。汉末有火攻，木船、芦苇、油脂也都可燃。古书的“炮”还可指抛石器，“火箭”有时只是带火的箭。这一回的叙述有自己的机械含义，无法混同于这些早就有的手段。晚唐炼丹文献可见早期火药成分及反应，北宋兵书又把火药列入兵器用途。用晚得多的技术来写三国，效果正是让军师近于能驱雷。可疑之处在这种技术被写成熟了，和当时人能不能纵火是两码事。 [《演义》第九十回](https://zh.wikisource.org/wiki/三國演義/第090回) · [火药早期文献与宋代军用](https://www.peopleapp.com/column/30052725025-500007610686)
+
+<figure>
+  <img src="/images/personal/the-many-ages-of-the-three-kingdoms/wujing-zongyao-fire-weapons.webp" width="714" height="1098" alt="北宋官修兵书《武经总要》火攻水战木刻插图，反映宋明火药兵器时代如何倒映进《三国演义》的火炮与地雷描写。" loading="lazy" decoding="async" />
+  <figcaption>北宋《武经总要》火攻插图：《三国演义》中埋设火药地雷、轰燃藤甲军的描写，源自宋明时期成熟的火药兵器知识，而非汉末单纯的木船油火战术。来源：Wikimedia Commons，公有领域。</figcaption>
+</figure>
 
 马镫的证据还在变化。小说写到随镫的骑士，仿佛脚下有镫是武将的日常。南京丁奉墓出土的东吴晚期陶骑俑，单侧已有一个镫形，年代约公元271年前后。它是陶俑所呈现的单镫，不能直接说墓里出了可实用的一对金属镫。东晋南京象山墓的陶马则有双镫，另有年代较晚的北燕实物可作对照。几种材料分别回答何时已有某种形制、何时有成对装备，无法证明公元190年前后几支军队已经普遍如此。灵帝在第一回临殿，青蛇落到椅子上，也是同样的证据限度。《后汉书·五行志》记灵帝好胡床，折叠坐具已传入。后人写“椅”，脑海里可能是靠背椅，然而文字没交代靠背、椅腿或形状，不能断言凡是离地高坐都是穿越。 [南京大学所载丁奉墓考古](https://www.nju.edu.cn/info/1056/389441.htm) · [双镫陶马与出土实物](https://paper.people.com.cn/rmrb/pc/attachement/202602/14/ade8b318-69df-4958-be3d-bbb253bec055.pdf) · [故宫博物院所载坐具研究](https://www.dpm.org.cn/Uploads/pdf/1546/T00023_00.pdf)
 
@@ -96,6 +106,11 @@ draft: false
 铜雀台的错位没有这么多余地。诸葛亮在赤壁开战前把曹植的赋念给周瑜听，借两个乔姓女子来激他。赤壁之战在公元208年，曹操在公元210年冬才营建铜雀台。曹氏父子登台作赋通常系于公元212年前后。杜牧把铜雀台和二乔联到一起，本来是以多年之后的建筑写一个战局掉转的设想。小说让人物在战前就听过赋，文学上是一手激将，时间上则跨了几道年关。甘露寺招亲也用后来读者熟悉的所在安置历史人物，证据却弱一层。刘备婚配孙权之妹约在公元209年，史传记他到京见孙权，并未交代到北固山寺院相亲。镇江甘露寺有以孙吴甘露元年即公元265年为始建年的流传说法，也有吴初始建之说。现可参照的唐代题咏和此后的迁建记载，能证后期的寺，不能替汉末那场招亲担保，也不足以断定更早绝无寺院。 [《演义》第四十四回](https://zh.wikisource.org/wiki/三國演義/第044回) · [第五十四回](https://zh.wikisource.org/wiki/三國演義/第054回) · [顾农《铜雀春深》](https://wenhui.whb.cn/zhuzhan/xueren/20210214/392165.html) · [故宫博物院《甘露寺》](https://www.dpm.org.cn/lemmas/240886.html) · [北固山与吴初建寺说](https://www.jsw.com.cn/2023/0407/1776367.shtml)
 
 <figure>
+  <img src="/images/personal/the-many-ages-of-the-three-kingdoms/yecheng-bronze-bird-terraces.webp" width="1400" height="933" alt="河北临漳邺城铜雀三台遗址实景。曹操实于公元 210 年冬始建铜雀台，晚于 208 年赤壁之战两年。" loading="lazy" decoding="async" />
+  <figcaption>河北临漳邺城铜雀三台遗址实景：史载曹操于建安十五年（210 年）冬方筑铜雀台，曹植登台作赋更在 212 年前后，小说中诸葛亮在 208 年赤壁战前背诵此赋遂成确凿的年代错位。摄影：Windmemories，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+</figure>
+
+<figure>
   <img src="/images/personal/three-kingdoms-text-and-history/dates-zh.svg" width="960" height="720" loading="lazy" alt="按时代对比从汉末到清代的地名、兵器、马镫和小说版本。">
   <figcaption>四个时代的证据摆在一起，能看出某个名称或样式在什么时候有了出处。</figcaption>
 </figure>
@@ -103,6 +118,11 @@ draft: false
 ## 哪些地方可以把笔停住
 
 许都可以作为许县成为都城之后的简称。把它同许昌一并圈掉，反而抹去小说自己留下的一处区别。汉寿亭侯是史传明载的封号。有人拆作汉朝的寿亭侯，有人把汉寿连读，又争它是县名还是另有一个亭名。若将县名直接当作亭侯封号的一部分，需要证明这合于汉制。现有讨论并未把封地坐实。丈八蛇矛也只能据证据说到形制。汉代有长矛，故事里的丈八是一种长度写法，矛头做成什么样、是否正好符合后世图像，无法凭名称坐实，亦不能以此反证汉代绝无类似器物。 [《三国志·关羽传、张飞传》](https://zh.wikisource.org/wiki/三國志/卷36) · [刘斐《汉寿亭侯考辨》](https://www.fdgwz.org.cn/Web/Show/553)
+
+<figure>
+  <img src="/images/personal/the-many-ages-of-the-three-kingdoms/three-kingdoms-anachronism-geography-map.webp" width="1400" height="1165" alt="《三国演义》地名与文物年代层地理对照图，标示河北安喜与邺城铜雀台、河南许县（曹魏改许昌）、湖北夷陵与赤壁，以及南京东吴丁奉墓（单侧马镫陶俑出土地）。" loading="lazy" decoding="async" />
+  <figcaption>《三国演义》地名与器物年代层地理对照图：标示安喜（小说误用宋明定州中山府）、邺城铜雀台（210 年建）、许县（221 年方改称许昌）、夷陵、赤壁以及出土东吴单镫陶骑俑的南京丁奉墓（约 271 年）。</figcaption>
+</figure>
 
 “彝陵”和“夷陵”看着只差一个字。史传写夷陵，清代地志和后出的刊本常见彝陵，改字也被联系到清代对“夷”字的避忌。单凭通行本一字，分不出是采用当时地名，还是刊刻时另行改写，也无法追溯到罗贯中。银两的情况相反，用的字没变，用法变了。汉代确有白银，《汉书·食货志》也记铸银锡为白金，说明白银可以进入国家的货币安排。馈赠和保存贵金属自然又是一回事。小说中一次赠银可以合乎常情，若一地日常货款、旅费都用银两结算，就须另找同代账簿或出土材料。区分这两种用法，比拿有银或无银下一句判语能多说明一些问题。 [《三国志·先主传》](https://zh.wikisource.org/wiki/三國志/卷32) · [《演义》第八十二回](https://zh.wikisource.org/wiki/三國演義/第082回) · [《汉书·食货志》](https://zh.wikisource.org/wiki/漢書/卷024)
 
