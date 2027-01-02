@@ -23,6 +23,11 @@ draft: false
 
 往北过杭州湾，太湖周围另一批村庄也种稻。那里常见在腰上伸出一圈宽沿的红陶釜，草鞋山的浅洼由细沟相接，墓地里有人俯身直肢下葬。嘉兴马家浜的墓里还能找到带一道缺口的玉玦。两岸的田都怕水来得不巧，也都靠水吃饭，留下的房屋、锅和埋葬习惯却辨得出各自的来历。后来，姚江一带典型的河姆渡遗存逐渐少见，环太湖却能从马家浜、崧泽一路读到良渚。要弄清这段分岔，得先看一座村在什么地方盖房、在哪一块泥上种稻，再看各村相邻的时候，哪些做法跟着人或器物走了，哪些仍留在原处。 [马家浜发掘报告][majiabang] · [草鞋山墓葬记录][caograves] · [太湖与宁绍的水田比较][waterbook]
 
+<figure>
+  <img src="/images/personal/hemudu-majiabang-and-the-lower-yangtze/hangzhou-bay-hemudu-majiabang-map.webp" width="1400" height="1165" alt="杭州湾两岸与太湖流域河姆渡—马家浜文化细部地图，标示南岸宁绍平原的河姆渡、田螺山、井头山、跨湖桥、萧山，以及北岸太湖周边的马家浜、罗家角、草鞋山、绰墩、圩墩、崧泽与良渚。" loading="lazy" decoding="async" />
+  <figcaption>杭州湾两岸与太湖流域史前聚落格局图（约 7000–5000 cal BP）：南岸宁绍平原分布河姆渡、田螺山与井头山，北岸环太湖分布马家浜、罗家角、草鞋山、绰墩、圩墩与崧泽，萧山一带则保存了两岸传统交汇的实证。</figcaption>
+</figure>
+
 <details>
 <summary>本节的五个标题候选</summary>
 <ol>
@@ -57,6 +62,11 @@ draft: false
 
 卯是凿进木材的孔或槽，榫是从另一根木材上削出来、能插进去的凸头。河姆渡有燕尾状的榫，也有可沿长边互相咬合的企口木板。燕尾的外端较宽，卡进相应的槽后，受拉时不易从窄口脱出。企口让相邻的板沿贴合，木板微微胀缩时也较容易保持齐整。带孔的柱头可以加销固定，梁端的榫头则把承重木件接起来。这些做法用在什么部位，要看具体构件；遗址里的木头并非每件都还在原来的位置。田螺山同时保存排桩和带卯、带榫的木件，让两种证据能互相核对。 [河姆渡发掘报告][hemudu] · [国家博物馆展出的木构件][museum] · [田螺山发掘与采样][fuller]
 
+<figure>
+  <img src="/images/personal/hemudu-majiabang-and-the-lower-yangtze/hemudu-stilt-timber-architecture.webp" width="1400" height="935" alt="浙江余姚河姆渡遗址博物馆复原的干栏式木构建筑，展示以成排木桩与榫卯承托架空居住面的湿地营造工艺。" loading="lazy" decoding="async" />
+  <figcaption>浙江余姚河姆渡遗址复原干栏式建筑：河姆渡第四层饱水堆积保存了大量打入软泥的木桩以及燕尾榫、企口板等精巧木作构件，使居住面免受潮湿与积水侵扰。摄影：Siyuwj，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+</figure>
+
 **【史料/考古存在争议】** 成排的桩支持架空干栏建筑的解释，屋顶坡度、墙壁高度、到底有几间连成一座长屋，仍要靠复原。桩列可能包括先后修补的遗迹，倒下的木料也可能移位。博物馆架在地上的整栋屋子能帮助读懂构造；发掘平面直接记录的是桩位、构件和它们在土里的相互关系。两者相接的地方，正是要把承重方式同墙线逐一核对的地方。 [河姆渡发掘报告][hemudu] · [国家博物馆展出的木构件][museum]
 
 北岸村民也会用木柱，罗家角甚至有带榫卯的建筑木件。太湖一带另有经过整治的地面、柱洞和排水遗迹，有些居住面靠天然微高地或整好的低土台。抬整片屋基，水就可从屋外走；架空整间屋子，水可以从下面过。前者省去长期维持一排悬空楼面的麻烦，却需要地基能承重、地表排得掉水。低台、贴地或浅凹的居住面要逐处辨认；同一批柱洞未必告诉人地板架在多高，北岸的材料也没有支持一种覆盖所有聚落的房式。 [罗家角与马家浜的发现][luo] · [马家浜遗址比较][majtypes] · [崧泽遗址的早期房址和水井][songsite]
@@ -89,6 +99,11 @@ draft: false
 
 装柄的骨耜最能说明泥的软硬有多要紧。工匠挑宽而薄的肩胛骨，把接关节的一端修过，有的开孔、有的刻槽，槽可以贴柄，孔可穿绳绑缚，使骨片受力时少转动。下端修成刃，有的带齿，放到饱水软泥里可以铲、拨、刮。**【史料/考古存在争议】** 把肩胛骨器一概叫耕地用的骨耜超出了磨痕证据。实验用的复制品适合软土，部分出土器的磨损与挖掘或搬动已松土壤相符，其余还可能对付其他材料。骨器显眼，也只是河姆渡工具箱里的一格，木质掘具和磨制石器同样在场。 [骨耜馆藏记录][spade] · [骨器实验和磨痕研究][wear]
 
+<figure>
+  <img src="/images/personal/hemudu-majiabang-and-the-lower-yangtze/hemudu-hafted-bone-spade.webp" width="868" height="1300" alt="河姆渡遗址出土带藤条绑缚的装柄骨耜，肩胛骨钻孔开槽与木柄紧密结合。" loading="lazy" decoding="async" />
+  <figcaption>浙江余姚河姆渡遗址出土的带藤条绑缚骨耜：将大型动物肩胛骨修刃钻孔、开槽贴柄，并用藤条紧固，专为翻垦饱水松软的沼泽稻田而设。摄影：Siyuwj，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+</figure>
+
 田螺山住宅外的古地面提供了另一条线索。研究者在饱水土层里比较水稻的植硅体和杂草遗存，同时找土质变化和可能的耕作痕迹。植硅体是某些植物组织留下的细小硅质颗粒，植物烂了以后仍能在土里找到。把它们和谷壳、稻田杂草及土层形状合起来，能辨认被人用来种稻的湿地。田螺山的发掘者把早期田面解释为经整治的低湿地，在已揭露的地方没有见到成套的田埂、沟渠。附近施岙的材料让人看到另一种做法，约 6700 至 6300 cal BP 的早期田层已留下人工分隔田地的证据。 [东部古稻田的发掘研究][fields] · [施岙古稻田研究][shiao]
 
 太湖东边的草鞋山、绰墩则把一些田做成不规则的小浅洼。发掘时，看似平整的一面，细清以后会显出一点点起伏：底面在哪儿下凹，浅沟是否通向另一个洼地，边缘有没有可挡水的高处。顺着这些细部掘开，再对照剖面里填进去的泥土和植物证据，这就是从微地貌认田。绰墩有接在小田旁的出水口、沟和小塘，部分凹坑可以解释为存水用的设施。附近遗址所见的生活水井要单独认，不能见到方圆的坑就并入灌溉图。 [太湖与宁绍的水田比较][waterbook] · [早期稻田的水管理][water]
@@ -109,6 +124,11 @@ draft: false
 太湖的代表器形是腰沿釜，也叫腰檐釜。器腹上部向外出一圈沿，像给釜身加了一道可以托住的肩。把釜搁到承托物上，釜底可以往下探，留出火和热气走的空间，这是形制支持的一种用法；需要确知某口釜怎样上灶，还得看同出的支承器和器底火痕。同一种做法经反复使用，陶工会知道凸沿做多厚才好拿、好架，邻村也能认出这个模样。湾西沈家里发现有刻划纹的腰檐釜，显示常见的器形到了另一处，还能长出当地做法。 [马家浜发掘报告][majiabang] · [马家浜遗址比较][majtypes] · [萧山沈家里与赵家墩][xiaoshan]
 
 <figure>
+  <img src="/images/personal/hemudu-majiabang-and-the-lower-yangtze/majiabang-red-pottery-suzhou.webp" width="1400" height="933" alt="太湖流域草鞋山遗址出土的马家浜文化红陶器，现藏苏州博物馆。" loading="lazy" decoding="async" />
+  <figcaption>苏州博物馆藏草鞋山遗址出土马家浜文化红陶器：与杭州湾南岸河姆渡标志性的夹炭黑陶釜形成鲜明对照，体现环太湖区域独特的制陶与炊煮传统。摄影：Zhangzhugang，来源 Wikimedia Commons，CC BY-SA 3.0。</figcaption>
+</figure>
+
+<figure>
   <img src="/images/personal/hemudu-majiabang-and-the-lower-yangtze/hemudu-black-pottery-fu.webp" width="1264" height="1600" alt="浙江余姚河姆渡遗址出土的夹炭黑陶釜。" loading="lazy" decoding="async" />
   <figcaption>浙江余姚河姆渡遗址出土的夹炭黑陶釜，是杭州湾南岸村落最具代表性的日常炊器。摄影：Editor at Large，来源 <a href="https://commons.wikimedia.org/wiki/File:CMOC_Treasures_of_Ancient_China_exhibit_-_black_pottery_cauldron.jpg">Wikimedia Commons</a>，CC BY SA 2.5。</figcaption>
 </figure>
@@ -118,6 +138,11 @@ draft: false
 太湖一带的墓地留下了可以横着读的记录。在草鞋山马家浜层的墓葬中，不少死者俯身，四肢伸直，密集地排在一处。有的随少量陶器、骨器或小玉饰，有的身边几乎没有器物。圩墩也提供了墓葬和生活遗物的对照，那里的鸟骨研究还显示，环太湖的村民同样从湿地取用野生动物。墓地是在同一个地点一回回使用才形成的。几座墓叠压或打破，能看出先后；身体朝向和放置方式反复出现，可以读出当时一部分人的葬礼惯例。靠姿势认定亲属关系，或把一处墓地的比例套在整个太湖地区，证据都还欠缺。 [草鞋山墓葬记录][caograves] · [圩墩鸟类利用研究][weidun] · [马家浜发掘报告][majiabang]
 
 马家浜命名地有墓出玉玦，崧泽遗址归入马家浜期的遗存也有玉玦。它像留了缺口的小环，靠近头部出土的可解释为耳饰。选料、切口和磨光都得下工夫，同一工艺还可做成骨玦。弧形的璜在稍后的崧泽墓里更便于追踪，不能把一对玉玦、一件玉璜写成马家浜墓里人人都有的配套。南岸同样有玉石饰物；现有证据更适合比较器物与墓地的组合，以及人们在随葬时给玉留下多少位置。北方兴隆洼也有玉玦，相似的缺口形状本身不能把两个地区接成一条传播线。 [马家浜发掘报告][majiabang] · [崧泽遗址的墓葬与玉器][songsite] · [早期稻田的水管理][water]
+
+<figure>
+  <img src="/images/personal/hemudu-majiabang-and-the-lower-yangtze/majiabang-site-landscape.webp" width="1400" height="935" alt="浙江嘉兴马家浜遗址公园实景，直观呈现太湖平原水网交错、微高地聚落与低洼水田相依的自然地貌。" loading="lazy" decoding="async" />
+  <figcaption>浙江嘉兴马家浜遗址实景：地处太湖之南水网密布的杭嘉湖平原，这里的公共墓地、随葬玉玦与小田水系为后来的崧泽与良渚文明奠定了深厚前史。摄影：Siyuwj，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+</figure>
 
 <figure>
   <img src="/images/personal/hemudu-majiabang-and-the-lower-yangtze/majiabang-jade-jue.webp" width="1600" height="1067" alt="上海博物馆藏马家浜文化玉玦。" loading="lazy" decoding="async" />
