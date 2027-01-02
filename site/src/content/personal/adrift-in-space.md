@@ -52,6 +52,11 @@ Another case has no name attached. In May 2014 the magazine *Air & Space* quoted
 On the International Space Station the safeguard of the shuttle is gone. A station cannot turn around and chase a person. The protection moved onto the astronaut instead. A long tether on a spring reel runs back to the airlock. A short one at the waist is clipped from one handrail to the next. On the back sits a small propulsion pack called SAFER, short for Simplified Aid for EVA Rescue. It was test flown from the shuttle in September 1994. It too fires nitrogen, and it can stop a tumble by itself. All its gas together can change a person's speed by about 3 meters per second, enough for an emergency only. When the European Space Agency described it in 2017, it had never been used outside of tests.
 
 <figure>
+  <img src="/images/personal/adrift-in-space/iss-eva-safer-tether.webp" width="865" height="1300" alt="NASA astronaut Rick Mastracchio performing a spacewalk outside the International Space Station during STS-131, equipped with dual safety tethers and the SAFER nitrogen jetpack." loading="lazy" decoding="async" />
+  <figcaption>NASA astronaut Rick Mastracchio during an International Space Station spacewalk (STS-131), illustrating the multi-layered protection—retractable airlock tether, waist tethers, and the SAFER emergency nitrogen thruster backpack—that keeps astronauts from drifting away. Photo by NASA via Wikimedia Commons, Public Domain.</figcaption>
+</figure>
+
+<figure>
   <a href="/images/personal/adrift-in-space/ed-white-gemini-4.webp" title="Open full size image"><img src="/images/personal/adrift-in-space/ed-white-gemini-4.webp" width="1488" height="998" loading="lazy" decoding="async" alt="Astronaut Edward White floating outside the Gemini 4 spacecraft above Earth, attached by a gold wrapped umbilical tether." /></a>
   <figcaption>Edward White tethered to Gemini 4 during the first American spacewalk in June 1965, showing the umbilical line that kept early spacewalkers linked to their craft. Photograph by NASA, <a href="https://commons.wikimedia.org/wiki/File:Astronaut_Edward_White_first_American_spacewalk_Gemini_4.jpg">Wikimedia Commons</a>, Public domain.</figcaption>
 </figure>
@@ -68,6 +73,11 @@ Suppose all three layers fail. The astronaut still does not sail into deep space
 The trouble is the gap that slowly opens. By a rough calculation from the orbital formulas, a difference of only half a meter per second along the direction of flight puts the astronaut about 8 kilometers from the station after one circuit of the Earth. Someone who floats off sideways is brought back near the station by the same laws after about an hour. Whether rescue is possible depends on the direction, and on how much oxygen is left.
 
 If nobody reaches the astronaut, air does the rest. At 400 kilometers there is still an extremely thin atmosphere, and it drags day and night on everything in orbit. This has been demonstrated with real objects. On February 3, 2006, the station's crew took a worn out Russian spacesuit stuffed with old clothes, fitted it with a radio, and pushed it overboard. In the photographs it looks just like a person abandoned. It circled for seven months and burned up in the atmosphere on September 7. A tool bag that slipped away from an astronaut in November 2008 lasted a little over eight months. A real person is heavier than a suit of old clothes and would come down more slowly, but NASA estimates that debris below 600 kilometers normally falls back within several years.
+
+<figure>
+  <img src="/images/personal/adrift-in-space/suitsat-1-orlan-orbit.webp" width="1400" height="923" alt="NASA photograph of SuitSat-1, a retired Russian Orlan spacesuit floating free above Earth immediately after release from the International Space Station on February 3, 2006." loading="lazy" decoding="async" />
+  <figcaption>SuitSat-1—a retired Russian Orlan spacesuit stuffed with old clothing and a radio transmitter—drifting above Earth just after release from the ISS on February 3, 2006; tenuous upper-atmosphere drag brought it back to burn up roughly seven months later. Photo by NASA via Wikimedia Commons, Public Domain.</figcaption>
+</figure>
 
 A body adrift from the space station is therefore unlikely to stay in the cosmos forever. Its last appearance would more likely be as a meteor.
 
