@@ -38,6 +38,11 @@ Understanding Zhoukoudian requires following how discoveries expanded comparison
 
 Zhoukoudian lies in Fangshan, southwest of present day central Beijing. Near the transition from mountains to plain, limestone fissures and caves provided spaces in which bones and sediments could accumulate. Locality 1 originally formed part of a cave system. Roof collapse and exposure of its deposits subsequently changed its appearance. Today's site differs from the setting in which ancient humans were active.
 
+<figure>
+  <img src="/images/personal/zhoukoudian-peking-man-and-homo-erectus/zhoukoudian-mountain-plain-map.webp" width="1400" height="1137" alt="Regional geographic map of Zhoukoudian in Fangshan southwest of Beijing, situated along the foothills transition between the Taihang/Western Hills limestone mountains and the North China Plain." loading="lazy" decoding="async" />
+  <figcaption>Geographic setting of Zhoukoudian (Dragon Bone Hill) in Fangshan southwest of Beijing, right at the ecological boundary where limestone hills of the Taihang–Western Hills margin meet the rivers and open lowlands of the North China Plain.</figcaption>
+</figure>
+
 This position mattered both to resources and to preservation. Different terrain could supply stone, animals, and plants, while caves could be used by humans and other animals at different times. Nearby mountains, plains, and water systems offered varied settings without implying that every period had today's climate, vegetation, or water supply. Particular activities still require evidence from their corresponding horizons.
 
 Caves protect materials while also modifying their context. Water can bring in fine particles; rocks can fall from the walls and roof; bones may enter deposits after exposure elsewhere. A tool finally lying beside an animal bone need not have started there. Zhoukoudian's richness provides more opportunities to test relationships while making a simple picture of residence insufficient.
@@ -93,6 +98,11 @@ After Black died in 1934, German anatomist Franz Weidenreich continued systemati
 
 The name Sinanthropus pekinensis arose when fossils and comparative samples were limited. Similarities between Zhoukoudian and other material, including the Javanese fossils, later entered systematic comparison. Peking Man is now generally assigned to Homo erectus. Changes of name reflect a broader classification framework applied to the specimens.
 
+<figure>
+  <img src="/images/personal/zhoukoudian-peking-man-and-homo-erectus/peking-man-java-man-comparison.webp" width="1109" height="1300" alt="Franz Weidenreich's comparative horizontal cranial cross-sections of Zhoukoudian Peking Man Skulls III and XII alongside Java Man Skull II." loading="lazy" decoding="async" />
+  <figcaption>Franz Weidenreich's comparative cranial cross-sections contrasting Zhoukoudian Skulls III (A) and XII (B) with Java Man Skull II (C), illustrating the anatomical comparisons that united Peking Man and Javanese fossils within Homo erectus. Drawing by Franz Weidenreich via Wikimedia Commons, Public Domain.</figcaption>
+</figure>
+
 Commonly discussed Zhoukoudian features include a relatively long, low cranium, prominent brow structures, and characteristics of bone thickness and form in different regions. They require comparison as combinations of features. A prominent brow alone does not establish a species; age, sex, preservation, and reconstruction can also affect measurements. [The Smithsonian's Peking Man description](https://humanorigins.si.edu/evidence/human-fossils/fossils/zhoukoudian) specifically identifies a familiar composite skull as a combination of several individuals from the site. It is not one person's complete original skull.
 
 Cranial capacity and internal form also enter research, without supplying an intelligence score. An endocast records the shape of the cranial cavity. It does not directly reveal language, memory, or an individual's thoughts. [Research on the endocast of Zhoukoudian Skull V](https://pmc.ncbi.nlm.nih.gov/articles/PMC2842660/) illustrates comparisons among specimens. Behavioral inferences need additional evidence; ordering brain volumes does not independently order the capacities of ancient people.
@@ -121,6 +131,11 @@ Early accounts readily treated the cave as a house occupied over a long period. 
 
 Carnivores also contributed to bone accumulation. [Spatial and taphonomic analysis](https://doi.org/10.1016/j.jhevol.2004.01.007) by Boaz, Ciochon, Qinqi Xu, and Jinyi Liu investigated how hyenas and other animals affected damage and distribution. Modifications to human and animal bones needed comparison with gnawing, transport, and digestion. Every fracture could not be attributed to human percussion, and incomplete skulls alone did not establish cannibalism.
 
+<figure>
+  <img src="/images/personal/zhoukoudian-peking-man-and-homo-erectus/giant-hyena-pachycrocuta.webp" width="975" height="1300" alt="Fossil skull of the Pleistocene giant short-faced hyena Pachycrocuta brevirostris sinensis, Anhui Museum." loading="lazy" decoding="async" />
+  <figcaption>Fossil skull of the Pleistocene giant short-faced hyena (Pachycrocuta brevirostris sinensis), Anhui Museum; taphonomic studies of Zhoukoudian Locality 1 show that large carnivores also denned in the cave and gnawed bones alongside periods of human activity. Photo by Dlyj0604 via Wikimedia Commons, CC BY-SA 4.0.</figcaption>
+</figure>
+
 [Historical evidence remains disputed] Researchers have differed over the relative contributions of humans, carnivores, and natural transport. Carnivore modification does not remove the manufactured tools from the record. Manufactured tools do not turn every animal bone into human hunting refuse. Different processes need to be tested for coexistence within particular layers and materials.
 
 A cave can be used by different animals at widely separated times. Collapse and water can subsequently rearrange their remains. The concentrated deposit visible today may compress numerous unrelated events. Recognizing that compression is necessary before assessing the duration of human activity and relationships with other animals.
@@ -135,6 +150,11 @@ A cave can be used by different animals at widely separated times. Collapse and 
 ## Tools and animal remains bring daily life closer to investigation
 
 Tools extended Zhoukoudian research beyond anatomical classification. Cores, flakes, and retouched pieces document ways of obtaining sharp edges and working stone. Researchers compare raw materials, flaking traces, dimensions, and positions to investigate manufacture. Some activities also require use wear and experimental comparisons.
+
+<figure>
+  <img src="/images/personal/zhoukoudian-peking-man-and-homo-erectus/zhoukoudian-stone-scraper.webp" width="1400" height="933" alt="Early Paleolithic flaked stone scraper excavated at Zhoukoudian, Beijing, displayed in the Treasures of Ancient China exhibition." loading="lazy" decoding="async" />
+  <figcaption>Early Paleolithic flaked stone scraper excavated at Zhoukoudian, showing the retouched working edge typical of the cave's abundant quartz and flint flake-tool assemblage. Photo by Editor at Large via Wikimedia Commons, CC BY-SA 2.5.</figcaption>
+</figure>
 
 Technical interpretation needs to retain the task. An irregular flake may already be suitable for cutting or scraping without being shaped into a form that looks orderly today. A raw material's fracture properties also affect the result. Appearance alone cannot establish a complete absence of planning, and a tool shape need not correspond to only one use.
 
@@ -192,6 +212,11 @@ New findings do not always require excavation of another large fossil. Micro CT 
 In 2023, researchers identified a hominin parietal fragment among material previously classified as mammalian fossils from Zhoukoudian Locality 15. [The IVPP's research account](https://www.ivpp.cas.cn/xwdt/kyjz/202307/t20230717_6811255.html) explains the role of CT and three dimensional investigation. Locality 15 material cannot simply be added to an individual or chronological sequence from Locality 1. The discovery illustrates how reassessment of collections changes the available sample.
 
 In May 2026, Qiaomei Fu, Zhongyou Wu, E. Andrew Bennett, Song Xing, and colleagues published enamel protein research on six Homo erectus teeth from Zhoukoudian, Hexian, and Sunjiadong. The analyzed material was considered within an approximate 400,000 year timeframe. The six specimens shared identified amino acid variants, one of which had not been observed in the other hominin comparative samples used. [The study](https://www.nature.com/articles/s41586-026-10478-8) added molecular information to anatomical comparisons.
+
+<figure>
+  <img src="/images/personal/zhoukoudian-peking-man-and-homo-erectus/homo-erectus-east-china-map.webp" width="1400" height="1165" alt="Map of Middle Pleistocene Homo erectus sites in China compared through anatomy and 2026 enamel proteomics: Zhoukoudian, Sunjiadong (Luanchuan, Henan), Hexian (Anhui), Nanjing Tangshan, Chenjiawo, and Yunxian." loading="lazy" decoding="async" />
+  <figcaption>Geographic distribution of Chinese Homo erectus localities discussed in comparative cranial and 2026 enamel-proteomics studies, linking northern Zhoukoudian with Sunjiadong in Henan and Hexian in the lower Yangtze region.</figcaption>
+</figure>
 
 It recovered partial protein sequences without reading six complete ancient human genomes. Such information can test connections among sites without providing a complete pedigree for each individual. The authors also discussed possible ancient genetic exchange involving populations related to Denisovans. This interpretation needs its comparative samples and models; it does not identify a family connecting a particular Peking Man and Denisovan individual.
 
