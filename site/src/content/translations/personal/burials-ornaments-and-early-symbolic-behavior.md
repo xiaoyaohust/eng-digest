@@ -36,6 +36,11 @@ draft: false
 
 山顶洞在华北平原西缘的山地。海蚶在海水里生长，和洞内出土的鲤科鱼骨来自两种环境。以现代海岸作参照，山洞与海隔着百余公里。一项有关华北海岸遗址的研究，按山顶洞重测后的冰期年代估算，海岸可能远在约 500 公里之外；实际距离受当时海面高度、采集地点和走法影响。也可能有人从旧海相沉积中捡到壳，须有壳体状态或产地证据才能判断。发现一枚海生贝壳，先表明不同生态地带的材料进入了同一处；它走过河谷、海岸平原上的哪条路，谁走完全程，又有没有在中途换过手，单凭贝壳还追不到。[华北旧石器海岸研究](https://doi.org/10.1002/jqs.3071) · [山顶洞饰物复查](https://doi.org/10.1016/j.jhevol.2021.103088)
 
+<figure>
+  <img src="/images/personal/burials-ornaments-and-early-symbolic-behavior/symbolic-behavior-sites-map.webp" width="1400" height="1165" alt="中国晚更新世至全新世初饰物、颜料与早期墓葬遗址地图，标示北京山顶洞及其距海百余公里的海贝运输距离、宁夏水洞沟、山西峙峪与柿子滩、河南灵井、黑龙江小南山、贵州清水苑大洞与广西隆林洞。" loading="lazy" decoding="async" />
+  <figcaption>中国早期饰物、刻划骨器、赭石颜料与墓葬遗址分布图：呈现山顶洞海蚶壳跨越百余公里进入内陆的空间尺度，以及水洞沟与柿子滩鸵鸟蛋壳珠、灵井刻纹骨片、西南洞穴屈肢葬与东北小南山早期玉饰的分布。</figcaption>
+</figure>
+
 这也是远地材料值得与加工痕迹一起看的原因。一处地点只出成品，有可能是人把自己用的物件带来；要是同一种材料还留下钻坏的坯、修边的碎屑和磨面，才有更强的理由推断曾在这里动手。人能跟着一件饰物搬到别处，形制也能在见面之后被当地人用自己的材料做出来。要查群体之间的来往，最好能在有年代先后的几处地点反复看见原料、做法和使用方式配合出现。所见相似之处若只是一颗圆珠，还要考虑形状本身容易独立想出来。
 
 交往还涉及后来能不能见面。一家几代人熟悉同一段河谷，偶尔见到外人，饰物可以只是个人的趣味。季节里惯常有几群人碰头，能辨认谁与谁来往过，才可能影响同行、互助和接纳。佩饰便于更新，旧样式也可以继续戴着，因而适合让人辨出熟悉的联系。对这种作用的推断应从重复出现的样式开始，不能从一件远地原料直接推出婚配、首领或固定的贸易制度。
@@ -72,6 +77,11 @@ draft: false
 ## 山顶洞下室的红色
 
 山顶洞的饰物既有獾、狐和虎等动物的牙，也有马鹿、梅花鹿等鹿牙、鸟骨管、鲤科鱼的眶上骨、海蚶壳和穿孔石质小件。磨制的有眼骨针属于工艺工具，从它可以谈缝制技术；把三颗獾牙缝到织物还是兽皮上，针眼不能代替消失的衣物作答。复查者比较裴文中的记录、翻模和找到的原件，发现第 2 层牙孔周围常见放射状刻痕，第 4 层常见从不同方向刻削的痕迹。两件陈列的古牙还被认出是近代才穿的孔，已从研究组合中剔除。馆藏材料能补足老记录，也要经得起和记录相同的检验。[山顶洞佩饰、穿孔与红色残留复查](https://doi.org/10.1016/j.jhevol.2021.103088)
+
+<figure>
+  <img src="/images/personal/burials-ornaments-and-early-symbolic-behavior/upper-cave-zhoukoudian-site.webp" width="1280" height="960" alt="北京周口店龙骨山山顶洞遗址现场，20世纪30年代裴文中在此发掘出人类骨骼、红色赭石粉、穿孔兽牙、骨针与海蚶壳饰物。" loading="lazy" decoding="async" />
+  <figcaption>北京周口店龙骨山山顶洞遗址。20 世纪 30 年代发掘中，洞内下室及周边出土了多具早期现代人头骨、红色铁氧化物粉末、穿孔兽牙、海蚶壳饰物与磨制骨针。摄影：Mutt，来源 Wikimedia Commons，CC BY-SA 4.0。</figcaption>
+</figure>
 
 <figure>
   <a href="/images/personal/burials-ornaments-and-early-symbolic-behavior/red-ochre-hematite.webp" title="查看原尺寸图片"><img src="/images/personal/burials-ornaments-and-early-symbolic-behavior/red-ochre-hematite.webp" width="1600" height="1541" loading="lazy" decoding="async" alt="天然赤铁矿矿物标本，研磨后即为旧石器时代墓葬与饰物常用的赤铁矿红粉。" /></a>
@@ -112,6 +122,11 @@ draft: false
 ## 欧亚大陆留下了什么
 
 法国肖维洞以画在壁上的动物著称。测年模型给出约 37,000 至 33,500 年前的一段较早人类活动期。欧洲的奥瑞纳时期也有可佩戴的小型饰物，后来的格拉维特时期各地饰物组合仍有很大差异。俄罗斯松吉尔约 34,000 年前的部分墓葬保存大量猛犸象牙珠，珠子沿身体排列，有助判断它们曾缀在衣服上；同一地点也有待遇不同的遗骸。西伯利亚贝加尔湖以西的马尔塔保存了约 24,000 年前的儿童墓与饰物，墓中儿童遗骸有直接测年的结果。它们与山顶洞之间横跨广大地域，适合比较佩戴和入葬的安排，单凭某件物品相像，不能把当地工匠接入一条东西往返的路线。[肖维洞年代](https://pmc.ncbi.nlm.nih.gov/articles/PMC4855545/) · [欧洲奥瑞纳饰物研究](https://doi.org/10.1016/j.jas.2005.11.017) · [欧洲格拉维特饰物研究](https://www.nature.com/articles/s41562-023-01803-6) · [松吉尔不同的死者处置](https://www.cambridge.org/core/journals/antiquity/article/diversity-and-differential-disposal-of-the-dead-at-sunghir/B7672FB594E94A505A35E10C869F3808) · [马尔塔儿童的年代与背景](https://www.nature.com/articles/nature12736)
+
+<figure>
+  <img src="/images/personal/burials-ornaments-and-early-symbolic-behavior/chauvet-cave-lions-comparison.webp" width="1400" height="1196" alt="法国肖维洞（距今约 3.7 万至 3.35 万年）炭笔洞狮壁画博物馆复制展品，与东亚同时期以便携饰物和颜料为主的考古遗存形成对照。" loading="lazy" decoding="async" />
+  <figcaption>法国肖维洞（约 3.7 万至 3.35 万年前）洞狮壁画博物馆复制品。将欧洲旧石器晚期的大型洞穴壁画与东亚盛行的便携式蛋壳珠、穿孔兽牙及赭石葬俗并置，可见冰期象征行为的显著区域差异。摄影：HTO，来源 Wikimedia Commons，公有领域。</figcaption>
+</figure>
 
 在中国目前可较稳妥定到冰期的材料中，能带走的饰物、颜料和少量葬仪线索比大型洞穴壁画醒目。这个分布可能含有做法本身的差别：人身体上的物件随人出现，留在岩壁的图像要回到同一个地方才看得见，两者适合不同场合。保存与寻找的条件也不同。封闭地带能保护画面，开敞洞口和裸岩上的颜色常被水气改写；木、皮和纤维上的画或图案更难留存。有画但无可靠年代的岩面也不能直接列进冰期样本。考古队筛土越细，越可能找到微小珠子；要找到壁画，则得保存当时的那面壁并找到可测的材料。今天比较的，首先是经这些条件筛过的遗存。[亚洲更新世图像资料与鉴定问题](https://mdpi-res.com/d_attachment/arts/arts-02-00046/article_deploy/arts-02-00046.pdf)
 
